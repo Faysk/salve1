@@ -1,0 +1,6 @@
+# Entrega v0.20 — resumo e encerramento da jornada
+- Painel da coleção com disco de progresso, oito indicadores de década, créditos artísticos distintos, décadas concluídas, intervalo das escolhas e créditos recorrentes (empates exibidos). Contagem baseada nos créditos normalizados, não classificação de gênero ou diagnóstico de gosto.
+- Estado especial para as 77 escolhas, com ação explícita de compartilhar. Cartão PNG usa título de trilha completa quando aplicável. Nenhum voto automático, nenhuma seleção alterada, nenhuma música adicional.
+- Estatísticas calculadas sobre toda a seleção, independentemente do filtro; estado reverte ao desfazer, restauração e reload. Década de 2020 contém sete rodadas.
+- Testes em 320/390/1280: vazio, parcial, filtro, completo, PNG, desfazer e persistência. Core, compartilhamento e exportação completa aprovados. Mídias externas interceptadas, sem inspeção visual humana.
+- Pendências: licenças de capas, duas gravações sem prévia, reprodução regional, curadoria histórica e integração direta de playlists.
