@@ -1,0 +1,7 @@
+# Entrega v0.11 — acessibilidade e desempenho
+- Skip link, landmarks e nomes acessíveis específicos das faixas e links; foco na coleção, volta ao ano, player acionado por teclado e retorno com Escape; lista rolável de compartilhamento acessível por teclado; respeito a reduced motion; contraste dos cards não selecionados preservado.
+- Imagens com dimensões e atributos de carregamento antes de src, atualização de opções somente quando rótulo muda; fontes com conexão antecipada e folha de estilos HTML em vez de CSS @import.
+- axe-core 4.10.3: 22 estados (8 décadas + ranking simulado + coleção + compartilhamento em 390/1280px), regras WCAG 2 A/AA e 2.1 A/AA. Problema de lista rolável encontrado e corrigido; 0 violações detectadas na repetição. Não certifica conformidade, mídias externas bloqueadas, leitores de tela reais não testados.
+- Teclado e renderização local: 77 rodadas em 390/1280; medianas 2.8/17.5ms, P95 3.6/22.2ms; tempo inicial variável, não Core Web Vitals nem benchmark de produção. Relatórios em docs.
+- 385 cenários de layout aprovados, fontes reais verificadas em oito décadas, 77 rodadas desktop completas. Nenhuma alteração no catálogo, banco ou escolhas.
+- Para repetir axe, npm pack axe-core@4.10.3 --ignore-scripts em %TEMP%/salve1-axe-4.10.3, extrair tgz e executar scripts/accessibility.py. Sem dependência de runtime.
