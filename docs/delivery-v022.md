@@ -6,3 +6,4 @@
 - Testes: 385 rodadas em 5 resoluções sem seleção, 231 com seleção, 308 estados de selo e movimento, 231 retratos anuais, navegação e fluxo novo em 5 resoluções. Dez cards e rodapé sem scroll no desktop em repouso nos três tamanhos testados. Durante reprodução, iframe de pelo menos 200×200; pode ampliar grade e exigir rolagem. Mobile necessita rolagem.
 - Todos os grupos funcionais relevantes foram executados individualmente; 22 estados axe sem violações detectadas, verificação de fontes reais, inspeção da captura do primeiro card de 1950. Testes do player com eventos simulados, não reprodução regional real.
 - Catálogo, IDs e D1 inalterados. Duas faixas sem vídeo verificado, direitos de capas e integração direta de playlists continuam pendentes.
+- Produção verificada: 18 assets e dois rankings. A página de privacidade responde HTTP 200; o verificador compara o main autoral porque a Cloudflare injeta proteção no HTML externo. Nenhuma proteção foi desativada.

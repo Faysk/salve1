@@ -36,6 +36,12 @@ def verify_remote():
                 if name=='index.html':
                     raw=fetch('/')
                     assert ('content="'+local['version']+'"').encode() in raw,'HTML version differs'
+                elif name=='privacy.html':
+                    # Cloudflare may inject protection markup outside the authored main.
+                    pattern=rb'<main class="privacy-page">.*?</main>'
+                    actual=re.search(pattern,fetch('/'+name),re.S)
+                    expected=re.search(pattern,(public/name).read_bytes(),re.S)
+                    assert actual and expected and actual.group()==expected.group(),name+' authored content differs'
                 else:
                     assert sha(fetch('/'+name))==digest,name+' content differs'
             for y in (1950,2026):
