@@ -10,3 +10,5 @@ As cinco músicas fixas são vistas com mais frequência. As rotativas das posi�
 - Manter slots exploratórios, auditar diferenças por década e revisar editorialmente qualquer promoção de música para fixa. Preservar todos os IDs e votos existentes.
 ## Status
 Dados de exposição e análise estatística ainda não existem. Nenhuma telemetria adicional foi habilitada.
+## v0.30
+A oitava vaga pode priorizar correspondencia documental e titulo compativel nos metadados. Esse criterio tambem altera a exposicao; registrar versao da politica e distinguir a vaga preferencial das demais em qualquer analise futura. Nenhuma telemetria foi habilitada.

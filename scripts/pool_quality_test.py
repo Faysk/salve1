@@ -7,8 +7,8 @@ patch=json.loads((root/'public/media-overrides.json').read_text(encoding='utf-8'
 evidence=json.loads((root/'public/pool-evidence.json').read_text(encoding='utf-8'))
 assert sum(len(v['matches']) for v in evidence.values())==3730
 status=json.loads((root/'public/pool-media-status.json').read_text(encoding='utf-8'))
-assert sum(map(len,status.values()))==1033
-assert sum(p.get('video','') is None for rows in patch.values() for p in rows.values())==106
+assert sum(map(len,status.values()))==1667
+assert sum(p.get('video','') is None for rows in patch.values() for p in rows.values())==107
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root/'public')))
@@ -25,6 +25,8 @@ with sync_playwright() as p:
         page.wait_for_function('Object.keys(poolEvidence).length===77 && Object.keys(poolMediaStatus).length===77')
         r=page.evaluate("""()=>{let n=0;for(const y of years){for(let i=0;i<20;i++){const rows=sampleRound(y,true);if(rows.length!==10||new Set(rows.map(r=>r[2])).size!==10)throw Error('round '+y);if(rows.slice(5).some(r=>r[4]?.video===null))throw Error('unavailable '+y);n++}}return n}""")
         assert r==1540
+        policy=page.evaluate("""()=>{const y=1950;roundBags.delete(y);roundYear=null;const rows=sampleRound(y,true);const preferred=rows[7][2];const eligible=data[y].slice(5).filter(r=>r[4]?.video!==null);const seen=new Set(rows.slice(5).map(r=>r[2]));for(let i=0;i<100;i++)for(const r of sampleRound(y,true).slice(5))seen.add(r[2]);return {preferred:poolMediaStatus[y][preferred]==='title_match'&&Object.hasOwn(poolEvidence[y].matches,preferred),covered:eligible.every(r=>seen.has(r[2]))}}""")
+        assert policy=={'preferred':True,'covered':True},policy
         for y in range(1950,2027):
             page.evaluate("y=>move(years.indexOf(y))",y)
             if not page.locator('#aboutYear').is_visible():page.locator('#yearDetailsLabel').click()

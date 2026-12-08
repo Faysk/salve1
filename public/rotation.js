@@ -22,10 +22,10 @@ function sampleRound(y,force=false,requested=null){
  // Two rotating tiers: positions 6–20 get two chances, the rest three.
  let bags=roundBags.get(y);if(!bags){bags=[[],[]];roundBags.set(y,bags)}
  const previous=new Set(roundYear===y?roundRows.map(r=>r[2]):[]);
- function take(tier){const candidates=extra.filter((r,i)=>(i<15?0:1)===tier&&!chosen.has(r[2])&&r[4]?.video!==null);if(!candidates.length)return false;
+ function take(tier,preferEvidence=false){const candidates=extra.filter((r,i)=>(i<15?0:1)===tier&&!chosen.has(r[2])&&r[4]?.video!==null);if(!candidates.length)return false;
  const valid=new Set(candidates.map(r=>r[2]));let bag=bags[tier].filter(id=>valid.has(id));if(!bag.length)bag=shuffled(candidates).map(r=>r[2]);
- const idx=bag.findIndex(id=>!previous.has(id));const id=bag.splice(idx<0?0:idx,1)[0];bags[tier]=bag;const r=candidates.find(t=>t[2]===id);out.push(r);chosen.add(id);return true}
- while(out.length<10){const tier=out.length<7?0:1;if(!take(tier)&&!take(1-tier))break}
+ let idx=preferEvidence?bag.findIndex(id=>!previous.has(id)&&poolMediaStatus[y]?.[id]==='title_match'&&Object.hasOwn(poolEvidence[y]?.matches||{},id)):-1;if(idx<0)idx=bag.findIndex(id=>!previous.has(id));const id=bag.splice(idx<0?0:idx,1)[0];bags[tier]=bag;const r=candidates.find(t=>t[2]===id);out.push(r);chosen.add(id);return true}
+ while(out.length<10){const tier=out.length<7?0:1;if(!take(tier,out.length===7)&&!take(1-tier,out.length===7))break}
  roundYear=y;roundRows=out;
  return out
 }

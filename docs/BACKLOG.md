@@ -75,3 +75,7 @@ Solicitação do proprietário (08/12/2026).
 - 884 IDs consultados; 1033 entradas adicionais com status (915 titulo compativel, 12 revisao, 106 sem gravacao). 5800 ainda sem status.
 - 3 links corrigidos e 9 ajustes de titulo/credito, preservando IDs. Status visivel em Sobre.
 - Curadoria e demais pendencias continuam abertas.
+
+## v0.30 - Auditoria e rotacao
+- 1484 IDs consultados, 1667 entradas adicionais com status. 5166 ainda sem status.
+- 12 ajustes de credito/titulo e uma gravacao nao confirmada excluida do sorteio. Preferencia documental em uma vaga, sem eliminar exploracao.

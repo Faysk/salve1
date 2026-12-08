@@ -36,5 +36,25 @@ for y,id,t,a in [
 ]:
     assert any(r[2]==id for r in base[y]+pool[y])
     patch.setdefault(y,{})[id]={'title':t,'artist':a,'note':'Grafia ou título corrigido de acordo com os metadados da gravação; posição anual não confirmada por esta correção.'}
+# Explicitly reviewed credit/title variants; identity is year + original ID.
+for y,id,t,a in [
+ ('1954','8czNUd1cx5Q','Sh-Boom','The Crew Cuts'),
+ ('1955','TFdd7vGl2KA','Mister Sandman','The Four Aces'),
+ ('1957','DYYkJ0kwNss','Banana Boat (Day-O)','Harry Belafonte'),
+ ('1969','mjZtRAoITP0','You\'ve Made Me So Very Happy','Blood, Sweat & Tears'),
+ ('1971','-ggFIeg5u1M','Me and Bobby McGee','Janis Joplin'),
+ ('1975','E7zmRvhFEYo','You\'re the First, the Last, My Everything','Barry White'),
+ ('1984','nKVPpa-ow8c','Eva','Radio Taxi'),
+ ('2005','6-Cogvcs87c','Amor Demais','Edson & Hudson'),
+ ('2009','hInemT7ofII','Down','Jay Sean feat. Lil Wayne'),
+ ('2022','D-HLUqfp2Wc','Nem Namorado e Nem Ficante','Israel & Rodolffo, Maiara & Maraisa'),
+ ('2025','aCP-5pzJq9A','A Noite','Gusttavo Lima'),
+ ('2025','n5wxZ_OBUXk','Coração Partido','Grupo Menos é Mais')
+]:
+    assert any(r[2]==id for r in base[y]+pool[y])
+    patch.setdefault(y,{})[id]={'title':t,'artist':a,'note':'Título ou crédito normalizado conforme os metadados; a posição anual e a edição exata não foram confirmadas por esta correção.'}
+# A source video with unrelated generic title cannot be identified as the requested recording.
+patch.setdefault('1962',{})['WCfnFpvf_7U']={'video':None,'note':'O vídeo da fonte é identificado como Meu Filme, sem confirmação de Las secretarias por Harold Nicholas. Mantida a busca externa.'}
+assert any(r[2]=='WCfnFpvf_7U' for r in pool['1962'])
 (root/'public/media-overrides.json').write_text(json.dumps(patch,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 print('PLACEHOLDER IDS',len(placeholders),'affected entries',sum(v.get('video','') is None for rows in patch.values() for v in rows.values()),'total corrections',sum(map(len,patch.values())))
