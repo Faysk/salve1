@@ -1,0 +1,6 @@
+# Entrega v0.10 — evidências históricas e imagens ausentes
+- Comparação com Playback.fm de 1950 a 2015: 66 páginas anuais, 660 faixas comparadas, 472 correspondências por título e artista normalizados. Resultado combinado com auditoria Som do Rádio: 512 IDs em 70 anos encontrados em pelo menos uma lista adicional. Fontes podem compartilhar origem, critérios diferentes; ausência de correspondência não invalida faixa.
+- Painel Sobre este ano e as fontes apresenta contagens, links e limitações. Nenhuma alteração em músicas, IDs, seleção ou votos.
+- Arte editorial tipográfica original para miniaturas indisponíveis, sem fingir ser capa de disco. Capas oficiais continuam pendentes: https://beta.coverartarchive.org/ informa copyright dos titulares; https://ims.com.br/acervos/pesquise-nos-acervos/ descreve autorização de imagens. Não foram copiadas capas desses acervos.
+- Smoke tests 390/1280/1440/1920; novos testes 390/1280 verificando evidências, ano sem comparação, fallback de mídia. Mídias externas interceptadas.
+- Pendente: anos sem segunda comparação, revisão dos casos não correspondentes, validação por fontes primárias, licenças de capas e reprodução regional.
