@@ -36,7 +36,7 @@
       "jiXR3szsykU"
     ],
     [
-      "Balzaqueana",
+      "Balzaquiana",
       "Jorge Goulart",
       "7qkFVGgH02c"
     ],
@@ -70,7 +70,12 @@
     [
       "Mambo #5",
       "Perez Prado",
-      "RUBvqz3ozv8"
+      "RUBvqz3ozv8",
+      null,
+      {
+        "video": "uTK75ij9Tng",
+        "note": "Vídeo anterior era a versão de Lou Bega; substituído por gravação de Pérez Prado distribuída por The Orchard."
+      }
     ],
     [
       "Barracão De Zinco",
@@ -682,7 +687,7 @@
   ],
   "1963": [
     [
-      "Mais Que Nada",
+      "Mas, que Nada!",
       "Jorge Ben",
       "hg0XftC43Zo"
     ],
@@ -719,7 +724,12 @@
     [
       "Balanço Zona Sul",
       "Tito Madi",
-      "QxC4YDslf20"
+      "QxC4YDslf20",
+      null,
+      {
+        "video": null,
+        "note": "Título do vídeo anterior não identifica a canção. A data da gravação também requer revisão; faixa preservada conforme fonte anual."
+      }
     ],
     [
       "Enigma",
@@ -1103,8 +1113,8 @@
       "54xxnkXqltw"
     ],
     [
-      "Tarde em Itapoã",
-      "Toquinho, Vinivius de Moraes e Marília Medalha",
+      "Tarde em Itapuã",
+      "Toquinho, Vinicius de Moraes e Marília Medalha",
       "CnT4-454jBc"
     ],
     [
@@ -1492,8 +1502,8 @@
       "uvXeeus94GY"
     ],
     [
-      "Dancing Days",
-      "As Freneticas",
+      "Dancin' Days",
+      "As Frenéticas",
       "BZtDGUdfhNQ"
     ],
     [
@@ -2106,7 +2116,7 @@
       "_ce5qLSf5JM"
     ],
     [
-      "Nothing Compares 2U",
+      "Nothing Compares 2 U",
       "Sinéad O’Connor",
       "Dalk4YeK5Xw"
     ],
@@ -2262,7 +2272,7 @@
       "pSfy4q_BD5s"
     ],
     [
-      "Whats up",
+      "What's Up?",
       "4 Non Blondes",
       "B6GdsRIbTSk"
     ],
@@ -2450,7 +2460,7 @@
   ],
   "1997": [
     [
-      "UnBreak My Heart",
+      "Un-Break My Heart",
       "Toni Braxton",
       "p2Rch6WvPJE"
     ],
@@ -3131,7 +3141,7 @@
   ],
   "2010": [
     [
-      "I Want Know What Love Is",
+      "I Want to Know What Love Is",
       "Mariah Carey",
       "QOTiwUFv9wA"
     ],

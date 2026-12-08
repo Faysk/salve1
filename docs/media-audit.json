@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-08T18:23:42.814953+00:00",
+  "date": "2026-12-08T18:30:10.673708+00:00",
   "method": "Cumulative metadata audit of catalog; explicit year ranges, three workers, existing successful results reused. Public YouTube oEmbed metadata only; no playback, no view generation. Title substring is heuristic; not proof of correct recording or regional availability.",
   "sample": 770,
-  "metadata_ok": 769,
-  "title_match": 748,
+  "metadata_ok": 768,
+  "title_match": 756,
   "results": [
     {
       "year": "1950",
       "id": "7qkFVGgH02c",
-      "title": "Balzaqueana",
+      "video": "7qkFVGgH02c",
+      "title": "Balzaquiana",
       "artist": "Jorge Goulart",
       "status": "metadata_ok",
       "video_title": "Balzaquiana",
       "channel": "Jorge Goulart - Topic",
-      "title_match": false
+      "title_match": true
     },
     {
       "year": "1950",
@@ -148,11 +149,12 @@
     {
       "year": "1951",
       "id": "RUBvqz3ozv8",
+      "video": "uTK75ij9Tng",
       "title": "Mambo #5",
       "artist": "Perez Prado",
       "status": "metadata_ok",
-      "video_title": "Mambo No. 5 (a Little Bit of...)",
-      "channel": "Lou Bega - Topic",
+      "video_title": "Mambo No. 5",
+      "channel": "Perez Prado - Topic",
       "title_match": false
     },
     {
@@ -1367,12 +1369,11 @@
     {
       "year": "1963",
       "id": "QxC4YDslf20",
+      "video": null,
       "title": "Balanço Zona Sul",
       "artist": "Tito Madi",
-      "status": "metadata_ok",
-      "video_title": "Tito Madi",
-      "channel": "Haroldo Goldfarb",
-      "title_match": false
+      "status": "no_verified_recording",
+      "reason": "Título do vídeo anterior não identifica a canção. A data da gravação também requer revisão; faixa preservada conforme fonte anual."
     },
     {
       "year": "1963",
@@ -1387,12 +1388,13 @@
     {
       "year": "1963",
       "id": "hg0XftC43Zo",
-      "title": "Mais Que Nada",
+      "video": "hg0XftC43Zo",
+      "title": "Mas, que Nada!",
       "artist": "Jorge Ben",
       "status": "metadata_ok",
       "video_title": "Mas, Que Nada!",
       "channel": "JORGE BEN - Topic",
-      "title_match": false
+      "title_match": true
     },
     {
       "year": "1963",
@@ -2117,12 +2119,13 @@
     {
       "year": "1971",
       "id": "CnT4-454jBc",
-      "title": "Tarde em Itapoã",
-      "artist": "Toquinho, Vinivius de Moraes e Marília Medalha",
+      "video": "CnT4-454jBc",
+      "title": "Tarde em Itapuã",
+      "artist": "Toquinho, Vinicius de Moraes e Marília Medalha",
       "status": "metadata_ok",
       "video_title": "TARDE EM ITAPUÃ - VINICIUS DE MORAES - TOQUINHO E MARILIA MEDALHA - Edição: Joe Becerra",
       "channel": "Joe Becerra Junior",
-      "title_match": false
+      "title_match": true
     },
     {
       "year": "1971",
@@ -2827,12 +2830,13 @@
     {
       "year": "1978",
       "id": "BZtDGUdfhNQ",
-      "title": "Dancing Days",
-      "artist": "As Freneticas",
+      "video": "BZtDGUdfhNQ",
+      "title": "Dancin' Days",
+      "artist": "As Frenéticas",
       "status": "metadata_ok",
       "video_title": "Dancin' Days",
       "channel": "Frenéticas - Topic",
-      "title_match": false
+      "title_match": true
     },
     {
       "year": "1978",
@@ -4027,12 +4031,13 @@
     {
       "year": "1990",
       "id": "Dalk4YeK5Xw",
-      "title": "Nothing Compares 2U",
+      "video": "Dalk4YeK5Xw",
+      "title": "Nothing Compares 2 U",
       "artist": "Sinéad O’Connor",
       "status": "metadata_ok",
       "video_title": "Nothing Compares 2 U",
       "channel": "Sinéad O'Connor - Topic",
-      "title_match": false
+      "title_match": true
     },
     {
       "year": "1990",
@@ -4327,12 +4332,13 @@
     {
       "year": "1993",
       "id": "B6GdsRIbTSk",
-      "title": "Whats up",
+      "video": "B6GdsRIbTSk",
+      "title": "What's Up?",
       "artist": "4 Non Blondes",
       "status": "metadata_ok",
       "video_title": "What's Up?",
       "channel": "4 Non Blondes - Topic",
-      "title_match": false
+      "title_match": true
     },
     {
       "year": "1993",
@@ -4767,12 +4773,13 @@
     {
       "year": "1997",
       "id": "p2Rch6WvPJE",
-      "title": "UnBreak My Heart",
+      "video": "p2Rch6WvPJE",
+      "title": "Un-Break My Heart",
       "artist": "Toni Braxton",
       "status": "metadata_ok",
       "video_title": "Toni Braxton - Un-Break My Heart (Official HD Video)",
       "channel": "ToniBraxtonVEVO",
-      "title_match": false
+      "title_match": true
     },
     {
       "year": "1997",
@@ -6058,12 +6065,13 @@
     {
       "year": "2010",
       "id": "QOTiwUFv9wA",
-      "title": "I Want Know What Love Is",
+      "video": "QOTiwUFv9wA",
+      "title": "I Want to Know What Love Is",
       "artist": "Mariah Carey",
       "status": "metadata_ok",
       "video_title": "I Want To Know What Love Is",
       "channel": "Mariah Carey - Topic",
-      "title_match": false
+      "title_match": true
     },
     {
       "year": "2010",

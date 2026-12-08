@@ -1,0 +1,5 @@
+# Entrega v0.6 — 08/12/2026
+- Corrigidos dez registros, preservando IDs de seleção/voto. Mambo No. 5 de Pérez Prado confirmado por metadados do distribuidor oficial no YouTube. Balanço Zona Sul: prévia suspensa, vídeo não identifica a música; ano precisa de revisão. 770 faixas, 768 vídeos com metadados, 756 correspondências automáticas; 12 títulos ainda não correspondem pela heurística e 2 gravações sem prévia verificada.
+- Coleção: filtros por década, progresso, anos pendentes, links externos, revisão e retomada, exportação CSV UTF-8. Não cria playlist remota automaticamente.
+- Testes: 77 rodadas em 320x640, 390x844, 1280x720, 1440x900, 1920x900. Todos sem overflow horizontal; 10 cards completos nas três resoluções desktop; mínimos de 2 e 4 no mobile. Mídias externas interceptadas, não prova playback real. Nomes longos limitados visualmente no desktop, texto integral preservado e tooltip.
+- Pendente: licenciamento/integração de capas, revisão editorial restante, design mais específico por ano, antiabuso do ranking, playback regional.
