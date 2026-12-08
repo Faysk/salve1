@@ -1,0 +1,5 @@
+# Entrega v0.9 — proteção do ranking
+- Limites nativos Cloudflare: consultas 120/min por IP; alterações de voto 30/min por IP e 15/min por identificador. Contadores aproximados por localização Cloudflare, não uma garantia global nem proteção completa contra bots distribuídos. IP usado apenas como chave transitória no limitador, não gravado na tabela de votos. Política de privacidade atualizada.
+- Validação de método, origem, ano único e formato estrito, tamanho do corpo limitado durante leitura (300 bytes), JSON e identificador UUID. Rejeições antes de escrever no D1. Respostas 429 com Retry-After, mensagens na interface.
+- Nenhuma alteração de esquema, IDs, seleção ou votos. Limites configurados no Worker existente. Testes locais com D1 e rate limit simulados, 20+ asserções, regressão Playwright em quatro resoluções.
+- Limitações: não comprova resistência a ataques distribuídos, IP compartilhado pode sofrer limitação, teste de saturação não realizado em produção. Referência https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/.

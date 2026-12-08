@@ -1,1 +1,56 @@
-{"name":"salve1","main":"worker.js","compatibility_date":"2026-12-01","workers_dev":false,"preview_urls":false,"assets":{"directory":"./public","binding":"ASSETS","run_worker_first":["/api/*"]},"routes":[{"pattern":"salve1.faysk.dev","custom_domain":true}],"d1_databases":[{"binding":"VOTES","database_name":"salve1-votes","database_id":"9a9c9380-fc9a-49ec-b2ea-91dbb3602cb8"}],"observability":{"enabled":false}}
+{
+  "name": "salve1",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "routes": [
+    {
+      "pattern": "salve1.faysk.dev",
+      "custom_domain": true
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "VOTES",
+      "database_name": "salve1-votes",
+      "database_id": "9a9c9380-fc9a-49ec-b2ea-91dbb3602cb8"
+    }
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "ratelimits": [
+    {
+      "name": "READ_LIMIT",
+      "namespace_id": "1735082101",
+      "simple": {
+        "limit": 120,
+        "period": 60
+      }
+    },
+    {
+      "name": "WRITE_LIMIT",
+      "namespace_id": "1735082102",
+      "simple": {
+        "limit": 30,
+        "period": 60
+      }
+    },
+    {
+      "name": "TOKEN_LIMIT",
+      "namespace_id": "1735082103",
+      "simple": {
+        "limit": 15,
+        "period": 60
+      }
+    }
+  ]
+}
