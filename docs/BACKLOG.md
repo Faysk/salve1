@@ -65,3 +65,8 @@ Solicitação do proprietário (08/12/2026).
 ## v0.27 - Acervo rotativo solicitado
 - Implementado: 7603 entradas anuais, cinco fixas e cinco rotativas, busca no acervo e escolhas preservadas; 2026 permanece com dez faixas oficiais.
 - Proximo trabalho de curadoria: auditar as 6833 entradas novas, expandir a base de 2026 quando houver fontes anuais compativeis, e avaliar analise agregada com consentimento e denominador de exposicao. Ver docs/ANALYTICS.md.
+
+## v0.28 - Qualidade do acervo ampliado
+- 3730 entradas adicionais com correspondencia documental; total 4441/7603 incluindo acervo original.
+- 280 IDs consultados; 106 entradas de aviso excluidas do sorteio, mantendo escolha e busca. Quatro correcoes adicionais de credito/video.
+- Continuar auditoria cumulativa em lotes, priorizando hits e distribuindo posicoes entre anos; nao confundir metadados com reproducao real.

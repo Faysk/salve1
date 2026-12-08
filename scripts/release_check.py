@@ -24,6 +24,22 @@ def validate():
     for y,extra in pool.items():
         ids=[r[2] for r in cat[y]+extra];assert len(ids)==len(set(ids)) and len(ids)<=100,(y,len(ids))
         assert all(len(r)==3 and all(isinstance(s,str) and s.strip() for s in r) and re.fullmatch(r'[A-Za-z0-9_-]{11}',r[2]) for r in extra),y
+    pool_ev=json.loads((public/'pool-evidence.json').read_text(encoding='utf-8'))
+    assert set(pool_ev)==set(pool)
+    for y,evrow in pool_ev.items():
+        assert evrow['status'] in ('ok','unconfirmed','not_reviewed')
+        assert set(evrow['matches'])<={r[2] for r in pool[y]},y
+        assert evrow['compared']==(len(pool[y]) if evrow['status']=='ok' else 0),y
+        assert len(evrow['matches'])<=evrow['compared'],y
+    overrides=json.loads((public/'media-overrides.json').read_text(encoding='utf-8'))
+    for y,patches in overrides.items():
+        assert y in cat and isinstance(patches,dict)
+        for id,patch in patches.items():
+            assert id in {r[2] for r in cat[y]+pool[y]},(y,id)
+            assert set(patch)<={'video','title','artist','note'} and isinstance(patch.get('note'),str) and patch['note'].strip(),(y,id)
+            for key in ('title','artist'):
+                if key in patch: assert isinstance(patch[key],str) and patch[key].strip()
+            if 'video' in patch and patch['video'] is not None:assert re.fullmatch(r'[A-Za-z0-9_-]{11}',patch['video']),(y,id)
     for y,rows in cat.items():
         ids={r[2] for r in rows}
         assert len(rows)==len(ids)==10 and all(re.fullmatch(r'[A-Za-z0-9_-]{11}',i) for i in ids),y

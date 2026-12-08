@@ -1,0 +1,63 @@
+import pathlib,threading,http.server,functools,json
+from playwright.sync_api import sync_playwright
+root=pathlib.Path(__file__).resolve().parents[1]
+cat=json.loads((root/'public/catalog.json').read_text(encoding='utf-8'))
+pool=json.loads((root/'public/pool.json').read_text(encoding='utf-8'))
+patch=json.loads((root/'public/media-overrides.json').read_text(encoding='utf-8'))
+evidence=json.loads((root/'public/pool-evidence.json').read_text(encoding='utf-8'))
+assert sum(len(v['matches']) for v in evidence.values())==3730
+assert sum(p.get('video','') is None for rows in patch.values() for p in rows.values())==106
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self,*a):pass
+server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root/'public')))
+threading.Thread(target=server.serve_forever,daemon=True).start()
+url=f'http://127.0.0.1:{server.server_port}'
+with sync_playwright() as p:
+    browser=p.chromium.launch(headless=True)
+    for w,h in [(390,844),(1280,720)]:
+        page=browser.new_page(viewport={'width':w,'height':h},reduced_motion='reduce')
+        page.set_default_timeout(6000);errors=[]
+        page.on('pageerror',lambda e:errors.append(str(e)))
+        page.route('https://**/*',lambda route:route.abort())
+        page.goto(url);page.wait_for_selector('.track')
+        page.wait_for_function('Object.keys(poolEvidence).length===77')
+        r=page.evaluate("""()=>{let n=0;for(const y of years){for(let i=0;i<20;i++){const rows=sampleRound(y,true);if(rows.length!==10||new Set(rows.map(r=>r[2])).size!==10)throw Error('round '+y);if(rows.slice(5).some(r=>r[4]?.video===null))throw Error('unavailable '+y);n++}}return n}""")
+        assert r==1540
+        for y in range(1950,2027):
+            page.evaluate("y=>move(years.indexOf(y))",y)
+            if not page.locator('#aboutYear').is_visible():page.locator('#yearDetailsLabel').click()
+            if not page.locator('#poolPanel').evaluate('(e)=>e.open'):page.locator('#poolPanel summary').click()
+            page.wait_for_function("document.querySelectorAll('.pool-row').length===data[years[index]].length")
+            assert page.locator('.pool-evidence-link').count()==len(evidence[str(y)]['matches']),y
+        page.locator('#yearSelect').select_option('1950')
+        page.locator('#poolSearch').fill('No fim da estrada')
+        page.get_by_role('button',name='Ver no jogo: No fim da estrada — Jorge Goulart').click()
+        card=page.locator('.track[data-vid="7EnICSVYZSk"]')
+        assert card.locator('.play').is_disabled()
+        assert 'results?search_query=' in card.locator('.links a').first.get_attribute('href')
+        card.locator('.choose').click()
+        assert page.locator('#year').inner_text()=='1951'
+        page.locator('#prev').click()
+        assert card.locator('.choose').get_attribute('aria-pressed')=='true'
+        page.locator('#shuffleTracks').click()
+        assert card.locator('.play').is_disabled()
+        page.reload();page.wait_for_selector('.track')
+        assert card.locator('.choose').get_attribute('aria-pressed')=='true'
+        page.locator('#collection').click();page.locator('#transferButton').click()
+        with page.expect_download() as d:page.locator('#linkbookExport').click()
+        html=pathlib.Path(d.value.path()).read_text(encoding='utf-8')
+        assert 'results?search_query=' in html and 'watch?v=7EnICSVYZSk' not in html
+        page.locator('#closeTransfer').click();page.locator('#back').click()
+        page.locator('#yearSelect').select_option('2023')
+        page.evaluate("sampleRound(2023,true,'rTJSWmgbVwA');render()")
+        card=page.locator('.track[data-vid="rTJSWmgbVwA"]')
+        assert '5dqvZ86VJlI' in card.locator('.links a').first.get_attribute('href')
+        assert 'Eu gosto assim' in card.locator('h3').inner_text()
+        assert page.evaluate("data[1966].find(r=>r[2]==='Iky2ZiWeakU')[0]")=='Gina'
+        assert page.evaluate("data[1992].find(r=>r[2]==='0AOVf9p9ht4')[0]")=='Set Adrift On Memory Bliss'
+        assert page.evaluate("data[2010].find(r=>r[2]==='GvgJEznqtms')[0]")=='Like a G6'
+        assert not errors,errors
+        print('PASS',w,'1540 random rounds; 77 evidence lists; placeholder exclusion, explicit selection, persistence, HTML; corrected recording and credits',flush=True)
+        page.close()
+    browser.close()
+server.shutdown()
