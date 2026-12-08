@@ -31,7 +31,7 @@ with sync_playwright() as p:
         page.locator('.inline-controls button').first.click()
         page.wait_for_function('events.length===3')
         assert page.locator('.inline-controls button').first.is_disabled()
-        for i in range(8):
+        for i in range(9):
             b=page.locator('.inline-controls button').last
             if b.is_disabled():break
             b.click()

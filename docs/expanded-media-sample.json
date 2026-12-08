@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08T22:38:11.899018+00:00",
+  "method": "First and last new entry of the first year of each decade. oEmbed metadata only; not full audio validation.",
+  "results": [
+    {
+      "year": 1950,
+      "id": "nMICD934pBk",
+      "title": "Naná",
+      "artist": "Ruy Rey",
+      "status": "metadata_ok",
+      "video_title": "Ruy Rey - NANÁ - rumba de Ruy Rey e Rutinaldo Silva - gravação de 1949",
+      "channel": "luciano hortencio"
+    },
+    {
+      "year": 1950,
+      "id": "CCsohKQ2GuM",
+      "title": "Rei Dos Reis",
+      "artist": "Alcides Gerardi",
+      "status": "metadata_ok",
+      "video_title": "Rei dos reis -  Alcides Gerardi",
+      "channel": "Gilberto Inácio Gonçalves"
+    },
+    {
+      "year": 1960,
+      "id": "c1UqKal9j3s",
+      "title": "Meu Dilema",
+      "artist": "Nelson Gonçalves",
+      "status": "metadata_ok",
+      "video_title": "Nelson Gonçalves - Meu Dilema (Pseudo Video)",
+      "channel": "NelsonGoncalvesVEVO"
+    },
+    {
+      "year": 1960,
+      "id": "PNNlH_VYKhk",
+      "title": "Cacareco É O Maior",
+      "artist": "Risadinha",
+      "status": "metadata_ok",
+      "video_title": "Risadinha - CACARECO É O MAIOR - marcha de Francisco Neto e José Roy - carnaval de 1960",
+      "channel": "luciano hortencio"
+    },
+    {
+      "year": 1970,
+      "id": "ho7796-au8U",
+      "title": "ABC",
+      "artist": "The Jackson 5",
+      "status": "metadata_ok",
+      "video_title": "The Jackson 5 - ABC",
+      "channel": "Czikes"
+    },
+    {
+      "year": 1970,
+      "id": "R-XpgeYApn0",
+      "title": "Which Way You Goin’ Billy",
+      "artist": "The Poppy Family",
+      "status": "metadata_ok",
+      "video_title": "Poppy Family - Which Way You Goin' Billy (1969)",
+      "channel": "adamtrng"
+    },
+    {
+      "year": 1980,
+      "id": "Uus0tK8l6Xw",
+      "title": "Grito de alerta",
+      "artist": "Maria Bethania",
+      "status": "metadata_ok",
+      "video_title": "MARIA BETANIA GRITO DE ALERTA",
+      "channel": "ANA TIMÃO"
+    },
+    {
+      "year": 1980,
+      "id": "htQP2FGnKhY",
+      "title": "A Massa",
+      "artist": "Raimundo Sodré",
+      "status": "metadata_ok",
+      "video_title": "A Massa",
+      "channel": "Raimundo Sodré - Topic"
+    },
+    {
+      "year": 1990,
+      "id": "YFood_bTOX4",
+      "title": "How Am I Supposed To Live Without You",
+      "artist": "Michael Bolton",
+      "status": "metadata_ok",
+      "video_title": "Michael Bolton - How Am I Supposed To Live Without You",
+      "channel": "MichaelBoltonVEVO"
+    },
+    {
+      "year": 1990,
+      "id": "wHqqraFrrd0",
+      "title": "If Wishes Came True",
+      "artist": "Sweet Sensation",
+      "status": "metadata_ok",
+      "video_title": "Sweet Sensation - If  Wishes Came True",
+      "channel": "Day Dreamer"
+    },
+    {
+      "year": 2000,
+      "id": "S17ojVkVnHw",
+      "title": "Maria Maria",
+      "artist": "Carlos Santana ft. the Product G&B",
+      "status": "metadata_ok",
+      "video_title": "Maria Maria (Radio Edit)",
+      "channel": "Santana - Topic"
+    },
+    {
+      "year": 2000,
+      "id": "6thmPrTxBtI",
+      "title": "This I Promise You",
+      "artist": "NSYNC",
+      "status": "metadata_ok",
+      "video_title": "*NSYNC - This I Promise You (Official Video)",
+      "channel": "NSYNCVEVO"
+    },
+    {
+      "year": 2010,
+      "id": "hbnPkK76Ask",
+      "title": "Ego",
+      "artist": "Beyoncé",
+      "status": "metadata_ok",
+      "video_title": "Beyoncé - Ego",
+      "channel": "BeyoncéVEVO"
+    },
+    {
+      "year": 2010,
+      "id": "uGi-q0irHlE",
+      "title": "Break Your Heart ft. Ludacris",
+      "artist": "Taio Cruz",
+      "status": "metadata_ok",
+      "video_title": "Break Your Heart",
+      "channel": "Taio Cruz - Topic"
+    },
+    {
+      "year": 2020,
+      "id": "Jtler_CFqHI",
+      "title": "Na cama que eu paguei",
+      "artist": "Wesley Safadão ft Zé Neto e Cristiano",
+      "status": "metadata_ok",
+      "video_title": "Wesley Safadão part. Zé Neto & Cristiano - Na Cama Que Eu Paguei [Garota VIP Rio de Janeiro]",
+      "channel": "Wesley Safadão"
+    },
+    {
+      "year": 2020,
+      "id": "E07s5ZYygMg",
+      "title": "Watermelon sugar",
+      "artist": "Harry Styles",
+      "status": "metadata_ok",
+      "video_title": "Harry Styles - Watermelon Sugar (Official Video)",
+      "channel": "HarryStylesVEVO"
+    }
+  ]
+}

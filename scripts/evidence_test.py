@@ -25,6 +25,7 @@ with sync_playwright() as p:
             else:assert 'Ainda sem' in page.locator('#evidenceSummary').inner_text()
         page.locator('#yearSelect').select_option('1962')
         page.locator('#playTab').click()
+        page.evaluate("sampleRound(1962,true,'7EnICSVYZSk');render()")
         card=page.locator('.track[data-vid="7EnICSVYZSk"]')
         assert card.locator('.original-art').count()==1
         assert 'ARTE EDITORIAL' in card.locator('.art-caption').inner_text()

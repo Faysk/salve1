@@ -3,7 +3,7 @@ let milestones={};
 const yearName=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,' e ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 function showYearStory(y){
  const box=$('annualStory');if(!box||!data[y]?.length)return;
- const rows=data[y],names=new Map(rows.map(r=>[yearName(r[1]),r[1]])),before=new Set(years.filter(n=>n<y).flatMap(n=>(data[n]||[]).map(r=>yearName(r[1]))));
+ const rows=coreCatalog[y],names=new Map(rows.map(r=>[yearName(r[1]),r[1]])),before=new Set(years.filter(n=>n<y).flatMap(n=>(coreCatalog[n]||[]).map(r=>yearName(r[1]))));
  const returning=[...names].filter(([key])=>before.has(key)).map(([,name])=>name);
  $('annualTitle').textContent='Retrato de '+y;
  $('annualFirst').textContent=rows[0][0]+' — '+rows[0][1];

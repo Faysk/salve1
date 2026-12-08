@@ -17,6 +17,13 @@ def validate():
             assert len(row) in (2,4,6,8) and row[0] in identity[y] and row[1].strip()
             assert all(row[i].startswith('https://') for i in range(2,len(row),2))
     assert set(cat)==set(ev)=={str(y) for y in range(1950,2027)}
+    pool=json.loads((public/'pool.json').read_text(encoding='utf-8'))
+    assert set(pool)==set(cat) and not pool['2026']
+    pool_identity=json.loads((root/'docs/pool-identity.json').read_text(encoding='utf-8'))
+    assert set(pool_identity)==set(pool) and all(set(pool_identity[y])<={r[2] for r in pool[y]} for y in pool),'Expanded identities removed; explicit migration required'
+    for y,extra in pool.items():
+        ids=[r[2] for r in cat[y]+extra];assert len(ids)==len(set(ids)) and len(ids)<=100,(y,len(ids))
+        assert all(len(r)==3 and all(isinstance(s,str) and s.strip() for s in r) and re.fullmatch(r'[A-Za-z0-9_-]{11}',r[2]) for r in extra),y
     for y,rows in cat.items():
         ids={r[2] for r in rows}
         assert len(rows)==len(ids)==10 and all(re.fullmatch(r'[A-Za-z0-9_-]{11}',i) for i in ids),y

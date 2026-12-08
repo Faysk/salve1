@@ -29,7 +29,8 @@ with sync_playwright() as p:
         page.locator('#yearSelect').select_option('1963')
         assert page.get_by_role('link',name='Outra versão: Wilson Simonal',exact=False).get_attribute('href')=='https://www.youtube.com/watch?v=JQf0kHP9dsY'
         page.locator('#playTab').click()
-        assert page.locator('.play:disabled').count()==1
+        page.evaluate("sampleRound(1963,true,'QxC4YDslf20');render()")
+        assert page.locator('.track[data-vid=QxC4YDslf20] .play').is_disabled()
         page.locator('#yearSelect').select_option('1950')
         page.evaluate("()=>{window.realSet=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(k==='salve1:v2')throw Error('quota');return realSet.call(this,k,v)}}")
         page.locator('.choose').first.click()

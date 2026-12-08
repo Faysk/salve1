@@ -1,25 +1,27 @@
 {
-  "version": "0.26",
+  "version": "0.27",
   "files": {
-    "app.js": "730314ae9f9c2c8741d609f360101ff3885a26653a8eedf4ab2c7ba6db79f47d",
+    "app.js": "88e7757257f3742be42640a732a662200c39e5a5ba755bd718ccba4c3215b90d",
     "catalog.json": "103a5c823b4e29ba543986cd42c332cbb691af580afb1a0f456069fe55847bcd",
     "compare.js": "ffe2edfd1ed2834dae59deb3d7f1736df56331244267cfafa55ae0f21191659e",
     "eras.css": "47fce72ce6b1bc97f6b54d4a1564866ecee5385a657abc9aba714b3b901afaf5",
     "eras.js": "335d829cdbde38dfebed61df73d5cd583026449de2fe4b100758be457d2b9123",
-    "evidence.js": "0d2dd28bc9138fe8a8d4d648b207028c0ff013a276166c08d71f23a6cae7ac28",
+    "evidence.js": "3fd1e3c3a3debb701fdb6f44475079b9d6f7ca39cc195e433f6862720171e231",
     "evidence.json": "85d71f43bad71975a7959a55c901092da4419f8bfc825cf4a8854ae74690c44d",
-    "game.css": "c4ccd7a22a50f8cde000894e1b3bf04c212b025c31c86ddc79a5c0e9a1a8c353",
-    "index.html": "e8a1b19196a51d6ba9f29850178062758592059e7b02352e34844ee789e72f69",
+    "game.css": "d3873d5391cc6bcacef5afa97344f352bec39c2b6adb9cd38d86514151a5c04f",
+    "index.html": "2cc8f7f886808b54be03b97bcf4586da5ed76c0fdd789056acd43af3e13ccdf1",
     "journey.js": "cc998bb7dbc77810cb43fbcdb38fee2d184ea7a7b98b1ddf372b4fa9b29f6b4f",
     "legacy.json": "071c866631ba8bac33ad8218d5183cca3f8852902078df4dd5d2318fd589af38",
     "milestones.json": "4df62afe10178e3bcfb82b832612ccb3f668a284839c49588d348266dece8918",
-    "privacy.html": "c18d84006ea65146c7c9e52d0ab58c067f35c06f833d32e78fbe894afa53f4ed",
+    "pool.json": "5621678d204ef0a321738e693de8798a261158418e876042fdcdab664acafab1",
+    "privacy.html": "9658a4b84f1e1e5200f340b5bb6e65266c54888aae66559ae9391e689bf2d8e6",
     "recording-notes.json": "ca352daf9d70a7a81f4a3c137ca1d426b69d6f14628d884b0c4459d40568acea",
     "recordings.js": "00858b3c4359f47895454a1479456cf47f2719bcc4b1aea5f31079bae2857026",
+    "rotation.js": "fba489e51a53e10c5cef525416436dd3f35944224bcb8e89ff9078ba724fb9dc",
     "round-motion.js": "ebbba427d247fcf7f71460b5e2ce9a09e04c5132cff5de81380a1146025f2bca",
     "sharing.js": "6b962148f3d5e748aee1080267c5c5d1a9f2d95172e9002b6b144172c2cf98d1",
     "style.css": "137c0852a066526414aa6c6d28a3d37d2ea00acb5a36318dc0aadc50d8abdc7a",
     "transfer.js": "1a35154603727ca88270f285ebc0f1c08bd31b15d69185a8a31781a06e04a0c7",
-    "year-story.js": "06b512c4c84da36d0225e44d6646cea4f0b7c7681a57510c04974636e3297d7a"
+    "year-story.js": "b995dee1ef9909418a21378cad118b625bf6a4a6d59190beed08446341eb50b2"
   }
 }

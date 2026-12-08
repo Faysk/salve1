@@ -18,6 +18,7 @@ with sync_playwright() as p:
         page.route('https://**/*',lambda route:route.abort())
         page.goto(url);page.wait_for_selector('.track')
         page.locator('#yearSelect').select_option('1981')
+        page.evaluate("sampleRound(1981,true,'pJj0e3thbkU');render()")
         card=page.locator('.track[data-vid="pJj0e3thbkU"]')
         assert 'EPOIS5taqA8' in card.locator('.links a').first.get_attribute('href')
         card.locator('.choose').click()

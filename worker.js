@@ -1,4 +1,5 @@
 import catalog from './public/catalog.json';
+import pool from './public/pool.json';
 const json=(data,status=200,extra={})=>Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff',...extra}});
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 async function sha(value){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value)))).map(n=>n.toString(16).padStart(2,'0')).join('')}
@@ -10,7 +11,7 @@ try{
  if(!read&&!write)return json({error:'Não encontrado'},404);
  if(req.method!==(read?'GET':'POST'))return json({error:'Método inválido'},405,{'Allow':read?'GET':'POST'});
  const rawYear=u.searchParams.get('year');if(!rawYear||!/^\d{4}$/.test(rawYear)||u.searchParams.getAll('year').length!==1)return json({error:'Ano inválido'},400);
- const y=Number(rawYear),rows=catalog[y];if(!rows)return json({error:'Ano inválido'},400);
+ const y=Number(rawYear),rows=catalog[y]?[...catalog[y],...(pool[y]||[])]:null;if(!rows)return json({error:'Ano inválido'},400);
  // Cloudflare-provided address is used only in transient edge limiter; never stored in D1.
  const ip=req.headers.get('CF-Connecting-IP')||'unknown';
  if(read){if(!(await env.READ_LIMIT.limit({key:'salve1:read:'+ip})).success)return limited();

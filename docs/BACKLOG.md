@@ -61,3 +61,7 @@ Solicitação do proprietário (08/12/2026).
 - 711/770 faixas com correspondência documental adicional (98 novas); 59 ainda pendentes. Revisão manual preserva IDs e versões originais.
 - Referências por faixa disponíveis na aba Sobre; informações de acervo e edição comercial atualizadas.
 - Pendências externas permanecem: duas faixas sem vídeo incorporável verificado, direitos de capas, integração direta autorizada e disponibilidade regional. Não considerar essas etapas concluídas.
+
+## v0.27 - Acervo rotativo solicitado
+- Implementado: 7603 entradas anuais, cinco fixas e cinco rotativas, busca no acervo e escolhas preservadas; 2026 permanece com dez faixas oficiais.
+- Proximo trabalho de curadoria: auditar as 6833 entradas novas, expandir a base de 2026 quando houver fontes anuais compativeis, e avaliar analise agregada com consentimento e denominador de exposicao. Ver docs/ANALYTICS.md.
