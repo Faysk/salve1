@@ -56,5 +56,22 @@ for y,id,t,a in [
 # A source video with unrelated generic title cannot be identified as the requested recording.
 patch.setdefault('1962',{})['WCfnFpvf_7U']={'video':None,'note':'O vídeo da fonte é identificado como Meu Filme, sem confirmação de Las secretarias por Harold Nicholas. Mantida a busca externa.'}
 assert any(r[2]=='WCfnFpvf_7U' for r in pool['1962'])
+for y,id,t,a,v,note in [
+ ('1985','aXJhDltzYVQ','Purple Rain','Prince & The Revolution','uW1UIDYmYyI','A fonte inverteu título e artista e apontou para Let\'s Go Crazy. Substituído por vídeo do canal oficial de Prince.'),
+ ('1964','otGz6hz-AXo','The Girl From Ipanema','Stan Getz & Astrud Gilberto','s61-e29Vr6Q','Vídeo oficial de Stan Getz com Astrud Gilberto; a edição exata da parada não foi confirmada.')
+]:
+    assert any(r[2]==id for r in pool[y])
+    patch.setdefault(y,{})[id]={'title':t,'artist':a,'video':v,'note':note}
+for y,id,t,a in [
+ ('1952','pwF_rLKeN_M','April in Portugal','Les Baxter'),
+ ('1953','Cc0TTrTIMi8','Terry\'s Theme','Frank Chacksfield'),
+ ('1965','rG2DJwrtkLs','Michael (Row the Boat Ashore)','Trini Lopez'),
+ ('1966','pBmWxXcv-Bo','Primeiro Amor','Renato e Seus Blue Caps'),
+ ('1994','r0H3-0U-jvU','Shoop','Salt-N-Pepa'),
+ ('1996','IfwqAqd94iE','A Dança do Bumbum','É o Tchan'),
+ ('1997','9rWdDlaNRu4','Minha Gioconda','Chrystian & Ralf feat. Agnaldo Rayol')
+]:
+    assert any(r[2]==id for r in pool[y])
+    patch.setdefault(y,{})[id]={'title':t,'artist':a,'note':'Título ou crédito normalizado conforme os metadados; a posição anual e a edição exata não foram confirmadas por esta correção.'}
 (root/'public/media-overrides.json').write_text(json.dumps(patch,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 print('PLACEHOLDER IDS',len(placeholders),'affected entries',sum(v.get('video','') is None for rows in patch.values() for v in rows.values()),'total corrections',sum(map(len,patch.values())))

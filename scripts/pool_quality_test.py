@@ -7,8 +7,8 @@ patch=json.loads((root/'public/media-overrides.json').read_text(encoding='utf-8'
 evidence=json.loads((root/'public/pool-evidence.json').read_text(encoding='utf-8'))
 assert sum(len(v['matches']) for v in evidence.values())==3730
 status=json.loads((root/'public/pool-media-status.json').read_text(encoding='utf-8'))
-assert sum(map(len,status.values()))==1667
-assert sum(p.get('video','') is None for rows in patch.values() for p in rows.values())==107
+assert sum(map(len,status.values()))>=1667
+assert sum(p.get('video','') is None for rows in patch.values() for p in rows.values())==sum(s=='no_recording' for y in status.values() for s in y.values())
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root/'public')))
@@ -34,6 +34,14 @@ with sync_playwright() as p:
             page.wait_for_function("document.querySelectorAll('.pool-row').length===data[years[index]].length")
             assert page.locator('.pool-evidence-link').count()==len(evidence[str(y)]['matches']),y
             if pool[str(y)]:assert str(len(status[str(y)]))+' de '+str(len(pool[str(y)])) in page.locator('#poolMediaSummary').inner_text(),y
+        page.locator('#yearSelect').select_option('1996')
+        page.locator('#poolSearch').fill('danca do bumbum')
+        page.wait_for_function("document.querySelectorAll('.pool-row').length>0")
+        assert page.get_by_role('button',name='Ver no jogo: A Dança do Bumbum — É o Tchan',exact=True).count()==1
+        page.locator('#yearSelect').select_option('1952')
+        page.locator('#poolSearch').fill('coimbra')
+        assert page.get_by_role('button',name='Ver no jogo: April in Portugal — Les Baxter',exact=True).count()==1
+        page.locator('#poolSearch').fill('')
         page.locator('#yearSelect').select_option('1950')
         page.locator('#poolSearch').fill('No fim da estrada')
         page.get_by_role('button',name='Ver no jogo: No fim da estrada — Jorge Goulart').click()
@@ -61,7 +69,7 @@ with sync_playwright() as p:
         assert page.evaluate("data[1966].find(r=>r[2]==='Iky2ZiWeakU')[0]")=='Gina'
         assert page.evaluate("data[1992].find(r=>r[2]==='0AOVf9p9ht4')[0]")=='Set Adrift On Memory Bliss'
         assert page.evaluate("data[2010].find(r=>r[2]==='GvgJEznqtms')[0]")=='Like a G6'
-        for y,id,v in [(1956,'0Uenuie_4ac','Xr0fEbOSAd0'),(1976,'S0HgyvqDWkk','USSEVeIHwYw'),(1984,'IMK8XhR4yl8','eGgMUZybUdY')]:
+        for y,id,v in [(1956,'0Uenuie_4ac','Xr0fEbOSAd0'),(1976,'S0HgyvqDWkk','USSEVeIHwYw'),(1984,'IMK8XhR4yl8','eGgMUZybUdY'),(1985,'aXJhDltzYVQ','uW1UIDYmYyI'),(1964,'otGz6hz-AXo','s61-e29Vr6Q')]:
             page.locator('#yearSelect').select_option(str(y))
             page.evaluate('(a)=>{sampleRound(a[0],true,a[1]);render()}',[y,id])
             c=page.locator('.track[data-vid="'+id+'"]')

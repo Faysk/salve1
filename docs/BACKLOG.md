@@ -79,3 +79,7 @@ Solicitação do proprietário (08/12/2026).
 ## v0.30 - Auditoria e rotacao
 - 1484 IDs consultados, 1667 entradas adicionais com status. 5166 ainda sem status.
 - 12 ajustes de credito/titulo e uma gravacao nao confirmada excluida do sorteio. Preferencia documental em uma vaga, sem eliminar exploracao.
+
+## v0.31 - Busca e auditoria
+- 2086 IDs consultados, 2301 entradas adicionais com status; 4532 ainda sem status. 145 avisos/correcoes acumulados.
+- Busca sem acentos e aliases corrigidos; dois videos oficiais substituidos, sete ajustes de titulo/credito e um novo aviso excluido do sorteio.

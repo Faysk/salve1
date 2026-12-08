@@ -6,7 +6,7 @@ patch=json.loads((root/'public/media-overrides.json').read_text(encoding='utf-8'
 path=root/'docs/expanded-media-audit.json'
 report=json.loads(path.read_text(encoding='utf-8'))
 audit=report['videos']
-for v in ['Xr0fEbOSAd0','USSEVeIHwYw','eGgMUZybUdY','5dqvZ86VJlI']:
+for v in ['Xr0fEbOSAd0','USSEVeIHwYw','eGgMUZybUdY','5dqvZ86VJlI','uW1UIDYmYyI','s61-e29Vr6Q']:
     if v in audit and audit[v]['status']=='metadata_ok':continue
     try:
         req=urllib.request.Request('https://www.youtube.com/oembed?'+urllib.parse.urlencode({'url':'https://www.youtube.com/watch?v='+v,'format':'json'}),headers={'User-Agent':'Salve1 media metadata audit'})
