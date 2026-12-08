@@ -6,6 +6,8 @@ pool=json.loads((root/'public/pool.json').read_text(encoding='utf-8'))
 patch=json.loads((root/'public/media-overrides.json').read_text(encoding='utf-8'))
 evidence=json.loads((root/'public/pool-evidence.json').read_text(encoding='utf-8'))
 assert sum(len(v['matches']) for v in evidence.values())==3730
+status=json.loads((root/'public/pool-media-status.json').read_text(encoding='utf-8'))
+assert sum(map(len,status.values()))==1033
 assert sum(p.get('video','') is None for rows in patch.values() for p in rows.values())==106
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
@@ -20,7 +22,7 @@ with sync_playwright() as p:
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.route('https://**/*',lambda route:route.abort())
         page.goto(url);page.wait_for_selector('.track')
-        page.wait_for_function('Object.keys(poolEvidence).length===77')
+        page.wait_for_function('Object.keys(poolEvidence).length===77 && Object.keys(poolMediaStatus).length===77')
         r=page.evaluate("""()=>{let n=0;for(const y of years){for(let i=0;i<20;i++){const rows=sampleRound(y,true);if(rows.length!==10||new Set(rows.map(r=>r[2])).size!==10)throw Error('round '+y);if(rows.slice(5).some(r=>r[4]?.video===null))throw Error('unavailable '+y);n++}}return n}""")
         assert r==1540
         for y in range(1950,2027):
@@ -29,6 +31,7 @@ with sync_playwright() as p:
             if not page.locator('#poolPanel').evaluate('(e)=>e.open'):page.locator('#poolPanel summary').click()
             page.wait_for_function("document.querySelectorAll('.pool-row').length===data[years[index]].length")
             assert page.locator('.pool-evidence-link').count()==len(evidence[str(y)]['matches']),y
+            if pool[str(y)]:assert str(len(status[str(y)]))+' de '+str(len(pool[str(y)])) in page.locator('#poolMediaSummary').inner_text(),y
         page.locator('#yearSelect').select_option('1950')
         page.locator('#poolSearch').fill('No fim da estrada')
         page.get_by_role('button',name='Ver no jogo: No fim da estrada — Jorge Goulart').click()
@@ -56,6 +59,12 @@ with sync_playwright() as p:
         assert page.evaluate("data[1966].find(r=>r[2]==='Iky2ZiWeakU')[0]")=='Gina'
         assert page.evaluate("data[1992].find(r=>r[2]==='0AOVf9p9ht4')[0]")=='Set Adrift On Memory Bliss'
         assert page.evaluate("data[2010].find(r=>r[2]==='GvgJEznqtms')[0]")=='Like a G6'
+        for y,id,v in [(1956,'0Uenuie_4ac','Xr0fEbOSAd0'),(1976,'S0HgyvqDWkk','USSEVeIHwYw'),(1984,'IMK8XhR4yl8','eGgMUZybUdY')]:
+            page.locator('#yearSelect').select_option(str(y))
+            page.evaluate('(a)=>{sampleRound(a[0],true,a[1]);render()}',[y,id])
+            c=page.locator('.track[data-vid="'+id+'"]')
+            assert c.locator('.links a').first.get_attribute('href').endswith(v)
+            assert c.locator('.play').is_enabled()
         assert not errors,errors
         print('PASS',w,'1540 random rounds; 77 evidence lists; placeholder exclusion, explicit selection, persistence, HTML; corrected recording and credits',flush=True)
         page.close()

@@ -48,6 +48,12 @@ def validate():
             assert all(isinstance(s,str) and s.strip() for s in row[:3]),y
             m=row[4] if len(row)>4 else {}
             if m and m.get('video') is not None:assert re.fullmatch(r'[A-Za-z0-9_-]{11}',m['video']),y
+    media_status=json.loads((public/'pool-media-status.json').read_text(encoding='utf-8'))
+    assert set(media_status)==set(pool)
+    for y,status in media_status.items():
+        assert set(status)<={r[2] for r in pool[y]},y
+        assert set(status.values())<={'title_match','review','unconfirmed','no_recording'},y
+        assert {k for k,v in status.items() if v=='no_recording'}=={k for k,v in overrides.get(y,{}).items() if v.get('video','') is None and k in {r[2] for r in pool[y]}},y
     html=(public/'index.html').read_text(encoding='utf-8')
     for f in re.findall(r'(?:src|href)="/([^"?]+)(?:\?[^"]*)?"',html):
         assert (public/f).is_file(),f

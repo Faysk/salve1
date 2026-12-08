@@ -70,3 +70,8 @@ Solicitação do proprietário (08/12/2026).
 - 3730 entradas adicionais com correspondencia documental; total 4441/7603 incluindo acervo original.
 - 280 IDs consultados; 106 entradas de aviso excluidas do sorteio, mantendo escolha e busca. Quatro correcoes adicionais de credito/video.
 - Continuar auditoria cumulativa em lotes, priorizando hits e distribuindo posicoes entre anos; nao confundir metadados com reproducao real.
+
+## v0.29 - Auditoria de midia
+- 884 IDs consultados; 1033 entradas adicionais com status (915 titulo compativel, 12 revisao, 106 sem gravacao). 5800 ainda sem status.
+- 3 links corrigidos e 9 ajustes de titulo/credito, preservando IDs. Status visivel em Sobre.
+- Curadoria e demais pendencias continuam abertas.
