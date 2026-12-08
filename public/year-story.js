@@ -1,0 +1,20 @@
+'use strict';
+let milestones={};
+const yearName=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,' e ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+function showYearStory(y){
+ const box=$('annualStory');if(!box||!data[y]?.length)return;
+ const rows=data[y],names=new Map(rows.map(r=>[yearName(r[1]),r[1]])),before=new Set(years.filter(n=>n<y).flatMap(n=>(data[n]||[]).map(r=>yearName(r[1]))));
+ const returning=[...names].filter(([key])=>before.has(key)).map(([,name])=>name);
+ $('annualTitle').textContent='Retrato de '+y;
+ $('annualFirst').textContent=rows[0][0]+' — '+rows[0][1];
+ $('annualCredits').textContent=String(names.size);
+ $('annualReturning').textContent=String(returning.length);
+ $('annualNote').textContent=y===1950?'Primeira rodada do catálogo. A contagem começa aqui.':returning.length?'Créditos que também aparecem em rodadas anteriores: '+returning.join(', ')+'.':'Nenhum crédito idêntico aos de rodadas anteriores.';
+ const list=$('annualTop');list.replaceChildren();
+ for(const r of rows.slice(0,3)){const li=el('li');li.append(el('strong',r[0]),document.createTextNode(' — '+r[1]));list.append(li)}
+ const event=milestones[y];$('annualMilestone').hidden=!event;
+ if(event){$('milestoneTitle').textContent=event[0];$('milestoneText').textContent=event[1];const a=$('milestoneSource');a.textContent=event[2]+' ↗';a.href=event[3]}
+ $('yearDetailsLabel').textContent='Sobre '+y+' e as fontes';
+}
+async function loadMilestones(){try{const r=await fetch('/milestones.json');if(!r.ok)throw Error();milestones=await r.json();if(Object.keys(data).length)showYearStory(years[index])}catch{}}
+loadMilestones();

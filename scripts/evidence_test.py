@@ -17,7 +17,7 @@ with sync_playwright() as p:
         page.route('https://**/*',lambda route:route.abort())
         page.goto(url);page.wait_for_selector('.track')
         page.wait_for_function('Object.keys(annualEvidence).length===77')
-        page.locator('.year-info summary').click()
+        page.locator('#yearDetailsLabel').click()
         for y in (1950,1962,1984,1999,2015,2026):
             page.locator('#yearSelect').select_option(str(y))
             assert page.locator('#evidenceList li').count()==len(e[str(y)]['sources'])

@@ -22,7 +22,7 @@ with sync_playwright() as p:
         assert 'EPOIS5taqA8' in card.locator('.links a').first.get_attribute('href')
         card.locator('.choose').click()
         saved=page.evaluate("localStorage.getItem('salve1:v2')")
-        page.locator('.year-info summary').click()
+        page.locator('#yearDetailsLabel').click()
         page.locator('#imageMode').select_option('editorial')
         assert page.locator('.original-art').count()==10
         assert page.locator('.track img').count()==0
@@ -39,7 +39,7 @@ with sync_playwright() as p:
         assert page.locator('iframe').count()==1
         page.evaluate("Object.defineProperty(document,'hidden',{value:true,configurable:true});document.dispatchEvent(new Event('visibilitychange'))")
         assert page.locator('iframe').count()==0
-        page.locator('.year-info summary').click()
+        page.locator('#yearDetailsLabel').click()
         page.locator('#imageMode').select_option('video')
         assert page.locator('.track img').count()==10
         assert not errors,errors
