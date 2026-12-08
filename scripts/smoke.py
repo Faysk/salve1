@@ -3,21 +3,21 @@ from playwright.sync_api import sync_playwright
 root=pathlib.Path(r'E:\Projects\salve1\public')
 data=json.loads((root/'catalog.json').read_text(encoding='utf-8'))
 assert set(map(int,data))==set(range(1950,2026))
-assert all(len(rows)==6 and len(set(r[2] for r in rows))==6 for rows in data.values())
+assert all(len(rows)==10 and len(set(r[2] for r in rows))==10 for rows in data.values())
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(root)))
 threading.Thread(target=server.serve_forever,daemon=True).start()
 url=f'http://127.0.0.1:{server.server_port}'
 with sync_playwright() as p:
     browser=p.chromium.launch(headless=True)
-    for width in [390,1440]:
-        page=browser.new_page(viewport={'width':width,'height':900})
+    for width,height in [(390,844),(1280,720),(1440,900),(1920,900)]:
+        page=browser.new_page(viewport={'width':width,'height':height})
         errors=[]
         page.on('pageerror',lambda e:errors.append(str(e)))
-        page.goto(url,wait_until='domcontentloaded')
+        page.route('https://**/*',lambda route:route.abort());page.goto(url,wait_until='domcontentloaded')
         page.wait_for_selector('.track')
-        assert page.locator('.track').count()==6
+        assert page.locator('.track').count()==10
         assert page.locator('#yearSelect option').count()==77
-        assert page.locator('#year').inner_text()=='1950'
+        assert page.locator('#year').inner_text()=='1950'; boxes=[c.bounding_box() for c in page.locator('.track').all()]; print('LAYOUT',width,height,'top',round(boxes[0]['y']),'fully visible',sum(b['y']+b['height']<=height for b in boxes),flush=True); assert boxes[0]['y']<300; assert sum(b['y']+b['height']<=height for b in boxes)>= (10 if width>=1440 else 5 if width>=1280 else 2)
         page.locator('#next').click()
         assert page.locator('#year').inner_text()=='1951'
         page.locator('#yearSelect').select_option('1999')

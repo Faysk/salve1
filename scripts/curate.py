@@ -14,13 +14,13 @@ def year(y):
             if m and a:
                 title,artist=clean(m.group(1)),clean(a.group(1))
                 if title and artist and not any(r[:2]==[title,artist] for r in rows): rows.append([title,artist,vid])
-            if len(rows)>=6: break
+            if len(rows)>=10: break
         return y,rows
     except Exception as e: print(y,str(e),flush=True);return y,[]
 results=json.loads(root.read_text(encoding='utf-8')) if root.exists() else {}
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
     for y,rows in pool.map(year,range(int(sys.argv[1]),int(sys.argv[2])+1)):
         print(y,len(rows),flush=True)
-        if rows: results[str(y)]=rows
+        if len(rows)>=len(results.get(str(y),[])): results[str(y)]=rows
 root.write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
 print('TOTAL',len(results),sum(map(len,results.values())))
