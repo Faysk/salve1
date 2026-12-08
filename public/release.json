@@ -1,5 +1,5 @@
 {
-  "version": "0.23",
+  "version": "0.24",
   "files": {
     "app.js": "17309fd4e4c0ba36ea961c91f8ca37adaf77a7c5e9ba1737710daabd7f7b9f06",
     "catalog.json": "103a5c823b4e29ba543986cd42c332cbb691af580afb1a0f456069fe55847bcd",
@@ -7,19 +7,19 @@
     "eras.css": "47fce72ce6b1bc97f6b54d4a1564866ecee5385a657abc9aba714b3b901afaf5",
     "eras.js": "335d829cdbde38dfebed61df73d5cd583026449de2fe4b100758be457d2b9123",
     "evidence.js": "4d5736f7e376901cf38dfdf78a424ccc51ab730473d507152e7e3e6f0cc97ffa",
-    "evidence.json": "39aab7fd37999e308ad1a3f7c1837ea0a54de0fa6f1223143e06bfc952867e56",
-    "game.css": "5fb0b6bf77f28b0f33b7aa55e0f8b365a24c9c713abd8d0d53d7723824eef1b3",
-    "index.html": "67257e0452180439a9fad4e1164779cdf033a963b15a487017d4626ca0a5482c",
+    "evidence.json": "c95abc7e730a82e85cd27b52f0c931e764d6c013229db25cb529d1cb442e9c0f",
+    "game.css": "8545290c362b8a273cfa13f3722ce36a96515f0b6a5e432a3f76cb1e60962bc8",
+    "index.html": "4715f399c4c4d0dbbc5a3fe691ed257f029deff258dd4e0849142aeecb18bc6e",
     "journey.js": "cc998bb7dbc77810cb43fbcdb38fee2d184ea7a7b98b1ddf372b4fa9b29f6b4f",
     "legacy.json": "071c866631ba8bac33ad8218d5183cca3f8852902078df4dd5d2318fd589af38",
-    "milestones.json": "9ea79b4da9bece476bf7fe0d6ad0e85a98fd30a5130e3e5b68171a5731bc3c2f",
-    "privacy.html": "4252aeb297ae8f9a34f8355d2a89f67ff15f1bd42ce2d6011ab95599da1d1803",
+    "milestones.json": "4df62afe10178e3bcfb82b832612ccb3f668a284839c49588d348266dece8918",
+    "privacy.html": "2f6dfef47a1989bf6eba312d3344c736080338015b883b17baf863f90b662f2a",
     "recording-notes.json": "3cfbbe4020e9fdb43796ea383f6309130bec2171f28c0f686d9d883582da73c6",
     "recordings.js": "0b3201d171078727dbc3f2644f257190f0fcddbccb811920905752cbae35737a",
     "round-motion.js": "ebbba427d247fcf7f71460b5e2ce9a09e04c5132cff5de81380a1146025f2bca",
     "sharing.js": "6b962148f3d5e748aee1080267c5c5d1a9f2d95172e9002b6b144172c2cf98d1",
     "style.css": "137c0852a066526414aa6c6d28a3d37d2ea00acb5a36318dc0aadc50d8abdc7a",
     "transfer.js": "e1039506a1c270467c582a263dc474e701aff43a1dc018a7e4c536316686a62b",
-    "year-story.js": "c86fdd42a90ab84edfb97f96c8f3459735ae98458cee15192245046c41c3f574"
+    "year-story.js": "06b512c4c84da36d0225e44d6646cea4f0b7c7681a57510c04974636e3297d7a"
   }
 }

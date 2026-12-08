@@ -1,0 +1,7 @@
+# Entrega v0.24 — contexto anual completo
+- 43 marcos novos, um para cada ano que ainda não tinha evento. Total 77/77, 1950–2026. Fontes em cada entrada de public/milestones.json: Dicionário Cravo Albin, Memória Globo e Spotify Newsroom. Alguns fatos são eventos específicos de carreira ou programas televisivos, não necessariamente o principal marco nacional do ano. Não é uma história exaustiva.
+- Linha do tempo com filtro de década atual por padrão, oito décadas e opção de todos os anos. Rolagem limitada ao painel histórico para não ocupar a área de jogo. 231 estados testados, links cadastrados e salto de ano.
+- 40 correspondências adicionais para 2022–2025 em Raízes FM e Billboard Brasil, comparando títulos e intérpretes principais com listas de rádio Crowley. A origem dos dados é compartilhada; em 2022 e 2025, também há seis e cinco faixas respectivamente na lista Connectmix reproduzida nas mesmas matérias. Não confirma edições de áudio exatas.
+- Total documental: 597/770 (77,53%), 173 sem correspondência adicional. Não alterar músicas, IDs, ordem ou votos. Fontes recentes verificadas em páginas de texto; não houve auditoria integral de todas as fontes anteriores.
+- Testes: story em 320/390/1280, evidência em 390/1280, core, notas de gravação e 77 rodadas em 1280x720. Dez cards sem rolagem em repouso. Mídia externa interceptada.
+- Restam gravações originais sem vídeo (2), autorização de capas, integração direta de playlists, auditoria regional de reprodução e revisão das 173 faixas sem correspondência adicional.
