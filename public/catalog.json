@@ -672,7 +672,12 @@
     [
       "A mesma rosa amarela",
       "Conjunto Farroupilha",
-      "7EnICSVYZSk"
+      "7EnICSVYZSk",
+      null,
+      {
+        "video": null,
+        "note": "Gravação do Conjunto Farroupilha documentada pelo Dicionário Cravo Albin (1961); vídeo da fonte é um placeholder, sem gravação. Escolha mantida."
+      }
     ]
   ],
   "1963": [
@@ -2717,7 +2722,12 @@
     [
       "Festa",
       "Ivete Sangalo",
-      "dDQZrIb4kFw"
+      "dDQZrIb4kFw",
+      null,
+      {
+        "video": "fJ4a7JHZNG4",
+        "note": "Gravação Festa, de Ivete Sangalo, disponibilizada pela Universal Music Group; vídeo anterior era Sorte Grande."
+      }
     ],
     [
       "In The End",
@@ -3797,7 +3807,7 @@
   ],
   "2023": [
     [
-      "Desejo mortal",
+      "Desejo Imortal",
       "Gusttavo Lima",
       "-UUe7g8-E0k"
     ],
@@ -3864,7 +3874,7 @@
       "5OFR4soB5xw"
     ],
     [
-      "Daqui pra frente",
+      "Daqui pra Sempre",
       "Manu Bahtidão, Simone Mendes",
       "2FNiAPNK4Ig"
     ],

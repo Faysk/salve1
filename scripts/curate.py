@@ -21,6 +21,6 @@ results=json.loads(root.read_text(encoding='utf-8')) if root.exists() else {}
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
     for y,rows in pool.map(year,range(int(sys.argv[1]),int(sys.argv[2])+1)):
         print(y,len(rows),flush=True)
-        if len(rows)>=len(results.get(str(y),[])): results[str(y)]=rows
+        if len(rows)>len(results.get(str(y),[])): results[str(y)]=rows
 root.write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
 print('TOTAL',len(results),sum(map(len,results.values())))
