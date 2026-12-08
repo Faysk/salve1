@@ -1,0 +1,5 @@
+# Entrega v0.14 — cobertura documental de todos os anos
+- Adicionadas referências para 2016–2021 e 2026. 45 novas correspondências, total de 557/770, todos os 77 anos com publicação adicional. Rádio Crowley é origem compartilhada, não comprovação independente; 2018 e 2019 baseados em trechos indexados (2019 parcial até 13/12); 2021 texto do relatório oficial, captura visual indisponível; 2026 Deezer confirma título e intérprete, não a versão, retrospectiva até novembro.
+- Painel mostra limites de cada referência; IDs, faixas, votos e escolhas inalterados.
+- A mesma rosa amarela: Dicionário Cravo Albin registra gravação de 1961 pelo Conjunto Farroupilha; https://dicionariompb.com.br/grupo/conjunto-farroupilha/. Balanço Zona Sul: há divergência entre intérprete/ano no catálogo e registros históricos; https://dicionariompb.com.br/artista/tito-madi/. Nenhuma gravação substituta confiável para estas duas faixas foi localizada; prévias permanecem desativadas.
+- Testes de evidência e regressão; mídia externa interceptada. Não equivale a validação de todas as versões ou fontes primárias.
