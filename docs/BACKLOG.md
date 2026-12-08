@@ -83,3 +83,6 @@ Solicitação do proprietário (08/12/2026).
 ## v0.31 - Busca e auditoria
 - 2086 IDs consultados, 2301 entradas adicionais com status; 4532 ainda sem status. 145 avisos/correcoes acumulados.
 - Busca sem acentos e aliases corrigidos; dois videos oficiais substituidos, sete ajustes de titulo/credito e um novo aviso excluido do sorteio.
+
+## v0.32 - Compartilhamento e identidade visual
+- Arte aprovada aplicada aos 3 banners sociais, favicon e icones; compartilhamento nativo com fallback e cartoes pessoais. Testes automatizados aprovados. Validacao real do cache e exibicao nos aplicativos externos ainda pendente.

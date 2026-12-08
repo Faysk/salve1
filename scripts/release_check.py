@@ -57,6 +57,15 @@ def validate():
     html=(public/'index.html').read_text(encoding='utf-8')
     for f in re.findall(r'(?:src|href)="/([^"?]+)(?:\?[^"]*)?"',html):
         assert (public/f).is_file(),f
+    for name in ('trilha','escolha'):
+        shared=(public/(name+'.html')).read_text(encoding='utf-8')
+        assert '<body' in shared and shared[shared.index('<body'):]==html[html.index('<body'):],name+' game body differs'
+        assert f'https://salve1.faysk.dev/og-{name}-v32.jpg' in shared
+        assert f'property="og:url" content="https://salve1.faysk.dev/{name}"' in shared
+    for name in ('og-salve1-v32.jpg','og-trilha-v32.jpg','og-escolha-v32.jpg'):
+        from PIL import Image
+        assert Image.open(public/name).size==(1200,630),name
+        assert (public/name).stat().st_size<350000,name
     for p in public.glob('*.js'):subprocess.run(['node','--check',str(p)],check=True)
     print('PASS catalog, evidence, assets, JavaScript syntax',flush=True)
 def fetch(path):
@@ -70,9 +79,13 @@ def verify_remote():
             remote=json.loads(fetch('/release.json'))
             assert remote==local,'Release manifest differs'
             for name,digest in local['files'].items():
-                if name=='index.html':
-                    raw=fetch('/')
+                if name in ('index.html','trilha.html','escolha.html'):
+                    raw=fetch('/' if name=='index.html' else '/'+name)
                     assert ('content="'+local['version']+'"').encode() in raw,'HTML version differs'
+                    expected=(public/name).read_bytes()
+                    tags=rb'<(?:meta|link) [^>]*(?:og:|twitter:|canonical|favicon|apple-touch-icon)[^>]*>'
+                    for tag in re.findall(tags,expected):
+                        assert tag in raw,(name,tag)
                 elif name=='privacy.html':
                     # Cloudflare may inject protection markup outside the authored main.
                     pattern=rb'<main class="privacy-page">.*?</main>'
@@ -96,6 +109,7 @@ p.add_argument('--version')
 args=p.parse_args()
 if args.mode=='prepare':
     assert args.version and re.fullmatch(r'\d+\.\d+',args.version)
+    subprocess.run([sys.executable,str(root/'scripts/build_share_pages.py')],check=True)
     validate()
     manifest.write_text(json.dumps({'version':args.version,'files':snapshot()},indent=2)+'\n',encoding='utf-8')
 elif args.mode=='check':

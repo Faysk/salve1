@@ -4,7 +4,7 @@ const compareDialog=$('compareDialog');
 function parseFriendLink(raw){
  const value=raw.trim();if(value.length>4096)throw Error('Link muito longo.');
  let u;try{u=new URL(value)}catch{throw Error('Cole um link completo do Salve 1.')}
- if(u.origin!==location.origin||u.pathname!=='/'||u.username||u.password||!u.hash.startsWith('#mix='))throw Error('Use um link de trilha deste site.');
+ if(u.origin!==location.origin||!['/','/trilha','/trilha.html','/escolha','/escolha.html'].includes(u.pathname)||u.username||u.password||!u.hash.startsWith('#mix='))throw Error('Use um link de trilha deste site.');
  let parts;try{parts=decodeURIComponent(u.hash.slice(5)).split(',')}catch{throw Error('Link inválido.')}
  const m={};for(const part of parts){const [y,id,...extra]=part.split(':');if(extra.length||!/^\d{4}$/.test(y)||!id||Object.hasOwn(m,y)||!data[y]?.some(r=>r[2]===id))throw Error('O link contém uma escolha desconhecida ou repetida.');m[y]=id}
  if(!Object.keys(m).length)throw Error('O link não contém escolhas.');
