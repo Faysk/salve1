@@ -6,7 +6,7 @@ args=p.parse_args()
 groups={
  'core':['release_check.py check','ranking_test.mjs','smoke.py'],
  'layout':['all_years.py','selected_years.py','era_visuals.py'],
- 'features':['sharing_test.py','transfer_test.py','evidence_test.py','media_mode_test.py','preview_controls_test.py','year_story_test.py'],
+ 'features':['sharing_test.py','transfer_test.py','evidence_test.py','media_mode_test.py','preview_controls_test.py','year_story_test.py','round_motion_test.py'],
  'accessibility':['accessibility.py','keyboard_performance.py','transfer_full_test.py']
 }
 results=[]
