@@ -8,3 +8,7 @@
 3. Execute python scripts/test_release.py --group all, ou os quatro grupos individualmente. Requer Node, Python, Playwright Chromium e axe-core conforme docs/delivery-v011.md. Não publique se houver falha.
 4. Commit e push; faça deploy do Worker salve1 com o Wrangler autorizado.
 5. Execute python scripts/release_check.py remote. Não considere o deploy validado até passar; se houver divergência persistente, investigue antes de nova publicação ou rollback explícito.
+
+
+## Curadoria segura
+O comando python scripts/curate.py FIRST LAST (1950–2025) gera docs/catalog-candidates.json para revisão, sem alterar public/catalog.json. O manifesto de identidades bloqueia mudanças acidentais de IDs e ordem. Não substitua uma música por outra reutilizando seu ID: migre escolhas e votos explicitamente. Notas e versões alternativas não alteram a seleção.

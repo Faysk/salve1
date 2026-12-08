@@ -8,6 +8,14 @@ def snapshot():
 def validate():
     cat=json.loads((public/'catalog.json').read_text(encoding='utf-8'))
     ev=json.loads((public/'evidence.json').read_text(encoding='utf-8'))
+    identity=json.loads((root/'docs/catalog-identity.json').read_text(encoding='utf-8'))
+    assert {y:[r[2] for r in rows] for y,rows in cat.items()}==identity,'Stable catalog identities changed; explicit migration required'
+    notes=json.loads((public/'recording-notes.json').read_text(encoding='utf-8'))
+    for y,rows in notes.items():
+        assert y in cat and len({r[0] for r in rows})==len(rows)
+        for row in rows:
+            assert len(row) in (2,4,6) and row[0] in identity[y] and row[1].strip()
+            assert all(row[i].startswith('https://') for i in range(2,len(row),2))
     assert set(cat)==set(ev)=={str(y) for y in range(1950,2027)}
     for y,rows in cat.items():
         ids={r[2] for r in rows}

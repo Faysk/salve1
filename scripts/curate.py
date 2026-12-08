@@ -1,5 +1,5 @@
 import urllib.request,re,html,json,concurrent.futures,pathlib,sys
-root=pathlib.Path(r'E:\Projects\salve1\public\catalog.json')
+root=pathlib.Path(__file__).resolve().parents[1]/'docs/catalog-candidates.json'
 def clean(s):
     return ' '.join(html.unescape(re.sub(r'<[^>]+>','',s)).split())
 def year(y):
@@ -17,10 +17,12 @@ def year(y):
             if len(rows)>=10: break
         return y,rows
     except Exception as e: print(y,str(e),flush=True);return y,[]
+if len(sys.argv)!=3 or not 1950<=int(sys.argv[1])<=int(sys.argv[2])<=2025:
+    raise SystemExit('Usage: python scripts/curate.py FIRST LAST (1950–2025); output is candidates only.')
 results=json.loads(root.read_text(encoding='utf-8')) if root.exists() else {}
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
     for y,rows in pool.map(year,range(int(sys.argv[1]),int(sys.argv[2])+1)):
         print(y,len(rows),flush=True)
-        if len(rows)>len(results.get(str(y),[])): results[str(y)]=rows
+        if len(rows)==10: results[str(y)]=rows
 root.write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
 print('TOTAL',len(results),sum(map(len,results.values())))

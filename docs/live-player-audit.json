@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-08T21:45:11.039660+00:00",
+  "environment": "Windows headless Chromium, single connection; official iframe only; brief functional sample, no audio extraction or repeated playback. State 1 means playing; does not establish full-length or region-wide availability.",
+  "results": [
+    {
+      "year": 1950,
+      "title": "Pé De Manacá",
+      "iframe": true,
+      "state": 1,
+      "time": 0.04496499046325684,
+      "duration": 165.821,
+      "status": "Tocando"
+    },
+    {
+      "year": 1985,
+      "title": "We Are The World",
+      "iframe": true,
+      "state": 1,
+      "time": 0.07716308773803711,
+      "duration": 427.341,
+      "status": "Tocando"
+    },
+    {
+      "year": 2026,
+      "title": "Eu Te Seguro – Ao Vivo",
+      "iframe": true,
+      "state": 1,
+      "time": 0.09431196566772461,
+      "duration": 156.901,
+      "status": "Tocando"
+    }
+  ]
+}
