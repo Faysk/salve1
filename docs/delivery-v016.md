@@ -1,0 +1,6 @@
+# Entrega v0.16 — controle de qualidade e publicação
+- scripts/test_release.py agrega 14 verificações, em grupos core, layout, features e accessibility. Falha interrompe o grupo; --group all executa todos. A execução completa pode exceder limites do bridge, portanto foi validada por grupos e scripts individuais.
+- scripts/release_check.py prepare --version 0.16 valida catálogo, evidências, referências locais e sintaxe JS, e gera release.json com SHA-256 dos arquivos públicos. check rejeita manifesto desatualizado. remote compara manifesto e conteúdo dos assets (HTML por marcador de versão, pois pode ser transformado pelo provedor) e consulta ranking de 1950/2026 sem votos de teste. Não garante consistência em todos os pontos de presença.
+- Cabeçalhos estáticos nosniff, DENY e política de referenciador. O embed YouTube mantém o referenciador de origem. Cloudflare revalida assets por padrão; não foi alterado cache global nem DNS. Referência https://developers.cloudflare.com/workers/static-assets/headers/.
+- 385 cenários sem seleção, 231 com seleção, 77 com fontes reais no desktop; 22 estados axe sem violações detectadas, além do diálogo de exportação. Mídias externas interceptadas na maioria dos testes.
+- Catálogo, IDs e D1 inalterados. Sem integração de CI hospedada ou auto-rollback nesta entrega.

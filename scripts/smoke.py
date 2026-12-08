@@ -1,6 +1,6 @@
 import pathlib,threading,http.server,functools,json
 from playwright.sync_api import sync_playwright
-root=pathlib.Path(r'E:\Projects\salve1\public')
+root=pathlib.Path(__file__).resolve().parents[1]/'public'
 data=json.loads((root/'catalog.json').read_text(encoding='utf-8'))
 assert set(map(int,data))==set(range(1950,2027))
 assert all(len(rows)==10 and len(set(r[2] for r in rows))==10 for rows in data.values())

@@ -1,0 +1,62 @@
+import argparse,hashlib,json,pathlib,re,subprocess,sys,time,urllib.request,urllib.error
+root=pathlib.Path(__file__).resolve().parents[1]
+public=root/'public'
+manifest=public/'release.json'
+def sha(b):return hashlib.sha256(b).hexdigest()
+def snapshot():
+    return {p.name:sha(p.read_bytes()) for p in sorted(public.iterdir()) if p.is_file() and p.name!='release.json' and not p.name.startswith('_')}
+def validate():
+    cat=json.loads((public/'catalog.json').read_text(encoding='utf-8'))
+    ev=json.loads((public/'evidence.json').read_text(encoding='utf-8'))
+    assert set(cat)==set(ev)=={str(y) for y in range(1950,2027)}
+    for y,rows in cat.items():
+        ids={r[2] for r in rows}
+        assert len(rows)==len(ids)==10 and all(re.fullmatch(r'[A-Za-z0-9_-]{11}',i) for i in ids),y
+        assert set(ev[y]['tracks'])<=ids and ev[y]['matched']==len(ev[y]['tracks']),y
+        for row in rows:
+            assert all(isinstance(s,str) and s.strip() for s in row[:3]),y
+            m=row[4] if len(row)>4 else {}
+            if m and m.get('video') is not None:assert re.fullmatch(r'[A-Za-z0-9_-]{11}',m['video']),y
+    html=(public/'index.html').read_text(encoding='utf-8')
+    for f in re.findall(r'(?:src|href)="/([^"?]+)(?:\?[^"]*)?"',html):
+        assert (public/f).is_file(),f
+    for p in public.glob('*.js'):subprocess.run(['node','--check',str(p)],check=True)
+    print('PASS catalog, evidence, assets, JavaScript syntax',flush=True)
+def fetch(path):
+    req=urllib.request.Request('https://salve1.faysk.dev'+path,headers={'Accept-Encoding':'identity','Cache-Control':'no-cache','User-Agent':'Salve1 release verifier'})
+    with urllib.request.urlopen(req,timeout=10) as r:return r.read()
+def verify_remote():
+    local=json.loads(manifest.read_text(encoding='utf-8'))
+    assert local['files']==snapshot(),'Manifest stale'
+    for attempt in range(4):
+        try:
+            remote=json.loads(fetch('/release.json'))
+            assert remote==local,'Release manifest differs'
+            for name,digest in local['files'].items():
+                if name=='index.html':
+                    raw=fetch('/')
+                    assert ('content="'+local['version']+'"').encode() in raw,'HTML version differs'
+                else:
+                    assert sha(fetch('/'+name))==digest,name+' content differs'
+            for y in (1950,2026):
+                a=json.loads(fetch('/api/ranking?year='+str(y)))
+                assert a['year']==y and a['total']==sum(a['counts'].values())
+            print('PASS live release',local['version'],len(local['files']),'assets and two rankings',flush=True)
+            return
+        except Exception as e:
+            print('Remote verification attempt',attempt+1,repr(e),flush=True)
+            if attempt==3:raise
+            time.sleep(2)
+p=argparse.ArgumentParser()
+p.add_argument('mode',choices=['prepare','check','remote'])
+p.add_argument('--version')
+args=p.parse_args()
+if args.mode=='prepare':
+    assert args.version and re.fullmatch(r'\d+\.\d+',args.version)
+    validate()
+    manifest.write_text(json.dumps({'version':args.version,'files':snapshot()},indent=2)+'\n',encoding='utf-8')
+elif args.mode=='check':
+    validate()
+    assert json.loads(manifest.read_text(encoding='utf-8'))['files']==snapshot(),'Manifest stale'
+    print('PASS manifest hashes',flush=True)
+else:verify_remote()
