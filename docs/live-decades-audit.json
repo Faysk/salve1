@@ -1,0 +1,71 @@
+{
+  "version": "0.26",
+  "environment": "Single Windows Chromium connection. Brief playback start check using official YouTube iframe. Not full-length or region-wide validation.",
+  "results": {
+    "1950": {
+      "year": 1950,
+      "title": "Pé De Manacá",
+      "iframe": true,
+      "state": 1,
+      "duration": 165.821,
+      "status": "Tocando"
+    },
+    "1960": {
+      "year": 1960,
+      "title": "Theme From A Summer Place",
+      "iframe": true,
+      "state": 1,
+      "duration": 144.221,
+      "status": "Tocando"
+    },
+    "1970": {
+      "year": 1970,
+      "title": "Foi um Rio que passou em Minha Vida",
+      "iframe": true,
+      "state": 1,
+      "duration": 160,
+      "status": "Tocando"
+    },
+    "1980": {
+      "year": 1980,
+      "title": "Balancê",
+      "iframe": true,
+      "state": 1,
+      "duration": 189,
+      "status": "Tocando"
+    },
+    "1990": {
+      "year": 1990,
+      "title": "Vision Of Love",
+      "iframe": true,
+      "state": 1,
+      "duration": 209.941,
+      "status": "Tocando"
+    },
+    "2000": {
+      "year": 2000,
+      "title": "Se eu não te amasse tanto assim",
+      "iframe": true,
+      "state": 1,
+      "duration": 249.461,
+      "status": "Tocando"
+    },
+    "2010": {
+      "year": 2010,
+      "title": "I Want to Know What Love Is",
+      "iframe": true,
+      "state": 1,
+      "duration": 217.781,
+      "status": "Tocando"
+    },
+    "2020": {
+      "year": 2020,
+      "title": "Com ou sem mim",
+      "iframe": true,
+      "state": 1,
+      "duration": 199.561,
+      "status": "Tocando"
+    }
+  },
+  "date": "2026-12-08T22:23:45.953583+00:00"
+}
