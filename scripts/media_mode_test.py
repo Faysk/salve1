@@ -21,9 +21,11 @@ with sync_playwright() as p:
         card=page.locator('.track[data-vid="pJj0e3thbkU"]')
         assert 'EPOIS5taqA8' in card.locator('.links a').first.get_attribute('href')
         card.locator('.choose').click()
+        page.locator('#yearSelect').select_option('1981')
         saved=page.evaluate("localStorage.getItem('salve1:v2')")
         page.locator('#yearDetailsLabel').click()
         page.locator('#imageMode').select_option('editorial')
+        page.locator('#playTab').click()
         assert page.locator('.original-art').count()==10
         assert page.locator('.track img').count()==0
         assert page.locator('.selected').count()==1

@@ -22,7 +22,8 @@ with sync_playwright() as p:
         for y in [1950,1960,1999,2026]:
             page.locator('#yearSelect').select_option(str(y))
             page.locator('.choose').nth(1).click()
-            assert '✓' in page.locator('#yearSelect option:checked').inner_text()
+            assert '✓' in page.locator('#yearSelect option[value="'+str(y)+'"]').inner_text()
+        page.locator('#yearSelect').select_option('2026')
         page.locator('#undoChoice').click()
         assert page.locator('.selected').count()==0
         assert '✓' not in page.locator('#yearSelect option:checked').inner_text()

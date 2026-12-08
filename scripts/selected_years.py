@@ -15,7 +15,7 @@ with sync_playwright() as p:
         page.goto(url);page.wait_for_selector('.track')
         failures=[]
         for y in range(1950,2027):
-            r=page.evaluate("""y=>{const s=document.querySelector('#yearSelect');s.value=String(y);s.dispatchEvent(new Event('change'));const cards=[...document.querySelectorAll('.track')];const longest=cards.reduce((a,b)=>a.querySelector('h3').textContent.length>b.querySelector('h3').textContent.length?a:b);longest.querySelector('.choose').click();return {visible:cards.filter(c=>c.getBoundingClientRect().bottom<=innerHeight+1).length,overflow:document.documentElement.scrollWidth>innerWidth}}""",y)
+            r=page.evaluate("""y=>{const s=document.querySelector('#yearSelect');s.value=String(y);s.dispatchEvent(new Event('change'));const cards=[...document.querySelectorAll('.track')];const longest=cards.reduce((a,b)=>a.querySelector('h3').textContent.length>b.querySelector('h3').textContent.length?a:b);longest.querySelector('.choose').click();move(years.indexOf(y));return {visible:[...$('tracks').children].filter(c=>c.getBoundingClientRect().bottom<=innerHeight+1).length,overflow:document.documentElement.scrollWidth>innerWidth}}""",y)
             if r['overflow'] or (width>=1280 and r['visible']<10):failures.append((y,r))
         assert not failures,(width,failures)
         page.locator('#collection').click()

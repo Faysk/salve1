@@ -24,6 +24,7 @@ with sync_playwright() as p:
             if e[str(y)]['sources']:assert str(e[str(y)]['matched'])+' de 10' in page.locator('#evidenceSummary').inner_text()
             else:assert 'Ainda sem' in page.locator('#evidenceSummary').inner_text()
         page.locator('#yearSelect').select_option('1962')
+        page.locator('#playTab').click()
         card=page.locator('.track[data-vid="7EnICSVYZSk"]')
         assert card.locator('.original-art').count()==1
         assert 'ARTE EDITORIAL' in card.locator('.art-caption').inner_text()

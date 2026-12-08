@@ -30,7 +30,7 @@ with sync_playwright() as p:
         assert page.locator('#journeyPercent').inner_text()=='13%'
         page.locator('#back').click()
         page.evaluate("""()=>{for(const y of years){move(years.indexOf(y));document.querySelector('.choose').click()}}""")
-        page.locator('#next').click()
+        assert page.locator('#results').is_visible()
         assert page.locator('#journeySummary').evaluate("(e)=>e.classList.contains('journey-finished')")
         assert page.locator('#journeyPercent').inner_text()=='100%'
         assert page.locator('#journeyCompleteDecades').inner_text()=='8/8'

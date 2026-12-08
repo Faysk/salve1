@@ -25,32 +25,31 @@ with sync_playwright() as p:
         assert page.locator('iframe').count()==1
         page.wait_for_function('window.__ytTest!==undefined')
         page.evaluate("window.__ytTest.onAutoplayBlocked()")
-        assert 'bloqueou' in page.locator('.preview-status').inner_text()
+        assert 'Pressione play' in page.locator('.preview-status').inner_text()
         page.evaluate("window.__ytTest.onStateChange({data:1})")
         assert 'Tocando' in page.locator('.preview-status').inner_text()
         page.evaluate("window.__ytTest.onError({data:150})")
-        assert 'restringiu' in page.locator('.preview-status').inner_text()
-        page.locator('[aria-label="Mudar player de lado"]').click()
-        assert page.locator('.player-dock.dock-left').count()==1
+        assert 'restrita' in page.locator('.preview-status').inner_text()
+        assert page.locator('.track.playing .media iframe').count()==1
         first=page.locator('iframe').get_attribute('src')
         page.locator('.play').nth(1).click()
         assert page.locator('iframe').count()==1
         assert page.locator('iframe').get_attribute('src')!=first
         assert 'enablejsapi=1' in page.locator('iframe').get_attribute('src')
-        assert page.locator('.player-dock').count()==1
+        assert page.locator('.track.playing').count()==1
         page.locator('.choose').nth(1).click()
-        assert page.locator('.selected').count()==1
-        assert page.locator('iframe').count()==1
+        assert page.locator('#year').inner_text()=='2000'
+        assert page.locator('iframe').count()==0
         page.reload(wait_until='domcontentloaded')
         page.wait_for_selector('.track')
-        assert page.locator('#year').inner_text()=='1999'
-        assert page.locator('.selected').count()==1
-        page.locator('#yearSelect').select_option('1962'); assert page.locator('.play:disabled').count()==1; page.locator('#yearSelect').select_option('2002'); page.locator('.track[data-vid=dDQZrIb4kFw] .play').click(); assert 'fJ4a7JHZNG4' in page.locator('iframe').get_attribute('src'); page.locator('.track[data-vid=dDQZrIb4kFw] .choose').click(); assert page.locator('.track.selected[data-vid=dDQZrIb4kFw]').count()==1; page.locator('#yearSelect').select_option('2026')
+        assert page.locator('#year').inner_text()=='2000'
+        page.locator('#prev').click(); assert page.locator('.selected').count()==1
+        page.locator('#yearSelect').select_option('1962'); assert page.locator('.play:disabled').count()==1; page.locator('#yearSelect').select_option('2002'); page.locator('.track[data-vid=dDQZrIb4kFw] .play').click(); assert 'fJ4a7JHZNG4' in page.locator('iframe').get_attribute('src'); page.locator('.track[data-vid=dDQZrIb4kFw] .choose').click(); assert page.locator('#year').inner_text()=='2003'; page.locator('#prev').click(); assert page.locator('.track.selected[data-vid=dDQZrIb4kFw]').count()==1; page.locator('#yearSelect').select_option('2026')
         assert page.locator('.track').count()==10
         assert page.locator('.play:disabled').count()==0; assert 'Spotify' in page.locator('#source').text_content()
         page.locator('#yearSelect').select_option('2000'); page.route('**/api/ranking?*',lambda route:route.fulfill(json={'year':2000,'total':0,'counts':{}})); page.locator('#rankButton').click(); page.wait_for_selector('.rank-row'); assert page.locator('.rank-row').count()==10; assert page.locator('#publishVote').is_disabled(); page.locator('#closeRank').click(); page.locator('#soundButton').click(); assert page.locator('#soundButton').get_attribute('aria-pressed')=='true'
         assert page.locator('iframe').count()==0
-        assert page.locator('#privacy').count()==1
+        assert page.locator('.privacy-link').get_attribute('href')=='/privacy.html'
         page.locator('.play').nth(0).click()
         page.keyboard.press('Escape')
         assert page.locator('iframe').count()==0

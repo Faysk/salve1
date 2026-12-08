@@ -21,11 +21,11 @@ with sync_playwright() as p:
         page.keyboard.press('Enter')
         assert page.evaluate("document.activeElement.id")== 'mainContent'
         page.locator('.play').first.focus();page.keyboard.press('Enter')
-        assert page.evaluate("document.activeElement.getAttribute('aria-label')")=='Fechar prévia'
+        assert page.evaluate("document.activeElement.classList.contains('play')")
         page.keyboard.press('Escape')
-        assert page.locator('.player-dock').count()==0 and page.evaluate("document.activeElement.classList.contains('play')")
+        assert page.locator('iframe').count()==0 and page.evaluate("document.activeElement.classList.contains('play')")
         page.locator('.choose').first.focus();page.keyboard.press('Enter')
-        assert page.locator('.choose').first.get_attribute('aria-pressed')=='true'
+        assert page.locator('#year').inner_text()=='1951' and page.evaluate("document.activeElement.id")=='year'
         page.locator('#collection').focus();page.keyboard.press('Enter')
         assert page.evaluate("document.activeElement.id")=='collectionTitle'
         page.locator('#shareMix').focus();page.keyboard.press('Enter')

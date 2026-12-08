@@ -40,3 +40,11 @@ Solicitação do proprietário (08/12/2026).
 - Permitir voltar aos anos anteriores para rever, substituir ou desfazer escolhas. Não publicar votos automaticamente.
 - Testar salvamento por mouse/teclado, player incorporado, persistência, mudança rápida de ano, última rodada e seleção incompleta.
 - Estado: pendente. Prioridade alta, junto ao novo fluxo de jogo.
+
+## Atualização v0.22 — decisão final
+- Cards compactos e imagens maiores: implementado; captura do card de 1950 revisada.
+- Navegação sem scroll desnecessário, aba Sobre e página dedicada de privacidade: implementado e testado.
+- Prévia sequencial automática: substituída pelo pedido mais recente de reprodução integral por clique, sem sequência automática.
+- Player incorporado ao card: implementado; dimensões mínimas do embed podem exigir rolagem durante reprodução.
+- Avanço de ano ao salvar: implementado, incluindo última rodada e seleção incompleta.
+- Limitações de mídia: disponibilidade real depende do provedor/região; duas gravações ainda sem vídeo. Sem hospedagem própria de áudio.

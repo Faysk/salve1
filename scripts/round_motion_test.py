@@ -17,13 +17,14 @@ with sync_playwright() as p:
         page.route('https://**/*',lambda route:route.abort())
         page.goto(url);page.wait_for_selector('.track')
         for y in range(1950,2027):
-            r=page.evaluate("""y=>{const s=$('yearSelect');s.value=String(y);s.dispatchEvent(new Event('change'));const cards=[...document.querySelectorAll('.track')];cards[0].querySelector('.choose').click();return {stamps:document.querySelectorAll('.choice-stamp').length,stamp:cards[0].querySelector('.choice-stamp')?.textContent,anim:$('year').getAnimations().length,visible:cards.filter(c=>c.getBoundingClientRect().bottom<=innerHeight+1).length,overflow:document.documentElement.scrollWidth>innerWidth}}""",y)
+            r=page.evaluate("""y=>{const s=$('yearSelect');s.value=String(y);s.dispatchEvent(new Event('change'));const cards=[...document.querySelectorAll('.track')];cards[0].querySelector('.choose').click();move(years.indexOf(y));const reviewed=[...$('tracks').children];return {stamps:document.querySelectorAll('.choice-stamp').length,stamp:reviewed[0].querySelector('.choice-stamp')?.textContent,anim:$('year').getAnimations().length,visible:reviewed.filter(c=>c.getBoundingClientRect().bottom<=innerHeight+1).length,overflow:document.documentElement.scrollWidth>innerWidth}}""",y)
             assert r['stamps']==1 and 'SALVA' in r['stamp'] and r['anim']==0 and not r['overflow'],(width,y,r)
             if width>=1280:assert r['visible']==10,(width,y,r)
-            if y%10==9:assert 'Década completa' in page.locator('#status').inner_text(),y
-        assert 'Trilha completa' in page.locator('#status').inner_text()
+            assert page.evaluate('Object.keys(selected).length')==y-1949
+        page.locator('#collection').click();assert page.locator('#journeyPercent').inner_text()=='100%';page.locator('#back').click()
         assert len(json.loads(page.evaluate("localStorage.getItem('salve1:v2')")))==77
         page.locator('.choose').nth(1).click()
+        page.locator('#yearSelect').select_option('2026')
         assert page.locator('.track:nth-child(2) .choice-stamp').count()==1
         assert page.locator('.choice-stamp').count()==1
         page.locator('#undoChoice').click()
