@@ -2,12 +2,21 @@
   "method": "Comparacao manual de titulos e interpretes principais nas listas anuais ou trechos indexados; Crowley e origem compartilhada, 2026 Deezer e retrospectiva parcial.",
   "years": {
     "2018": {
-      "name": "O Globo / Crowley",
+      "name": "Jornal de Brasília / Crowley",
+      "url": "https://jornaldebrasilia.com.br/entretenimento/apelido-carinhoso-de-gusttavo-lima-e-a-musica-mais-tocada-em-2018/",
+      "note": "Prévia publicada em 22/12/2018: os dez títulos e intérpretes principais correspondem, incluindo a faixa Rapariga, com título abreviado na matéria.",
       "ids": [
-        "d9ptrs9EIZM"
-      ],
-      "url": "https://blogs.oglobo.globo.com/lauro-jardim/post/musicas-mais-tocadas-em-2018.html",
-      "note": "Liderança identificada no trecho indexado."
+        "d9ptrs9EIZM",
+        "WcTRQXtXJPs",
+        "wvln6hFsq1s",
+        "wje4zcGgSqA",
+        "OrV71Fny7h8",
+        "bDe_M-eac8I",
+        "wGC0nGR11vI",
+        "mQr7XemLs8s",
+        "hvZQgULWFqQ",
+        "8WLyVg2cGNk"
+      ]
     },
     "2016": {
       "name": "EGO / Crowley",
@@ -86,14 +95,21 @@
       "note": "Retrospectiva de 30/11; título e intérprete, não versão exata."
     },
     "2019": {
-      "name": "Portal Sucesso / Crowley",
+      "name": "Tribuna Online / Crowley",
+      "url": "https://tribunaonline.com.br/musica/conheca-as-10-musicas-mais-tocadas-nas-radios-em-2019-59288",
+      "note": "Publicada em 08/01/2020: dez títulos e intérpretes principais correspondem. Surto de Amor inclui participação de Jorge & Mateus, omitida no crédito do catálogo.",
       "ids": [
         "5YIK4b7fNeo",
         "zt4s9vbjpeU",
-        "FbdNoF_CbR0"
-      ],
-      "url": "https://web.portalsucesso.com.br/destaque/gusttavo-lima-tem-a-musica-mais-tocada-nas-radios-em-2019",
-      "note": "Prévia até 13 de dezembro, três primeiras faixas no trecho indexado."
+        "FbdNoF_CbR0",
+        "bN5xWBjYvQ0",
+        "ex-cr18tKDE",
+        "BN7CJkvbt3I",
+        "HT3RBMJhRRs",
+        "ILADw1aretk",
+        "L1bOyRn8OnM",
+        "4Q1oay-GIGk"
+      ]
     },
     "2022": {
       "ids": [

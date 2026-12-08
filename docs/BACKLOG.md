@@ -48,3 +48,11 @@ Solicitação do proprietário (08/12/2026).
 - Player incorporado ao card: implementado; dimensões mínimas do embed podem exigir rolagem durante reprodução.
 - Avanço de ano ao salvar: implementado, incluindo última rodada e seleção incompleta.
 - Limitações de mídia: disponibilidade real depende do provedor/região; duas gravações ainda sem vídeo. Sem hospedagem própria de áudio.
+
+## Revisão de lançamento v0.25
+- Fluxo de jogo solicitado: implementado em v0.22.
+- Contextualização cultural: 77/77 em v0.24.
+- Curadoria adicional: 613/770 correspondências; 157 em aberto. Referências de acervo das duas gravações antigas atualizadas, sem vídeo substituto confiável.
+- Exportações: JSON, CSV, dois TXT e HTML independente. Spotify direto bloqueado pelas regras de jogos; YouTube direto requer OAuth e revisão de cota. Não contabilizar exportação como integração direta.
+- Ranking: operações de escrita serializadas e respostas obsoletas descartadas.
+- Direitos de capas e validação regional permanecem abertos. Manter piloto noindex até decisão explícita sobre lançamento público.
