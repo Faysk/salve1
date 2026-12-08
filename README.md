@@ -1,0 +1,1 @@
+# Salve 1 — piloto musical de 8 anos. Curadoria inicial, não ranking oficial. Fonte https://maistocadas.mus.br/paradas-anuais/; cruzamento pendente. Arte abstrata, links externos e progresso local. Worker isolado. Rollback: remover somente domínio personalizado salve1.faysk.dev.
