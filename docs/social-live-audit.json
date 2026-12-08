@@ -1,0 +1,78 @@
+{
+  "version": "0.32",
+  "checks": [
+    {
+      "agent": "WhatsApp/2.24.20.78",
+      "path": "/",
+      "title": "Salve 1 — Qual música você salvaria?",
+      "image_bytes": 159232
+    },
+    {
+      "agent": "WhatsApp/2.24.20.78",
+      "path": "/trilha",
+      "title": "Salve 1 — Minha trilha sonora",
+      "image_bytes": 124984
+    },
+    {
+      "agent": "WhatsApp/2.24.20.78",
+      "path": "/escolha",
+      "title": "Salve 1 — Eu salvaria essa música",
+      "image_bytes": 127411
+    },
+    {
+      "agent": "facebookexternalhit/1.1",
+      "path": "/",
+      "title": "Salve 1 — Qual música você salvaria?",
+      "image_bytes": 159232
+    },
+    {
+      "agent": "facebookexternalhit/1.1",
+      "path": "/trilha",
+      "title": "Salve 1 — Minha trilha sonora",
+      "image_bytes": 124984
+    },
+    {
+      "agent": "facebookexternalhit/1.1",
+      "path": "/escolha",
+      "title": "Salve 1 — Eu salvaria essa música",
+      "image_bytes": 127411
+    },
+    {
+      "agent": "Twitterbot/1.0",
+      "path": "/",
+      "title": "Salve 1 — Qual música você salvaria?",
+      "image_bytes": 159232
+    },
+    {
+      "agent": "Twitterbot/1.0",
+      "path": "/trilha",
+      "title": "Salve 1 — Minha trilha sonora",
+      "image_bytes": 124984
+    },
+    {
+      "agent": "Twitterbot/1.0",
+      "path": "/escolha",
+      "title": "Salve 1 — Eu salvaria essa música",
+      "image_bytes": 127411
+    },
+    {
+      "agent": "TelegramBot (like TwitterBot)",
+      "path": "/",
+      "title": "Salve 1 — Qual música você salvaria?",
+      "image_bytes": 159232
+    },
+    {
+      "agent": "TelegramBot (like TwitterBot)",
+      "path": "/trilha",
+      "title": "Salve 1 — Minha trilha sonora",
+      "image_bytes": 124984
+    },
+    {
+      "agent": "TelegramBot (like TwitterBot)",
+      "path": "/escolha",
+      "title": "Salve 1 — Eu salvaria essa música",
+      "image_bytes": 127411
+    }
+  ],
+  "limitation": "Simulated crawler user agents; no actual messaging or social app preview."
+}
