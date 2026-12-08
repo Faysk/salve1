@@ -2,7 +2,7 @@ import pathlib,threading,http.server,functools,json
 from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).resolve().parents[1]/'public'
 e=json.loads((root/'evidence.json').read_text(encoding='utf-8'))
-assert len(e)==77 and sum(x['matched'] for x in e.values())==613
+assert len(e)==77 and sum(x['matched'] for x in e.values())==711
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)))

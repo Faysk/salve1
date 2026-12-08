@@ -56,3 +56,8 @@ Solicitação do proprietário (08/12/2026).
 - Exportações: JSON, CSV, dois TXT e HTML independente. Spotify direto bloqueado pelas regras de jogos; YouTube direto requer OAuth e revisão de cota. Não contabilizar exportação como integração direta.
 - Ranking: operações de escrita serializadas e respostas obsoletas descartadas.
 - Direitos de capas e validação regional permanecem abertos. Manter piloto noindex até decisão explícita sobre lançamento público.
+
+## Revisão v0.26
+- 711/770 faixas com correspondência documental adicional (98 novas); 59 ainda pendentes. Revisão manual preserva IDs e versões originais.
+- Referências por faixa disponíveis na aba Sobre; informações de acervo e edição comercial atualizadas.
+- Pendências externas permanecem: duas faixas sem vídeo incorporável verificado, direitos de capas, integração direta autorizada e disponibilidade regional. Não considerar essas etapas concluídas.

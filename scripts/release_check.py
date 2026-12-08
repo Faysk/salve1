@@ -14,7 +14,7 @@ def validate():
     for y,rows in notes.items():
         assert y in cat and len({r[0] for r in rows})==len(rows)
         for row in rows:
-            assert len(row) in (2,4,6) and row[0] in identity[y] and row[1].strip()
+            assert len(row) in (2,4,6,8) and row[0] in identity[y] and row[1].strip()
             assert all(row[i].startswith('https://') for i in range(2,len(row),2))
     assert set(cat)==set(ev)=={str(y) for y in range(1950,2027)}
     for y,rows in cat.items():
