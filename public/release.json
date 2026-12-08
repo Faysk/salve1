@@ -1,5 +1,5 @@
 {
-  "version": "0.17",
+  "version": "0.18",
   "files": {
     "app.js": "a5c7731bd6fbafed0305f57edd8ef2f043d9e10ab23dc639a8f9b6a3c594dc36",
     "catalog.json": "103a5c823b4e29ba543986cd42c332cbb691af580afb1a0f456069fe55847bcd",
@@ -7,13 +7,13 @@
     "eras.js": "335d829cdbde38dfebed61df73d5cd583026449de2fe4b100758be457d2b9123",
     "evidence.js": "4d5736f7e376901cf38dfdf78a424ccc51ab730473d507152e7e3e6f0cc97ffa",
     "evidence.json": "39aab7fd37999e308ad1a3f7c1837ea0a54de0fa6f1223143e06bfc952867e56",
-    "game.css": "a670215cf8f7df8e46fe30bb894507c744628b8fe1c1e3d062fcf9eef75492c8",
-    "index.html": "a0f894169ee19637f6b7d9703a3fa7f763019fb9cf1955b5e3caab0ea343170d",
+    "game.css": "cb1398d47c4f22a4b6fe67c62a6d1a6de16f26c3453c834c6e1a22916772e57f",
+    "index.html": "401701d102ae532927dd91cd8a6718497083f942c2c26a84e7ddd09e9064a216",
     "legacy.json": "071c866631ba8bac33ad8218d5183cca3f8852902078df4dd5d2318fd589af38",
-    "milestones.json": "6da0d3ef6713428ce15287f24782fdd528d7740215f441e604fcf64248447756",
+    "milestones.json": "9ea79b4da9bece476bf7fe0d6ad0e85a98fd30a5130e3e5b68171a5731bc3c2f",
     "sharing.js": "c33164a0b561572ff300d89bee1da6a3e23b5a5b5b351eff875a92d7536c5f29",
     "style.css": "137c0852a066526414aa6c6d28a3d37d2ea00acb5a36318dc0aadc50d8abdc7a",
     "transfer.js": "e1039506a1c270467c582a263dc474e701aff43a1dc018a7e4c536316686a62b",
-    "year-story.js": "5e46edc2cbc304e682709ba1bbfaa61eefd0f7096789bc818a2062e7964f8414"
+    "year-story.js": "c86fdd42a90ab84edfb97f96c8f3459735ae98458cee15192245046c41c3f574"
   }
 }

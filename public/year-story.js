@@ -14,7 +14,8 @@ function showYearStory(y){
  for(const r of rows.slice(0,3)){const li=el('li');li.append(el('strong',r[0]),document.createTextNode(' — '+r[1]));list.append(li)}
  const event=milestones[y];$('annualMilestone').hidden=!event;
  if(event){$('milestoneTitle').textContent=event[0];$('milestoneText').textContent=event[1];const a=$('milestoneSource');a.textContent=event[2]+' ↗';a.href=event[3]}
- $('yearDetailsLabel').textContent='Sobre '+y+' e as fontes';
+ $('yearDetailsLabel').textContent='Sobre '+y+' e as fontes';renderMilestoneTimeline(y);
 }
 async function loadMilestones(){try{const r=await fetch('/milestones.json');if(!r.ok)throw Error();milestones=await r.json();if(Object.keys(data).length)showYearStory(years[index])}catch{}}
 loadMilestones();
+function renderMilestoneTimeline(y){const list=$('milestoneTimeline');list.replaceChildren();const entries=Object.entries(milestones).sort((a,b)=>Number(a[0])-Number(b[0]));$('milestoneCount').textContent='· '+entries.length+' anos';for(const [year,event] of entries){const b=button(year+' · '+event[0],()=>{move(years.indexOf(Number(year)));$('yearDetailsLabel').focus({preventScroll:true})},'milestone-jump');if(Number(year)===y)b.setAttribute('aria-current','date');list.append(b)}}
