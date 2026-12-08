@@ -32,3 +32,11 @@ Solicitação do proprietário (08/12/2026): a própria área de imagem do card 
 - Preservar foco, escolha, navegação e modo de imagem leve; cancelar reprodução ao mudar de ano/aba ou parar. Avançar por evento de conclusão, nunca iniciar áudio sem ação inicial do jogador.
 - Validar especialmente a altura da grade, visibilidade das dez músicas no desktop, mobile, navegação manual, sequência automática e falhas do provedor. A solução substitui o dock flutuante atual; não criar outro popup.
 - Estado: pendente. Prioridade alta, implementar junto aos cards compactos e à prévia sequencial.
+
+## P1 — Avanço imediato ao salvar uma música
+Solicitação do proprietário (08/12/2026).
+- Ao clicar em Salvar esta, persistir a escolha local, interromper a prévia e avançar imediatamente para o próximo ano cronológico, sem exigir clique adicional.
+- Na última rodada (2026), abrir Minha trilha com o estado real de conclusão, mesmo se houver anos anteriores pendentes; não declarar jornada completa indevidamente.
+- Permitir voltar aos anos anteriores para rever, substituir ou desfazer escolhas. Não publicar votos automaticamente.
+- Testar salvamento por mouse/teclado, player incorporado, persistência, mudança rápida de ano, última rodada e seleção incompleta.
+- Estado: pendente. Prioridade alta, junto ao novo fluxo de jogo.
