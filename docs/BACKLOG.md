@@ -23,3 +23,12 @@ Solicitação do proprietário (08/12/2026), a partir das capturas das seções 
 - Fechar/parar, mudar de ano ou de aba deve cancelar a sequência. Evitar callbacks atrasados e respeitar bloqueios de autoplay do navegador e restrições do YouTube. Erros de reprodução devem mostrar opção de avançar manualmente; não simular conclusão.
 - Testar conclusão, troca de faixa, última faixa, faixas indisponíveis, desativação, cancelamento e erros; preservar escolhas e votos.
 - Estado: pendente. Prioridade alta.
+
+## P1 — Player incorporado ao card (substitui o player flutuante)
+Solicitação do proprietário (08/12/2026): a própria área de imagem do card ativo deve exibir a prévia, sem popup ou player sobre a página.
+- Manter miniaturas nos demais cards; restaurar a miniatura ao parar ou trocar de música. Destacar o card ativo e manter visível o botão de salvar.
+- Controles anterior, próximo, parar/repetir e avanço automático, integrados à rodada sem aumentar desnecessariamente a altura dos cards. Avançar/voltar apenas entre faixas disponíveis do mesmo ano; sequência encerra na última.
+- Manter um único iframe oficial ativo e visível, respeitando os requisitos de tamanho e controles do YouTube. Se a área compacta não comportar o mínimo exigido, adaptar o layout responsivo do card ativo, sem ocultar controles ou recortar o iframe.
+- Preservar foco, escolha, navegação e modo de imagem leve; cancelar reprodução ao mudar de ano/aba ou parar. Avançar por evento de conclusão, nunca iniciar áudio sem ação inicial do jogador.
+- Validar especialmente a altura da grade, visibilidade das dez músicas no desktop, mobile, navegação manual, sequência automática e falhas do provedor. A solução substitui o dock flutuante atual; não criar outro popup.
+- Estado: pendente. Prioridade alta, implementar junto aos cards compactos e à prévia sequencial.
