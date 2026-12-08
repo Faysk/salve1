@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-08T18:30:10.673708+00:00",
+  "date": "2026-12-08T19:31:14.322230+00:00",
   "method": "Cumulative metadata audit of catalog; explicit year ranges, three workers, existing successful results reused. Public YouTube oEmbed metadata only; no playback, no view generation. Title substring is heuristic; not proof of correct recording or regional availability.",
   "sample": 770,
   "metadata_ok": 768,
-  "title_match": 756,
+  "title_match": 757,
   "results": [
     {
       "year": "1950",
@@ -3181,12 +3181,13 @@
     {
       "year": "1981",
       "id": "pJj0e3thbkU",
+      "video": "EPOIS5taqA8",
       "title": "Bette Davis Eyes",
       "artist": "Kim Carnes",
       "status": "metadata_ok",
-      "video_title": "Kim Carnes - BETTE DAVIS EYE - Les années bonheur - Patrick Sébastien - Live",
-      "channel": "Patrick Sébastien",
-      "title_match": false
+      "video_title": "Kim Carnes - Bette Davis Eyes",
+      "channel": "KimCarnesVEVO",
+      "title_match": true
     },
     {
       "year": "1981",
