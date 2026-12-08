@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS votes (year INTEGER NOT NULL, voter TEXT NOT NULL, track TEXT NOT NULL, PRIMARY KEY(year,voter)); CREATE INDEX IF NOT EXISTS votes_year_track ON votes(year,track);

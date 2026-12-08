@@ -2,7 +2,7 @@ import pathlib,threading,http.server,functools,json
 from playwright.sync_api import sync_playwright
 root=pathlib.Path(r'E:\Projects\salve1\public')
 data=json.loads((root/'catalog.json').read_text(encoding='utf-8'))
-assert set(map(int,data))==set(range(1950,2026))
+assert set(map(int,data))==set(range(1950,2027))
 assert all(len(rows)==10 and len(set(r[2] for r in rows))==10 for rows in data.values())
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(root)))
 threading.Thread(target=server.serve_forever,daemon=True).start()
@@ -35,13 +35,13 @@ with sync_playwright() as p:
         assert page.locator('#year').inner_text()=='1999'
         assert page.locator('.selected').count()==1
         page.locator('#yearSelect').select_option('2026')
-        assert page.locator('.track').count()==0
-        assert 'validada' in page.locator('#status').inner_text()
-        page.locator('#yearSelect').select_option('2000')
+        assert page.locator('.track').count()==10
+        assert page.locator('.play:disabled').count()==0; assert 'Spotify' in page.locator('#source').text_content()
+        page.locator('#yearSelect').select_option('2000'); page.route('**/api/ranking?*',lambda route:route.fulfill(json={'year':2000,'total':0,'counts':{}})); page.locator('#rankButton').click(); page.wait_for_selector('.rank-row'); assert page.locator('.rank-row').count()==10; assert page.locator('#publishVote').is_disabled(); page.locator('#closeRank').click(); page.locator('#soundButton').click(); assert page.locator('#soundButton').get_attribute('aria-pressed')=='true'
         assert page.locator('iframe').count()==0
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         assert not errors,errors
-        print('PASS',width,'year navigation, media switch, persistence, pending year, no overflow',flush=True)
+        print('PASS',width,'year navigation, media switch, persistence, 2026, ranking UI, sound, no overflow',flush=True)
         page.close()
     browser.close()
 server.shutdown()
