@@ -75,6 +75,19 @@ with sync_playwright() as p:
             c=page.locator('.track[data-vid="'+id+'"]')
             assert c.locator('.links a').first.get_attribute('href').endswith(v)
             assert c.locator('.play').is_enabled()
+        page.locator('#yearSelect').select_option('1962')
+        page.locator('#yearDetailsLabel').click()
+        if not page.locator('#poolPanel').evaluate('(e)=>e.open'):page.locator('#poolPanel summary').click()
+        page.locator('#poolSearch').fill('De Quem Estás Enamorado')
+        item=page.locator('.pool-row').filter(has_text='De Quem Estás Enamorado')
+        assert item.count()==1
+        item.locator('summary').click()
+        assert 'Faz Me Rir' in item.locator('.pool-recording-note p').inner_text()
+        item.locator('button').click()
+        assert page.locator('.track[data-vid="AEZEys-a8uo"] .play').is_disabled()
+        page.evaluate("sampleRound(1962,true,'EmL0tp7_zE8');render()")
+        assert page.locator('.track[data-vid="EmL0tp7_zE8"] .play').is_disabled()
+        assert page.evaluate("data[1971].find(r=>r[2]==='b5EZudzb45U')[0]")=='A Festa do Santo Reis'
         assert not errors,errors
         print('PASS',w,'1540 random rounds; 77 evidence lists; placeholder exclusion, explicit selection, persistence, HTML; corrected recording and credits',flush=True)
         page.close()

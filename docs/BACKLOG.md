@@ -90,3 +90,7 @@ Solicitação do proprietário (08/12/2026).
 ## v0.33 - Midia e acessibilidade
 - 2688 IDs consultados, 2932 entradas adicionais com status, 3901 restantes. 162 correcoes/avisos acumulados.
 - Dois videos oficiais corrigidos, 14 ajustes de credito/titulo. 32 estados sem violacoes automaticas detectadas; testes de acessibilidade ampliados.
+
+## v0.34 - Auditoria e notas de gravacao
+- 3288 IDs consultados, 3562 entradas adicionais com status (52,13%), 3271 restantes; 183 correcoes/avisos acumulados.
+- 19 ajustes de titulo/credito e duas gravacoes inadequadas retiradas do sorteio. Notas expansiveis na busca do acervo; testes de regressao aprovados.

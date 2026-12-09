@@ -98,5 +98,35 @@ for y,id,v,note in [
 ]:
     assert any(r[2]==id for r in pool[y]),(y,id)
     patch.setdefault(y,{})[id]={'video':v,'note':note}
+# v0.34: reviewed title variants; preserve the original selection IDs.
+for y,id,t,a in [
+ ('1951','KliUUMShTGI','Rio de Janeiro','Dalva de Oliveira'),
+ ('1951','FJbj5jAwI1A','Tennessee Waltz','Patti Page'),
+ ('1965','pDBK9Wb9-jQ','Isabelle','Charles Aznavour'),
+ ('1965','unMdQcqsdqA','Meu Bem Lollipop (My Boy Lollipop)','Wanderléa'),
+ ('1967','g2lwNQCQ_Qg','Garota do Roberto','Waldirene'),
+ ('1967','b7mdTMXfcv8','Não Presto Mas Te Amo','Demétrius'),
+ ('1970','ZO3g5hMX0Iw','Paixão de Um Homem','Waldick Soriano'),
+ ('1971','b5EZudzb45U','A Festa do Santo Reis','Tim Maia'),
+ ('1975','PyzrT7Rcm70',"I'll Be Holding On",'Al Downing'),
+ ('1975','qxLS_r_Ahsk','Filho da Véia','Luiz Américo'),
+ ('1979','ydczMo1z8Rg','Toda Menina Baiana','Gilberto Gil'),
+ ('1987','IXdtTwx5hwM','You Got It All','The Jets'),
+ ('1995','pxlO6h5Tamc','Demorou Para Abalar','Grupo Pirraça'),
+ ('1996','qaFh3apgyKQ','Felicidade Saudade de Você','Zezé Di Camargo & Luciano'),
+ ('2000','cpp69ghR1IM','Şımarık','Tarkan'),
+ ('2010','QmavRQnV_bc','Famosa (Billionaire)','Claudia Leitte'),
+ ('2021','Iogt8_afP5w','1 Hora e Meia','Zezé Di Camargo & Luciano'),
+ ('2022','yLoojM5UooE','Postadores de Mentira','Pixote'),
+ ('2025','6lRcuB9xCKI','Metamorfose Ambulante / Ana Julia','Michel Teló')
+]:
+    assert any(r[2]==id for r in pool[y]),(y,id)
+    patch.setdefault(y,{})[id]={'title':t,'artist':a,'note':'Variante de título ou crédito conforme metadados. O vídeo pode ser ao vivo, regravado ou de outra edição; ano e gravação exata não confirmados.'}
+for y,id,note in [
+ ('1962','AEZEys-a8uo','O vídeo da fonte é Faz Me Rir, não De Quem Estás Enamorado. Mantida busca externa.'),
+ ('1962','EmL0tp7_zE8','A fonte aponta para um álbum completo, não para a faixa isolada. Mantida busca externa.')
+]:
+    assert any(r[2]==id for r in pool[y]),(y,id)
+    patch.setdefault(y,{})[id]={'video':None,'note':note}
 (root/'public/media-overrides.json').write_text(json.dumps(patch,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 print('PLACEHOLDER IDS',len(placeholders),'affected entries',sum(v.get('video','') is None for rows in patch.values() for v in rows.values()),'total corrections',sum(map(len,patch.values())))

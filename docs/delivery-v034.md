@@ -1,0 +1,7 @@
+# Entrega v0.34 — auditoria acima de 50% e notas de gravação
+- Mais 600 IDs consultados em dois lotes; acumulado 3.288 IDs, 3.287 respostas de metadados e um HTTP 404 anterior.
+- Status de mídia para 3.562 das 6.833 entradas adicionais (52,13%): 3.443 títulos compatíveis, 111 sem gravação localizada, 8 em revisão. Restam 3.271 sem status. Metadados não comprovam intérprete, edição, ano ou reprodução integral.
+- 19 ajustes de títulos/créditos após leitura dos metadados. Duas entradas de 1962 passam a oferecer busca externa em vez de um vídeo de outra música (Edith Veiga) ou um álbum completo (Vanja Orico). 183 correções/avisos acumulados; IDs e escolhas preservados. Sem substituição de gravação por uma faixa diferente.
+- A busca do acervo exibe notas de gravação em detalhes expansíveis; não acrescenta informação aos cards principais. Testes verificam notas visíveis, duas gravações bloqueadas e título corrigido de Tim Maia.
+- Testes: 3.080 sorteios e 200 extras de cobertura; 154 listas anuais em 390/1280; dez estados ampliados sem violações automáticas de acessibilidade detectadas; core/API/smoke em quatro resoluções, compartilhamento, backup/restauração de 77 escolhas em duas resoluções. Não houve teste de reprodução real nesta rodada.
+- Acervo total 7.603 entradas e 4.441 referências adicionais permanecem. Pendências: auditoria restante, direitos de capas, integração direta autorizada, análise de exposição e validação regional. Sem telemetria adicional, alteração de D1 ou indexação.
