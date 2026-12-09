@@ -7,7 +7,8 @@
     "release_override": null,
     "nomination_order": 0,
     "reasons": [
-      "editorial_nomination"
+      "editorial_nomination",
+      "brazil_lan_house"
     ],
     "quality_score": 88.0,
     "confidence": "low",
@@ -64,7 +65,22 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": [
+      {
+        "year": 2003,
+        "title": "Need for Speed: Underground",
+        "kind": "brazil_lan_house",
+        "sources": [
+          "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+          "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q247210",
+        "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both."
+      }
+    ]
   },
   {
     "id": "Q211096",
@@ -115,7 +131,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q715292",
@@ -182,7 +199,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q725902",
@@ -239,7 +257,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q946795",
@@ -293,7 +312,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q605842",
@@ -348,7 +368,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q300580",
@@ -392,7 +413,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q214142",
@@ -472,7 +494,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q820217",
@@ -522,7 +545,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q884508",
@@ -562,7 +586,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q454621",
@@ -602,7 +627,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q719670",
@@ -642,7 +668,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q4033717",
@@ -686,7 +713,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1155391",
@@ -726,7 +754,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1206651",
@@ -763,7 +792,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q3282025",
@@ -808,7 +838,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q7801510",
@@ -860,7 +891,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q937066",
@@ -897,7 +929,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q3563096",
@@ -938,7 +971,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q2293593",
@@ -982,7 +1016,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1255578",
@@ -1014,7 +1049,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1331028",
@@ -1050,7 +1086,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1416931",
@@ -1119,7 +1156,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q2271529",
@@ -1155,7 +1193,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q2736882",
@@ -1209,7 +1248,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q890707",
@@ -1248,7 +1288,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q771553",
@@ -1292,7 +1333,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q428715",
@@ -1329,7 +1371,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1974968",
@@ -1381,7 +1424,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q55295",
@@ -1445,7 +1489,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q336177",
@@ -1501,7 +1546,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q853344",
@@ -1561,7 +1607,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q487975",
@@ -1595,7 +1642,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q569624",
@@ -1641,7 +1689,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q3598734",
@@ -1673,7 +1722,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q4690445",
@@ -1712,7 +1762,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q4698957",
@@ -1745,7 +1796,59 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
+    "id": "Q477199",
+    "title": "Lineage II",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "brazil_lan_house"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q477199",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lineage_II",
+      "igdb": "https://www.igdb.com/games/lineage-ii",
+      "mobygames": "https://www.mobygames.com/game/30349"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": [
+      {
+        "year": 2003,
+        "title": "Lineage II",
+        "kind": "brazil_lan_house",
+        "sources": [
+          "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+          "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q477199",
+        "release_evidence": [
+          "https://www.gamespot.com/articles/lineage-ii-korean-launch-hits-jackpot/1100-6076726/"
+        ],
+        "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both."
+      }
+    ]
   },
   {
     "id": "Q596340",
@@ -1780,7 +1883,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q625946",
@@ -1814,6 +1918,7 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   }
 ]

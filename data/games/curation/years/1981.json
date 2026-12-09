@@ -130,7 +130,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q524267",
@@ -263,7 +264,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1043534",
@@ -351,7 +353,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1340846",
@@ -409,7 +412,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1886140",
@@ -479,7 +483,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q2457824",
@@ -537,7 +542,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1053648",
@@ -638,7 +644,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1182593",
@@ -650,7 +657,8 @@
     "reasons": [
       "editorial_nomination",
       "retro_reference",
-      "coverage_research"
+      "coverage_research",
+      "museum_recognition"
     ],
     "quality_score": null,
     "confidence": "none",
@@ -762,7 +770,21 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": [
+      {
+        "year": 1981,
+        "title": "Defender",
+        "kind": "museum_recognition",
+        "sources": [
+          "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q1182593",
+        "inducted": 2025
+      }
+    ]
   },
   {
     "id": "Q1953575",
@@ -833,7 +855,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q97356940",
@@ -868,7 +891,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q4188002",
@@ -916,7 +940,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1049570",
@@ -972,7 +997,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q3627661",
@@ -1008,7 +1034,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q445221",
@@ -1064,7 +1091,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q511974",
@@ -1120,7 +1148,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q4545526",
@@ -1155,7 +1184,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q4793704",
@@ -1190,7 +1220,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q5148490",
@@ -1225,7 +1256,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q55603264",
@@ -1259,7 +1291,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q6146230",
@@ -1315,6 +1348,7 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   }
 ]

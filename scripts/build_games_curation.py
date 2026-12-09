@@ -23,6 +23,9 @@ def main():
  identity_choices=json.loads((out/"nomination-identities.json").read_text(encoding="utf-8"))
  additions=json.loads((out/"historical-additions.json").read_text(encoding="utf-8"))
  extra={(a["year"],norm(a["title"])):a for a in additions}
+ cultural=defaultdict(list)
+ for e in json.loads((out/"cultural-evidence.json").read_text(encoding="utf-8"))["entries"]:
+  if e.get("id"):cultural[e["id"]].append(e)
  for q,v in overrides.items():
   old,new=v["source_year"],v["game_year"];matches=[r for r in raw[old] if r["id"]==q]
   if len(matches)!=1 or not v["evidence"]:raise ValueError("override "+q)
@@ -84,6 +87,9 @@ def main():
     for q in sorted(lookup,key=lambda q:(-bool(details.get(q,{}).get("enwiki")),-len(json.loads(lookup[q]["external_ids"])),q)):
      if len(selected)>=20:break
      add(q,"coverage_research")
+  for q in lookup:
+   for e in cultural.get(q,[]):
+    if e["year"]==y:add(q,e["kind"])
   result=[]
   for q,reasons in selected.items():
    r=lookup[q]; rr=ratings[q];g=details.get(q,{});ext=json.loads(r["external_ids"])
@@ -109,6 +115,9 @@ def main():
    order=next(i for i,t in enumerate(nominations[y]) if norm(t)==norm(a["title"]))
    result.append({"id":q,"title":a["title"],"year":y,"source_year":None,"release_override":None,"nomination_order":order,"reasons":["editorial_nomination","historical_external_identity"],"quality_score":None,"confidence":"unrated","critic_score":None,"steam_reviews":None,"platforms":[{"name":a["platform"]}],"flags":["external_identity_review"],"references":{"mobygames":a["reference"]},"reference_status":"historical_evidence","cover_status":"pending","media_candidates":[],"editorial_status":"pending","proposed_tier":"fixed_review","historical_evidence":a["evidence"],"identity_note":a["note"]})
    seen.add(q);stats["candidates"]+=1;stats["matched_nominations"]+=1;stats["lane_editorial_nomination"]+=1;stats["lane_historical_external_identity"]+=1;nom_order[q]=order
+  for r in result:
+   r["cultural_evidence"]=[{k:v for k,v in e.items() if k not in ("already_candidate","same_year_ids","other_matches")} for e in cultural.get(r["id"],[]) if e["year"]==y]
+   if any(e.get("edition_review") or e["kind"]=="brazil_publisher_history" for e in r["cultural_evidence"]) and "cultural_edition_review" not in r["flags"]:r["flags"].append("cultural_edition_review")
   titles=Counter(norm(r["title"]) for r in result)
   for r in result:
    if titles[norm(r["title"])]>1:

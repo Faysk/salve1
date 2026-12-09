@@ -2412,6 +2412,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q544071",
+    "year": 1997,
+    "title": "Tibia",
+    "kind": "logo",
+    "filename": "Tibia-logo-2006-1000x450 schwarz.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tibia-logo-2006-1000x450_schwarz.jpg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q279744",
     "year": 1998,
     "title": "Half-Life",
@@ -3234,6 +3246,18 @@
     "kind": "logo",
     "filename": "AdventureQuest logo.png",
     "source_page": "https://commons.wikimedia.org/wiki/File:AdventureQuest_logo.png",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q475628",
+    "year": 2002,
+    "title": "Ragnarok Online",
+    "kind": "logo",
+    "filename": "RO icon file.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:RO_icon_file.png",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
@@ -4548,6 +4572,30 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q4558721",
+    "year": 2009,
+    "title": "Angry Birds",
+    "kind": "image",
+    "filename": "Angry Birds gameplay.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Angry_Birds_gameplay.png",
+    "license_code": "cc-by-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "reuse_hint": "attribution",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q4558721",
+    "year": 2009,
+    "title": "Angry Birds",
+    "kind": "logo",
+    "filename": "Angry Birds logo 2015.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Angry_Birds_logo_2015.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q548203",
     "year": 2010,
     "title": "Red Dead Redemption",
@@ -5016,6 +5064,30 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q1117024",
+    "year": 2011,
+    "title": "Mario Kart 7",
+    "kind": "logo",
+    "filename": "Mario Kart 7 Logo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Kart_7_Logo.png",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q1050298",
+    "year": 2011,
+    "title": "Super Mario 3D Land",
+    "kind": "logo",
+    "filename": "Super Mario 3D Land logo.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_3D_Land_logo.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q323264",
     "year": 2012,
     "title": "Dishonored",
@@ -5229,6 +5301,18 @@
     "license_code": "cc-by-sa-3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q558621",
+    "year": 2012,
+    "title": "New Super Mario Bros. 2",
+    "kind": "logo",
+    "filename": "New Super Mario Bros. 2 logo.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:New_Super_Mario_Bros._2_logo.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
     "status": "needs_identity_and_license_review"
   },
   {
@@ -5550,6 +5634,66 @@
     "kind": "logo",
     "filename": "140 (video game) Logo.svg",
     "source_page": "https://commons.wikimedia.org/wiki/File:140_(video_game)_Logo.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q16269165",
+    "year": 2013,
+    "title": "Tomodachi Life",
+    "kind": "image",
+    "filename": "2026-02-26 Tomodachi Life Essen ??? 26.02.26 14.28.15.293.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2026-02-26_Tomodachi_Life_Essen_%3F%3F%3F_26.02.26_14.28.15.293.png",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q16269165",
+    "year": 2013,
+    "title": "Tomodachi Life",
+    "kind": "logo",
+    "filename": "Tomodachi Life Japanese logo.webp",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_Japanese_logo.webp",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q16269165",
+    "year": 2013,
+    "title": "Tomodachi Life",
+    "kind": "logo",
+    "filename": "Tomodachi Life North American logo.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_North_American_logo.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q16269165",
+    "year": 2013,
+    "title": "Tomodachi Life",
+    "kind": "logo",
+    "filename": "Tomodachi Life PAL logo.webp",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_PAL_logo.webp",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q16269165",
+    "year": 2013,
+    "title": "Tomodachi Life",
+    "kind": "logo",
+    "filename": "Tomodachi Life Korean logo.webp",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_Korean_logo.webp",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
@@ -6840,6 +6984,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q54936079",
+    "year": 2018,
+    "title": "Super Mario Party",
+    "kind": "logo",
+    "filename": "Super Mario party Logo.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_party_Logo.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q24666782",
     "year": 2019,
     "title": "Death Stranding",
@@ -7950,6 +8106,30 @@
     "kind": "logo",
     "filename": "2XKO game logo.svg",
     "source_page": "https://commons.wikimedia.org/wiki/File:2XKO_game_logo.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q133804482",
+    "year": 2025,
+    "title": "Kirby Air Riders",
+    "kind": "logo",
+    "filename": "Kirby Air Riders Japanese logo.webp",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Kirby_Air_Riders_Japanese_logo.webp",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q131767872",
+    "year": 2025,
+    "title": "Mario Kart World",
+    "kind": "logo",
+    "filename": "Mario Kart 2025Logo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Kart_2025Logo.png",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",

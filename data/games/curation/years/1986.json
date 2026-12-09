@@ -82,7 +82,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q2530723",
@@ -138,7 +139,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1043375",
@@ -208,7 +210,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1142287",
@@ -306,7 +309,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q88759",
@@ -417,7 +421,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q2313869",
@@ -427,7 +432,8 @@
     "release_override": null,
     "nomination_order": 5,
     "reasons": [
-      "editorial_nomination"
+      "editorial_nomination",
+      "museum_recognition"
     ],
     "quality_score": null,
     "confidence": "none",
@@ -496,7 +502,21 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": [
+      {
+        "year": 1986,
+        "title": "Dragon Quest",
+        "kind": "museum_recognition",
+        "sources": [
+          "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q2313869",
+        "inducted": 2026
+      }
+    ]
   },
   {
     "id": "Q55536",
@@ -549,7 +569,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1354273",
@@ -582,7 +603,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q980719",
@@ -638,7 +660,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q29919381",
@@ -673,7 +696,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1142493",
@@ -721,7 +745,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q780496",
@@ -790,7 +815,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q15036769",
@@ -855,7 +881,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q91282",
@@ -948,7 +975,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q62275872",
@@ -981,7 +1009,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q4357590",
@@ -1015,7 +1044,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q11458625",
@@ -1052,7 +1082,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q17709318",
@@ -1095,7 +1126,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1894954",
@@ -1142,7 +1174,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q61654515",
@@ -1201,7 +1234,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q1523204",
@@ -1270,7 +1304,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q2411036",
@@ -1330,7 +1365,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q2817141",
@@ -1369,7 +1405,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q2064091",
@@ -1408,7 +1445,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q340141",
@@ -1468,7 +1506,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q4698709",
@@ -1503,7 +1542,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q55537",
@@ -1550,7 +1590,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q88240",
@@ -1606,6 +1647,7 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   }
 ]

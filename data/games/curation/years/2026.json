@@ -64,7 +64,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q123698935",
@@ -110,7 +111,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q118645482",
@@ -150,7 +152,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q116030507",
@@ -208,7 +211,122 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
+    "id": "Q136231263",
+    "title": "Fire Emblem: Fortune's Weave",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "publisher_sales"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q136231263",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fire_Emblem%3A_Fortune%27s_Weave",
+      "igdb": "https://www.igdb.com/games/fire-emblem-fortunes-weave"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Fire Emblem Fortune's Weave.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Fire_Emblem_Fortune%27s_Weave.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": [
+      {
+        "year": 2026,
+        "title": "Fire Emblem: Fortune's Weave",
+        "kind": "publisher_sales",
+        "sources": [
+          "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q136231263",
+        "units": 1340000,
+        "as_of": "2026-09-30",
+        "platform": "Switch 2",
+        "scope": "worldwide cumulative; bundles and digital included"
+      }
+    ]
+  },
+  {
+    "id": "Q136231470",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "publisher_sales"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q136231470",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia",
+      "igdb": "https://www.igdb.com/games/pokemon-pokopia",
+      "mobygames": "https://www.mobygames.com/game/256226"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": [
+      {
+        "year": 2026,
+        "title": "Pokémon Pokopia",
+        "kind": "publisher_sales",
+        "sources": [
+          "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q136231470",
+        "units": 4040000,
+        "as_of": "2026-09-30",
+        "platform": "Switch 2",
+        "scope": "worldwide cumulative; bundles and digital included"
+      }
+    ]
   },
   {
     "id": "Q136148940",
@@ -264,7 +382,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q135058236",
@@ -297,7 +416,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q142313037",
@@ -329,7 +449,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q142220176",
@@ -369,7 +490,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q135023021",
@@ -408,7 +530,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q142313134",
@@ -444,7 +567,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q135045711",
@@ -481,7 +605,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q135077436",
@@ -514,7 +639,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q142313152",
@@ -546,7 +672,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q140135016",
@@ -586,7 +713,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q142313302",
@@ -626,7 +754,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q23648408",
@@ -673,7 +802,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q141185921",
@@ -705,7 +835,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q140140365",
@@ -739,7 +870,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q135024282",
@@ -775,7 +907,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q135019414",
@@ -823,7 +956,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q135030872",
@@ -863,7 +997,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q124464991",
@@ -914,7 +1049,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q138298789",
@@ -957,7 +1093,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q96240015",
@@ -1013,7 +1150,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q140221884",
@@ -1052,7 +1190,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q112228333",
@@ -1120,85 +1259,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q136231263",
-    "title": "Fire Emblem: Fortune's Weave",
-    "year": 2026,
-    "source_year": 2026,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic"
-    ],
-    "quality_score": 89.0,
-    "confidence": "medium",
-    "critic_score": 89.0,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q122761124",
-        "name": "Nintendo Switch 2"
-      }
-    ],
-    "flags": [
-      "edition_relation_review",
-      "no_english_title"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q136231263",
-      "wikipedia": "https://en.wikipedia.org/wiki/Fire_Emblem%3A_Fortune%27s_Weave",
-      "igdb": "https://www.igdb.com/games/fire-emblem-fortunes-weave"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "logo",
-        "filename": "Fire Emblem Fortune's Weave.png",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Fire_Emblem_Fortune%27s_Weave.png",
-        "license_code": "pd",
-        "license_url": null,
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q136231470",
-    "title": "Pokémon Pokopia",
-    "year": 2026,
-    "source_year": 2026,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic"
-    ],
-    "quality_score": 89.0,
-    "confidence": "medium",
-    "critic_score": 89.0,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q122761124",
-        "name": "Nintendo Switch 2"
-      }
-    ],
-    "flags": [],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q136231470",
-      "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia",
-      "igdb": "https://www.igdb.com/games/pokemon-pokopia",
-      "mobygames": "https://www.mobygames.com/game/256226"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q137363885",
@@ -1249,7 +1311,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q130723151",
@@ -1284,7 +1347,112 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
+    "id": "Q139683849",
+    "title": "Star Fox",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "publisher_sales"
+    ],
+    "quality_score": 82.0,
+    "confidence": "medium",
+    "critic_score": 82.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      }
+    ],
+    "flags": [
+      "cultural_edition_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q139683849",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Fox_%282026_video_game%29",
+      "igdb": "https://www.igdb.com/games/star-fox--5",
+      "mobygames": "https://www.mobygames.com/game/263341"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": [
+      {
+        "year": 2026,
+        "title": "Star Fox",
+        "kind": "publisher_sales",
+        "sources": [
+          "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q139683849",
+        "units": 1170000,
+        "as_of": "2026-09-30",
+        "platform": "Switch 2",
+        "scope": "worldwide cumulative; bundles and digital included",
+        "edition_review": true
+      }
+    ]
+  },
+  {
+    "id": "Q134822854",
+    "title": "Splatoon Raiders",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "publisher_sales"
+    ],
+    "quality_score": 81.0,
+    "confidence": "medium",
+    "critic_score": 81.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q134822854",
+      "wikipedia": "https://en.wikipedia.org/wiki/Splatoon_Raiders",
+      "igdb": "https://www.igdb.com/games/splatoon-raiders"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": [
+      {
+        "year": 2026,
+        "title": "Splatoon Raiders",
+        "kind": "publisher_sales",
+        "sources": [
+          "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q134822854",
+        "units": 2420000,
+        "as_of": "2026-09-30",
+        "platform": "Switch 2",
+        "scope": "worldwide cumulative; bundles and digital included"
+      }
+    ]
   },
   {
     "id": "Q85979990",
@@ -1331,7 +1499,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q118645622",
@@ -1386,7 +1555,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q141136747",
@@ -1427,7 +1597,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q138023828",
@@ -1464,7 +1635,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q133265961",
@@ -1505,7 +1677,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q125419457",
@@ -1549,7 +1722,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q131697928",
@@ -1585,7 +1759,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q142311960",
@@ -1617,7 +1792,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q142311959",
@@ -1652,7 +1828,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q127018470",
@@ -1689,7 +1866,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q137999375",
@@ -1720,6 +1898,7 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   }
 ]

@@ -5813,6 +5813,47 @@
     "status": "review_required"
   },
   {
+    "year": 2009,
+    "id": "Q4558721",
+    "title": "Angry Birds",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "commons_image",
+    "reference": "https://www.wikidata.org/wiki/Q4558721",
+    "igdb": "https://www.igdb.com/games/angry-birds",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Angry_Birds_gameplay.png",
+      "https://commons.wikimedia.org/wiki/File:Angry_Birds_logo_2015.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2013,
+    "id": "Q16269165",
+    "title": "Tomodachi Life",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 74.0,
+    "lane": "commons_image",
+    "reference": "https://www.wikidata.org/wiki/Q16269165",
+    "igdb": "https://www.igdb.com/games/tomodachi-life",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:2026-02-26_Tomodachi_Life_Essen_%3F%3F%3F_26.02.26_14.28.15.293.png",
+      "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_Japanese_logo.webp",
+      "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_North_American_logo.svg",
+      "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_PAL_logo.webp",
+      "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_Korean_logo.webp"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 2026,
     "id": "Q124983920",
     "title": "Resident Evil Requiem",
@@ -6264,6 +6305,24 @@
     "status": "review_required"
   },
   {
+    "year": 1997,
+    "id": "Q544071",
+    "title": "Tibia",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q544071",
+    "igdb": "https://www.igdb.com/games/tibia",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Tibia-logo-2006-1000x450_schwarz.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 1998,
     "id": "Q908008",
     "title": "Caesar III",
@@ -6511,6 +6570,24 @@
     "steam": "https://store.steampowered.com/app/39510",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Gothic2logo2002.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2002,
+    "id": "Q475628",
+    "title": "Ragnarok Online",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q475628",
+    "igdb": "https://www.igdb.com/games/ragnarok-online",
+    "steam": "https://store.steampowered.com/app/250740",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:RO_icon_file.png"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -6805,6 +6882,42 @@
     "status": "review_required"
   },
   {
+    "year": 2011,
+    "id": "Q1050298",
+    "title": "Super Mario 3D Land",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q1050298",
+    "igdb": "https://www.igdb.com/games/super-mario-3d-land",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Super_Mario_3D_Land_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2011,
+    "id": "Q1117024",
+    "title": "Mario Kart 7",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q1117024",
+    "igdb": "https://www.igdb.com/games/mario-kart-7",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Mario_Kart_7_Logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 2012,
     "id": "Q63228434",
     "title": "Persona 4: Golden",
@@ -6835,6 +6948,24 @@
     "steam": "https://store.steampowered.com/app/212680",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:FTL_Faster_Than_Light_Logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2012,
+    "id": "Q558621",
+    "title": "New Super Mario Bros. 2",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 76.0,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q558621",
+    "igdb": "https://www.igdb.com/games/new-super-mario-bros-2",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:New_Super_Mario_Bros._2_logo.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -6985,6 +7116,42 @@
     "status": "review_required"
   },
   {
+    "year": 2017,
+    "id": "Q28321447",
+    "title": "Mario Kart 8 Deluxe",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 91.0,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q28321447",
+    "igdb": "https://www.igdb.com/games/mario-kart-8-deluxe",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:MarioKart8DeluxeLogo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2018,
+    "id": "Q54936079",
+    "title": "Super Mario Party",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 77.0,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q54936079",
+    "igdb": "https://www.igdb.com/games/super-mario-party",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Super_Mario_party_Logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 2019,
     "id": "Q48078440",
     "title": "Slay the Spire",
@@ -7057,6 +7224,42 @@
     "status": "review_required"
   },
   {
+    "year": 2025,
+    "id": "Q131767872",
+    "title": "Mario Kart World",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 85.5,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q131767872",
+    "igdb": "https://www.igdb.com/games/mario-kart-world",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Mario_Kart_2025Logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2025,
+    "id": "Q133804482",
+    "title": "Kirby Air Riders",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 81.5,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q133804482",
+    "igdb": "https://www.igdb.com/games/kirby-air-riders",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Kirby_Air_Riders_Japanese_logo.webp"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 2026,
     "id": "Q116030507",
     "title": "Mewgenics",
@@ -7069,6 +7272,24 @@
     "steam": "https://store.steampowered.com/app/686060",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Mewgenics_logo_black_with_shadow.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2026,
+    "id": "Q136231263",
+    "title": "Fire Emblem: Fortune's Weave",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 89.0,
+    "lane": "commons_logo",
+    "reference": "https://www.wikidata.org/wiki/Q136231263",
+    "igdb": "https://www.igdb.com/games/fire-emblem-fortunes-weave",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Fire_Emblem_Fortune%27s_Weave.png"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -8597,6 +8818,22 @@
     "status": "review_required"
   },
   {
+    "year": 1991,
+    "id": "Q10334835",
+    "title": "Mônica no Castelo do Dragão",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q10334835",
+    "igdb": "https://www.igdb.com/games/monica-no-castelo-do-dragao",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 1992,
     "id": "Q2376909",
     "title": "Ultima VII: The Black Gate",
@@ -8959,6 +9196,22 @@
     "reference": "https://www.wikidata.org/wiki/Q54853",
     "igdb": "https://www.igdb.com/games/star-wars-x-wing",
     "steam": "https://store.steampowered.com/app/354430",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 1993,
+    "id": "Q2273067",
+    "title": "FIFA International Soccer",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 85.5,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q2273067",
+    "igdb": "https://www.igdb.com/games/fifa-international-soccer",
+    "steam": "",
     "commons_pages": [],
     "cover_candidates": [],
     "approved_source": null,
@@ -9685,6 +9938,22 @@
     "status": "review_required"
   },
   {
+    "year": 1997,
+    "id": "Q1043550",
+    "title": "Ultima Online",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q1043550",
+    "igdb": "https://www.igdb.com/games/ultima-online",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 1998,
     "id": "Q2386012",
     "title": "Oddworld: Abe's Exoddus",
@@ -10165,6 +10434,38 @@
     "status": "review_required"
   },
   {
+    "year": 2001,
+    "id": "Q494010",
+    "title": "Mu Online",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q494010",
+    "igdb": "https://www.igdb.com/games/mu-online",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2001,
+    "id": "Q598169",
+    "title": "Priston Tale",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q598169",
+    "igdb": "https://www.igdb.com/games/priston-tale",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 2002,
     "id": "Q717733",
     "title": "Arx Fatalis",
@@ -10255,6 +10556,22 @@
     "reference": "https://www.wikidata.org/wiki/Q719670",
     "igdb": "https://www.igdb.com/games/simcity-4",
     "steam": "https://store.steampowered.com/app/24780",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2003,
+    "id": "Q477199",
+    "title": "Lineage II",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q477199",
+    "igdb": "https://www.igdb.com/games/lineage-ii",
+    "steam": "",
     "commons_pages": [],
     "cover_candidates": [],
     "approved_source": null,
@@ -10645,6 +10962,22 @@
     "status": "review_required"
   },
   {
+    "year": 2012,
+    "id": "Q44462",
+    "title": "Animal Crossing: New Leaf",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 87.0,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q44462",
+    "igdb": "https://www.igdb.com/games/animal-crossing-new-leaf",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 2015,
     "id": "Q22344575",
     "title": "Dark Souls II: Scholar of the First Sin",
@@ -10687,6 +11020,22 @@
     "reference": "https://www.wikidata.org/wiki/Q63463133",
     "igdb": "https://www.igdb.com/games/age-of-empires-ii-definitive-edition",
     "steam": "https://store.steampowered.com/app/813780",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2019,
+    "id": "Q56809272",
+    "title": "New Super Mario Bros. U Deluxe",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 80.0,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q56809272",
+    "igdb": "https://www.igdb.com/games/new-super-mario-bros-u-deluxe",
+    "steam": "",
     "commons_pages": [],
     "cover_candidates": [],
     "approved_source": null,
@@ -10773,6 +11122,22 @@
     "status": "review_required"
   },
   {
+    "year": 2025,
+    "id": "Q133804475",
+    "title": "Donkey Kong Bananza",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 91.0,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q133804475",
+    "igdb": "https://www.igdb.com/games/donkey-kong-bananza",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
     "year": 2026,
     "id": "Q123698935",
     "title": "Big Walk",
@@ -10799,6 +11164,54 @@
     "reference": "https://www.wikidata.org/wiki/Q118645482",
     "igdb": "https://www.igdb.com/games/phantom-blade-zero",
     "steam": "https://store.steampowered.com/app/4115450",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2026,
+    "id": "Q136231470",
+    "title": "Pokémon Pokopia",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 89.0,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q136231470",
+    "igdb": "https://www.igdb.com/games/pokemon-pokopia",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2026,
+    "id": "Q139683849",
+    "title": "Star Fox",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 82.0,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q139683849",
+    "igdb": "https://www.igdb.com/games/star-fox--5",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2026,
+    "id": "Q134822854",
+    "title": "Splatoon Raiders",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 81.0,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q134822854",
+    "igdb": "https://www.igdb.com/games/splatoon-raiders",
+    "steam": "",
     "commons_pages": [],
     "cover_candidates": [],
     "approved_source": null,
@@ -11037,6 +11450,38 @@
     "quality_score": 73.0,
     "lane": "manual",
     "reference": "https://www.wikidata.org/wiki/Q3176640",
+    "igdb": "",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 1997,
+    "id": "Q15215500",
+    "title": "Sítio do Picapau Amarelo",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "manual",
+    "reference": "https://www.wikidata.org/wiki/Q15215500",
+    "igdb": "",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 2014,
+    "id": "Q67980165",
+    "title": "Super Smash Bros. for Nintendo 3DS",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 84.0,
+    "lane": "manual",
+    "reference": "https://www.wikidata.org/wiki/Q67980165",
     "igdb": "",
     "steam": "",
     "commons_pages": [],
@@ -14740,24 +15185,6 @@
   },
   {
     "year": 2017,
-    "id": "Q28321447",
-    "title": "Mario Kart 8 Deluxe",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 91.0,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q28321447",
-    "igdb": "https://www.igdb.com/games/mario-kart-8-deluxe",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:MarioKart8DeluxeLogo.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2017,
     "id": "Q30639210",
     "title": "Dead Cells",
     "priority": "P2",
@@ -15867,24 +16294,6 @@
     "steam": "https://store.steampowered.com/app/1875580",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Mina_the_Hollower_logo_black.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2026,
-    "id": "Q136231263",
-    "title": "Fire Emblem: Fortune's Weave",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 89.0,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q136231263",
-    "igdb": "https://www.igdb.com/games/fire-emblem-fortunes-weave",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Fire_Emblem_Fortune%27s_Weave.png"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -31640,22 +32049,6 @@
   },
   {
     "year": 2025,
-    "id": "Q133804475",
-    "title": "Donkey Kong Bananza",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 91.0,
-    "lane": "igdb",
-    "reference": "https://www.wikidata.org/wiki/Q133804475",
-    "igdb": "https://www.igdb.com/games/donkey-kong-bananza",
-    "steam": "",
-    "commons_pages": [],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2025,
     "id": "Q134981391",
     "title": "Shujinkou",
     "priority": "P2",
@@ -32081,22 +32474,6 @@
     "reference": "https://www.wikidata.org/wiki/Q140221884",
     "igdb": "https://www.igdb.com/games/meccha-chameleon--1",
     "steam": "https://store.steampowered.com/app/4704690",
-    "commons_pages": [],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2026,
-    "id": "Q136231470",
-    "title": "Pokémon Pokopia",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 89.0,
-    "lane": "igdb",
-    "reference": "https://www.wikidata.org/wiki/Q136231470",
-    "igdb": "https://www.igdb.com/games/pokemon-pokopia",
-    "steam": "",
     "commons_pages": [],
     "cover_candidates": [],
     "approved_source": null,

@@ -2,12 +2,12 @@
   "source": "https://commons.wikimedia.org/w/api.php",
   "date": "2026-12-09",
   "status": "discovery_only",
-  "total_known_files": 669,
-  "checked": 669,
+  "total_known_files": 684,
+  "checked": 684,
   "counts": {
-    "license_lead": 596,
+    "license_lead": 610,
     "permission_lead": 37,
-    "blocked_review": 35,
+    "blocked_review": 36,
     "missing_or_unresolved": 1
   },
   "files": {
@@ -20237,6 +20237,458 @@
           "id": "Q118645622",
           "kind": "logo",
           "year": 2026
+        }
+      ]
+    },
+    "Angry Birds gameplay.png": {
+      "status": "blocked_review",
+      "page": "https://commons.wikimedia.org/wiki/File:Angry_Birds_gameplay.png",
+      "revision": 1247538086,
+      "revision_timestamp": "2026-07-14T00:48:17Z",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "Sony Pictures, uploaded by Galaxy Studios",
+      "credit": "https://www.youtube.com/watch?app=desktop&v=PKkSCmsII4c&pp=iggCQAE%3D",
+      "copyrighted": "True",
+      "restrictions": "design",
+      "license_review": "",
+      "mime": "image/png",
+      "width": 1920,
+      "height": 1036,
+      "sha1": "bc17bb00772c23cd0cc8f251f58961f5fceab2ad",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Angry_Birds_gameplay.png/500px-Angry_Birds_gameplay.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 270,
+      "flags": [
+        "Category:Free depictions of non-free works"
+      ],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q4558721",
+          "kind": "image",
+          "year": 2009
+        }
+      ]
+    },
+    "Angry Birds logo 2015.svg": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Angry_Birds_logo_2015.svg",
+      "revision": 1115304758,
+      "revision_timestamp": "2025-11-14T09:58:19Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Rovio",
+      "credit": "Official website",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/svg+xml",
+      "width": 624,
+      "height": 141,
+      "sha1": "e13b37fdb109e5bb977c661eee043b261a7b885a",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Angry_Birds_logo_2015.svg/500px-Angry_Birds_logo_2015.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 113,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q4558721",
+          "kind": "logo",
+          "year": 2009
+        }
+      ]
+    },
+    "2026-02-26 Tomodachi Life Essen ??? 26.02.26 14.28.15.293.png": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:2026-02-26_Tomodachi_Life_Essen_%3F%3F%3F_26.02.26_14.28.15.293.png",
+      "revision": 1231201498,
+      "revision_timestamp": "2026-06-14T11:43:08Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Game: Nintendo Entertainment Analysis & Development Screenshot: PantheraLeo1359531 😺 ( talk )",
+      "credit": "Tomodachi Life (3DS)",
+      "copyrighted": "False",
+      "restrictions": "",
+      "license_review": "",
+      "mime": "image/png",
+      "width": 1602,
+      "height": 1482,
+      "sha1": "f6daeb601fa8c50eccab0d29d44c5d18057b7622",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2026-02-26_Tomodachi_Life_Essen_%3F%3F%3F_26.02.26_14.28.15.293.png/500px-2026-02-26_Tomodachi_Life_Essen_%3F%3F%3F_26.02.26_14.28.15.293.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 463,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q16269165",
+          "kind": "image",
+          "year": 2013
+        }
+      ]
+    },
+    "Tomodachi Life Japanese logo.webp": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_Japanese_logo.webp",
+      "revision": 1290549020,
+      "revision_timestamp": "2026-10-23T05:35:15Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Nintendo",
+      "credit": "https://logos.fandom.com/wiki/Tomodachi_Life",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/webp",
+      "width": 1000,
+      "height": 787,
+      "sha1": "0f88476e640e7554c0a9dab392eed3bab516ce58",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tomodachi_Life_Japanese_logo.webp/500px-Tomodachi_Life_Japanese_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 394,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q16269165",
+          "kind": "logo",
+          "year": 2013
+        }
+      ]
+    },
+    "Tomodachi Life Korean logo.webp": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_Korean_logo.webp",
+      "revision": 1290549018,
+      "revision_timestamp": "2026-10-23T05:35:15Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Nintendo",
+      "credit": "https://logos.fandom.com/wiki/Tomodachi_Life",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/webp",
+      "width": 366,
+      "height": 288,
+      "sha1": "5e77a318895b3c1ef6e35a854fab67a1d1da43c3",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/36/Tomodachi_Life_Korean_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "thumbwidth": 500,
+      "thumbheight": 393,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q16269165",
+          "kind": "logo",
+          "year": 2013
+        }
+      ]
+    },
+    "Tomodachi Life North American logo.svg": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_North_American_logo.svg",
+      "revision": 1231265003,
+      "revision_timestamp": "2026-06-14T14:18:28Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Nintendo",
+      "credit": "https://logos.fandom.com/wiki/Tomodachi_Life",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/svg+xml",
+      "width": 512,
+      "height": 223,
+      "sha1": "da657ba407cbce725ab47015d79e976b10a4f863",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tomodachi_Life_North_American_logo.svg/500px-Tomodachi_Life_North_American_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 218,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q16269165",
+          "kind": "logo",
+          "year": 2013
+        }
+      ]
+    },
+    "Tomodachi Life PAL logo.webp": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Tomodachi_Life_PAL_logo.webp",
+      "revision": 1231265057,
+      "revision_timestamp": "2026-06-14T14:18:38Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Nintendo",
+      "credit": "https://logos.fandom.com/wiki/Tomodachi_Life",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/webp",
+      "width": 1000,
+      "height": 821,
+      "sha1": "363279ef898cb1df788ae40b14c33e1eab00b90f",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tomodachi_Life_PAL_logo.webp/500px-Tomodachi_Life_PAL_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 411,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q16269165",
+          "kind": "logo",
+          "year": 2013
+        }
+      ]
+    },
+    "Tibia-logo-2006-1000x450 schwarz.jpg": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Tibia-logo-2006-1000x450_schwarz.jpg",
+      "revision": 1114066549,
+      "revision_timestamp": "2025-11-12T14:42:13Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "CipSoft GmbH",
+      "credit": "von der Marketingabteilung von CipSoft",
+      "copyrighted": "False",
+      "restrictions": "",
+      "license_review": "",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 452,
+      "sha1": "d8e0526e6df360f3625b2614e1a469d13039da8f",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tibia-logo-2006-1000x450_schwarz.jpg/500px-Tibia-logo-2006-1000x450_schwarz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 226,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q544071",
+          "kind": "logo",
+          "year": 1997
+        }
+      ]
+    },
+    "RO icon file.png": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:RO_icon_file.png",
+      "revision": 1252493017,
+      "revision_timestamp": "2026-07-26T22:27:08Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "",
+      "credit": "http://iro.ragnarokonline.com/",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/png",
+      "width": 256,
+      "height": 157,
+      "sha1": "d51e82604776430a96275b324d7ac3332ab63064",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/fb/RO_icon_file.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "thumbwidth": 500,
+      "thumbheight": 307,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q475628",
+          "kind": "logo",
+          "year": 2002
+        }
+      ]
+    },
+    "Super Mario 3D Land logo.svg": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Super_Mario_3D_Land_logo.svg",
+      "revision": 1284243528,
+      "revision_timestamp": "2026-10-07T18:12:16Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Bjarkan",
+      "credit": "Own work",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/svg+xml",
+      "width": 800,
+      "height": 600,
+      "sha1": "3c18ba0a50064693c046b0fb249de4e94ebe7981",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Super_Mario_3D_Land_logo.svg/500px-Super_Mario_3D_Land_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 375,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q1050298",
+          "kind": "logo",
+          "year": 2011
+        }
+      ]
+    },
+    "Mario Kart 7 Logo.png": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Mario_Kart_7_Logo.png",
+      "revision": 1126247973,
+      "revision_timestamp": "2025-12-05T21:26:52Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Nintendo Entertainment Analysis and Development",
+      "credit": "https://www.giantbomb.com/mario-kart-7/3030-31747/",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/png",
+      "width": 220,
+      "height": 48,
+      "sha1": "5050252dc08f8d0f3861db440ec9429d931d12ab",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mario_Kart_7_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "thumbwidth": 500,
+      "thumbheight": 109,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q1117024",
+          "kind": "logo",
+          "year": 2011
+        }
+      ]
+    },
+    "New Super Mario Bros. 2 logo.svg": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:New_Super_Mario_Bros._2_logo.svg",
+      "revision": 1284233172,
+      "revision_timestamp": "2026-10-07T17:39:57Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Bjarkan",
+      "credit": "Own work",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/svg+xml",
+      "width": 998,
+      "height": 430,
+      "sha1": "5133342edfc4ca6c15a892a7f53f23b0cbac7d7e",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/New_Super_Mario_Bros._2_logo.svg/500px-New_Super_Mario_Bros._2_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 215,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q558621",
+          "kind": "logo",
+          "year": 2012
+        }
+      ]
+    },
+    "Super Mario party Logo.svg": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Super_Mario_party_Logo.svg",
+      "revision": 1284245305,
+      "revision_timestamp": "2026-10-07T18:18:24Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Nintendo",
+      "credit": "Unknown source Unknown source",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/svg+xml",
+      "width": 1000,
+      "height": 701,
+      "sha1": "e40b636c314f1514fb2a915d73c530a7949d0f71",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Super_Mario_party_Logo.svg/500px-Super_Mario_party_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 351,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q54936079",
+          "kind": "logo",
+          "year": 2018
+        }
+      ]
+    },
+    "Mario Kart 2025Logo.png": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Mario_Kart_2025Logo.png",
+      "revision": 1052246126,
+      "revision_timestamp": "2025-07-04T15:32:03Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Nintendo",
+      "credit": "(unknown)",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/png",
+      "width": 801,
+      "height": 121,
+      "sha1": "aa17c7c7fe4bac135c098ac6ad700985a7963415",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mario_Kart_2025Logo.png/500px-Mario_Kart_2025Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 76,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q131767872",
+          "kind": "logo",
+          "year": 2025
+        }
+      ]
+    },
+    "Kirby Air Riders Japanese logo.webp": {
+      "status": "license_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirby_Air_Riders_Japanese_logo.webp",
+      "revision": 1145985078,
+      "revision_timestamp": "2026-01-11T11:42:36Z",
+      "license": "Public domain",
+      "license_url": null,
+      "artist": "Nintendo / HAL Laboratory / Sora Ltd. / Bandai Namco Studios",
+      "credit": "https://www.nintendo.com/jp/games/switch2/aaaba/index.html",
+      "copyrighted": "False",
+      "restrictions": "trademarked",
+      "license_review": "",
+      "mime": "image/webp",
+      "width": 1478,
+      "height": 613,
+      "sha1": "0992b687be67129ab944a4f7a9e446600d2a0e1c",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Kirby_Air_Riders_Japanese_logo.webp/500px-Kirby_Air_Riders_Japanese_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 207,
+      "flags": [],
+      "permission_categories": [],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q133804482",
+          "kind": "logo",
+          "year": 2025
         }
       ]
     }

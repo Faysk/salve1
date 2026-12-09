@@ -1,0 +1,997 @@
+{
+  "status": "review_only",
+  "comparison_baseline": "v7-review",
+  "entries": [
+    {
+      "year": 1997,
+      "title": "Tibia",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q544071",
+      "same_year_ids": [
+        "Q544071"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": false
+    },
+    {
+      "year": 1997,
+      "title": "Ultima Online",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q1043550",
+      "same_year_ids": [
+        "Q1043550"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": false
+    },
+    {
+      "year": 1998,
+      "title": "StarCraft",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q165929",
+      "same_year_ids": [
+        "Q165929"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": true
+    },
+    {
+      "year": 1999,
+      "title": "Age of Empires II: The Age of Kings",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q34852",
+      "same_year_ids": [
+        "Q34852"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": true
+    },
+    {
+      "year": 2000,
+      "title": "Counter-Strike",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q163628",
+      "same_year_ids": [
+        "Q163628"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": true
+    },
+    {
+      "year": 2001,
+      "title": "Mu Online",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q494010",
+      "same_year_ids": [
+        "Q494010"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": false
+    },
+    {
+      "year": 2002,
+      "title": "Ragnarok Online",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q475628",
+      "same_year_ids": [
+        "Q475628"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": false
+    },
+    {
+      "year": 2002,
+      "title": "Warcraft III: Reign of Chaos",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q207948",
+      "same_year_ids": [
+        "Q207948"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": true
+    },
+    {
+      "year": 2001,
+      "title": "Priston Tale",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q598169",
+      "same_year_ids": [
+        "Q598169"
+      ],
+      "other_matches": [],
+      "release_evidence": [
+        "https://subagames.com/PressRelease.aspx/2008/10/6/83-new-priston-tale-server-on-subagames"
+      ],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": false
+    },
+    {
+      "year": 2003,
+      "title": "GunBound",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "unresolved",
+      "id": null,
+      "same_year_ids": [],
+      "other_matches": [
+        {
+          "year": 2007,
+          "id": "Q372083",
+          "title": "GunBound"
+        }
+      ],
+      "release_evidence": [
+        "https://corp.softnyx.com/infomation/index.html?link=4"
+      ],
+      "note": "Global service 2003; original Korean service earlier; exact edition unresolved.",
+      "already_candidate": false
+    },
+    {
+      "year": 2003,
+      "title": "Need for Speed: Underground",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q247210",
+      "same_year_ids": [
+        "Q247210"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": true
+    },
+    {
+      "year": 2003,
+      "title": "Lineage II",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q477199",
+      "same_year_ids": [
+        "Q477199"
+      ],
+      "other_matches": [],
+      "release_evidence": [
+        "https://www.gamespot.com/articles/lineage-ii-korean-launch-hits-jackpot/1100-6076726/"
+      ],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": false
+    },
+    {
+      "year": 2004,
+      "title": "Need for Speed: Underground 2",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q726190",
+      "same_year_ids": [
+        "Q726190"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": true
+    },
+    {
+      "year": 2004,
+      "title": "Grand Theft Auto: San Andreas",
+      "kind": "brazil_lan_house",
+      "sources": [
+        "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+        "https://canaltech.com.br/games/jogos-de-lan-house-que-marcaram-brasil/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q83265",
+      "same_year_ids": [
+        "Q83265"
+      ],
+      "other_matches": [],
+      "note": "Mentioned by at least one retrospective, not quantified Brazilian popularity. Sources as a group, not every title in both.",
+      "already_candidate": true
+    },
+    {
+      "year": 1991,
+      "title": "Mônica no Castelo do Dragão",
+      "kind": "brazil_publisher_history",
+      "sources": [
+        "https://www.industriadejogos.com.br/estudio/Tectoy/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q10334835",
+      "same_year_ids": [
+        "Q10334835"
+      ],
+      "other_matches": [],
+      "note": "Publisher history; release and derivative eligibility require review.",
+      "already_candidate": false
+    },
+    {
+      "year": 1993,
+      "title": "Turma da Mônica em O Resgate",
+      "kind": "brazil_publisher_history",
+      "sources": [
+        "https://www.industriadejogos.com.br/estudio/Tectoy/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "unresolved",
+      "id": null,
+      "same_year_ids": [],
+      "other_matches": [],
+      "note": "Publisher history; release and derivative eligibility require review.",
+      "already_candidate": false
+    },
+    {
+      "year": 1993,
+      "title": "Chapolim x Drácula: Um Duelo Assustador",
+      "kind": "brazil_publisher_history",
+      "sources": [
+        "https://www.industriadejogos.com.br/estudio/Tectoy/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "unresolved",
+      "id": null,
+      "same_year_ids": [],
+      "other_matches": [],
+      "note": "Publisher history; release and derivative eligibility require review.",
+      "already_candidate": false
+    },
+    {
+      "year": 1996,
+      "title": "Castelo Rá-Tim-Bum",
+      "kind": "brazil_publisher_history",
+      "sources": [
+        "https://www.industriadejogos.com.br/estudio/Tectoy/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "unresolved",
+      "id": null,
+      "same_year_ids": [],
+      "other_matches": [],
+      "note": "Publisher history; release and derivative eligibility require review.",
+      "already_candidate": false
+    },
+    {
+      "year": 1996,
+      "title": "Férias Frustradas do Pica-Pau",
+      "kind": "brazil_publisher_history",
+      "sources": [
+        "https://www.industriadejogos.com.br/estudio/Tectoy/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "unresolved",
+      "id": null,
+      "same_year_ids": [],
+      "other_matches": [
+        {
+          "year": 1995,
+          "id": "Q3092703",
+          "title": "Férias Frustradas do Pica-Pau"
+        }
+      ],
+      "note": "Publisher history; release and derivative eligibility require review.",
+      "already_candidate": false
+    },
+    {
+      "year": 1997,
+      "title": "Sítio do Picapau Amarelo",
+      "kind": "brazil_publisher_history",
+      "sources": [
+        "https://www.industriadejogos.com.br/estudio/Tectoy/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q15215500",
+      "same_year_ids": [
+        "Q15215500"
+      ],
+      "other_matches": [],
+      "note": "Publisher history; release and derivative eligibility require review.",
+      "already_candidate": false
+    },
+    {
+      "year": 2009,
+      "title": "Angry Birds",
+      "kind": "museum_recognition",
+      "sources": [
+        "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q4558721",
+      "same_year_ids": [
+        "Q4558721"
+      ],
+      "other_matches": [],
+      "inducted": 2026,
+      "already_candidate": false
+    },
+    {
+      "year": 1986,
+      "title": "Dragon Quest",
+      "kind": "museum_recognition",
+      "sources": [
+        "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q2313869",
+      "same_year_ids": [
+        "Q2313869"
+      ],
+      "other_matches": [],
+      "inducted": 2026,
+      "already_candidate": true
+    },
+    {
+      "year": 1993,
+      "title": "FIFA International Soccer",
+      "kind": "museum_recognition",
+      "sources": [
+        "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q2273067",
+      "same_year_ids": [
+        "Q2273067"
+      ],
+      "other_matches": [],
+      "inducted": 2026,
+      "already_candidate": false
+    },
+    {
+      "year": 1999,
+      "title": "Silent Hill",
+      "kind": "museum_recognition",
+      "sources": [
+        "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q753164",
+      "same_year_ids": [
+        "Q753164"
+      ],
+      "other_matches": [
+        {
+          "year": 2015,
+          "id": "Q21661523",
+          "title": "Silent Hill"
+        }
+      ],
+      "inducted": 2026,
+      "already_candidate": true
+    },
+    {
+      "year": 1981,
+      "title": "Defender",
+      "kind": "museum_recognition",
+      "sources": [
+        "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q1182593",
+      "same_year_ids": [
+        "Q1182593"
+      ],
+      "other_matches": [
+        {
+          "year": 2002,
+          "id": "Q21039876",
+          "title": "Defender"
+        },
+        {
+          "year": 2002,
+          "id": "Q55848714",
+          "title": "Defender"
+        }
+      ],
+      "inducted": 2025,
+      "already_candidate": true
+    },
+    {
+      "year": 1997,
+      "title": "GoldenEye 007",
+      "kind": "museum_recognition",
+      "sources": [
+        "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q369086",
+      "same_year_ids": [
+        "Q369086"
+      ],
+      "other_matches": [
+        {
+          "year": 2010,
+          "id": "Q114374241",
+          "title": "GoldenEye 007"
+        },
+        {
+          "year": 2010,
+          "id": "Q2708114",
+          "title": "GoldenEye 007"
+        }
+      ],
+      "inducted": 2025,
+      "already_candidate": true
+    },
+    {
+      "year": 1996,
+      "title": "Quake",
+      "kind": "museum_recognition",
+      "sources": [
+        "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q217423",
+      "same_year_ids": [
+        "Q217423"
+      ],
+      "other_matches": [],
+      "inducted": 2025,
+      "already_candidate": true
+    },
+    {
+      "year": 1996,
+      "title": "Tamagotchi",
+      "kind": "museum_recognition",
+      "sources": [
+        "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "unresolved",
+      "id": null,
+      "same_year_ids": [],
+      "other_matches": [
+        {
+          "year": 1997,
+          "id": "Q11301701",
+          "title": "Tamagotchi"
+        }
+      ],
+      "inducted": 2025,
+      "already_candidate": false
+    },
+    {
+      "year": 1981,
+      "title": "Ultima",
+      "kind": "museum_recognition",
+      "sources": [
+        "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "unresolved",
+      "id": null,
+      "same_year_ids": [],
+      "other_matches": [],
+      "inducted": 2024,
+      "already_candidate": false
+    },
+    {
+      "year": 2017,
+      "title": "Mario Kart 8 Deluxe",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q28321447",
+      "same_year_ids": [
+        "Q28321447"
+      ],
+      "other_matches": [],
+      "units": 72000000,
+      "as_of": "2026-09-30",
+      "platform": "Switch",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "edition_review": true,
+      "already_candidate": true
+    },
+    {
+      "year": 2020,
+      "title": "Animal Crossing: New Horizons",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q64566657",
+      "same_year_ids": [
+        "Q64566657"
+      ],
+      "other_matches": [],
+      "units": 50630000,
+      "as_of": "2026-09-30",
+      "platform": "Switch",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": true
+    },
+    {
+      "year": 2018,
+      "title": "Super Smash Bros. Ultimate",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q54093632",
+      "same_year_ids": [
+        "Q54093632"
+      ],
+      "other_matches": [],
+      "units": 38500000,
+      "as_of": "2026-09-30",
+      "platform": "Switch",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": true
+    },
+    {
+      "year": 2017,
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q17185964",
+      "same_year_ids": [
+        "Q17185964"
+      ],
+      "other_matches": [],
+      "units": 34280000,
+      "as_of": "2026-09-30",
+      "platform": "Switch",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": true
+    },
+    {
+      "year": 2017,
+      "title": "Super Mario Odyssey",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q28234671",
+      "same_year_ids": [
+        "Q28234671"
+      ],
+      "other_matches": [],
+      "units": 31060000,
+      "as_of": "2026-09-30",
+      "platform": "Switch",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": true
+    },
+    {
+      "year": 2018,
+      "title": "Super Mario Party",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q54936079",
+      "same_year_ids": [
+        "Q54936079"
+      ],
+      "other_matches": [],
+      "units": 21390000,
+      "as_of": "2026-09-30",
+      "platform": "Switch",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2023,
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q64577191",
+      "same_year_ids": [
+        "Q64577191"
+      ],
+      "other_matches": [],
+      "units": 22900000,
+      "as_of": "2026-09-30",
+      "platform": "Switch",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": true
+    },
+    {
+      "year": 2019,
+      "title": "New Super Mario Bros. U Deluxe",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q56809272",
+      "same_year_ids": [
+        "Q56809272"
+      ],
+      "other_matches": [],
+      "units": 19220000,
+      "as_of": "2026-09-30",
+      "platform": "Switch",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "edition_review": true,
+      "already_candidate": false
+    },
+    {
+      "year": 2011,
+      "title": "Mario Kart 7",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/3ds.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q1117024",
+      "same_year_ids": [
+        "Q1117024"
+      ],
+      "other_matches": [],
+      "units": 18990000,
+      "as_of": "2026-03-31",
+      "platform": "3DS",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2012,
+      "title": "New Super Mario Bros. 2",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/3ds.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q558621",
+      "same_year_ids": [
+        "Q558621"
+      ],
+      "other_matches": [],
+      "units": 13420000,
+      "as_of": "2026-03-31",
+      "platform": "3DS",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2012,
+      "title": "Animal Crossing: New Leaf",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/3ds.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q44462",
+      "same_year_ids": [
+        "Q44462"
+      ],
+      "other_matches": [],
+      "units": 13070000,
+      "as_of": "2026-03-31",
+      "platform": "3DS",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2011,
+      "title": "Super Mario 3D Land",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/3ds.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q1050298",
+      "same_year_ids": [
+        "Q1050298"
+      ],
+      "other_matches": [],
+      "units": 12890000,
+      "as_of": "2026-03-31",
+      "platform": "3DS",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2014,
+      "title": "Super Smash Bros. for Nintendo 3DS",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/3ds.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q67980165",
+      "same_year_ids": [
+        "Q67980165"
+      ],
+      "other_matches": [],
+      "units": 9650000,
+      "as_of": "2026-03-31",
+      "platform": "3DS",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2013,
+      "title": "Tomodachi Life",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/3ds.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q16269165",
+      "same_year_ids": [
+        "Q16269165"
+      ],
+      "other_matches": [],
+      "units": 6730000,
+      "as_of": "2026-03-31",
+      "platform": "3DS",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2025,
+      "title": "Mario Kart World",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q131767872",
+      "same_year_ids": [
+        "Q131767872"
+      ],
+      "other_matches": [],
+      "units": 16480000,
+      "as_of": "2026-09-30",
+      "platform": "Switch 2",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2025,
+      "title": "Donkey Kong Bananza",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q133804475",
+      "same_year_ids": [
+        "Q133804475"
+      ],
+      "other_matches": [],
+      "units": 5050000,
+      "as_of": "2026-09-30",
+      "platform": "Switch 2",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": true
+    },
+    {
+      "year": 2026,
+      "title": "Pokémon Pokopia",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q136231470",
+      "same_year_ids": [
+        "Q136231470"
+      ],
+      "other_matches": [],
+      "units": 4040000,
+      "as_of": "2026-09-30",
+      "platform": "Switch 2",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": true
+    },
+    {
+      "year": 2026,
+      "title": "Splatoon Raiders",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q134822854",
+      "same_year_ids": [
+        "Q134822854"
+      ],
+      "other_matches": [],
+      "units": 2420000,
+      "as_of": "2026-09-30",
+      "platform": "Switch 2",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2025,
+      "title": "Kirby Air Riders",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q133804482",
+      "same_year_ids": [
+        "Q133804482"
+      ],
+      "other_matches": [],
+      "units": 1940000,
+      "as_of": "2026-09-30",
+      "platform": "Switch 2",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": false
+    },
+    {
+      "year": 2026,
+      "title": "Fire Emblem: Fortune's Weave",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q136231263",
+      "same_year_ids": [
+        "Q136231263"
+      ],
+      "other_matches": [],
+      "units": 1340000,
+      "as_of": "2026-09-30",
+      "platform": "Switch 2",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "already_candidate": true
+    },
+    {
+      "year": 2026,
+      "title": "Star Fox",
+      "kind": "publisher_sales",
+      "sources": [
+        "https://www.nintendo.co.jp/ir/en/finance/software/index.html"
+      ],
+      "checked_at": "2026-12-09",
+      "status": "exact_identity_review",
+      "id": "Q139683849",
+      "same_year_ids": [
+        "Q139683849"
+      ],
+      "other_matches": [
+        {
+          "year": 1983,
+          "id": "Q2881324",
+          "title": "Star Fox"
+        },
+        {
+          "year": 1993,
+          "id": "Q1326889",
+          "title": "Star Fox"
+        }
+      ],
+      "units": 1170000,
+      "as_of": "2026-09-30",
+      "platform": "Switch 2",
+      "scope": "worldwide cumulative; bundles and digital included",
+      "edition_review": true,
+      "already_candidate": false
+    }
+  ],
+  "stats": {
+    "exact_identity_review": 43,
+    "brazil_lan_house": 14,
+    "new_candidate_leads": 22,
+    "unresolved": 7,
+    "brazil_publisher_history": 6,
+    "museum_recognition": 9,
+    "publisher_sales": 21
+  }
+}

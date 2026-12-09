@@ -4,10 +4,10 @@
   "commons_as_of": "2026-12-06",
   "stats": {
     "matched_nominations": 301,
-    "candidates": 2055,
-    "with_igdb_reference": 1889,
-    "with_commons_candidate": 585,
-    "with_score": 1534,
+    "candidates": 2077,
+    "with_igdb_reference": 1909,
+    "with_commons_candidate": 595,
+    "with_score": 1545,
     "lane_editorial_nomination": 301,
     "lane_early_year_inventory": 247,
     "lane_historical_external_identity": 3,
@@ -16,7 +16,11 @@
     "lane_wiki_attention": 336,
     "lane_critic": 674,
     "lane_steam_reach": 570,
-    "lane_steam_quality": 339
+    "lane_steam_quality": 339,
+    "lane_museum_recognition": 7,
+    "lane_brazil_publisher_history": 2,
+    "lane_brazil_lan_house": 13,
+    "lane_publisher_sales": 21
   },
   "unresolved_nominations": 0,
   "release_overrides": 7,
@@ -176,7 +180,7 @@
     "1991": {
       "inventory": 895,
       "original_inventory": 895,
-      "candidates": 32,
+      "candidates": 33,
       "nominated": 6,
       "scored": 29,
       "commons_candidates": 8
@@ -192,9 +196,9 @@
     "1993": {
       "inventory": 982,
       "original_inventory": 982,
-      "candidates": 41,
+      "candidates": 42,
       "nominated": 5,
-      "scored": 32,
+      "scored": 33,
       "commons_candidates": 9
     },
     "1994": {
@@ -224,10 +228,10 @@
     "1997": {
       "inventory": 942,
       "original_inventory": 941,
-      "candidates": 36,
+      "candidates": 39,
       "nominated": 5,
       "scored": 28,
-      "commons_candidates": 7
+      "commons_candidates": 8
     },
     "1998": {
       "inventory": 854,
@@ -256,7 +260,7 @@
     "2001": {
       "inventory": 1117,
       "original_inventory": 1117,
-      "candidates": 44,
+      "candidates": 46,
       "nominated": 6,
       "scored": 35,
       "commons_candidates": 16
@@ -264,15 +268,15 @@
     "2002": {
       "inventory": 1015,
       "original_inventory": 1015,
-      "candidates": 37,
+      "candidates": 38,
       "nominated": 6,
       "scored": 30,
-      "commons_candidates": 13
+      "commons_candidates": 14
     },
     "2003": {
       "inventory": 1068,
       "original_inventory": 1068,
-      "candidates": 39,
+      "candidates": 40,
       "nominated": 5,
       "scored": 34,
       "commons_candidates": 11
@@ -320,10 +324,10 @@
     "2009": {
       "inventory": 1516,
       "original_inventory": 1517,
-      "candidates": 41,
+      "candidates": 42,
       "nominated": 6,
       "scored": 35,
-      "commons_candidates": 12
+      "commons_candidates": 13
     },
     "2010": {
       "inventory": 1256,
@@ -336,33 +340,33 @@
     "2011": {
       "inventory": 1239,
       "original_inventory": 1238,
-      "candidates": 43,
+      "candidates": 45,
       "nominated": 6,
       "scored": 37,
-      "commons_candidates": 18
+      "commons_candidates": 20
     },
     "2012": {
       "inventory": 1250,
       "original_inventory": 1250,
-      "candidates": 42,
+      "candidates": 44,
       "nominated": 6,
-      "scored": 38,
-      "commons_candidates": 15
+      "scored": 40,
+      "commons_candidates": 16
     },
     "2013": {
       "inventory": 1318,
       "original_inventory": 1318,
-      "candidates": 44,
+      "candidates": 45,
       "nominated": 6,
-      "scored": 41,
-      "commons_candidates": 25
+      "scored": 42,
+      "commons_candidates": 26
     },
     "2014": {
       "inventory": 1957,
       "original_inventory": 1957,
-      "candidates": 50,
+      "candidates": 51,
       "nominated": 6,
-      "scored": 49,
+      "scored": 50,
       "commons_candidates": 19
     },
     "2015": {
@@ -392,17 +396,17 @@
     "2018": {
       "inventory": 7616,
       "original_inventory": 7617,
-      "candidates": 46,
+      "candidates": 47,
       "nominated": 8,
-      "scored": 44,
-      "commons_candidates": 19
+      "scored": 45,
+      "commons_candidates": 20
     },
     "2019": {
       "inventory": 6856,
       "original_inventory": 6856,
-      "candidates": 44,
+      "candidates": 45,
       "nominated": 6,
-      "scored": 43,
+      "scored": 44,
       "commons_candidates": 15
     },
     "2020": {
@@ -448,17 +452,17 @@
     "2025": {
       "inventory": 12815,
       "original_inventory": 12815,
-      "candidates": 41,
+      "candidates": 43,
       "nominated": 5,
-      "scored": 41,
-      "commons_candidates": 8
+      "scored": 43,
+      "commons_candidates": 10
     },
     "2026": {
       "inventory": 5336,
       "original_inventory": 5336,
-      "candidates": 41,
+      "candidates": 43,
       "nominated": 0,
-      "scored": 39,
+      "scored": 41,
       "commons_candidates": 10
     }
   }

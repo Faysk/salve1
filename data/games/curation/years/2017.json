@@ -8,7 +8,8 @@
     "nomination_order": 0,
     "reasons": [
       "editorial_nomination",
-      "critic"
+      "critic",
+      "publisher_sales"
     ],
     "quality_score": 96.0,
     "confidence": "medium",
@@ -58,7 +59,24 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": [
+      {
+        "year": 2017,
+        "title": "The Legend of Zelda: Breath of the Wild",
+        "kind": "publisher_sales",
+        "sources": [
+          "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q17185964",
+        "units": 34280000,
+        "as_of": "2026-09-30",
+        "platform": "Switch",
+        "scope": "worldwide cumulative; bundles and digital included"
+      }
+    ]
   },
   {
     "id": "Q28234671",
@@ -69,7 +87,8 @@
     "nomination_order": 1,
     "reasons": [
       "editorial_nomination",
-      "critic"
+      "critic",
+      "publisher_sales"
     ],
     "quality_score": 97.0,
     "confidence": "medium",
@@ -91,7 +110,24 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": [
+      {
+        "year": 2017,
+        "title": "Super Mario Odyssey",
+        "kind": "publisher_sales",
+        "sources": [
+          "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q28234671",
+        "units": 31060000,
+        "as_of": "2026-09-30",
+        "platform": "Switch",
+        "scope": "worldwide cumulative; bundles and digital included"
+      }
+    ]
   },
   {
     "id": "Q20155528",
@@ -142,7 +178,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q21078985",
@@ -192,7 +229,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q18149495",
@@ -257,7 +295,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q24577667",
@@ -339,7 +378,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q349375",
@@ -420,7 +460,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "fixed_review"
+    "proposed_tier": "fixed_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q29300592",
@@ -499,7 +540,71 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
+    "id": "Q28321447",
+    "title": "Mario Kart 8 Deluxe",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "publisher_sales"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "cultural_edition_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28321447",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe",
+      "igdb": "https://www.igdb.com/games/mario-kart-8-deluxe"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "MarioKart8DeluxeLogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MarioKart8DeluxeLogo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": [
+      {
+        "year": 2017,
+        "title": "Mario Kart 8 Deluxe",
+        "kind": "publisher_sales",
+        "sources": [
+          "https://www.nintendo.co.jp/ir/en/finance/software/switch.html"
+        ],
+        "checked_at": "2026-12-09",
+        "status": "exact_identity_review",
+        "id": "Q28321447",
+        "units": 72000000,
+        "as_of": "2026-09-30",
+        "platform": "Switch",
+        "scope": "worldwide cumulative; bundles and digital included",
+        "edition_review": true
+      }
+    ]
   },
   {
     "id": "Q134965651",
@@ -532,7 +637,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q30899159",
@@ -566,7 +672,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q106645175",
@@ -599,7 +706,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q65051087",
@@ -634,7 +742,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q120751031",
@@ -675,7 +784,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q42408008",
@@ -725,7 +835,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q124070512",
@@ -761,7 +872,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q122234887",
@@ -798,7 +910,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q31672330",
@@ -839,7 +952,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q55263966",
@@ -883,7 +997,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q20899735",
@@ -934,7 +1049,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q28451186",
@@ -990,7 +1106,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q60182648",
@@ -1042,49 +1159,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q28321447",
-    "title": "Mario Kart 8 Deluxe",
-    "year": 2017,
-    "source_year": 2017,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic"
-    ],
-    "quality_score": 91.0,
-    "confidence": "medium",
-    "critic_score": 91.0,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q19610114",
-        "name": "Nintendo Switch"
-      }
-    ],
-    "flags": [],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q28321447",
-      "wikipedia": "https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe",
-      "igdb": "https://www.igdb.com/games/mario-kart-8-deluxe"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "logo",
-        "filename": "MarioKart8DeluxeLogo.png",
-        "source_page": "https://commons.wikimedia.org/wiki/File:MarioKart8DeluxeLogo.png",
-        "license_code": "cc-by-sa-4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "reuse_hint": "share-alike",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q30639210",
@@ -1160,7 +1236,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q92203837",
@@ -1207,7 +1284,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q28183610",
@@ -1248,7 +1326,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q42266827",
@@ -1301,7 +1380,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q20736242",
@@ -1349,7 +1429,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q104153637",
@@ -1390,7 +1471,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q33256940",
@@ -1424,7 +1506,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q30138024",
@@ -1476,7 +1559,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q22344828",
@@ -1535,7 +1619,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q7023416",
@@ -1573,7 +1658,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q29045915",
@@ -1633,7 +1719,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q18085691",
@@ -1703,7 +1790,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q55381963",
@@ -1750,7 +1838,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q124062716",
@@ -1788,7 +1877,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q29964519",
@@ -1830,7 +1920,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q39648333",
@@ -1884,7 +1975,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q99776022",
@@ -1938,7 +2030,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q20671114",
@@ -1997,7 +2090,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q86992888",
@@ -2035,7 +2129,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q28937399",
@@ -2103,7 +2198,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q20031747",
@@ -2165,7 +2261,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q28841925",
@@ -2207,7 +2304,8 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q24806987",
@@ -2268,7 +2366,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   },
   {
     "id": "Q29564205",
@@ -2306,6 +2405,7 @@
     "cover_status": "pending",
     "media_candidates": [],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
   }
 ]

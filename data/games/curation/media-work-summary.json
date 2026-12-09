@@ -1,18 +1,18 @@
 {
-  "total": 2055,
+  "total": 2077,
   "lanes": {
     "approved": 14,
-    "igdb": 1326,
-    "manual": 107,
-    "commons_image": 143,
-    "commons_logo": 418,
+    "igdb": 1336,
+    "manual": 109,
+    "commons_image": 145,
+    "commons_logo": 426,
     "commons_cover": 10,
     "steam": 37
   },
   "priority": {
     "P0": 301,
-    "P1": 345,
-    "P2": 1409
+    "P1": 371,
+    "P2": 1405
   },
   "years": {
     "1972": {
@@ -131,7 +131,7 @@
     "1991": {
       "commons_logo": 7,
       "commons_image": 1,
-      "igdb": 22,
+      "igdb": 23,
       "manual": 2
     },
     "1992": {
@@ -145,7 +145,7 @@
     "1993": {
       "commons_cover": 1,
       "commons_logo": 5,
-      "igdb": 28,
+      "igdb": 29,
       "commons_image": 2,
       "approved": 1,
       "manual": 3,
@@ -174,10 +174,10 @@
       "manual": 2
     },
     "1997": {
-      "commons_logo": 7,
-      "igdb": 26,
+      "commons_logo": 8,
+      "igdb": 27,
       "steam": 2,
-      "manual": 1
+      "manual": 2
     },
     "1998": {
       "commons_logo": 14,
@@ -200,19 +200,19 @@
     "2001": {
       "commons_logo": 14,
       "commons_image": 2,
-      "igdb": 24,
+      "igdb": 26,
       "steam": 2,
       "manual": 2
     },
     "2002": {
-      "commons_logo": 11,
+      "commons_logo": 12,
       "igdb": 23,
       "commons_image": 2,
       "steam": 1
     },
     "2003": {
       "commons_logo": 8,
-      "igdb": 21,
+      "igdb": 22,
       "steam": 3,
       "commons_image": 3,
       "manual": 4
@@ -252,7 +252,7 @@
     "2009": {
       "igdb": 27,
       "commons_logo": 7,
-      "commons_image": 4,
+      "commons_image": 5,
       "commons_cover": 1,
       "steam": 1,
       "manual": 1
@@ -266,11 +266,11 @@
     "2011": {
       "igdb": 25,
       "commons_image": 5,
-      "commons_logo": 13
+      "commons_logo": 15
     },
     "2012": {
-      "commons_logo": 11,
-      "igdb": 25,
+      "commons_logo": 12,
+      "igdb": 26,
       "steam": 1,
       "commons_image": 3,
       "approved": 1,
@@ -279,13 +279,13 @@
     "2013": {
       "igdb": 19,
       "commons_logo": 24,
-      "commons_image": 1
+      "commons_image": 2
     },
     "2014": {
       "commons_logo": 16,
       "igdb": 30,
       "commons_image": 3,
-      "manual": 1
+      "manual": 2
     },
     "2015": {
       "commons_cover": 1,
@@ -311,7 +311,7 @@
       "steam": 2
     },
     "2018": {
-      "commons_logo": 16,
+      "commons_logo": 17,
       "igdb": 25,
       "approved": 1,
       "commons_image": 2,
@@ -319,7 +319,7 @@
       "steam": 1
     },
     "2019": {
-      "igdb": 29,
+      "igdb": 30,
       "commons_logo": 12,
       "commons_image": 3
     },
@@ -353,11 +353,11 @@
     },
     "2025": {
       "igdb": 33,
-      "commons_logo": 8
+      "commons_logo": 10
     },
     "2026": {
       "commons_image": 1,
-      "igdb": 28,
+      "igdb": 30,
       "commons_logo": 8,
       "steam": 2,
       "commons_cover": 1,

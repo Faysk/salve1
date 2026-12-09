@@ -1,0 +1,50 @@
+lan|1997|Tibia
+lan|1997|Ultima Online
+lan|1998|StarCraft
+lan|1999|Age of Empires II: The Age of Kings
+lan|2000|Counter-Strike
+lan|2001|Mu Online
+lan|2002|Ragnarok Online
+lan|2002|Warcraft III: Reign of Chaos
+lan|2001|Priston Tale
+lan|2003|GunBound
+lan|2003|Need for Speed: Underground
+lan|2003|Lineage II
+lan|2004|Need for Speed: Underground 2
+lan|2004|Grand Theft Auto: San Andreas
+tectoy|1991|Mônica no Castelo do Dragão
+tectoy|1993|Turma da Mônica em O Resgate
+tectoy|1993|Chapolim x Drácula: Um Duelo Assustador
+tectoy|1996|Castelo Rá-Tim-Bum
+tectoy|1996|Férias Frustradas do Pica-Pau
+tectoy|1997|Sítio do Picapau Amarelo
+museum|2009|Angry Birds|2026
+museum|1986|Dragon Quest|2026
+museum|1993|FIFA International Soccer|2026
+museum|1999|Silent Hill|2026
+museum|1981|Defender|2025
+museum|1997|GoldenEye 007|2025
+museum|1996|Quake|2025
+museum|1996|Tamagotchi|2025
+museum|1981|Ultima|2024
+switch|2017|Mario Kart 8 Deluxe|72000000
+switch|2020|Animal Crossing: New Horizons|50630000
+switch|2018|Super Smash Bros. Ultimate|38500000
+switch|2017|The Legend of Zelda: Breath of the Wild|34280000
+switch|2017|Super Mario Odyssey|31060000
+switch|2018|Super Mario Party|21390000
+switch|2023|The Legend of Zelda: Tears of the Kingdom|22900000
+switch|2019|New Super Mario Bros. U Deluxe|19220000
+3ds|2011|Mario Kart 7|18990000
+3ds|2012|New Super Mario Bros. 2|13420000
+3ds|2012|Animal Crossing: New Leaf|13070000
+3ds|2011|Super Mario 3D Land|12890000
+3ds|2014|Super Smash Bros. for Nintendo 3DS|9650000
+3ds|2013|Tomodachi Life|6730000
+switch2|2025|Mario Kart World|16480000
+switch2|2025|Donkey Kong Bananza|5050000
+switch2|2026|Pokémon Pokopia|4040000
+switch2|2026|Splatoon Raiders|2420000
+switch2|2025|Kirby Air Riders|1940000
+switch2|2026|Fire Emblem: Fortune's Weave|1340000
+switch2|2026|Star Fox|1170000
