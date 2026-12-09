@@ -1,10 +1,10 @@
 {
   "total": 2055,
   "lanes": {
-    "approved": 7,
+    "approved": 14,
     "igdb": 1326,
     "manual": 107,
-    "commons_image": 150,
+    "commons_image": 143,
     "commons_logo": 418,
     "commons_cover": 10,
     "steam": 37
@@ -62,9 +62,10 @@
       "manual": 24
     },
     "1980": {
-      "commons_image": 6,
+      "commons_image": 5,
       "igdb": 13,
-      "commons_logo": 1
+      "commons_logo": 1,
+      "approved": 1
     },
     "1981": {
       "commons_image": 7,
@@ -83,8 +84,9 @@
       "igdb": 19
     },
     "1984": {
-      "commons_image": 6,
+      "commons_image": 5,
       "commons_logo": 4,
+      "approved": 1,
       "igdb": 17,
       "manual": 1
     },
@@ -133,9 +135,10 @@
       "manual": 2
     },
     "1992": {
-      "commons_image": 2,
+      "commons_image": 1,
       "commons_logo": 7,
       "igdb": 32,
+      "approved": 1,
       "manual": 1,
       "steam": 1
     },
@@ -143,7 +146,8 @@
       "commons_cover": 1,
       "commons_logo": 5,
       "igdb": 28,
-      "commons_image": 3,
+      "commons_image": 2,
+      "approved": 1,
       "manual": 3,
       "steam": 1
     },
@@ -157,7 +161,7 @@
     "1995": {
       "commons_logo": 7,
       "igdb": 29,
-      "commons_image": 1,
+      "approved": 1,
       "steam": 1,
       "manual": 1
     },
@@ -287,17 +291,18 @@
       "commons_cover": 1,
       "commons_logo": 13,
       "igdb": 24,
-      "approved": 1,
-      "commons_image": 3,
+      "approved": 2,
+      "commons_image": 2,
       "steam": 1,
       "manual": 1
     },
     "2016": {
       "commons_logo": 13,
       "commons_cover": 1,
-      "commons_image": 3,
+      "commons_image": 2,
       "steam": 1,
-      "igdb": 25
+      "igdb": 25,
+      "approved": 1
     },
     "2017": {
       "commons_logo": 15,
@@ -359,14 +364,21 @@
       "manual": 1
     }
   },
-  "years_with_approved_media": 7,
+  "years_with_approved_media": 13,
   "approved_ids": [
+    "Q1192945",
+    "Q1742194",
+    "Q1751498",
     "Q20031743",
     "Q216293",
     "Q220665",
+    "Q23303396",
+    "Q23886905",
     "Q2581523",
     "Q28451532",
+    "Q588963",
     "Q608746",
+    "Q644433",
     "Q748890"
   ],
   "note": "Discovery lanes are mutually exclusive, not permission. Only separately reviewed-preview-media records are approved for prototype display."

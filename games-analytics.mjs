@@ -18,7 +18,7 @@ export async function gamesAnalytics(req,env){const u=new URL(req.url),erase=u.p
   const parsed=await body(req);if(parsed.error)return reply({error:'Body'},parsed.error);const b=parsed.value;
   if(!b||typeof b!=='object'||Array.isArray(b)||typeof b.token!=='string'||!uuid.test(b.token))return reply({error:'Token'},400);
   const owner=await hash(b.token);if(!(await env.TOKEN_LIMIT.limit({key:'salve1:games:analytics:token:'+owner})).success)return limited();
-  if(erase){if(Object.keys(b).length!==1)return reply({error:'Body'},400);await env.VOTES.prepare('DELETE FROM games_round_events WHERE owner=?').bind(owner).run();return reply({ok:true})}
+  if(erase){if(Object.keys(b).length!==1)return reply({error:'Body'},400);await env.VOTES.prepare('INSERT OR REPLACE INTO games_analytics_revocations(owner,revoked_at) VALUES (?,?)').bind(owner,Math.floor(Date.now()/1000)).run();return reply({ok:true})}
   if(Object.keys(b).some(k=>!['token','round','year','version','candidates','chosen'].includes(k))||typeof b.round!=='string'||!uuid.test(b.round)||!Number.isInteger(b.year)||b.year<1972||b.year>2026||typeof b.version!=='string'||!/^v[0-9]+(?:-[a-z0-9]+)*$/.test(b.version)||!Array.isArray(b.candidates)||b.candidates.length<1||b.candidates.length>10||new Set(b.candidates).size!==b.candidates.length||b.candidates.some(q=>typeof q!=='string'||!gameId.test(q))||(b.chosen!==null&&!b.candidates.includes(b.chosen)))return reply({error:'Round'},400);
   const index=await asset(env,u.origin,'/games/catalog-index.json');if(index.prototype!==false||index.analyticsEnabled!==true||index.version!==b.version||!index.years?.includes(b.year))return reply({error:'Catalog'},503);
   const rows=await asset(env,u.origin,'/games/catalog/'+index.version+'/'+b.year+'.json');if(!Array.isArray(rows)||!rows.length||rows.length>10000||rows.some(r=>!gameId.test(r?.id)||!r.cover||!['fixed','rotation'].includes(r.tier)))return reply({error:'Catalog'},503);
@@ -29,5 +29,5 @@ export async function gamesAnalytics(req,env){const u=new URL(req.url),erase=u.p
   return reply({ok:true});
  }catch{return reply({error:'Unavailable'},503)}
 }
-export async function purgeGamesAnalytics(env,now=Math.floor(Date.now()/1000)){return env.VOTES.prepare('DELETE FROM games_round_events WHERE created_at < ?').bind(now-30*86400).run()}
+export async function purgeGamesAnalytics(env,now=Math.floor(Date.now()/1000)){await env.VOTES.prepare('DELETE FROM games_round_events WHERE created_at < ?').bind(now-30*86400).run();return env.VOTES.prepare('DELETE FROM games_analytics_revocations WHERE revoked_at < ?').bind(now-30*86400).run()}
 

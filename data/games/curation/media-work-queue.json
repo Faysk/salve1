@@ -57,6 +57,24 @@
     "status": "approved_preview"
   },
   {
+    "year": 1984,
+    "id": "Q1742194",
+    "title": "King's Quest I",
+    "priority": "P0",
+    "nomination_order": 2,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1742194",
+    "igdb": "https://www.igdb.com/games/roberta-williams-kings-quest-i-quest-for-the-crown",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest1.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest1.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 2015,
     "id": "Q20031743",
     "title": "Rocket League",
@@ -681,24 +699,6 @@
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Emacs_Tetris_vector_based_detail.svg",
       "https://commons.wikimedia.org/wiki/File:Tetris_logo_2019.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1984,
-    "id": "Q1742194",
-    "title": "King's Quest I",
-    "priority": "P0",
-    "nomination_order": 2,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1742194",
-    "igdb": "https://www.igdb.com/games/roberta-williams-kings-quest-i-quest-for-the-crown",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest1.jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -5313,6 +5313,80 @@
     "status": "review_required"
   },
   {
+    "year": 1980,
+    "id": "Q1751498",
+    "title": "Mystery House",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1751498",
+    "igdb": "https://www.igdb.com/games/mystery-house",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:On-Line_Systems-01-Mystery_House.jpg",
+      "https://commons.wikimedia.org/wiki/File:Mystery_House_-_Apple_II_-_0.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:On-Line_Systems-01-Mystery_House.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1992,
+    "id": "Q1192945",
+    "title": "The Dagger of Amon Ra",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 92.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1192945",
+    "igdb": "https://www.igdb.com/games/the-dagger-of-amon-ra",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-DaggerofAmonRa.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-DaggerofAmonRa.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1993,
+    "id": "Q644433",
+    "title": "Gabriel Knight: Sins of the Fathers",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 90.2,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q644433",
+    "igdb": "https://www.igdb.com/games/gabriel-knight-sins-of-the-fathers",
+    "steam": "https://store.steampowered.com/app/262000",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Sierra-Gabriel-Knight-Sins-of-the-Fathers.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Sierra-Gabriel-Knight-Sins-of-the-Fathers.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1995,
+    "id": "Q588963",
+    "title": "Phantasmagoria",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 78.33,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q588963",
+    "igdb": "https://www.igdb.com/games/phantasmagoria",
+    "steam": "https://store.steampowered.com/app/501990",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Sierra-Phantasmagoria.jpg",
+      "https://commons.wikimedia.org/wiki/File:Phantasmagoria_1_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Sierra-Phantasmagoria.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 2009,
     "id": "Q379128",
     "title": "Plants vs. Zombies",
@@ -5346,25 +5420,6 @@
     "steam": "https://store.steampowered.com/app/1443430",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Rogue_Screen_Shot_CAR.PNG"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1980,
-    "id": "Q1751498",
-    "title": "Mystery House",
-    "priority": "P1",
-    "nomination_order": null,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1751498",
-    "igdb": "https://www.igdb.com/games/mystery-house",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:On-Line_Systems-01-Mystery_House.jpg",
-      "https://commons.wikimedia.org/wiki/File:Mystery_House_-_Apple_II_-_0.png"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -5589,24 +5644,6 @@
     "status": "review_required"
   },
   {
-    "year": 1992,
-    "id": "Q1192945",
-    "title": "The Dagger of Amon Ra",
-    "priority": "P1",
-    "nomination_order": null,
-    "quality_score": 92.0,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1192945",
-    "igdb": "https://www.igdb.com/games/the-dagger-of-amon-ra",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-DaggerofAmonRa.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
     "year": 1993,
     "id": "Q1767176",
     "title": "SimCity 2000",
@@ -5620,43 +5657,6 @@
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Simcity2000_advance_cartridge_by_zeartul.jpg",
       "https://commons.wikimedia.org/wiki/File:Simcity2000logo.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1993,
-    "id": "Q644433",
-    "title": "Gabriel Knight: Sins of the Fathers",
-    "priority": "P1",
-    "nomination_order": null,
-    "quality_score": 90.2,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q644433",
-    "igdb": "https://www.igdb.com/games/gabriel-knight-sins-of-the-fathers",
-    "steam": "https://store.steampowered.com/app/262000",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Sierra-Gabriel-Knight-Sins-of-the-Fathers.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1995,
-    "id": "Q588963",
-    "title": "Phantasmagoria",
-    "priority": "P1",
-    "nomination_order": null,
-    "quality_score": 78.33,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q588963",
-    "igdb": "https://www.igdb.com/games/phantasmagoria",
-    "steam": "https://store.steampowered.com/app/501990",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Sierra-Phantasmagoria.jpg",
-      "https://commons.wikimedia.org/wiki/File:Phantasmagoria_1_logo.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -11086,6 +11086,43 @@
     "status": "approved_preview"
   },
   {
+    "year": 2015,
+    "id": "Q23303396",
+    "title": "60 Seconds!",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 68.75,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q23303396",
+    "igdb": "https://www.igdb.com/games/60-seconds",
+    "steam": "https://store.steampowered.com/app/368360",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:60_Seconds!.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:60_Seconds!.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2016,
+    "id": "Q23886905",
+    "title": "Stephen's Sausage Roll",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 91.4,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q23886905",
+    "igdb": "https://www.igdb.com/games/stephens-sausage-roll",
+    "steam": "https://store.steampowered.com/app/353540",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Stephen%27s_Sausage_Roll_screenshot_5.jpg",
+      "https://commons.wikimedia.org/wiki/File:Stephen%27s_Sausage_Roll_header.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Stephen%27s_Sausage_Roll_header.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 2026,
     "id": "Q96240015",
     "title": "Pragmata",
@@ -12001,43 +12038,6 @@
     "steam": "https://store.steampowered.com/app/552990",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Tokyo_Game_Show_2014_(15295640695).jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2015,
-    "id": "Q23303396",
-    "title": "60 Seconds!",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 68.75,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q23303396",
-    "igdb": "https://www.igdb.com/games/60-seconds",
-    "steam": "https://store.steampowered.com/app/368360",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:60_Seconds!.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2016,
-    "id": "Q23886905",
-    "title": "Stephen's Sausage Roll",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 91.4,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q23886905",
-    "igdb": "https://www.igdb.com/games/stephens-sausage-roll",
-    "steam": "https://store.steampowered.com/app/353540",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Stephen%27s_Sausage_Roll_screenshot_5.jpg",
-      "https://commons.wikimedia.org/wiki/File:Stephen%27s_Sausage_Roll_header.jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,
