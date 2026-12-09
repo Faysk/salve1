@@ -1,0 +1,289 @@
+{
+  "year": 1993,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q189784",
+      "title": "Doom",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach",
+        "steam_quality"
+      ],
+      "quality_score": 86.66,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q6497116",
+      "title": "Myst",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 75.0,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1326889",
+      "title": "Star Fox",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 88.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1060323",
+      "title": "The Legend of Zelda: Link's Awakening",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q843486",
+      "title": "Mortal Kombat II",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 71.0,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2273067",
+      "title": "FIFA International Soccer",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "museum_recognition"
+      ],
+      "quality_score": 85.5,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "no_english_title",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q54853",
+      "title": "Star Wars: X-Wing",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach",
+        "retro_reference"
+      ],
+      "quality_score": 86.16,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3002151",
+      "title": "Crash N Burn",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q5576059",
+      "title": "God of Thunder",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 94.12,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q108899515",
+      "title": "Microsoft Flight Simulator 5.0",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2527040",
+      "title": "Lemmings 2: The Tribes",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q4049310",
+      "title": "Ultima VII Part Two: Serpent Isle",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q845645",
+      "title": "Day of the Tentacle",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "shared_steam_id"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q928987",
+      "title": "Strike Commander",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 93.5,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1684805",
+      "title": "Wing Commander: Privateer",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 93.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "no_english_title",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

@@ -47,7 +47,8 @@
     "nomination_order": 1,
     "reasons": [
       "editorial_nomination",
-      "early_year_inventory"
+      "early_year_inventory",
+      "historical_media_lead"
     ],
     "quality_score": null,
     "confidence": "none",

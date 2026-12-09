@@ -1,0 +1,268 @@
+{
+  "year": 1976,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 4,
+  "shortlist": [
+    {
+      "id": "Q177491",
+      "title": "Breakout",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "mobile_browser"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q840560",
+      "title": "Death Race",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q474102",
+      "title": "Night Driver",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early",
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q379904",
+      "title": "Colossal Cave Adventure",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1130125",
+      "title": "Snake",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q134345171",
+      "title": "Futbol",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2885602",
+      "title": "Barricade",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3129158",
+      "title": "Heavyweight Champ",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3494252",
+      "title": "Sprint 2",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3980880",
+      "title": "Tank 8",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q4906838",
+      "title": "Bigfoot Bonkers",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q4927225",
+      "title": "Blockade",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q5227730",
+      "title": "Datsun 280 ZZZAP",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q5423592",
+      "title": "F-1",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q5465225",
+      "title": "Fonz",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 1
+}

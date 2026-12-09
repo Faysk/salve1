@@ -1,0 +1,313 @@
+{
+  "year": 1988,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 4,
+  "shortlist": [
+    {
+      "id": "Q639619",
+      "title": "Super Mario Bros. 3",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2014882",
+      "title": "Mega Man 2",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1355850",
+      "title": "Altered Beast",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 67.5,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2658381",
+      "title": "Ninja Gaiden",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 82.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "same_year_title_collision"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q88582",
+      "title": "Heroes of the Lance",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "wiki_attention",
+        "retro_reference"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q144559",
+      "title": "Zak McKracken and the Alien Mindbenders",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach",
+        "retro_reference"
+      ],
+      "quality_score": 93.99,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q8025706",
+      "title": "Winning Run",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 100.0,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q88828",
+      "title": "Captain Blood",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 100.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3396014",
+      "title": "F-16 Combat Pilot",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 99.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q16259571",
+      "title": "Golvellius",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 98.0,
+      "platform_families": [
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2188282",
+      "title": "R.C. Pro-Am",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 98.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q55518348",
+      "title": "Turbo Cup",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 98.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2307195",
+      "title": "Fish!",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 97.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1045068",
+      "title": "Carrier Command",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1115523",
+      "title": "Xenon",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [
+    {
+      "id": "Q2670750",
+      "title": "Truxton",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 60.2,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "release_type_review",
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 1
+}

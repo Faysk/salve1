@@ -1,0 +1,348 @@
+{
+  "year": 2017,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q17185964",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "publisher_sales"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q28234671",
+      "title": "Super Mario Odyssey",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "publisher_sales"
+      ],
+      "quality_score": 97.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q20155528",
+      "title": "Horizon Zero Dawn",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic"
+      ],
+      "quality_score": 89.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q21078985",
+      "title": "NieR: Automata",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 88.37,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q18149495",
+      "title": "Cuphead",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 91.25,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q24577667",
+      "title": "Resident Evil 7: Biohazard",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach"
+      ],
+      "quality_score": 90.02,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q349375",
+      "title": "Fortnite",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 84.5,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "edition_relation_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q29300592",
+      "title": "Hollow Knight",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 92.16,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q20899735",
+      "title": "Divinity: Original Sin 2",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "shared_steam_id"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q28451186",
+      "title": "What Remains of Edith Finch",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 91.33,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q60182648",
+      "title": "SCP: Secret Laboratory",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 91.01,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q92203837",
+      "title": "Divinity: Original Sin 2 - Definitive Edition",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 91.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "shared_steam_id"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q28183610",
+      "title": "Paradigm",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 90.92,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q42266827",
+      "title": "Doki Doki Literature Club!",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 90.8,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "edition_relation_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q20736242",
+      "title": "Dragon Quest XI",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 90.75,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [
+    {
+      "id": "Q28321447",
+      "title": "Mario Kart 8 Deluxe",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "critic",
+        "publisher_sales"
+      ],
+      "quality_score": 91.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "cultural_edition_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q42408008",
+      "title": "Opus Magnum",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_quality"
+      ],
+      "quality_score": 97.22,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q30639210",
+      "title": "Dead Cells",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 91.0,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review",
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

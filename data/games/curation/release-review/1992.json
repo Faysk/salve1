@@ -1,0 +1,293 @@
+{
+  "year": 1992,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q150294",
+      "title": "Mortal Kombat",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 89.0,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q35627",
+      "title": "Sonic the Hedgehog 2",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 77.5,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "same_year_title_collision"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q18940",
+      "title": "Wolfenstein 3D",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach",
+        "steam_quality"
+      ],
+      "quality_score": 93.32,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1061560",
+      "title": "Super Mario Kart",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q596631",
+      "title": "Dune II",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 91.5,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2376909",
+      "title": "Ultima VII: The Black Gate",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q5402741",
+      "title": "Eternam",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1984146",
+      "title": "Heimdall",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q880202",
+      "title": "Black Crypt",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "no_english_title",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q4880211",
+      "title": "Beetlejuice",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q7881930",
+      "title": "UnReal World",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach",
+        "steam_quality"
+      ],
+      "quality_score": 93.93,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1265597",
+      "title": "Dune",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 93.5,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1112568",
+      "title": "Agony",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 93.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2101442",
+      "title": "Epic",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 93.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2589086",
+      "title": "RoboCop 3",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 93.0,
+      "platform_families": [
+        "arcade_early",
+        "console"
+      ],
+      "flags": [
+        "imprecise_date",
+        "same_year_title_collision"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

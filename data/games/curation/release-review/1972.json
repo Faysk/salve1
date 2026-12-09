@@ -1,0 +1,199 @@
+{
+  "year": 1972,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 1,
+  "shortlist": [
+    {
+      "id": "Q216293",
+      "title": "Pong",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [],
+      "preview_media": true,
+      "production_approved": false
+    },
+    {
+      "id": "Q5374054",
+      "title": "Empire",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q104816388",
+      "title": "Analogic",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q117462957",
+      "title": "Hockey",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q123498393",
+      "title": "Soccer",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q140619785",
+      "title": "Volleyball",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q4736818",
+      "title": "Alto Trek",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q5051084",
+      "title": "Cat and Mouse",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q52685075",
+      "title": "Invasion",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q56042289",
+      "title": "Table Tennis",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q7601037",
+      "title": "Star Trek",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 4,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 4
+}

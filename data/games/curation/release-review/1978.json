@@ -1,0 +1,276 @@
+{
+  "year": 1978,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 4,
+  "shortlist": [
+    {
+      "id": "Q220665",
+      "title": "Space Invaders",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": true,
+      "production_approved": false
+    },
+    {
+      "id": "Q379981",
+      "title": "Adventureland",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q55641905",
+      "title": "Super Breakout",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3627872",
+      "title": "Atari Football",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q105615126",
+      "title": "Home Run",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q117842315",
+      "title": "Jeu de Flipper",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q124540344",
+      "title": "Outlaw",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q132188361",
+      "title": "Dungeon Campaign",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q132201750",
+      "title": "Escape!",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q137388496",
+      "title": "Sea Wolf II",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q141909786",
+      "title": "Matchmaker! / Logix! / Buzzword!",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q15036775",
+      "title": "The Datestones of Ryn",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2855412",
+      "title": "Family Composer",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2887242",
+      "title": "Basketball",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2936913",
+      "title": "Canyon Bomber",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 1
+}

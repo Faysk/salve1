@@ -1,0 +1,318 @@
+{
+  "year": 1991,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q37123",
+      "title": "Sonic the Hedgehog (Sega Genesis/Mega Drive)",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 83.5,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "same_year_title_collision"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1133204",
+      "title": "Street Fighter II",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 83.0,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q370055",
+      "title": "The Legend of Zelda: A Link to the Past",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q257469",
+      "title": "Another World",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years",
+        "imprecise_date",
+        "same_year_title_collision"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q864177",
+      "title": "Lemmings",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 90.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q368286",
+      "title": "Civilization",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 90.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1089214",
+      "title": "Chuck Yeager's Air Combat",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 97.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q37115",
+      "title": "Sonic the Hedgehog (Sega Master System)",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 97.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "same_year_title_collision"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1949616",
+      "title": "Pro Tennis Tour 2",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q140408023",
+      "title": "Lagaf': Les Aventures de Moktar",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1983421",
+      "title": "Chuck Rock",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3312743",
+      "title": "Flames of Freedom",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3459764",
+      "title": "7 Colors",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1421188",
+      "title": "SWIV",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q19598913",
+      "title": "Battletoads",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "imprecise_date",
+        "same_year_title_collision"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [
+    {
+      "id": "Q10334835",
+      "title": "Mônica no Castelo do Dragão",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "brazil_publisher_history"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "imprecise_date",
+        "cultural_edition_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

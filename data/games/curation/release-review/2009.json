@@ -1,0 +1,285 @@
+{
+  "year": 2009,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q17146",
+      "title": "Uncharted 2: Among Thieves",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q746228",
+      "title": "Batman: Arkham Asylum",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach",
+        "steam_quality"
+      ],
+      "quality_score": 96.38,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q211735",
+      "title": "Assassin's Creed II",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach"
+      ],
+      "quality_score": 86.82,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q486351",
+      "title": "Call of Duty: Modern Warfare 2",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach"
+      ],
+      "quality_score": 86.85,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q472909",
+      "title": "Left 4 Dead 2",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach",
+        "steam_quality"
+      ],
+      "quality_score": 97.52,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1153708",
+      "title": "Demon's Souls",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic"
+      ],
+      "quality_score": 90.5,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q4558721",
+      "title": "Angry Birds",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "museum_recognition"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q379128",
+      "title": "Plants vs. Zombies",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 91.87,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "edition_relation_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q839088",
+      "title": "Empire: Total War",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 91.43,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q791569",
+      "title": "Bayonetta",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 89.77,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q735926",
+      "title": "Dragon Age: Origins",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 88.85,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q185482",
+      "title": "The Sims 3",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 87.85,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "same_year_title_collision"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q94871",
+      "title": "Grand Theft Auto: Chinatown Wars",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q282548",
+      "title": "LittleBigPlanet",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q856950",
+      "title": "Machinarium",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 92.15,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

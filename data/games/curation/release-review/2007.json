@@ -1,0 +1,288 @@
+{
+  "year": 2007,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q57270",
+      "title": "BioShock",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 92.17,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q76255",
+      "title": "Call of Duty 4: Modern Warfare",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 90.87,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years",
+        "same_year_title_collision"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q170489",
+      "title": "Super Mario Galaxy",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q274897",
+      "title": "Portal",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach",
+        "steam_quality"
+      ],
+      "quality_score": 98.53,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q275960",
+      "title": "Mass Effect",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach",
+        "steam_quality"
+      ],
+      "quality_score": 93.57,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q200864",
+      "title": "Assassin's Creed",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach"
+      ],
+      "quality_score": 76.9,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q237484",
+      "title": "Crysis",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 86.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q382108",
+      "title": "Team Fortress 2",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 91.53,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q633046",
+      "title": "Command & Conquer 3: Tiberium Wars",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 88.05,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2550114",
+      "title": "Peggle",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach",
+        "steam_quality"
+      ],
+      "quality_score": 97.53,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2252689",
+      "title": "God of War II",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q18754056",
+      "title": "3030 Deathwar",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_quality",
+        "wiki_attention"
+      ],
+      "quality_score": 93.36,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q287637",
+      "title": "The Witcher",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 91.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "edition_relation_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1452784",
+      "title": "TrackMania Nations Forever",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 90.21,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q17150",
+      "title": "Uncharted: Drake's Fortune",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 90.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

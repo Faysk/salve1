@@ -1,0 +1,276 @@
+{
+  "year": 2010,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q548203",
+      "title": "Red Dead Redemption",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 86.35,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q725057",
+      "title": "Mass Effect 2",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic"
+      ],
+      "quality_score": 84.8,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1129452",
+      "title": "God of War III",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic"
+      ],
+      "quality_score": 91.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q854487",
+      "title": "Super Mario Galaxy 2",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic"
+      ],
+      "quality_score": 91.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q239288",
+      "title": "StarCraft II: Wings of Liberty",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic"
+      ],
+      "quality_score": 92.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q753749",
+      "title": "Fallout: New Vegas",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 91.79,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q31641631",
+      "title": "Melty Blood Actress Again Current Code",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_quality"
+      ],
+      "quality_score": 93.44,
+      "platform_families": [
+        "arcade_early",
+        "computer"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1339030",
+      "title": "Limbo",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 92.06,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2385",
+      "title": "Civilization V",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 91.04,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q575505",
+      "title": "Alan Wake",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach",
+        "wiki_attention"
+      ],
+      "quality_score": 84.85,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q18881099",
+      "title": "A World of Keflings",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_quality",
+        "wiki_attention"
+      ],
+      "quality_score": 97.85,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3282959",
+      "title": "Zillion",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q59154",
+      "title": "Mafia II",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach",
+        "steam_quality"
+      ],
+      "quality_score": 93.7,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q283878",
+      "title": "Halo: Reach",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 92.5,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2629796",
+      "title": "Ghost Trick: Phantom Detective",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 90.83,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

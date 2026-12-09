@@ -1558,6 +1558,57 @@
     "cultural_evidence": []
   },
   {
+    "id": "Q1114596",
+    "title": "Space Quest V",
+    "year": 1993,
+    "source_year": 1993,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": 84.0,
+    "confidence": "low",
+    "critic_score": 84.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1114596",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Quest_V",
+      "igdb": "https://www.igdb.com/games/space-quest-v-the-next-mutation"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SierraOnLine-Box-SpaceQuest 5.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest_5.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
     "id": "Q1059847",
     "title": "Blake Stone: Aliens of Gold",
     "year": 1993,
@@ -2343,6 +2394,52 @@
     "reference_status": "unverified",
     "cover_status": "pending",
     "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
+    "id": "Q930283",
+    "title": "Lost Secret of the Rainforest",
+    "year": 1993,
+    "source_year": 1993,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q930283",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lost_Secret_of_the_Rainforest",
+      "igdb": "https://www.igdb.com/games/ecoquest-ii-lost-secret-of-the-rainforest",
+      "mobygames": "https://www.mobygames.com/game/619"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SierraOnLine-Box-LostSecretoftheRainforest.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-LostSecretoftheRainforest.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
     "editorial_status": "pending",
     "proposed_tier": "rotation_review",
     "cultural_evidence": []

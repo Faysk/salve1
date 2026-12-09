@@ -1,0 +1,294 @@
+{
+  "year": 1984,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q71910",
+      "title": "Tetris",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 90.0,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q55815",
+      "title": "Elite",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 97.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1742194",
+      "title": "King's Quest I",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": true,
+      "production_approved": false
+    },
+    {
+      "id": "Q146124",
+      "title": "Excitebike",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q764069",
+      "title": "Duck Hunt",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 60.0,
+      "platform_families": [
+        "arcade_early",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2353348",
+      "title": "Karateka",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 68.0,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2115825",
+      "title": "Psion Chess",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 92.0,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1748800",
+      "title": "Hogan's Alley",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 90.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q582642",
+      "title": "Marble Madness",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 90.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2700588",
+      "title": "Tennis",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 89.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3488162",
+      "title": "Starquake",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 89.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1946230",
+      "title": "Montezuma's Revenge",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 88.07,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2410147",
+      "title": "The Castles of Dr. Creep",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 86.11,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2532009",
+      "title": "Wrecking Crew",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 85.0,
+      "platform_families": [
+        "arcade_early",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q511995",
+      "title": "Pinball",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "retro_reference"
+      ],
+      "quality_score": 85.0,
+      "platform_families": [
+        "arcade_early",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

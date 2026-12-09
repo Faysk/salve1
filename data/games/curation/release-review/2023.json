@@ -1,0 +1,385 @@
+{
+  "year": 2023,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q64577191",
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "publisher_sales"
+      ],
+      "quality_score": 95.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q108417001",
+      "title": "Alan Wake 2",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "wiki_attention"
+      ],
+      "quality_score": 86.0,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q112231148",
+      "title": "Resident Evil 4",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 92.35,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q119819453",
+      "title": "Super Mario Bros. Wonder",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic"
+      ],
+      "quality_score": 92.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q55286432",
+      "title": "Starfield",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach"
+      ],
+      "quality_score": 73.17,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q120808873",
+      "title": "Aimlabs",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach",
+        "wiki_attention"
+      ],
+      "quality_score": 90.68,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q124050038",
+      "title": "A Date with Death",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "wiki_attention"
+      ],
+      "quality_score": 97.9,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q116734030",
+      "title": "Metroid Prime Remastered",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 94.5,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q116590057",
+      "title": "Pizza Tower",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 93.91,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q117472689",
+      "title": "Slay the Princess",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 92.32,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q116439515",
+      "title": "Hi-Fi Rush",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 92.16,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q123404035",
+      "title": "Cobalt Core",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 91.75,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q118645498",
+      "title": "The Talos Principle 2",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 91.19,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q123699109",
+      "title": "Asgard's Wrath 2",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 91.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q124357453",
+      "title": "Spiritfall",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 90.33,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [
+    {
+      "id": "Q64441774",
+      "title": "Baldur's Gate 3",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 96.32,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q124050693",
+      "title": "Juice Galaxy",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_quality"
+      ],
+      "quality_score": 98.45,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q123404756",
+      "title": "Lethal Company",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 96.93,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q110379185",
+      "title": "Sons of the Forest",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 82.22,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q77666947",
+      "title": "The Outlast Trials",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 81.66,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q118252143",
+      "title": "Ark: Survival Ascended",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 60.02,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

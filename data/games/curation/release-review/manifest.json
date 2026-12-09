@@ -1,0 +1,509 @@
+{
+  "status": "editorial_review_only",
+  "stats": {
+    "shortlist": 811,
+    "deferred": 70,
+    "fixed_proposals": 252,
+    "with_preview_media": 9,
+    "years_with_minimum": 54,
+    "years_with_target": 52
+  },
+  "years": {
+    "1972": {
+      "proposed_fixed": 1,
+      "missing_to_target": 4,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 4,
+      "candidates": 11,
+      "deferred": 0,
+      "with_preview_media": 1
+    },
+    "1973": {
+      "proposed_fixed": 2,
+      "missing_to_target": 6,
+      "missing_to_minimum": 1,
+      "missing_fixed_nominations": 3,
+      "candidates": 9,
+      "deferred": 0,
+      "with_preview_media": 1
+    },
+    "1974": {
+      "proposed_fixed": 3,
+      "missing_to_target": 4,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 2,
+      "candidates": 11,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1975": {
+      "proposed_fixed": 2,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 3,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1976": {
+      "proposed_fixed": 4,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 1,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1977": {
+      "proposed_fixed": 4,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 1,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1978": {
+      "proposed_fixed": 4,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 1,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 1
+    },
+    "1979": {
+      "proposed_fixed": 4,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 1,
+      "candidates": 15,
+      "deferred": 1,
+      "with_preview_media": 1
+    },
+    "1980": {
+      "proposed_fixed": 4,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 1,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 1
+    },
+    "1981": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1982": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1983": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1984": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 1
+    },
+    "1985": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1986": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1987": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 1,
+      "with_preview_media": 0
+    },
+    "1988": {
+      "proposed_fixed": 4,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 1,
+      "candidates": 15,
+      "deferred": 1,
+      "with_preview_media": 0
+    },
+    "1989": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1990": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 1,
+      "with_preview_media": 0
+    },
+    "1991": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 1,
+      "with_preview_media": 0
+    },
+    "1992": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1993": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1994": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1995": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1996": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1997": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 1,
+      "with_preview_media": 0
+    },
+    "1998": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "1999": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2000": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2001": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2002": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2003": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2004": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2005": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2006": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2007": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2008": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2009": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2010": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2011": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 1,
+      "with_preview_media": 0
+    },
+    "2012": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 0,
+      "with_preview_media": 0
+    },
+    "2013": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 3,
+      "with_preview_media": 0
+    },
+    "2014": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 1,
+      "with_preview_media": 0
+    },
+    "2015": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 2,
+      "with_preview_media": 1
+    },
+    "2016": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 1,
+      "with_preview_media": 1
+    },
+    "2017": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 3,
+      "with_preview_media": 0
+    },
+    "2018": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 3,
+      "with_preview_media": 1
+    },
+    "2019": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 4,
+      "with_preview_media": 0
+    },
+    "2020": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 4,
+      "with_preview_media": 0
+    },
+    "2021": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 6,
+      "with_preview_media": 0
+    },
+    "2022": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 11,
+      "with_preview_media": 0
+    },
+    "2023": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 6,
+      "with_preview_media": 0
+    },
+    "2024": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 5,
+      "with_preview_media": 0
+    },
+    "2025": {
+      "proposed_fixed": 5,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 0,
+      "candidates": 15,
+      "deferred": 3,
+      "with_preview_media": 0
+    },
+    "2026": {
+      "proposed_fixed": 0,
+      "missing_to_target": 0,
+      "missing_to_minimum": 0,
+      "missing_fixed_nominations": 5,
+      "candidates": 15,
+      "deferred": 11,
+      "with_preview_media": 0
+    }
+  },
+  "note": "A planning queue, no production approval. Missing nominations and deferred titles must be reviewed. Platform families include later ports and are not original release platform evidence."
+}

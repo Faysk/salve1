@@ -1,0 +1,301 @@
+{
+  "year": 1979,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 4,
+  "shortlist": [
+    {
+      "id": "Q748890",
+      "title": "Asteroids",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": true,
+      "production_approved": false
+    },
+    {
+      "id": "Q1192514",
+      "title": "Galaxian",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early",
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2590391",
+      "title": "Lunar Lander",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1592239",
+      "title": "Head On",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q43304588",
+      "title": "Pigskin",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": 70.0,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q102303",
+      "title": "Akalabeth: World of Doom",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer",
+        "mobile_browser"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1054993",
+      "title": "Sheriff",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q105730657",
+      "title": "Space Battle",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q105763900",
+      "title": "Slot Machine",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q105957938",
+      "title": "Bally Pin",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q11264779",
+      "title": "Yosaku",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q11305017",
+      "title": "Submarine",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q11314070",
+      "title": "ZunZun Block",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1136685",
+      "title": "Star Raiders",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q118531196",
+      "title": "Space War",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [
+    {
+      "id": "Q11332579",
+      "title": "Field Goal",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early",
+        "console"
+      ],
+      "flags": [
+        "release_type_review",
+        "multiple_release_years",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 1
+}

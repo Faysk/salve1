@@ -1,0 +1,295 @@
+{
+  "year": 2014,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 5,
+  "shortlist": [
+    {
+      "id": "Q4037583",
+      "title": "Dragon Age: Inquisition",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 81.91,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q15709637",
+      "title": "Middle-earth: Shadow of Mordor",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "steam_reach"
+      ],
+      "quality_score": 88.01,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q13427106",
+      "title": "Mario Kart 8",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 85.5,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3702740",
+      "title": "Dark Souls II",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "critic"
+      ],
+      "quality_score": 88.05,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q210275",
+      "title": "Destiny",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 75.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q15613717",
+      "title": "Alien: Isolation",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "editorial_nomination"
+      ],
+      "quality_score": 85.24,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q67980165",
+      "title": "Super Smash Bros. for Nintendo 3DS",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "publisher_sales"
+      ],
+      "quality_score": 84.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years",
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q16267631",
+      "title": "The Binding of Isaac: Rebirth",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 91.7,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "no_english_title",
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q17182448",
+      "title": "Halo: The Master Chief Collection",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 89.58,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q22344573",
+      "title": "Don't Starve Together",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 94.88,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q19057897",
+      "title": "The Last of Us Remastered",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 94.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3233480",
+      "title": "Bayonetta 2",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 92.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q41359742",
+      "title": "Super Smash Bros. for Wii U",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 92.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q123158447",
+      "title": "Shovel Knight: Treasure Trove",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 91.58,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q17501827",
+      "title": "Unturned",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 91.0,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [
+    {
+      "id": "Q21039915",
+      "title": "Subnautica",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 89.24,
+      "platform_families": [
+        "computer",
+        "console",
+        "mobile_browser"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review",
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 0
+}

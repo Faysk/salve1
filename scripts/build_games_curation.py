@@ -90,6 +90,12 @@ def main():
   for q in lookup:
    for e in cultural.get(q,[]):
     if e["year"]==y:add(q,e["kind"])
+  intake_path=out/"historical-media-intake.json"
+  if intake_path.exists():
+   for e in json.loads(intake_path.read_text(encoding="utf-8")):
+    if e["year"]==y:
+     if e["id"] not in lookup:raise ValueError("historical media identity "+e["id"])
+     add(e["id"],"historical_media_lead")
   result=[]
   for q,reasons in selected.items():
    r=lookup[q]; rr=ratings[q];g=details.get(q,{});ext=json.loads(r["external_ids"])

@@ -1,0 +1,198 @@
+{
+  "year": 1974,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 3,
+  "shortlist": [
+    {
+      "id": "Q1431857",
+      "title": "Tank",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1341807",
+      "title": "Gran Trak 10",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q1387759",
+      "title": "Maze War",
+      "review_role": "fixed_review",
+      "evidence_lanes": [
+        "editorial_nomination",
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q117842332",
+      "title": "Tell",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "unknown"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q2123733",
+      "title": "Qwak!",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q264530",
+      "title": "Spasim",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q31815466",
+      "title": "Basketball",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q3980882",
+      "title": "Tank II",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q5361052",
+      "title": "Elimination",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q7302193",
+      "title": "Rebound",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "arcade_early"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q7600947",
+      "title": "Star Trader",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "early_year_inventory"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [],
+  "missing_to_target": 4,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 2
+}

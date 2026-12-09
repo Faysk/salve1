@@ -18,6 +18,24 @@
     "status": "approved_preview"
   },
   {
+    "year": 1973,
+    "id": "Q4039627",
+    "title": "Gotcha",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q4039627",
+    "igdb": "https://www.igdb.com/games/gotcha",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Vp4a_front.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Vp4a_front.png",
+    "status": "approved_preview"
+  },
+  {
     "year": 1978,
     "id": "Q220665",
     "title": "Space Invaders",
@@ -280,24 +298,6 @@
     "cover_candidates": [
       "https://commons.wikimedia.org/wiki/File:TLOU_P2_Box_Art_2.png"
     ],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1973,
-    "id": "Q4039627",
-    "title": "Gotcha",
-    "priority": "P0",
-    "nomination_order": 1,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q4039627",
-    "igdb": "https://www.igdb.com/games/gotcha",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Vp4a_front.png"
-    ],
-    "cover_candidates": [],
     "approved_source": null,
     "status": "review_required"
   },
@@ -11488,6 +11488,96 @@
     "cover_candidates": [],
     "approved_source": null,
     "status": "review_required"
+  },
+  {
+    "year": 1981,
+    "id": "Q4052351",
+    "title": "Ulysses and the Golden Fleece",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q4052351",
+    "igdb": "https://www.igdb.com/games/ulysses-and-the-golden-fleece",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:On-Line_Systems-04-Ulysses_and_the_Golden_Fleece.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:On-Line_Systems-04-Ulysses_and_the_Golden_Fleece.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1982,
+    "id": "Q2708024",
+    "title": "Ultima II: The Revenge of the Enchantress",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q2708024",
+    "igdb": "https://www.igdb.com/games/ultima-ii-the-revenge-of-the-enchantress",
+    "steam": "https://store.steampowered.com/app/3067490",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:On-Line-Systems-Ultima2.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:On-Line-Systems-Ultima2.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1989,
+    "id": "Q3965806",
+    "title": "Space Quest III",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 90.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q3965806",
+    "igdb": "https://www.igdb.com/games/space-quest-iii-the-pirates-of-pestulon",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest3.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest3.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1993,
+    "id": "Q1114596",
+    "title": "Space Quest V",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 84.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1114596",
+    "igdb": "https://www.igdb.com/games/space-quest-v-the-next-mutation",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest_5.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest_5.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1993,
+    "id": "Q930283",
+    "title": "Lost Secret of the Rainforest",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q930283",
+    "igdb": "https://www.igdb.com/games/ecoquest-ii-lost-secret-of-the-rainforest",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-LostSecretoftheRainforest.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-LostSecretoftheRainforest.jpg",
+    "status": "approved_preview"
   },
   {
     "year": 2008,

@@ -1,0 +1,471 @@
+{
+  "year": 2026,
+  "status": "editorial_review_only",
+  "target": 15,
+  "proposed_fixed": 0,
+  "shortlist": [
+    {
+      "id": "Q136231263",
+      "title": "Fire Emblem: Fortune's Weave",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "publisher_sales"
+      ],
+      "quality_score": 89.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "edition_relation_review",
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q124983920",
+      "title": "Resident Evil Requiem",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 92.18,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q136231470",
+      "title": "Pokémon Pokopia",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "publisher_sales"
+      ],
+      "quality_score": 89.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q134822854",
+      "title": "Splatoon Raiders",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "publisher_sales"
+      ],
+      "quality_score": 81.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q123698935",
+      "title": "Big Walk",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 91.56,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q118645482",
+      "title": "Phantom Blade Zero",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 91.25,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q116030507",
+      "title": "Mewgenics",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 90.3,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q23648408",
+      "title": "Grand Theft Auto VI",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 98.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q141185921",
+      "title": "How to Fish",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 96.04,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q140140365",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 96.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q135024282",
+      "title": "Mythmatch",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 93.82,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q135019414",
+      "title": "Lost and Found Co.",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 92.8,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "multiple_release_years"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q135030872",
+      "title": "Hermit and Pig",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 91.95,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q138298789",
+      "title": "Schrödinger's Call",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "critic"
+      ],
+      "quality_score": 91.49,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q96240015",
+      "title": "Pragmata",
+      "review_role": "rotation_review",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 90.24,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "deferred": [
+    {
+      "id": "Q136148940",
+      "title": "Forza Horizon 6",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "critic",
+        "steam_reach"
+      ],
+      "quality_score": 87.14,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "release_type_review",
+        "multiple_release_years",
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q135023021",
+      "title": "The Mermaid Mask",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_quality"
+      ],
+      "quality_score": 99.19,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date",
+        "current_year_release_unconfirmed"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q124464991",
+      "title": "Subnautica 2",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 91.59,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q130723151",
+      "title": "AI2U - With You Til The End",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "wiki_attention"
+      ],
+      "quality_score": 87.35,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "release_type_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q139683849",
+      "title": "Star Fox",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "publisher_sales"
+      ],
+      "quality_score": 82.0,
+      "platform_families": [
+        "console"
+      ],
+      "flags": [
+        "cultural_edition_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q118645622",
+      "title": "Marathon",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 79.23,
+      "platform_families": [
+        "computer",
+        "console"
+      ],
+      "flags": [
+        "no_english_title",
+        "imprecise_date",
+        "current_year_release_unconfirmed"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q138023828",
+      "title": "Wardogs",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 70.56,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review",
+        "no_english_title"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q125419457",
+      "title": "Slay the Spire 2",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 65.91,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q131697928",
+      "title": "1666: Amsterdam",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "wiki_attention"
+      ],
+      "quality_score": 65.38,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q142311959",
+      "title": "Rob Run",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "steam_reach"
+      ],
+      "quality_score": 49.98,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "release_type_review",
+        "early_access_review"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    },
+    {
+      "id": "Q127018470",
+      "title": ".45 Parabellum Bloodhound",
+      "review_role": "deferred_identity_or_release",
+      "evidence_lanes": [
+        "wiki_attention"
+      ],
+      "quality_score": null,
+      "platform_families": [
+        "computer"
+      ],
+      "flags": [
+        "imprecise_date",
+        "current_year_release_unconfirmed"
+      ],
+      "preview_media": false,
+      "production_approved": false
+    }
+  ],
+  "missing_to_target": 0,
+  "missing_to_minimum": 0,
+  "missing_fixed_nominations": 5
+}

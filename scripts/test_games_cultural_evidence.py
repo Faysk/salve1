@@ -5,7 +5,7 @@ p=Path("data/games/curation")
 e=json.loads((p/"cultural-evidence.json").read_text(encoding="utf-8"))
 rows={r["id"]:r for f in (p/"years").glob("*.json") for r in json.loads(f.read_text(encoding="utf-8"))}
 queue={r["id"]:r for r in json.loads((p/"media-work-queue.json").read_text(encoding="utf-8"))}
-assert len(rows)==len(queue)==2077
+assert len(rows)==len(queue)==json.loads((p/'manifest.json').read_text(encoding='utf-8'))['stats']['candidates']
 assert len(e["entries"])==50
 matched=[r for r in e["entries"] if r["id"]]
 assert len(matched)==43 and sum(not r["already_candidate"] for r in matched)==22

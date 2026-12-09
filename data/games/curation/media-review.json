@@ -720,6 +720,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q4052351",
+    "year": 1981,
+    "title": "Ulysses and the Golden Fleece",
+    "kind": "image",
+    "filename": "On-Line Systems-04-Ulysses and the Golden Fleece.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:On-Line_Systems-04-Ulysses_and_the_Golden_Fleece.jpg",
+    "license_code": "cc-by-sa-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q1573878",
     "year": 1982,
     "title": "Pitfall!",
@@ -849,6 +861,18 @@
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q2708024",
+    "year": 1982,
+    "title": "Ultima II: The Revenge of the Enchantress",
+    "kind": "image",
+    "filename": "On-Line-Systems-Ultima2.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:On-Line-Systems-Ultima2.jpg",
+    "license_code": "cc-by-sa-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
     "status": "needs_identity_and_license_review"
   },
   {
@@ -1464,6 +1488,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q3965806",
+    "year": 1989,
+    "title": "Space Quest III",
+    "kind": "image",
+    "filename": "SierraOnLine-Box-SpaceQuest3.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest3.jpg",
+    "license_code": "cc-by-sa-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q853143",
     "year": 1990,
     "title": "Super Mario World",
@@ -1941,6 +1977,30 @@
     "license_code": "cc0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q1114596",
+    "year": 1993,
+    "title": "Space Quest V",
+    "kind": "image",
+    "filename": "SierraOnLine-Box-SpaceQuest 5.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest_5.jpg",
+    "license_code": "cc-by-sa-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q930283",
+    "year": 1993,
+    "title": "Lost Secret of the Rainforest",
+    "kind": "image",
+    "filename": "SierraOnLine-Box-LostSecretoftheRainforest.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-LostSecretoftheRainforest.jpg",
+    "license_code": "cc-by-sa-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
     "status": "needs_identity_and_license_review"
   },
   {

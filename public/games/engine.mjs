@@ -10,3 +10,36 @@ export function parseBackup(value){if(value?.format!=='salve1-games-selection'||
 export function shareFragment(selection){return '#mix='+encodeURIComponent(YEARS.filter(y=>selection[y]).map(y=>y+':'+selection[y]).join(','))}
 export function readFragment(hash){if(!hash.startsWith('#mix='))return null;if(hash.length>4000)throw Error('link');const result={};for(const part of decodeURIComponent(hash.slice(5)).split(',')){const [y,id,...extra]=part.split(':');if(extra.length||!YEARS.includes(Number(y))||String(Number(y))!==y||!isId(id)||result[y])throw Error('link');result[y]=id}return result}
 
+// Fair rotation: every eligible candidate is visited before a new cycle.
+// Stored IDs are untrusted; reconstruct only from the current catalog.
+export const ROTATION_KEY='salve1:games:rotation:v1';
+export function nextRotation(rows,saved,state={},random=Math.random){
+ const fixed=rows.filter(r=>r.tier==='fixed').slice(0,5),out=[...fixed],lookup=new Map(rows.map(r=>[r.id,r]));
+ const keep=lookup.get(saved);if(keep&&!out.some(r=>r.id===saved))out.push(keep);
+ const eligible=rows.filter(r=>r.tier==='rotation'&&r.id!==saved).map(r=>r.id),allowed=new Set(eligible);
+ const prior=new Set(Array.isArray(state?.previous)?state.previous.filter(q=>lookup.has(q)):[]);
+ const normalize=arr=>Array.isArray(arr)?[...new Set(arr.filter(q=>allowed.has(q)))]:[];
+ let pending=normalize(state?.pending),known=normalize(state?.known);
+ const shuffle=arr=>{const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+ const knownSet=new Set(known);
+ pending.push(...shuffle(eligible.filter(q=>!knownSet.has(q)&&!pending.includes(q))));
+ const used=new Set(out.map(r=>r.id));
+ const ordered=arr=>[...arr.filter(q=>!prior.has(q)),...arr.filter(q=>prior.has(q))];
+ pending=ordered(pending);
+ while(out.length<Math.min(10,rows.length)){
+  let i=pending.findIndex(q=>!used.has(q));
+  if(i<0){pending=ordered(shuffle(eligible));i=pending.findIndex(q=>!used.has(q));if(i<0)break}
+  const [q]=pending.splice(i,1);out.push(lookup.get(q));used.add(q);
+ }
+ return {rows:out,state:{known:eligible,pending,previous:out.map(r=>r.id)}};
+}
+export function restoreRotation(rows,saved,state){
+ const lookup=new Map(rows.map(r=>[r.id,r])),ids=state?.previous;
+ if(!Array.isArray(ids)||ids.length!==Math.min(10,rows.length)||new Set(ids).size!==ids.length||ids.some(q=>!lookup.has(q)))return null;
+ if(rows.some(r=>r.tier==='fixed'&&!ids.includes(r.id))||(lookup.has(saved)&&!ids.includes(saved)))return null;
+ return ids.map(q=>lookup.get(q));
+}
+export function readRotation(raw,version){
+ try{const x=JSON.parse(raw||'{}');if(x.version!==version||!x.years||typeof x.years!=='object'||Array.isArray(x.years))return {};const out={};for(const y of YEARS){const a=x.years[y];if(a&&['known','pending','previous'].every(k=>Array.isArray(a[k])&&a[k].length<=10000&&a[k].every(isId)))out[y]={known:[...new Set(a.known)],pending:[...new Set(a.pending)],previous:[...new Set(a.previous)]}}return out}catch{return {}}
+}
+

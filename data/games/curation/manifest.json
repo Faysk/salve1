@@ -4,12 +4,13 @@
   "commons_as_of": "2026-12-06",
   "stats": {
     "matched_nominations": 301,
-    "candidates": 2077,
-    "with_igdb_reference": 1909,
-    "with_commons_candidate": 595,
-    "with_score": 1545,
+    "candidates": 2082,
+    "with_igdb_reference": 1914,
+    "with_commons_candidate": 600,
+    "with_score": 1547,
     "lane_editorial_nomination": 301,
     "lane_early_year_inventory": 247,
+    "lane_historical_media_lead": 6,
     "lane_historical_external_identity": 3,
     "lane_retro_reference": 240,
     "lane_coverage_research": 30,
@@ -100,18 +101,18 @@
     "1981": {
       "inventory": 195,
       "original_inventory": 195,
-      "candidates": 20,
+      "candidates": 21,
       "nominated": 8,
       "scored": 6,
-      "commons_candidates": 8
+      "commons_candidates": 9
     },
     "1982": {
       "inventory": 395,
       "original_inventory": 395,
-      "candidates": 27,
+      "candidates": 28,
       "nominated": 6,
       "scored": 16,
-      "commons_candidates": 9
+      "commons_candidates": 10
     },
     "1983": {
       "inventory": 605,
@@ -164,10 +165,10 @@
     "1989": {
       "inventory": 719,
       "original_inventory": 719,
-      "candidates": 37,
+      "candidates": 38,
       "nominated": 6,
-      "scored": 32,
-      "commons_candidates": 8
+      "scored": 33,
+      "commons_candidates": 9
     },
     "1990": {
       "inventory": 856,
@@ -196,10 +197,10 @@
     "1993": {
       "inventory": 982,
       "original_inventory": 982,
-      "candidates": 42,
+      "candidates": 44,
       "nominated": 5,
-      "scored": 33,
-      "commons_candidates": 9
+      "scored": 34,
+      "commons_candidates": 11
     },
     "1994": {
       "inventory": 1084,

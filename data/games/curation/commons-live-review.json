@@ -2,11 +2,11 @@
   "source": "https://commons.wikimedia.org/w/api.php",
   "date": "2026-12-09",
   "status": "discovery_only",
-  "total_known_files": 684,
-  "checked": 684,
+  "total_known_files": 689,
+  "checked": 689,
   "counts": {
     "license_lead": 610,
-    "permission_lead": 37,
+    "permission_lead": 42,
     "blocked_review": 36,
     "missing_or_unresolved": 1
   },
@@ -20689,6 +20689,166 @@
           "id": "Q133804482",
           "kind": "logo",
           "year": 2025
+        }
+      ]
+    },
+    "On-Line Systems-04-Ulysses and the Golden Fleece.jpg": {
+      "status": "permission_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:On-Line_Systems-04-Ulysses_and_the_Golden_Fleece.jpg",
+      "revision": 1029746639,
+      "revision_timestamp": "2025-05-08T20:42:25Z",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "On-Line Systems",
+      "credit": "Scan from the original work. The packaging was originally produced by On-Line Systems, which was later rebranded as Sierra On-line. Currently, the Sierra brand is owned by Microsoft, a result of Microsoft's acquisition o",
+      "copyrighted": "True",
+      "restrictions": "",
+      "license_review": "",
+      "mime": "image/jpeg",
+      "width": 1799,
+      "height": 2389,
+      "sha1": "e28380e137f7a333e375442c00d80a774fd1baf8",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/On-Line_Systems-04-Ulysses_and_the_Golden_Fleece.jpg/500px-On-Line_Systems-04-Ulysses_and_the_Golden_Fleece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 664,
+      "flags": [],
+      "permission_categories": [
+        "Category:Items with VRTS permission confirmed"
+      ],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q4052351",
+          "kind": "image",
+          "year": 1981
+        }
+      ]
+    },
+    "On-Line-Systems-Ultima2.jpg": {
+      "status": "permission_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:On-Line-Systems-Ultima2.jpg",
+      "revision": 1083919966,
+      "revision_timestamp": "2025-09-11T00:11:31Z",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "On-Line Systems",
+      "credit": "Scan from the original work. The packaging was originally produced by On-Line Systems, which was later rebranded as Sierra On-line. Currently, the Sierra brand is owned by Microsoft, a result of Microsoft's acquisition o",
+      "copyrighted": "True",
+      "restrictions": "",
+      "license_review": "",
+      "mime": "image/jpeg",
+      "width": 1321,
+      "height": 1788,
+      "sha1": "653c315b8d5a58266701d28e662f6942a58d50d5",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/On-Line-Systems-Ultima2.jpg/500px-On-Line-Systems-Ultima2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 677,
+      "flags": [],
+      "permission_categories": [
+        "Category:Items with VRTS permission confirmed"
+      ],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q2708024",
+          "kind": "image",
+          "year": 1982
+        }
+      ]
+    },
+    "SierraOnLine-Box-SpaceQuest3.jpg": {
+      "status": "permission_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest3.jpg",
+      "revision": 1176860100,
+      "revision_timestamp": "2026-03-06T19:09:50Z",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sierra On-Line",
+      "credit": "Microsoft",
+      "copyrighted": "True",
+      "restrictions": "",
+      "license_review": "",
+      "mime": "image/jpeg",
+      "width": 2817,
+      "height": 3594,
+      "sha1": "91be6e88cd7302543e037eaa7a9f6162db6f929e",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/SierraOnLine-Box-SpaceQuest3.jpg/500px-SierraOnLine-Box-SpaceQuest3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 638,
+      "flags": [],
+      "permission_categories": [
+        "Category:Items with VRTS permission confirmed"
+      ],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q3965806",
+          "kind": "image",
+          "year": 1989
+        }
+      ]
+    },
+    "SierraOnLine-Box-SpaceQuest 5.jpg": {
+      "status": "permission_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest_5.jpg",
+      "revision": 1152148792,
+      "revision_timestamp": "2026-01-24T01:14:04Z",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sierra On-Line",
+      "credit": "Microsoft",
+      "copyrighted": "True",
+      "restrictions": "",
+      "license_review": "",
+      "mime": "image/jpeg",
+      "width": 2868,
+      "height": 3585,
+      "sha1": "a3fbc55b4266cf28f001a44330fc1cf491799b33",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/SierraOnLine-Box-SpaceQuest_5.jpg/500px-SierraOnLine-Box-SpaceQuest_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 625,
+      "flags": [],
+      "permission_categories": [
+        "Category:Items with VRTS permission confirmed"
+      ],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q1114596",
+          "kind": "image",
+          "year": 1993
+        }
+      ]
+    },
+    "SierraOnLine-Box-LostSecretoftheRainforest.jpg": {
+      "status": "permission_lead",
+      "page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-LostSecretoftheRainforest.jpg",
+      "revision": 1000960562,
+      "revision_timestamp": "2025-02-21T19:00:41Z",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sierra On-Line",
+      "credit": "Microsoft",
+      "copyrighted": "True",
+      "restrictions": "",
+      "license_review": "",
+      "mime": "image/jpeg",
+      "width": 1464,
+      "height": 1800,
+      "sha1": "051879660a4615d15add456fc9bbe0df61fcc266",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/SierraOnLine-Box-LostSecretoftheRainforest.jpg/500px-SierraOnLine-Box-LostSecretoftheRainforest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 500,
+      "thumbheight": 615,
+      "flags": [],
+      "permission_categories": [
+        "Category:Items with VRTS permission confirmed"
+      ],
+      "category_truncated": false,
+      "games": [
+        {
+          "id": "Q930283",
+          "kind": "image",
+          "year": 1993
         }
       ]
     }

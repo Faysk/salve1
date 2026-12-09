@@ -1,10 +1,10 @@
 {
-  "total": 2077,
+  "total": 2082,
   "lanes": {
-    "approved": 14,
+    "approved": 20,
     "igdb": 1336,
     "manual": 109,
-    "commons_image": 145,
+    "commons_image": 144,
     "commons_logo": 426,
     "commons_cover": 10,
     "steam": 37
@@ -12,7 +12,7 @@
   "priority": {
     "P0": 301,
     "P1": 371,
-    "P2": 1405
+    "P2": 1410
   },
   "years": {
     "1972": {
@@ -22,7 +22,8 @@
     },
     "1973": {
       "igdb": 2,
-      "commons_image": 6,
+      "approved": 1,
+      "commons_image": 5,
       "manual": 1
     },
     "1974": {
@@ -70,13 +71,15 @@
     "1981": {
       "commons_image": 7,
       "commons_logo": 1,
-      "igdb": 12
+      "igdb": 12,
+      "approved": 1
     },
     "1982": {
       "commons_logo": 3,
       "commons_image": 6,
       "igdb": 15,
-      "manual": 3
+      "manual": 3,
+      "approved": 1
     },
     "1983": {
       "commons_image": 3,
@@ -120,7 +123,8 @@
       "commons_image": 4,
       "igdb": 26,
       "manual": 2,
-      "steam": 1
+      "steam": 1,
+      "approved": 1
     },
     "1990": {
       "commons_logo": 6,
@@ -147,7 +151,7 @@
       "commons_logo": 5,
       "igdb": 29,
       "commons_image": 2,
-      "approved": 1,
+      "approved": 3,
       "manual": 3,
       "steam": 1
     },
@@ -364,8 +368,9 @@
       "manual": 1
     }
   },
-  "years_with_approved_media": 13,
+  "years_with_approved_media": 17,
   "approved_ids": [
+    "Q1114596",
     "Q1192945",
     "Q1742194",
     "Q1751498",
@@ -375,11 +380,16 @@
     "Q23303396",
     "Q23886905",
     "Q2581523",
+    "Q2708024",
     "Q28451532",
+    "Q3965806",
+    "Q4039627",
+    "Q4052351",
     "Q588963",
     "Q608746",
     "Q644433",
-    "Q748890"
+    "Q748890",
+    "Q930283"
   ],
   "note": "Discovery lanes are mutually exclusive, not permission. Only separately reviewed-preview-media records are approved for prototype display."
 }
