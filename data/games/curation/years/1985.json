@@ -960,192 +960,6 @@
     "proposed_tier": "rotation_review"
   },
   {
-    "id": "Q2338283",
-    "title": "Soccer",
-    "year": 1985,
-    "source_year": 1985,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic",
-      "retro_reference"
-    ],
-    "quality_score": 90.0,
-    "confidence": "low",
-    "critic_score": 90.0,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q135321",
-        "name": "Famicom Disk System"
-      },
-      {
-        "id": "Q172742",
-        "name": "Nintendo Entertainment System"
-      }
-    ],
-    "flags": [
-      "multiple_release_years"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q2338283",
-      "wikipedia": "https://en.wikipedia.org/wiki/Soccer_%281985_video_game%29",
-      "igdb": "https://www.igdb.com/games/soccer--2",
-      "mobygames": "https://www.mobygames.com/game/8624"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "logo",
-        "filename": "Soccer (1985) Logo.png",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Soccer_(1985)_Logo.png",
-        "license_code": "pd",
-        "license_url": null,
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q71910",
-    "title": "Tetris",
-    "year": 1985,
-    "source_year": 1985,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic",
-      "retro_reference"
-    ],
-    "quality_score": 90.0,
-    "confidence": "low",
-    "critic_score": 90.0,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q100047",
-        "name": "Commodore Amiga"
-      },
-      {
-        "id": "Q1023103",
-        "name": "Philips CD-i"
-      },
-      {
-        "id": "Q1048035",
-        "name": "WonderSwan Color"
-      },
-      {
-        "id": "Q10676",
-        "name": "Sega Genesis/Mega Drive"
-      },
-      {
-        "id": "Q1282269",
-        "name": "Apple IIGS"
-      },
-      {
-        "id": "Q172742",
-        "name": "Nintendo Entertainment System"
-      },
-      {
-        "id": "Q183505",
-        "name": "NEC PC-9800 series"
-      },
-      {
-        "id": "Q186437",
-        "name": "Game Boy"
-      },
-      {
-        "id": "Q188642",
-        "name": "Game Boy Advance"
-      },
-      {
-        "id": "Q19610114",
-        "name": "Nintendo Switch"
-      },
-      {
-        "id": "Q23882",
-        "name": "ZX Spectrum"
-      },
-      {
-        "id": "Q3095025",
-        "name": "MOTO Gamme"
-      },
-      {
-        "id": "Q342163",
-        "name": "Acorn Electron"
-      },
-      {
-        "id": "Q43627",
-        "name": "Mac operating system"
-      },
-      {
-        "id": "Q478829",
-        "name": "Amstrad CPC"
-      },
-      {
-        "id": "Q478833",
-        "name": "Amstrad PCW"
-      },
-      {
-        "id": "Q627302",
-        "name": "Atari ST"
-      },
-      {
-        "id": "Q753619",
-        "name": "Atari Falcon"
-      },
-      {
-        "id": "Q853547",
-        "name": "MSX"
-      },
-      {
-        "id": "Q94",
-        "name": "Android"
-      },
-      {
-        "id": "Q99775",
-        "name": "Commodore 64"
-      }
-    ],
-    "flags": [
-      "edition_relation_review",
-      "imprecise_date"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q71910",
-      "wikipedia": "https://en.wikipedia.org/wiki/Tetris",
-      "igdb": "https://www.igdb.com/games/tetris",
-      "mobygames": "https://www.mobygames.com/game/1630"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "image",
-        "filename": "Emacs Tetris vector based detail.svg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Emacs_Tetris_vector_based_detail.svg",
-        "license_code": null,
-        "license_url": "http://www.gnu.org/licenses/gpl.html",
-        "reuse_hint": "share-alike",
-        "status": "needs_identity_and_license_review"
-      },
-      {
-        "kind": "logo",
-        "filename": "Tetris logo 2019.svg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Tetris_logo_2019.svg",
-        "license_code": "pd",
-        "license_url": null,
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
     "id": "Q1707792",
     "title": "Space Harrier",
     "year": 1985,
@@ -1153,7 +967,8 @@
     "release_override": null,
     "nomination_order": null,
     "reasons": [
-      "critic"
+      "critic",
+      "retro_reference"
     ],
     "quality_score": 90.0,
     "confidence": "low",
@@ -1238,6 +1053,56 @@
     "proposed_tier": "rotation_review"
   },
   {
+    "id": "Q2338283",
+    "title": "Soccer",
+    "year": 1985,
+    "source_year": 1985,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2338283",
+      "wikipedia": "https://en.wikipedia.org/wiki/Soccer_%281985_video_game%29",
+      "igdb": "https://www.igdb.com/games/soccer--2",
+      "mobygames": "https://www.mobygames.com/game/8624"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Soccer (1985) Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Soccer_(1985)_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
     "id": "Q1418928",
     "title": "Silent Service",
     "year": 1985,
@@ -1307,6 +1172,56 @@
       "igdb": "https://www.igdb.com/games/silent-service",
       "steam": "https://store.steampowered.com/app/329660",
       "mobygames": "https://www.mobygames.com/game/1812"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q13740879",
+    "title": "Kampfgruppe",
+    "year": 1985,
+    "source_year": 1985,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q13740879",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kampfgruppe_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/kampfgruppe"
     },
     "reference_status": "unverified",
     "cover_status": "pending",

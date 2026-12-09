@@ -18,6 +18,45 @@
     "status": "approved_preview"
   },
   {
+    "year": 1978,
+    "id": "Q220665",
+    "title": "Space Invaders",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q220665",
+    "igdb": "https://www.igdb.com/games/space-invaders",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Space_Invaders_-_Midway%27s.JPG",
+      "https://commons.wikimedia.org/wiki/File:Space_Invaders.JPG",
+      "https://commons.wikimedia.org/wiki/File:Space_invaders_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Space_Invaders.JPG",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1979,
+    "id": "Q748890",
+    "title": "Asteroids",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q748890",
+    "igdb": "https://www.igdb.com/games/asteroids",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Del_Tilt_al_Byte_-_8.jpeg",
+      "https://commons.wikimedia.org/wiki/File:Asteroids_arcade_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Asteroids_cabinet.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 2015,
     "id": "Q20031743",
     "title": "Rocket League",
@@ -335,45 +374,6 @@
     "status": "review_required"
   },
   {
-    "year": 1978,
-    "id": "Q220665",
-    "title": "Space Invaders",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q220665",
-    "igdb": "https://www.igdb.com/games/space-invaders",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Space_Invaders_-_Midway%27s.JPG",
-      "https://commons.wikimedia.org/wiki/File:Space_Invaders.JPG",
-      "https://commons.wikimedia.org/wiki/File:Space_invaders_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1979,
-    "id": "Q748890",
-    "title": "Asteroids",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q748890",
-    "igdb": "https://www.igdb.com/games/asteroids",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Del_Tilt_al_Byte_-_8.jpeg",
-      "https://commons.wikimedia.org/wiki/File:Asteroids_arcade_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
     "year": 1979,
     "id": "Q1192514",
     "title": "Galaxian",
@@ -662,6 +662,25 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Spy_Hunter_arcade_cabinet.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 1984,
+    "id": "Q71910",
+    "title": "Tetris",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 90.0,
+    "lane": "commons_image",
+    "reference": "https://www.wikidata.org/wiki/Q71910",
+    "igdb": "https://www.igdb.com/games/tetris",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Emacs_Tetris_vector_based_detail.svg",
+      "https://commons.wikimedia.org/wiki/File:Tetris_logo_2019.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -5183,6 +5202,22 @@
   },
   {
     "year": 1977,
+    "id": "M30162",
+    "title": "Zork",
+    "priority": "P0",
+    "nomination_order": 2,
+    "quality_score": null,
+    "lane": "manual",
+    "reference": "https://www.mobygames.com/game/30162/zork/",
+    "igdb": "",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 1977,
     "id": "Q182251",
     "title": "Air-Sea Battle",
     "priority": "P0",
@@ -5190,6 +5225,22 @@
     "quality_score": null,
     "lane": "manual",
     "reference": "https://www.wikidata.org/wiki/Q182251",
+    "igdb": "",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 1983,
+    "id": "M1503",
+    "title": "Dragon's Lair",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": null,
+    "lane": "manual",
+    "reference": "https://www.mobygames.com/game/1503/dragons-lair/",
     "igdb": "",
     "steam": "",
     "commons_pages": [],
@@ -5238,6 +5289,22 @@
     "quality_score": 58.0,
     "lane": "manual",
     "reference": "https://www.wikidata.org/wiki/Q698705",
+    "igdb": "",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 1994,
+    "id": "M6676",
+    "title": "EarthBound",
+    "priority": "P0",
+    "nomination_order": 6,
+    "quality_score": null,
+    "lane": "manual",
+    "reference": "https://www.mobygames.com/game/6676/earthbound/",
     "igdb": "",
     "steam": "",
     "commons_pages": [],
@@ -5413,25 +5480,6 @@
     "status": "review_required"
   },
   {
-    "year": 1984,
-    "id": "Q610968",
-    "title": "Mario Bros.",
-    "priority": "P1",
-    "nomination_order": null,
-    "quality_score": 78.0,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q610968",
-    "igdb": "https://www.igdb.com/games/mario-bros",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Mario_Bros._cabinet_at_PAX_East_2014.png",
-      "https://commons.wikimedia.org/wiki/File:MarioBros-sideart.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
     "year": 1985,
     "id": "Q16205643",
     "title": "Where in the World Is Carmen Sandiego?",
@@ -5451,18 +5499,17 @@
   },
   {
     "year": 1985,
-    "id": "Q71910",
-    "title": "Tetris",
+    "id": "Q1707792",
+    "title": "Space Harrier",
     "priority": "P1",
     "nomination_order": null,
     "quality_score": 90.0,
     "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q71910",
-    "igdb": "https://www.igdb.com/games/tetris",
+    "reference": "https://www.wikidata.org/wiki/Q1707792",
+    "igdb": "https://www.igdb.com/games/space-harrier",
     "steam": "",
     "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Emacs_Tetris_vector_based_detail.svg",
-      "https://commons.wikimedia.org/wiki/File:Tetris_logo_2019.svg"
+      "https://commons.wikimedia.org/wiki/File:Spaceharrier.jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -11368,6 +11415,25 @@
   },
   {
     "year": 1984,
+    "id": "Q610968",
+    "title": "Mario Bros.",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 78.0,
+    "lane": "commons_image",
+    "reference": "https://www.wikidata.org/wiki/Q610968",
+    "igdb": "https://www.igdb.com/games/mario-bros",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Mario_Bros._cabinet_at_PAX_East_2014.png",
+      "https://commons.wikimedia.org/wiki/File:MarioBros-sideart.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 1984,
     "id": "Q55532",
     "title": "1942",
     "priority": "P2",
@@ -11379,24 +11445,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:P-38_2.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1985,
-    "id": "Q1707792",
-    "title": "Space Harrier",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 90.0,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1707792",
-    "igdb": "https://www.igdb.com/games/space-harrier",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Spaceharrier.jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -18712,22 +18760,6 @@
   },
   {
     "year": 1984,
-    "id": "Q1239831",
-    "title": "Donald Duck's Playground",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 75.0,
-    "lane": "igdb",
-    "reference": "https://www.wikidata.org/wiki/Q1239831",
-    "igdb": "https://www.igdb.com/games/donald-ducks-playground",
-    "steam": "",
-    "commons_pages": [],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1984,
     "id": "Q1081894",
     "title": "Space Ace",
     "priority": "P2",
@@ -18833,6 +18865,22 @@
     "reference": "https://www.wikidata.org/wiki/Q1418928",
     "igdb": "https://www.igdb.com/games/silent-service",
     "steam": "https://store.steampowered.com/app/329660",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": null,
+    "status": "review_required"
+  },
+  {
+    "year": 1985,
+    "id": "Q13740879",
+    "title": "Kampfgruppe",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 88.0,
+    "lane": "igdb",
+    "reference": "https://www.wikidata.org/wiki/Q13740879",
+    "igdb": "https://www.igdb.com/games/kampfgruppe",
+    "steam": "",
     "commons_pages": [],
     "cover_candidates": [],
     "approved_source": null,

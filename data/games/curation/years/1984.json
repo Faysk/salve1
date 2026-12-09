@@ -1,5 +1,152 @@
 [
   {
+    "id": "Q71910",
+    "title": "Tetris",
+    "year": 1984,
+    "source_year": 1985,
+    "release_override": {
+      "source_year": 1985,
+      "game_year": 1984,
+      "title": "Tetris",
+      "reason": "Original historic playable debut in 1984, as documented by the rights holder; distinct later implementations remain separate review candidates.",
+      "evidence": [
+        "https://tetris.com/news/the-history-of-tetris",
+        "https://play.tetris.com/corporate-bios"
+      ],
+      "reviewed_at": "2026-12-09"
+    },
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1023103",
+        "name": "Philips CD-i"
+      },
+      {
+        "id": "Q1048035",
+        "name": "WonderSwan Color"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q3095025",
+        "name": "MOTO Gamme"
+      },
+      {
+        "id": "Q342163",
+        "name": "Acorn Electron"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q478833",
+        "name": "Amstrad PCW"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q753619",
+        "name": "Atari Falcon"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q71910",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tetris",
+      "igdb": "https://www.igdb.com/games/tetris",
+      "mobygames": "https://www.mobygames.com/game/1630"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Emacs Tetris vector based detail.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Emacs_Tetris_vector_based_detail.svg",
+        "license_code": null,
+        "license_url": "http://www.gnu.org/licenses/gpl.html",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Tetris logo 2019.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tetris_logo_2019.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q55815",
     "title": "Elite",
     "year": 1984,
@@ -980,106 +1127,6 @@
     "proposed_tier": "rotation_review"
   },
   {
-    "id": "Q610968",
-    "title": "Mario Bros.",
-    "year": 1984,
-    "source_year": 1984,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic",
-      "retro_reference"
-    ],
-    "quality_score": 78.0,
-    "confidence": "low",
-    "critic_score": 78.0,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q1338888",
-        "name": "NEC PC-8800 series"
-      },
-      {
-        "id": "Q172742",
-        "name": "Nintendo Entertainment System"
-      },
-      {
-        "id": "Q188642",
-        "name": "Game Boy Advance"
-      },
-      {
-        "id": "Q192851",
-        "name": "arcade video game machine"
-      },
-      {
-        "id": "Q206261",
-        "name": "Atari 2600"
-      },
-      {
-        "id": "Q2379925",
-        "name": "FM-7"
-      },
-      {
-        "id": "Q23882",
-        "name": "ZX Spectrum"
-      },
-      {
-        "id": "Q249075",
-        "name": "Atari 8-bit family"
-      },
-      {
-        "id": "Q478829",
-        "name": "Amstrad CPC"
-      },
-      {
-        "id": "Q753600",
-        "name": "Atari 7800"
-      },
-      {
-        "id": "Q8207936",
-        "name": "Atari 520 ST"
-      },
-      {
-        "id": "Q99775",
-        "name": "Commodore 64"
-      }
-    ],
-    "flags": [
-      "multiple_release_years",
-      "imprecise_date"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q610968",
-      "wikipedia": "https://en.wikipedia.org/wiki/Mario_Bros.",
-      "igdb": "https://www.igdb.com/games/mario-bros",
-      "mobygames": "https://www.mobygames.com/game/7301"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "image",
-        "filename": "Mario Bros. cabinet at PAX East 2014.png",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._cabinet_at_PAX_East_2014.png",
-        "license_code": "cc-by-sa-4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "reuse_hint": "share-alike",
-        "status": "needs_identity_and_license_review"
-      },
-      {
-        "kind": "logo",
-        "filename": "MarioBros-sideart.svg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:MarioBros-sideart.svg",
-        "license_code": "pd",
-        "license_url": null,
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
     "id": "Q2115825",
     "title": "Psion Chess",
     "year": 1984,
@@ -1285,8 +1332,8 @@
     "proposed_tier": "rotation_review"
   },
   {
-    "id": "Q1239831",
-    "title": "Donald Duck's Playground",
+    "id": "Q610968",
+    "title": "Mario Bros.",
     "year": 1984,
     "source_year": 1984,
     "release_override": null,
@@ -1294,22 +1341,54 @@
     "reasons": [
       "critic"
     ],
-    "quality_score": 75.0,
+    "quality_score": 78.0,
     "confidence": "low",
-    "critic_score": 75.0,
+    "critic_score": 78.0,
     "steam_reviews": null,
     "platforms": [
       {
-        "id": "Q100047",
-        "name": "Commodore Amiga"
+        "id": "Q1338888",
+        "name": "NEC PC-8800 series"
       },
       {
-        "id": "Q170434",
-        "name": "DOS"
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
       },
       {
-        "id": "Q627302",
-        "name": "Atari ST"
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q2379925",
+        "name": "FM-7"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q8207936",
+        "name": "Atari 520 ST"
       },
       {
         "id": "Q99775",
@@ -1321,14 +1400,33 @@
       "imprecise_date"
     ],
     "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q1239831",
-      "wikipedia": "https://en.wikipedia.org/wiki/Donald_Duck%27s_Playground",
-      "igdb": "https://www.igdb.com/games/donald-ducks-playground",
-      "mobygames": "https://www.mobygames.com/game/3491"
+      "wikidata": "https://www.wikidata.org/wiki/Q610968",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mario_Bros.",
+      "igdb": "https://www.igdb.com/games/mario-bros",
+      "mobygames": "https://www.mobygames.com/game/7301"
     },
     "reference_status": "unverified",
     "cover_status": "pending",
-    "media_candidates": [],
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Mario Bros. cabinet at PAX East 2014.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._cabinet_at_PAX_East_2014.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "MarioBros-sideart.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MarioBros-sideart.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
     "editorial_status": "pending",
     "proposed_tier": "rotation_review"
   },

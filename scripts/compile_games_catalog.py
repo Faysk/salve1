@@ -15,11 +15,11 @@ def compile_year(year,source,approved=None,preview_media=None):
  rows=[];ids=set();fixed=0
  for r in source:
   q=r["id"]
-  if q in ids or not re.fullmatch(r"Q[1-9]\d{0,14}",q) or r["year"]!=year or not r["title"].strip():raise ValueError("identity "+q)
+  if q in ids or not re.fullmatch(r"[QM][1-9]\d{0,14}",q) or r["year"]!=year or not r["title"].strip():raise ValueError("identity "+q)
   ids.add(q)
   if approved is None:
    tier="fixed" if r["nomination_order"] is not None and fixed<5 else "rotation"
-   cover=None;reference=r["references"]["wikidata"]
+   cover=None;reference=r["references"].get("wikidata") or r["references"]["mobygames"]
    asset=(preview_media or {}).get(q)
    if asset is not None:
     if not valid_asset(asset) or not https(asset.get("license_url")):raise ValueError("preview asset "+q)

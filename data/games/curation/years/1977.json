@@ -94,6 +94,42 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "M30162",
+    "title": "Zork",
+    "year": 1977,
+    "source_year": null,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "historical_external_identity"
+    ],
+    "quality_score": null,
+    "confidence": "unrated",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "name": "DEC PDP-10"
+      }
+    ],
+    "flags": [
+      "external_identity_review"
+    ],
+    "references": {
+      "mobygames": "https://www.mobygames.com/game/30162/zork/"
+    },
+    "reference_status": "historical_evidence",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review",
+    "historical_evidence": [
+      "https://www.mobygames.com/game/30162/zork/releases/"
+    ],
+    "identity_note": "Original mainframe version; Wikidata Q55452760 redirects to trilogy Q226736."
+  },
+  {
     "id": "Q182251",
     "title": "Air-Sea Battle",
     "year": 1977,

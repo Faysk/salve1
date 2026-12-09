@@ -1,0 +1,36 @@
+[
+  {
+    "id": "M30162",
+    "title": "Zork",
+    "year": 1977,
+    "platform": "DEC PDP-10",
+    "reference": "https://www.mobygames.com/game/30162/zork/",
+    "evidence": [
+      "https://www.mobygames.com/game/30162/zork/releases/"
+    ],
+    "note": "Original mainframe version; Wikidata Q55452760 redirects to trilogy Q226736."
+  },
+  {
+    "id": "M1503",
+    "title": "Dragon's Lair",
+    "year": 1983,
+    "platform": "Arcade",
+    "reference": "https://www.mobygames.com/game/1503/dragons-lair/",
+    "evidence": [
+      "https://www.mobygames.com/game/1503/dragons-lair/releases/"
+    ],
+    "note": "Original arcade release; Q1255182 is a multi-topic entity."
+  },
+  {
+    "id": "M6676",
+    "title": "EarthBound",
+    "year": 1994,
+    "platform": "Super Famicom",
+    "reference": "https://www.mobygames.com/game/6676/earthbound/",
+    "evidence": [
+      "https://www.mobygames.com/game/6676/earthbound/releases/",
+      "https://www.nintendo.com/en-gb/News/2017/October/Nintendo-Classic-Mini-SNES-developer-interview-Volume-6-Kirby-Super-Star-1298937.html"
+    ],
+    "note": "Mother 2 original Japanese release, not 1995 localization."
+  }
+]

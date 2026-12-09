@@ -81,5 +81,39 @@
     "share_allowed": false,
     "note": "VRT 2015061110025557. Unmodified artwork used to identify the game, no endorsement. No poster export.",
     "validated_bytes": 57605
+  },
+  "Q220665": {
+    "status": "approved",
+    "kind": "historical_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Space_Invaders.JPG/500px-Space_Invaders.JPG",
+    "width": 500,
+    "height": 667,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Space_Invaders.JPG",
+    "rights_evidence": "https://commons.wikimedia.org/wiki/File:Space_Invaders.JPG#Licensing",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "credit": "Tomomarusan / Wikimedia Commons",
+    "reviewed_at": "2026-12-09",
+    "display_allowed": true,
+    "share_allowed": false,
+    "note": "Photograph of arcade hardware, not original box art. Own-work license on source file; identification only, no endorsement or poster export.",
+    "validated_bytes": 96676
+  },
+  "Q748890": {
+    "status": "approved",
+    "kind": "historical_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Asteroids_cabinet.jpg/500px-Asteroids_cabinet.jpg",
+    "width": 500,
+    "height": 667,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Asteroids_cabinet.jpg",
+    "rights_evidence": "https://commons.wikimedia.org/wiki/File:Asteroids_cabinet.jpg#Licensing",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Joho345 / Wikimedia Commons",
+    "reviewed_at": "2026-12-09",
+    "display_allowed": true,
+    "share_allowed": false,
+    "note": "Photograph of arcade hardware, not original box art. Own-work license on source file; identification only, no endorsement or poster export.",
+    "validated_bytes": 66690
   }
 }

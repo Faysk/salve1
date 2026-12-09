@@ -3,13 +3,14 @@
   "source_commit": "2722c64937e61714c37da550c0456ced1722e12b",
   "commons_as_of": "2026-12-06",
   "stats": {
-    "matched_nominations": 297,
-    "candidates": 2052,
+    "matched_nominations": 301,
+    "candidates": 2055,
     "with_igdb_reference": 1889,
     "with_commons_candidate": 585,
     "with_score": 1534,
-    "lane_editorial_nomination": 297,
+    "lane_editorial_nomination": 301,
     "lane_early_year_inventory": 247,
+    "lane_historical_external_identity": 3,
     "lane_retro_reference": 240,
     "lane_coverage_research": 30,
     "lane_wiki_attention": 336,
@@ -17,8 +18,8 @@
     "lane_steam_reach": 570,
     "lane_steam_quality": 339
   },
-  "unresolved_nominations": 4,
-  "release_overrides": 6,
+  "unresolved_nominations": 0,
+  "release_overrides": 7,
   "years": {
     "1972": {
       "inventory": 11,
@@ -63,8 +64,8 @@
     "1977": {
       "inventory": 27,
       "original_inventory": 27,
-      "candidates": 27,
-      "nominated": 3,
+      "candidates": 28,
+      "nominated": 4,
       "scored": 0,
       "commons_candidates": 4
     },
@@ -111,26 +112,26 @@
     "1983": {
       "inventory": 605,
       "original_inventory": 605,
-      "candidates": 23,
-      "nominated": 4,
+      "candidates": 24,
+      "nominated": 5,
       "scored": 10,
       "commons_candidates": 3
     },
     "1984": {
-      "inventory": 540,
+      "inventory": 541,
       "original_inventory": 540,
       "candidates": 28,
-      "nominated": 5,
+      "nominated": 6,
       "scored": 20,
-      "commons_candidates": 9
+      "commons_candidates": 10
     },
     "1985": {
-      "inventory": 622,
+      "inventory": 621,
       "original_inventory": 622,
       "candidates": 25,
       "nominated": 6,
       "scored": 19,
-      "commons_candidates": 9
+      "commons_candidates": 8
     },
     "1986": {
       "inventory": 653,
@@ -199,8 +200,8 @@
     "1994": {
       "inventory": 1084,
       "original_inventory": 1084,
-      "candidates": 40,
-      "nominated": 6,
+      "candidates": 41,
+      "nominated": 7,
       "scored": 31,
       "commons_candidates": 9
     },

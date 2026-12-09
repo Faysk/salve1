@@ -1,6 +1,6 @@
 // Category-isolated ranking. Disabled until approved catalog and migration are live.
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
-const gameId=/^Q[1-9]\d{0,14}$/;
+const gameId=/^[QM][1-9]\d{0,14}$/;
 const reply=(body,status=200,headers={})=>Response.json(body,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff',...headers}});
 const limited=()=>reply({error:'Muitas solicita├º├Áes.'},429,{'Retry-After':'60'});
 async function hash(token){return [...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('salve1:games:v1:'+token.toLowerCase())))].map(x=>x.toString(16).padStart(2,'0')).join('')}

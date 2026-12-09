@@ -21,6 +21,8 @@ def main():
  source_ratings={y:{r["id"]:r for r in read(BASE/"ratings"/f"{y}.csv")} for y in raw}
  overrides=json.loads((out/"release-overrides.json").read_text(encoding="utf-8-sig"))
  identity_choices=json.loads((out/"nomination-identities.json").read_text(encoding="utf-8"))
+ additions=json.loads((out/"historical-additions.json").read_text(encoding="utf-8"))
+ extra={(a["year"],norm(a["title"])):a for a in additions}
  for q,v in overrides.items():
   old,new=v["source_year"],v["game_year"];matches=[r for r in raw[old] if r["id"]==q]
   if len(matches)!=1 or not v["evidence"]:raise ValueError("override "+q)
@@ -53,6 +55,7 @@ def main():
    if q not in selected:selected[q]=[]
    if reason not in selected[q]:selected[q].append(reason)
   for i,t in enumerate(nominations.get(y,[])):
+   if (y,norm(t)) in extra:continue
    candidates=names[norm(t)]
    choice=identity_choices.get(f"{y}:{t}")
    if choice:
@@ -100,6 +103,12 @@ def main():
    flags=rr["flags"].split(";") if rr["flags"] else []
    result.append({"id":q,"title":overrides.get(q,{}).get("title",r["title"]),"year":y,"source_year":int(r["year"]),"release_override":overrides.get(q),"nomination_order":nom_order.get(q),"reasons":reasons,"quality_score":float(rr["quality_score"]) if rr["quality_score"] else None,"confidence":rr["confidence"],"critic_score":float(rr["critic_score"]) if rr["critic_score"] else None,"steam_reviews":int(rr["steam_total"]) if rr["steam_total"] else None,"platforms":json.loads(r["platforms"]),"flags":flags,"references":refs,"reference_status":"unverified","cover_status":"pending","media_candidates":assets,"editorial_status":"pending","proposed_tier":"fixed_review" if "editorial_nomination" in reasons else "rotation_review"})
    assert q not in seen;seen.add(q);stats["candidates"]+=1;stats["with_igdb_reference"]+=int("igdb" in refs);stats["with_commons_candidate"]+=int(bool(assets));stats["with_score"]+=int(bool(rr["quality_score"]));stats.update("lane_"+v for v in reasons)
+  for a in additions:
+   if a["year"]!=y:continue
+   q=a["id"];assert re.fullmatch(r"M[1-9]\d{0,14}",q) and q not in seen and a["evidence"]
+   order=next(i for i,t in enumerate(nominations[y]) if norm(t)==norm(a["title"]))
+   result.append({"id":q,"title":a["title"],"year":y,"source_year":None,"release_override":None,"nomination_order":order,"reasons":["editorial_nomination","historical_external_identity"],"quality_score":None,"confidence":"unrated","critic_score":None,"steam_reviews":None,"platforms":[{"name":a["platform"]}],"flags":["external_identity_review"],"references":{"mobygames":a["reference"]},"reference_status":"historical_evidence","cover_status":"pending","media_candidates":[],"editorial_status":"pending","proposed_tier":"fixed_review","historical_evidence":a["evidence"],"identity_note":a["note"]})
+   seen.add(q);stats["candidates"]+=1;stats["matched_nominations"]+=1;stats["lane_editorial_nomination"]+=1;stats["lane_historical_external_identity"]+=1;nom_order[q]=order
   titles=Counter(norm(r["title"]) for r in result)
   for r in result:
    if titles[norm(r["title"])]>1:

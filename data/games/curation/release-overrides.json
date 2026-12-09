@@ -60,5 +60,16 @@
       "https://gamesindustry.scot/games/grand-theft-auto/"
     ],
     "reviewed_at": "2026-12-09"
+  },
+  "Q71910": {
+    "source_year": 1985,
+    "game_year": 1984,
+    "title": "Tetris",
+    "reason": "Original historic playable debut in 1984, as documented by the rights holder; distinct later implementations remain separate review candidates.",
+    "evidence": [
+      "https://tetris.com/news/the-history-of-tetris",
+      "https://play.tetris.com/corporate-bios"
+    ],
+    "reviewed_at": "2026-12-09"
   }
 }

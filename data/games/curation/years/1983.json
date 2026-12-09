@@ -54,6 +54,42 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "M1503",
+    "title": "Dragon's Lair",
+    "year": 1983,
+    "source_year": null,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "historical_external_identity"
+    ],
+    "quality_score": null,
+    "confidence": "unrated",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "name": "Arcade"
+      }
+    ],
+    "flags": [
+      "external_identity_review"
+    ],
+    "references": {
+      "mobygames": "https://www.mobygames.com/game/1503/dragons-lair/"
+    },
+    "reference_status": "historical_evidence",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review",
+    "historical_evidence": [
+      "https://www.mobygames.com/game/1503/dragons-lair/releases/"
+    ],
+    "identity_note": "Original arcade release; Q1255182 is a multi-topic entity."
+  },
+  {
     "id": "Q923826",
     "title": "Bomber Man",
     "year": 1983,

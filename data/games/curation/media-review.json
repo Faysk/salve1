@@ -900,6 +900,30 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q71910",
+    "year": 1984,
+    "title": "Tetris",
+    "kind": "image",
+    "filename": "Emacs Tetris vector based detail.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Emacs_Tetris_vector_based_detail.svg",
+    "license_code": null,
+    "license_url": "http://www.gnu.org/licenses/gpl.html",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q71910",
+    "year": 1984,
+    "title": "Tetris",
+    "kind": "logo",
+    "filename": "Tetris logo 2019.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tetris_logo_2019.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q55815",
     "year": 1984,
     "title": "Elite",
@@ -1134,30 +1158,6 @@
     "kind": "logo",
     "filename": "Soccer (1985) Logo.png",
     "source_page": "https://commons.wikimedia.org/wiki/File:Soccer_(1985)_Logo.png",
-    "license_code": "pd",
-    "license_url": null,
-    "reuse_hint": "public-domain",
-    "status": "needs_identity_and_license_review"
-  },
-  {
-    "id": "Q71910",
-    "year": 1985,
-    "title": "Tetris",
-    "kind": "image",
-    "filename": "Emacs Tetris vector based detail.svg",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Emacs_Tetris_vector_based_detail.svg",
-    "license_code": null,
-    "license_url": "http://www.gnu.org/licenses/gpl.html",
-    "reuse_hint": "share-alike",
-    "status": "needs_identity_and_license_review"
-  },
-  {
-    "id": "Q71910",
-    "year": 1985,
-    "title": "Tetris",
-    "kind": "logo",
-    "filename": "Tetris logo 2019.svg",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Tetris_logo_2019.svg",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
