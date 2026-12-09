@@ -128,5 +128,19 @@ for y,id,note in [
 ]:
     assert any(r[2]==id for r in pool[y]),(y,id)
     patch.setdefault(y,{})[id]={'video':None,'note':note}
+# v0.35: confirmed title variants; preserve the selection identities.
+for y,id,t,a in [
+ ('1951','kp2CU6x3Ewk','Aladim','Isaura Garcia'),
+ ('1956','A5FETSuHHcw','Ventura Distante','Carlos Gonzaga'),
+ ('1956','5LfAoz4bGjo','Tomo y Obligo','Albertinho Fortuna'),
+ ('1965','5YvYOaSIGpw','Carro do Papai','Ed Wilson'),
+ ('1971','N9N1ymZObCg','É Impossível Acreditar Que Perdi Você','Márcio Greyck'),
+ ('1974','DUM0BbrdwTE','Disritmia','Martinho da Vila'),
+ ('1978','xjt9Naoh4is',"I'm Sagittarius",'Roberta Kelly'),
+ ('2011','JVHaN0FGFEc',"I'm Into You",'Jennifer Lopez feat. Lil Wayne'),
+ ('2022','zhaTkKdovgM','50%','Naiara Azevedo feat. Marília Mendonça')
+]:
+    assert any(r[2]==id for r in pool[y]),(y,id)
+    patch.setdefault(y,{})[id]={'title':t,'artist':a,'note':'Variante de título ou crédito conforme metadados. O vídeo pode ser ao vivo ou de outra edição; ano e gravação exata não confirmados.'}
 (root/'public/media-overrides.json').write_text(json.dumps(patch,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 print('PLACEHOLDER IDS',len(placeholders),'affected entries',sum(v.get('video','') is None for rows in patch.values() for v in rows.values()),'total corrections',sum(map(len,patch.values())))

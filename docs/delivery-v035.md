@@ -1,0 +1,6 @@
+# Entrega v0.35 — continuação da auditoria
+- Mais 600 IDs consultados em dois lotes; acumulado 3.888 IDs, 3.887 respostas de metadados e um HTTP 404 anterior.
+- Status de mídia para 4.185 das 6.833 entradas adicionais (61,25%): 4.063 títulos compatíveis, 111 sem gravação localizada, 11 em revisão. Restam 2.648 sem status.
+- Nove ajustes de título/crédito após leitura dos metadados, sem alterar identidades anuais, escolhas ou votos. Total de 192 correções/avisos. Casos ambíguos continuam em revisão; nenhuma nova substituição de vídeo.
+- Testes: 3.080 sorteios e 200 extras de cobertura; 154 listas anuais em 390/1280; core/API/smoke em quatro resoluções, transferência de 77 escolhas, compartilhamento, backup/restauração, HTML e falha do catálogo em duas resoluções. Todos passaram. Sem nova validação de reprodução real ou regional.
+- Acervo total 7.603 entradas e 4.441 referências adicionais permanecem. Identidade visual da v0.32 preservada. Não equivale a confirmação do intérprete, edição ou ano. Pendências: auditoria restante, direitos de capas, integração direta autorizada, análise de exposição e validação regional. Sem nova coleta, alteração no D1 ou indexação.

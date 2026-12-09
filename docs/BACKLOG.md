@@ -94,3 +94,7 @@ Solicitação do proprietário (08/12/2026).
 ## v0.34 - Auditoria e notas de gravacao
 - 3288 IDs consultados, 3562 entradas adicionais com status (52,13%), 3271 restantes; 183 correcoes/avisos acumulados.
 - 19 ajustes de titulo/credito e duas gravacoes inadequadas retiradas do sorteio. Notas expansiveis na busca do acervo; testes de regressao aprovados.
+
+## v0.35 - Auditoria
+- 3888 IDs consultados, 4185 entradas adicionais com status (61,25%), 2648 restantes. 192 correcoes/avisos acumulados.
+- Nove ajustes de titulo/credito, regressao aprovada.
