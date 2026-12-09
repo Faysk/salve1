@@ -37,3 +37,5 @@ with sync_playwright() as p:
     browser.close()
 server.shutdown()
 (root/'docs/accessibility-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+
+assert not any(r['violations'] for r in report),'Accessibility issues found'

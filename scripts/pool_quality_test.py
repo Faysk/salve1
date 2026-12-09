@@ -69,7 +69,7 @@ with sync_playwright() as p:
         assert page.evaluate("data[1966].find(r=>r[2]==='Iky2ZiWeakU')[0]")=='Gina'
         assert page.evaluate("data[1992].find(r=>r[2]==='0AOVf9p9ht4')[0]")=='Set Adrift On Memory Bliss'
         assert page.evaluate("data[2010].find(r=>r[2]==='GvgJEznqtms')[0]")=='Like a G6'
-        for y,id,v in [(1956,'0Uenuie_4ac','Xr0fEbOSAd0'),(1976,'S0HgyvqDWkk','USSEVeIHwYw'),(1984,'IMK8XhR4yl8','eGgMUZybUdY'),(1985,'aXJhDltzYVQ','uW1UIDYmYyI'),(1964,'otGz6hz-AXo','s61-e29Vr6Q')]:
+        for y,id,v in [(1956,'0Uenuie_4ac','Xr0fEbOSAd0'),(1976,'S0HgyvqDWkk','USSEVeIHwYw'),(1984,'IMK8XhR4yl8','eGgMUZybUdY'),(1985,'aXJhDltzYVQ','uW1UIDYmYyI'),(1964,'otGz6hz-AXo','s61-e29Vr6Q'),(1983,'TMstTM01m28','fbPb9_KkI9I'),(2004,'xwyOQp2Zrwg','Vh2I2HabjEM')]:
             page.locator('#yearSelect').select_option(str(y))
             page.evaluate('(a)=>{sampleRound(a[0],true,a[1]);render()}',[y,id])
             c=page.locator('.track[data-vid="'+id+'"]')

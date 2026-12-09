@@ -73,5 +73,30 @@ for y,id,t,a in [
 ]:
     assert any(r[2]==id for r in pool[y])
     patch.setdefault(y,{})[id]={'title':t,'artist':a,'note':'Título ou crédito normalizado conforme os metadados; a posição anual e a edição exata não foram confirmadas por esta correção.'}
+# v0.33: credit variants and two verified replacement videos.
+for y,id,t,a in [
+ ('1955','tdPaxriToHE','Adeus Querido','Ângela Maria'),
+ ('1959','Cw1wNt3ALOk','Come Prima','Umberto Marcato'),
+ ('1963','YAGHI13lCqI','Babysitter Boogie','Ralf Bendix'),
+ ('1969','bxmvPpmHi4s','As Flores do Jardim de Nossa Casa','Roberto Carlos'),
+ ('1972','bJ5Fjtyd08A','Vou Tirar Você Desse Lugar','Odair José'),
+ ('1976','pYWiBZlK_VE','More, More, More','Andrea True Connection'),
+ ('1984','3oKC-XZN7L4','Say Say Say','Paul McCartney and Michael Jackson'),
+ ('1987','Ql1A2rfBRxY','Sábado','José Augusto'),
+ ('1987','fnjEzlmGTvk','Me Perdoe Poeta','Leci Brandão'),
+ ('2003','OUpyl83-OOo','Tua Sombra em Meu Caminho','Leonardo'),
+ ('2006','sYCTbb3Wn4U','Seu Amor É Tudo o Que Eu Quero','Guilherme e Santiago'),
+ ('2009','IjEUs54tevw','Love Sex Magic','Ciara feat. Justin Timberlake'),
+ ('2022','MUQdLEBUQlQ','Só Não Marca Nóis','Luccas Fernandes, Guilherme e Benuto'),
+ ('2024','TvgHPioJqAY','Entregador de Flor','Diego & Victor Hugo')
+]:
+    assert any(r[2]==id for r in pool[y]),(y,id)
+    patch.setdefault(y,{})[id]={'title':t,'artist':a,'note':'Título ou crédito normalizado conforme os metadados; posição anual e edição exata não confirmadas.'}
+for y,id,v,note in [
+ ('1983','TMstTM01m28','fbPb9_KkI9I','O vídeo anterior era Puttin on the Ritz, de Taco. Substituído pelo áudio oficial de Patti Austin com James Ingram, publicado por Craft Recordings.'),
+ ('2004','xwyOQp2Zrwg','Vh2I2HabjEM','O vídeo anterior era My Band, de D12. Substituído pelo clipe oficial de My Place, de Nelly com Jaheim.')
+]:
+    assert any(r[2]==id for r in pool[y]),(y,id)
+    patch.setdefault(y,{})[id]={'video':v,'note':note}
 (root/'public/media-overrides.json').write_text(json.dumps(patch,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 print('PLACEHOLDER IDS',len(placeholders),'affected entries',sum(v.get('video','') is None for rows in patch.values() for v in rows.values()),'total corrections',sum(map(len,patch.values())))

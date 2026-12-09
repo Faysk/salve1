@@ -1,0 +1,52 @@
+[
+  {
+    "width": 390,
+    "state": "expanded catalogue",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "state": "track evidence",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "state": "single choice share",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "state": "backup",
+    "violations": []
+  },
+  {
+    "width": 390,
+    "state": "privacy",
+    "violations": []
+  },
+  {
+    "width": 1280,
+    "state": "expanded catalogue",
+    "violations": []
+  },
+  {
+    "width": 1280,
+    "state": "track evidence",
+    "violations": []
+  },
+  {
+    "width": 1280,
+    "state": "single choice share",
+    "violations": []
+  },
+  {
+    "width": 1280,
+    "state": "backup",
+    "violations": []
+  },
+  {
+    "width": 1280,
+    "state": "privacy",
+    "violations": []
+  }
+]

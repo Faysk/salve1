@@ -86,3 +86,7 @@ Solicitação do proprietário (08/12/2026).
 
 ## v0.32 - Compartilhamento e identidade visual
 - Arte aprovada aplicada aos 3 banners sociais, favicon e icones; compartilhamento nativo com fallback e cartoes pessoais. Testes automatizados aprovados. Validacao real do cache e exibicao nos aplicativos externos ainda pendente.
+
+## v0.33 - Midia e acessibilidade
+- 2688 IDs consultados, 2932 entradas adicionais com status, 3901 restantes. 162 correcoes/avisos acumulados.
+- Dois videos oficiais corrigidos, 14 ajustes de credito/titulo. 32 estados sem violacoes automaticas detectadas; testes de acessibilidade ampliados.

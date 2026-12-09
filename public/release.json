@@ -1,5 +1,5 @@
 {
-  "version": "0.32",
+  "version": "0.33",
   "files": {
     "app.js": "acf2bf77e57e4256d6a34032de14f9a5fc3232aa07fd595521ba60150c25eaf7",
     "apple-touch-icon.png": "636479b054ea755d704b9bb30360b25e5ae859865b1d9b085f8c40a730625fc0",
@@ -7,7 +7,7 @@
     "compare.js": "72a2645b93c24ee34064a8bcc75f5b55dc701ea01ce0953243c925928b536175",
     "eras.css": "47fce72ce6b1bc97f6b54d4a1564866ecee5385a657abc9aba714b3b901afaf5",
     "eras.js": "335d829cdbde38dfebed61df73d5cd583026449de2fe4b100758be457d2b9123",
-    "escolha.html": "e3415386f1476d8156d2b1c42282ad06cb5362499399aae29d042eabe91eb4af",
+    "escolha.html": "8a7319dd313a38e0561d8f23407b44aa37fbb963eec47c04176bae30a49a0c13",
     "evidence.js": "3fd1e3c3a3debb701fdb6f44475079b9d6f7ca39cc195e433f6862720171e231",
     "evidence.json": "85d71f43bad71975a7959a55c901092da4419f8bfc825cf4a8854ae74690c44d",
     "favicon-32.png": "2f27d481732cac13715f1de8809fd4c0bc60ccbea6dc6561b1e3b4ed2d1903ef",
@@ -16,18 +16,18 @@
     "game.css": "790f126b3a0a7d2a5f161ea8f6c3afd96ab18d6791f0ba5a1f3f16d7a2b7de4e",
     "icon-192.png": "ac1ccd1da8bc4bede4f09ad78392dcbaadef00f479dab780eabcd1646f7d8a8e",
     "icon-512.png": "661845e0afd888a172e3ad14d84fdf0ca05ddcf5aa2a65d4dc1c4ddd54d7188e",
-    "index.html": "e91e420192caa93da4709716a2ca2c469ee40bf70a5ee12a677694f33244e97d",
+    "index.html": "cf68f5017cb75c30fbf1353898149f883e5855796eb2ffd2178c480e7e06b9f8",
     "journey.js": "cc998bb7dbc77810cb43fbcdb38fee2d184ea7a7b98b1ddf372b4fa9b29f6b4f",
     "legacy.json": "071c866631ba8bac33ad8218d5183cca3f8852902078df4dd5d2318fd589af38",
-    "media-overrides.json": "171fcf44e07bf2acd02acf430fafcd69f87214d166c842fa5c89f8b158b183e0",
+    "media-overrides.json": "39aaf88a79dce65978333e2ca80345b72b5d4d311792b4540626f08c7fca304b",
     "milestones.json": "4df62afe10178e3bcfb82b832612ccb3f668a284839c49588d348266dece8918",
     "og-escolha-v32.jpg": "017671d20bb499a00ca375ea84b2aaf4c65e3e0f4c84a243a5092993a6923452",
     "og-salve1-v32.jpg": "519ef1a32f27451b6ddd3f785fd7299c37f41e3816d8cdae9844aa6d81f36348",
     "og-trilha-v32.jpg": "b3e29f0e342e47150fe4f20c86320eebf298ac70f637e40cc6490ab63081a983",
     "pool-evidence.json": "87870f718da64181656652f209f030e11a9f1b883424509a5056f27b6fe42979",
-    "pool-media-status.json": "a985e5a7222fb095f58deb8a2f2b53b5539f20e35f4a34ba1573dc474e4cb7cc",
+    "pool-media-status.json": "81b368d69fc46a14cd395dac90c882caea00f25aa4210d809041896bbe688f77",
     "pool.json": "5621678d204ef0a321738e693de8798a261158418e876042fdcdab664acafab1",
-    "privacy.html": "8a7a605f654a98f266fd8364ae9d161a1a7d2c0b7bc2db8dde32a2d38328716d",
+    "privacy.html": "56c76acb3b1f28336964797c02239b295dceabd83393c686f5602843ebe16ffd",
     "recording-notes.json": "ca352daf9d70a7a81f4a3c137ca1d426b69d6f14628d884b0c4459d40568acea",
     "recordings.js": "00858b3c4359f47895454a1479456cf47f2719bcc4b1aea5f31079bae2857026",
     "rotation.js": "8e1b2b8b1d7a1e6462bbc5c00975650061792121d220ae48d04dfe20e5d6769f",
@@ -36,7 +36,7 @@
     "site.webmanifest": "264394260fb61a39928fcb20d22cfdd0b04ba0905e8f4f3ad2c0dcf0047bf2bf",
     "style.css": "137c0852a066526414aa6c6d28a3d37d2ea00acb5a36318dc0aadc50d8abdc7a",
     "transfer.js": "1a35154603727ca88270f285ebc0f1c08bd31b15d69185a8a31781a06e04a0c7",
-    "trilha.html": "59014de5663a0142f722feb97df72b2e2e4fb6564f7c1f59be364a88af9bf923",
+    "trilha.html": "4086aa445092788b66aaf46242bb3802854636c195b95faa526e6e1fb5278363",
     "year-story.js": "b995dee1ef9909418a21378cad118b625bf6a4a6d59190beed08446341eb50b2"
   }
 }
