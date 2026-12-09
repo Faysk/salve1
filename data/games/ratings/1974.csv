@@ -1,0 +1,12 @@
+id,title,year,status,decision,tier,quality_score,quality_basis,confidence,critic_score,critic_provider_count,critic_max_reported_count,steam_app_id,steam_title,steam_positive,steam_negative,steam_total,steam_raw_pct,steam_adjusted_pct,steam_year_popularity_percentile,wikipedia_views_60d,annual_quality_rank,annual_screened_rank,steam_relevance_score,annual_steam_relevance_rank,flags,review_evidence,other_steam_apps
+Q117842332,Tell,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,imprecise_date,[],[]
+Q1341807,Gran Trak 10,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,imprecise_date,[],[]
+Q1387759,Maze War,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,imprecise_date,[],[]
+Q1431857,Tank,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,,[],[]
+Q2123733,Qwak!,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,imprecise_date,[],[]
+Q264530,Spasim,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,,[],[]
+Q31815466,Basketball,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,imprecise_date,[],[]
+Q3980882,Tank II,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,imprecise_date,[],[]
+Q5361052,Elimination,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,imprecise_date,[],[]
+Q7302193,Rebound,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,imprecise_date,[],[]
+Q7600947,Star Trader,1974,historical_candidate,research,UNRATED,,unrated,none,,0,,,,,,,,,,,,,,,imprecise_date,[],[]

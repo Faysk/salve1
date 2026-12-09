@@ -1,0 +1,1937 @@
+{
+  "as_of": "2026-12-09",
+  "catalog_total": 141399,
+  "review_sources": {
+    "Canard PC": 302,
+    "CriticDB": 3191,
+    "Destructoid": 32,
+    "Eurogamer": 20,
+    "Famitsu": 32,
+    "Game Informer": 36,
+    "GameRankings": 120,
+    "GameSpot": 232,
+    "Gameblog.fr": 306,
+    "Gamekult": 154,
+    "Gen4": 3815,
+    "IGN": 93,
+    "Jeuxvideo.com": 236,
+    "Kritikanstvo": 2155,
+    "Metacritic": 34,
+    "Nintendo Life": 42,
+    "OpenCritic": 7618,
+    "PC Gamer": 29
+  },
+  "sources": {
+    "pageviews": {
+      "as_of": "2026-12-06",
+      "days": 60,
+      "license": "CC0-1.0",
+      "sha256": "05d95d52bca70aa94153775f2dc9011cd68e19dc61af1f13d01c1e78fe03315c",
+      "source_commit": "2722c64937e61714c37da550c0456ced1722e12b"
+    },
+    "steam": {
+      "attribution": "The Game Census (thegamecensus.com)",
+      "license": "CC-BY-4.0",
+      "rows": 86677,
+      "sha256": "b85bdd61934d51f9c143b0ba331b8d136c7d7781f404b42ab44f68ce3be8112c",
+      "url": "https://thegamecensus.com/data/games-index.csv"
+    },
+    "wikidata": {
+      "license": "CC0-1.0",
+      "query": "SELECT ?game ?statement ?score ?by ?count ?platform ?method WHERE { ?game p:P444 ?statement . ?statement ps:P444 ?score ; pq:P447 ?by . FILTER NOT EXISTS { ?statement wikibase:rank wikibase:DeprecatedRank } OPTIONAL { ?statement pq:P7887 ?count } OPTIONAL { ?statement pq:P400 ?platform } OPTIONAL { ?statement pq:P459 ?method } }",
+      "sha256": "de74a1fd5e15f8b18661fd01305be011ebf648a9bc5ea7a678112ef750b4fccd",
+      "url": "https://query.wikidata.org/sparql"
+    }
+  },
+  "stats": {
+    "critic_and_steam": 6914,
+    "critic_only": 5002,
+    "decision_editorial_review": 4845,
+    "decision_evidence_review": 26844,
+    "decision_quarantine": 1119,
+    "decision_ranked_candidate": 12637,
+    "decision_research": 95954,
+    "historical_scored": 44326,
+    "insufficient_evidence": 32485,
+    "pageviews_match": 500,
+    "scored": 44398,
+    "steam_match": 71410,
+    "steam_only": 32482,
+    "tier_A": 14157,
+    "tier_B": 11481,
+    "tier_C": 6534,
+    "tier_D": 5126,
+    "tier_S": 7100,
+    "tier_UNRATED": 97001,
+    "unrated": 64516,
+    "wikidata_evidence": 13801
+  },
+  "years": {
+    "1972": {
+      "both": 0,
+      "ranked": 0,
+      "scored": 0,
+      "top5": [],
+      "total": 11
+    },
+    "1973": {
+      "both": 0,
+      "ranked": 0,
+      "scored": 0,
+      "top5": [],
+      "total": 9
+    },
+    "1974": {
+      "both": 0,
+      "ranked": 0,
+      "scored": 0,
+      "top5": [],
+      "total": 11
+    },
+    "1975": {
+      "both": 0,
+      "ranked": 0,
+      "scored": 0,
+      "top5": [],
+      "total": 20
+    },
+    "1976": {
+      "both": 0,
+      "ranked": 0,
+      "scored": 0,
+      "top5": [],
+      "total": 24
+    },
+    "1977": {
+      "both": 0,
+      "ranked": 0,
+      "scored": 0,
+      "top5": [],
+      "total": 27
+    },
+    "1978": {
+      "both": 0,
+      "ranked": 0,
+      "scored": 0,
+      "top5": [],
+      "total": 53
+    },
+    "1979": {
+      "both": 0,
+      "ranked": 0,
+      "scored": 1,
+      "top5": [],
+      "total": 92
+    },
+    "1980": {
+      "both": 1,
+      "ranked": 1,
+      "scored": 2,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": 76.5,
+          "id": "Q2140407",
+          "quality_score": 83.38,
+          "steam_total": 520,
+          "title": "Rogue"
+        }
+      ],
+      "total": 146
+    },
+    "1981": {
+      "both": 0,
+      "ranked": 1,
+      "scored": 6,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1043534",
+          "quality_score": 90.29,
+          "steam_total": 958,
+          "title": "Galaga"
+        }
+      ],
+      "total": 195
+    },
+    "1982": {
+      "both": 1,
+      "ranked": 2,
+      "scored": 16,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q204105",
+          "quality_score": 88.72,
+          "steam_total": 654,
+          "title": "Dig Dug"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 44.0,
+          "id": "Q3575206",
+          "quality_score": 44.0,
+          "steam_total": "",
+          "title": "Zenith"
+        }
+      ],
+      "total": 395
+    },
+    "1983": {
+      "both": 0,
+      "ranked": 0,
+      "scored": 10,
+      "top5": [],
+      "total": 605
+    },
+    "1984": {
+      "both": 1,
+      "ranked": 0,
+      "scored": 36,
+      "top5": [],
+      "total": 540
+    },
+    "1985": {
+      "both": 1,
+      "ranked": 0,
+      "scored": 54,
+      "top5": [],
+      "total": 622
+    },
+    "1986": {
+      "both": 1,
+      "ranked": 0,
+      "scored": 98,
+      "top5": [],
+      "total": 653
+    },
+    "1987": {
+      "both": 4,
+      "ranked": 1,
+      "scored": 189,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": 69.0,
+          "id": "Q537381",
+          "quality_score": 67.0,
+          "steam_total": 80,
+          "title": "Shadowgate"
+        }
+      ],
+      "total": 800
+    },
+    "1988": {
+      "both": 5,
+      "ranked": 0,
+      "scored": 247,
+      "top5": [],
+      "total": 734
+    },
+    "1989": {
+      "both": 7,
+      "ranked": 2,
+      "scored": 311,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": 79.5,
+          "id": "Q2746450",
+          "quality_score": 83.62,
+          "steam_total": 980,
+          "title": "Chip's Challenge"
+        },
+        {
+          "confidence": "high",
+          "critic_score": 66.0,
+          "id": "Q2300687",
+          "quality_score": 73.77,
+          "steam_total": 556,
+          "title": "Toki"
+        }
+      ],
+      "total": 719
+    },
+    "1990": {
+      "both": 3,
+      "ranked": 1,
+      "scored": 324,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": 91.0,
+          "id": "Q672380",
+          "quality_score": 90.19,
+          "steam_total": 724,
+          "title": "Loom"
+        }
+      ],
+      "total": 856
+    },
+    "1991": {
+      "both": 6,
+      "ranked": 0,
+      "scored": 284,
+      "top5": [],
+      "total": 895
+    },
+    "1992": {
+      "both": 9,
+      "ranked": 4,
+      "scored": 221,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q7881930",
+          "quality_score": 93.93,
+          "steam_total": 1396,
+          "title": "UnReal World"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q18940",
+          "quality_score": 93.32,
+          "steam_total": 4395,
+          "title": "Wolfenstein 3D"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 89.0,
+          "id": "Q74401",
+          "quality_score": 90.71,
+          "steam_total": 1569,
+          "title": "Indiana Jones and the Fate of Atlantis"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 90.0,
+          "id": "Q1001925",
+          "quality_score": 85.01,
+          "steam_total": 612,
+          "title": "Flashback"
+        }
+      ],
+      "total": 1007
+    },
+    "1993": {
+      "both": 14,
+      "ranked": 3,
+      "scored": 184,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": 89.0,
+          "id": "Q1430706",
+          "quality_score": 91.32,
+          "steam_total": 1093,
+          "title": "Sam & Max Hit the Road"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 90.0,
+          "id": "Q644433",
+          "quality_score": 90.2,
+          "steam_total": 1181,
+          "title": "Gabriel Knight: Sins of the Fathers"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 80.0,
+          "id": "Q189784",
+          "quality_score": 86.66,
+          "steam_total": 29557,
+          "title": "Doom"
+        }
+      ],
+      "total": 982
+    },
+    "1994": {
+      "both": 17,
+      "ranked": 10,
+      "scored": 200,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q18150456",
+          "quality_score": 96.24,
+          "steam_total": 751,
+          "title": "Freddi Fish and the Case of the Missing Kelp Seeds"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 92.0,
+          "id": "Q1261715",
+          "quality_score": 93.16,
+          "steam_total": 4021,
+          "title": "UFO: Enemy Unknown"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q795399",
+          "quality_score": 90.23,
+          "steam_total": 1321,
+          "title": "Marathon"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 91.0,
+          "id": "Q816823",
+          "quality_score": 90.09,
+          "steam_total": 601,
+          "title": "Beneath a Steel Sky"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 94.0,
+          "id": "Q55312",
+          "quality_score": 88.58,
+          "steam_total": 645,
+          "title": "Star Wars: TIE Fighter"
+        }
+      ],
+      "total": 1084
+    },
+    "1995": {
+      "both": 12,
+      "ranked": 5,
+      "scored": 108,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1411498",
+          "quality_score": 91.53,
+          "steam_total": 1291,
+          "title": "The Dig"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 93.0,
+          "id": "Q278771",
+          "quality_score": 88.96,
+          "steam_total": 717,
+          "title": "Worms"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 81.0,
+          "id": "Q3147102",
+          "quality_score": 84.08,
+          "steam_total": 4136,
+          "title": "I Have No Mouth, and I Must Scream"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 79.0,
+          "id": "Q966207",
+          "quality_score": 83.52,
+          "steam_total": 950,
+          "title": "X-COM: Terror from the Deep"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 73.0,
+          "id": "Q588963",
+          "quality_score": 78.33,
+          "steam_total": 550,
+          "title": "Phantasmagoria"
+        }
+      ],
+      "total": 1000
+    },
+    "1996": {
+      "both": 4,
+      "ranked": 11,
+      "scored": 61,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q7125284",
+          "quality_score": 96.96,
+          "steam_total": 1363,
+          "title": "Pajama Sam: No Need to Hide When It's Dark Outside"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2493744",
+          "quality_score": 96.12,
+          "steam_total": 1783,
+          "title": "Master of Orion II: Battle at Antares"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1635085",
+          "quality_score": 95.78,
+          "steam_total": 1734,
+          "title": "Lords of the Realm II"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q549466",
+          "quality_score": 90.9,
+          "steam_total": 1761,
+          "title": "Harvester"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1346381",
+          "quality_score": 90.79,
+          "steam_total": 881,
+          "title": "Death Rally"
+        }
+      ],
+      "total": 1020
+    },
+    "1997": {
+      "both": 8,
+      "ranked": 19,
+      "scored": 63,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2380244",
+          "quality_score": 96.99,
+          "steam_total": 944,
+          "title": "Little Big Adventure 2"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1137217",
+          "quality_score": 96.93,
+          "steam_total": 3109,
+          "title": "The Curse of Monkey Island"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q951384",
+          "quality_score": 96.28,
+          "steam_total": 3796,
+          "title": "Total Annihilation"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q3161366",
+          "quality_score": 94.83,
+          "steam_total": 715,
+          "title": "Spy Fox in \"Dry Cereal\""
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 92.0,
+          "id": "Q60102",
+          "quality_score": 92.89,
+          "steam_total": 25391,
+          "title": "Fallout"
+        }
+      ],
+      "total": 941
+    },
+    "1998": {
+      "both": 4,
+      "ranked": 17,
+      "scored": 78,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q5206573",
+          "quality_score": 95.4,
+          "steam_total": 523,
+          "title": "DX-Ball 2"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2386012",
+          "quality_score": 94.42,
+          "steam_total": 1701,
+          "title": "Oddworld: Abe's Exoddus"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q4103296",
+          "quality_score": 93.23,
+          "steam_total": 1399,
+          "title": "Vangers"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q586267",
+          "quality_score": 92.66,
+          "steam_total": 1384,
+          "title": "Sanitarium"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q908008",
+          "quality_score": 92.53,
+          "steam_total": 2297,
+          "title": "Caesar III"
+        }
+      ],
+      "total": 855
+    },
+    "1999": {
+      "both": 6,
+      "ranked": 34,
+      "scored": 95,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q163628",
+          "quality_score": 97.4,
+          "steam_total": 263647,
+          "title": "Counter-Strike"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q726545",
+          "quality_score": 95.66,
+          "steam_total": 4130,
+          "title": "Quake III Arena"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1343613",
+          "quality_score": 94.74,
+          "steam_total": 1064,
+          "title": "Garou: Mark of the Wolves"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q5800778",
+          "quality_score": 94.22,
+          "steam_total": 8388,
+          "title": "RollerCoaster Tycoon"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2668802",
+          "quality_score": 93.53,
+          "steam_total": 32642,
+          "title": "Sven Co-op"
+        }
+      ],
+      "total": 1040
+    },
+    "2000": {
+      "both": 21,
+      "ranked": 25,
+      "scored": 115,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q795365",
+          "quality_score": 93.88,
+          "steam_total": 2154,
+          "title": "Thief II"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q15898258",
+          "quality_score": 93.12,
+          "steam_total": 2682,
+          "title": "Xuan-Yuan Sword 3: The Scar of the Sky"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 88.0,
+          "id": "Q644793",
+          "quality_score": 90.72,
+          "steam_total": 15769,
+          "title": "Deus Ex"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2452582",
+          "quality_score": 89.97,
+          "steam_total": 568,
+          "title": "Tzar: The Burden of the Crown"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1334705",
+          "quality_score": 89.76,
+          "steam_total": 9234,
+          "title": "Metal Slug 3"
+        }
+      ],
+      "total": 942
+    },
+    "2001": {
+      "both": 42,
+      "ranked": 41,
+      "scored": 173,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1187558",
+          "quality_score": 96.74,
+          "steam_total": 6909,
+          "title": "Insaniquarium"
+        },
+        {
+          "confidence": "high",
+          "critic_score": 88.0,
+          "id": "Q1658068",
+          "quality_score": 90.64,
+          "steam_total": 2388,
+          "title": "Ikaruga"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1703254",
+          "quality_score": 90.41,
+          "steam_total": 2440,
+          "title": "Uplink"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2214542",
+          "quality_score": 89.87,
+          "steam_total": 928,
+          "title": "Hard Truck 2: King of the Road"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2374",
+          "quality_score": 89.37,
+          "steam_total": 7895,
+          "title": "Civilization III"
+        }
+      ],
+      "total": 1117
+    },
+    "2002": {
+      "both": 29,
+      "ranked": 31,
+      "scored": 136,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q840206",
+          "quality_score": 95.74,
+          "steam_total": 2117,
+          "title": "Serious Sam: The Second Encounter"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q604532",
+          "quality_score": 93.93,
+          "steam_total": 1792,
+          "title": "Soldat"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 90.0,
+          "id": "Q718448",
+          "quality_score": 92.09,
+          "steam_total": 28992,
+          "title": "The Elder Scrolls III: Morrowind"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 92.0,
+          "id": "Q717733",
+          "quality_score": 90.37,
+          "steam_total": 2671,
+          "title": "Arx Fatalis"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 92.0,
+          "id": "Q377242",
+          "quality_score": 90.3,
+          "steam_total": 4096,
+          "title": "Tom Clancy's Splinter Cell"
+        }
+      ],
+      "total": 1015
+    },
+    "2003": {
+      "both": 65,
+      "ranked": 61,
+      "scored": 214,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q605842",
+          "quality_score": 95.46,
+          "steam_total": 7053,
+          "title": "Zuma"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q4033717",
+          "quality_score": 95.36,
+          "steam_total": 4808,
+          "title": "Alien Shooter"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q214142",
+          "quality_score": 94.15,
+          "steam_total": 6062,
+          "title": "The Battle for Wesnoth"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 97.0,
+          "id": "Q820217",
+          "quality_score": 93.07,
+          "steam_total": 2243,
+          "title": "Command & Conquer: Generals"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 91.0,
+          "id": "Q946795",
+          "quality_score": 92.33,
+          "steam_total": 14985,
+          "title": "Max Payne 2: The Fall of Max Payne"
+        }
+      ],
+      "total": 1068
+    },
+    "2004": {
+      "both": 58,
+      "ranked": 55,
+      "scored": 194,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q909350",
+          "quality_score": 96.32,
+          "steam_total": 1283,
+          "title": "Symphonic Rain"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q473673",
+          "quality_score": 96.3,
+          "steam_total": 194615,
+          "title": "Counter-Strike: Source"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q5111288",
+          "quality_score": 94.51,
+          "steam_total": 782,
+          "title": "Bejeweled 2"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2645036",
+          "quality_score": 93.86,
+          "steam_total": 810,
+          "title": "Ty the Tasmanian Tiger 2: Bush Rescue"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q911827",
+          "quality_score": 93.7,
+          "steam_total": 1266,
+          "title": "SuperTux"
+        }
+      ],
+      "total": 981
+    },
+    "2005": {
+      "both": 61,
+      "ranked": 55,
+      "scored": 213,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q306348",
+          "quality_score": 95.84,
+          "steam_total": 5527,
+          "title": "Narcissu"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q5118429",
+          "quality_score": 94.0,
+          "steam_total": 1630,
+          "title": "Chuzzle"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q6366036",
+          "quality_score": 93.03,
+          "steam_total": 7974,
+          "title": "Kao the Kangaroo Round 2"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1045397",
+          "quality_score": 91.77,
+          "steam_total": 23769,
+          "title": "Day of Defeat: Source"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q310422",
+          "quality_score": 91.38,
+          "steam_total": 897,
+          "title": "RFactor"
+        }
+      ],
+      "total": 1115
+    },
+    "2006": {
+      "both": 68,
+      "ranked": 68,
+      "scored": 204,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q837923",
+          "quality_score": 96.89,
+          "steam_total": 1278882,
+          "title": "Garry's Mod"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q5441239",
+          "quality_score": 96.83,
+          "steam_total": 2816,
+          "title": "Feeding Frenzy 2"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q55593400",
+          "quality_score": 94.83,
+          "steam_total": 947,
+          "title": "Sengoku Rance"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q124065386",
+          "quality_score": 93.13,
+          "steam_total": 2092,
+          "title": "EMERGENCY 4 Deluxe"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 91.0,
+          "id": "Q49607",
+          "quality_score": 92.59,
+          "steam_total": 53391,
+          "title": "The Elder Scrolls IV: Oblivion"
+        }
+      ],
+      "total": 1207
+    },
+    "2007": {
+      "both": 48,
+      "ranked": 70,
+      "scored": 230,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1045759",
+          "quality_score": 98.03,
+          "steam_total": 1709,
+          "title": "Touhou Fuujinroku ~ Mountain of Faith"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2550114",
+          "quality_score": 97.53,
+          "steam_total": 15026,
+          "title": "Peggle"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q124074167",
+          "quality_score": 95.62,
+          "steam_total": 1783,
+          "title": "Sprout"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q55355207",
+          "quality_score": 94.63,
+          "steam_total": 2961,
+          "title": "Peggle Extreme"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2905613",
+          "quality_score": 93.63,
+          "steam_total": 796,
+          "title": "Blackwell Unbound"
+        }
+      ],
+      "total": 1363
+    },
+    "2008": {
+      "both": 67,
+      "ranked": 93,
+      "scored": 258,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q10853009",
+          "quality_score": 98.02,
+          "steam_total": 3110,
+          "title": "The Powder Toy"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q867949",
+          "quality_score": 96.6,
+          "steam_total": 862,
+          "title": "Touhou Chireiden ~ Subterranean Animism"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q512672",
+          "quality_score": 96.52,
+          "steam_total": 3511,
+          "title": "Peggle Nights"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q640567",
+          "quality_score": 96.18,
+          "steam_total": 141903,
+          "title": "Castle Crashers"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1135890",
+          "quality_score": 95.97,
+          "steam_total": 5393,
+          "title": "Defense Grid: The Awakening"
+        }
+      ],
+      "total": 1447
+    },
+    "2009": {
+      "both": 83,
+      "ranked": 128,
+      "scored": 306,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q472909",
+          "quality_score": 97.52,
+          "steam_total": 1073022,
+          "title": "Left 4 Dead 2"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q5978382",
+          "quality_score": 97.39,
+          "steam_total": 1860,
+          "title": "I Made a Game with Zombies in It!"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q29830463",
+          "quality_score": 96.61,
+          "steam_total": 5997,
+          "title": "Incredibox"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": 96.0,
+          "id": "Q17146",
+          "quality_score": 96.0,
+          "steam_total": "",
+          "title": "Uncharted 2: Among Thieves"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q22138547",
+          "quality_score": 95.59,
+          "steam_total": 660,
+          "title": "Blackwell Convergence"
+        }
+      ],
+      "total": 1517
+    },
+    "2010": {
+      "both": 79,
+      "ranked": 130,
+      "scored": 314,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q18881099",
+          "quality_score": 97.85,
+          "steam_total": 585,
+          "title": "A World of Keflings"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q112132373",
+          "quality_score": 96.81,
+          "steam_total": 2458,
+          "title": "Epic Battle Fantasy 3"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q4881543",
+          "quality_score": 95.85,
+          "steam_total": 8303,
+          "title": "Bejeweled 3"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q7121845",
+          "quality_score": 95.45,
+          "steam_total": 8262,
+          "title": "Pac-Man Championship Edition DX"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2681151",
+          "quality_score": 94.96,
+          "steam_total": 4958,
+          "title": "Happy Wheels"
+        }
+      ],
+      "total": 1256
+    },
+    "2011": {
+      "both": 91,
+      "ranked": 190,
+      "scored": 391,
+      "top5": [
+        {
+          "confidence": "high",
+          "critic_score": 96.0,
+          "id": "Q279446",
+          "quality_score": 97.08,
+          "steam_total": 470637,
+          "title": "Portal 2"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q22908027",
+          "quality_score": 96.13,
+          "steam_total": 833,
+          "title": "Putt-Putt Saves the Zoo"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1711379",
+          "quality_score": 96.11,
+          "steam_total": 87174,
+          "title": "To the Moon"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q16267574",
+          "quality_score": 95.3,
+          "steam_total": 703,
+          "title": "Escape Goat"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q22138548",
+          "quality_score": 95.25,
+          "steam_total": 654,
+          "title": "Blackwell Deception"
+        }
+      ],
+      "total": 1238
+    },
+    "2012": {
+      "both": 124,
+      "ranked": 249,
+      "scored": 469,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q5229912",
+          "quality_score": 98.34,
+          "steam_total": 1547,
+          "title": "Dracu-riot!"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q16267556",
+          "quality_score": 97.77,
+          "steam_total": 1457,
+          "title": "Perspective"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q13409492",
+          "quality_score": 97.72,
+          "steam_total": 31946,
+          "title": "The Room"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q1735675",
+          "quality_score": 97.47,
+          "steam_total": 6356,
+          "title": "Katawa Shoujo"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q2632206",
+          "quality_score": 97.44,
+          "steam_total": 960909,
+          "title": "Euro Truck Simulator 2"
+        }
+      ],
+      "total": 1250
+    },
+    "2013": {
+      "both": 187,
+      "ranked": 357,
+      "scored": 609,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q27700820",
+          "quality_score": 98.09,
+          "steam_total": 2867,
+          "title": "Steins;Gate: Linear Bounded Phenogram"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q5427938",
+          "quality_score": 97.87,
+          "steam_total": 40425,
+          "title": "The Wolf Among Us"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q16987803",
+          "quality_score": 97.19,
+          "steam_total": 436902,
+          "title": "BeamNG.drive"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q52293301",
+          "quality_score": 96.9,
+          "steam_total": 1624,
+          "title": "Enigmatis 2: The Mists of Ravenwood"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q3274141",
+          "quality_score": 96.58,
+          "steam_total": 34120,
+          "title": "The Walking Dead: Season Two"
+        }
+      ],
+      "total": 1318
+    },
+    "2014": {
+      "both": 271,
+      "ranked": 531,
+      "scored": 1166,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q124066642",
+          "quality_score": 98.51,
+          "steam_total": 987,
+          "title": "Hidden in Plain Sight"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q19824819",
+          "quality_score": 97.84,
+          "steam_total": 16345,
+          "title": "One Finger Death Punch"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q63892894",
+          "quality_score": 97.62,
+          "steam_total": 2924,
+          "title": "Princess Remedy in a World of Hurt"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q76689831",
+          "quality_score": 97.2,
+          "steam_total": 18270,
+          "title": "The Expendabros"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q114881647",
+          "quality_score": 96.92,
+          "steam_total": 629,
+          "title": "Chicken Invaders 4"
+        }
+      ],
+      "total": 1957
+    },
+    "2015": {
+      "both": 350,
+      "ranked": 686,
+      "scored": 1783,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q48816135",
+          "quality_score": 98.06,
+          "steam_total": 9308,
+          "title": "Hylics"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q19891042",
+          "quality_score": 97.54,
+          "steam_total": 1650,
+          "title": "Touhou Kanjuden ~ Legacy of Lunatic Kingdom"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q31742413",
+          "quality_score": 97.42,
+          "steam_total": 12063,
+          "title": "Eternal Senia"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q113031716",
+          "quality_score": 97.37,
+          "steam_total": 4617,
+          "title": "Tsuki ni Yorisou Otome no Sahou"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q307199",
+          "quality_score": 97.29,
+          "steam_total": 5322,
+          "title": "Eden*"
+        }
+      ],
+      "total": 2907
+    },
+    "2016": {
+      "both": 487,
+      "ranked": 830,
+      "scored": 2561,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q92016389",
+          "quality_score": 98.77,
+          "steam_total": 873,
+          "title": "her tears were my light"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q115194436",
+          "quality_score": 97.77,
+          "steam_total": 921,
+          "title": "Blue Revolver"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q23306647",
+          "quality_score": 97.66,
+          "steam_total": 17482,
+          "title": "Iron Snout"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q63871873",
+          "quality_score": 97.31,
+          "steam_total": 30793,
+          "title": "Sally Face"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q120751025",
+          "quality_score": 97.18,
+          "steam_total": 1436,
+          "title": "Higurashi When They Cry Hou - Ch.3 Tatarigoroshi"
+        }
+      ],
+      "total": 4580
+    },
+    "2017": {
+      "both": 479,
+      "ranked": 801,
+      "scored": 2645,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q134965651",
+          "quality_score": 98.7,
+          "steam_total": 3520,
+          "title": "planetarian HD"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q30899159",
+          "quality_score": 98.27,
+          "steam_total": 4548,
+          "title": "Touhou Tenkuushou ~ Hidden Star in Four Seasons"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q106645175",
+          "quality_score": 98.02,
+          "steam_total": 22055,
+          "title": "Vertical Take Off and Landing VR"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q65051087",
+          "quality_score": 98.02,
+          "steam_total": 1744,
+          "title": "Aokana - Extra 1"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q120751031",
+          "quality_score": 97.38,
+          "steam_total": 1241,
+          "title": "Higurashi When They Cry Hou - Ch. 5 Meakashi"
+        }
+      ],
+      "total": 6077
+    },
+    "2018": {
+      "both": 489,
+      "ranked": 815,
+      "scored": 2696,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q112132374",
+          "quality_score": 98.47,
+          "steam_total": 6187,
+          "title": "Epic Battle Fantasy 5"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q54958940",
+          "quality_score": 98.43,
+          "steam_total": 18496,
+          "title": "The Room: Old Sins"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q63224918",
+          "quality_score": 98.36,
+          "steam_total": 1322,
+          "title": "Flowers -Le volume sur ete-"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q58045522",
+          "quality_score": 98.03,
+          "steam_total": 145828,
+          "title": "Deltarune"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q120751035",
+          "quality_score": 97.96,
+          "steam_total": 1059,
+          "title": "Higurashi When They Cry Hou - Ch.6 Tsumihoroboshi"
+        }
+      ],
+      "total": 7617
+    },
+    "2019": {
+      "both": 501,
+      "ranked": 813,
+      "scored": 2474,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q111591428",
+          "quality_score": 98.69,
+          "steam_total": 13852,
+          "title": "Our Life: Beginnings & Always"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q96418507",
+          "quality_score": 98.49,
+          "steam_total": 14684,
+          "title": "Grimm's Hollow"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q111541635",
+          "quality_score": 98.04,
+          "steam_total": 2025,
+          "title": "9-nine-:Episode 2"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q122308347",
+          "quality_score": 97.91,
+          "steam_total": 5819,
+          "title": "Kindergarten 2"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q122341795",
+          "quality_score": 97.89,
+          "steam_total": 7171,
+          "title": "Gravitas"
+        }
+      ],
+      "total": 6856
+    },
+    "2020": {
+      "both": 471,
+      "ranked": 893,
+      "scored": 2899,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q98323514",
+          "quality_score": 98.68,
+          "steam_total": 60212,
+          "title": "The Henry Stickmin Collection"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q106859276",
+          "quality_score": 98.45,
+          "steam_total": 6502,
+          "title": "Hoshizora Tetsudou to Shiro no Tabi"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q122378954",
+          "quality_score": 98.37,
+          "steam_total": 4472,
+          "title": "The Supper"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q130754666",
+          "quality_score": 98.02,
+          "steam_total": 1397,
+          "title": "像素女友"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q63224920",
+          "quality_score": 97.88,
+          "steam_total": 782,
+          "title": "Flowers -Le volume sur automne-"
+        }
+      ],
+      "total": 8447
+    },
+    "2021": {
+      "both": 515,
+      "ranked": 923,
+      "scored": 3114,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q130751786",
+          "quality_score": 99.15,
+          "steam_total": 5961,
+          "title": "Project Kat - Paper Lily Prologue"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q142313079",
+          "quality_score": 99.06,
+          "steam_total": 2535,
+          "title": "Aventura Copilului Albastru și Urât"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q114905157",
+          "quality_score": 98.75,
+          "steam_total": 5080,
+          "title": "Purrgatory"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q142313002",
+          "quality_score": 98.62,
+          "steam_total": 4550,
+          "title": "Word Game: Episode 0"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q112125305",
+          "quality_score": 98.53,
+          "steam_total": 33350,
+          "title": "Touhou Mystia's Izakaya"
+        }
+      ],
+      "total": 10404
+    },
+    "2022": {
+      "both": 523,
+      "ranked": 896,
+      "scored": 3410,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q117713313",
+          "quality_score": 99.06,
+          "steam_total": 4564,
+          "title": "A Castle Full of Cats"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q113098636",
+          "quality_score": 98.97,
+          "steam_total": 41022,
+          "title": "HoloCure - Save the Fans!"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q122386746",
+          "quality_score": 98.86,
+          "steam_total": 2262,
+          "title": "Dialtown: Phone Dating Sim"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q122384101",
+          "quality_score": 98.73,
+          "steam_total": 2736,
+          "title": "The Upturned"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q122379631",
+          "quality_score": 98.7,
+          "steam_total": 2134,
+          "title": "Aokana - Four Rhythms Across the Blue - EXTRA2"
+        }
+      ],
+      "total": 11549
+    },
+    "2023": {
+      "both": 518,
+      "ranked": 943,
+      "scored": 3780,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q124050637",
+          "quality_score": 99.29,
+          "steam_total": 10524,
+          "title": "Cats Hidden in Jingle Jam"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q125353051",
+          "quality_score": 99.2,
+          "steam_total": 13481,
+          "title": "Papa's Freezeria Deluxe"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q120693586",
+          "quality_score": 98.86,
+          "steam_total": 18155,
+          "title": "Cats Hidden in Paris"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q124050703",
+          "quality_score": 98.74,
+          "steam_total": 4734,
+          "title": "Picayune Dreams"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q120670264",
+          "quality_score": 98.65,
+          "steam_total": 9070,
+          "title": "Steam Engine Simulator"
+        }
+      ],
+      "total": 12886
+    },
+    "2024": {
+      "both": 485,
+      "ranked": 1088,
+      "scored": 4542,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q142312095",
+          "quality_score": 99.37,
+          "steam_total": 7471,
+          "title": "Shiina Taki's Decameron"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q126278198",
+          "quality_score": 99.36,
+          "steam_total": 13401,
+          "title": "The WereCleaner"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q126697166",
+          "quality_score": 99.28,
+          "steam_total": 1233,
+          "title": "The Thief, the Witch, the Toad, and the Mushroom."
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q126692846",
+          "quality_score": 99.25,
+          "steam_total": 2499,
+          "title": "A Tower Full of Cats"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q126695723",
+          "quality_score": 99.04,
+          "steam_total": 9105,
+          "title": "Paper Lily - Chapter 1"
+        }
+      ],
+      "total": 16679
+    },
+    "2025": {
+      "both": 446,
+      "ranked": 999,
+      "scored": 4031,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q135071332",
+          "quality_score": 99.33,
+          "steam_total": 4741,
+          "title": "Kabuto Park"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q135073807",
+          "quality_score": 99.27,
+          "steam_total": 10511,
+          "title": "Poco"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q142313153",
+          "quality_score": 99.15,
+          "steam_total": 1627,
+          "title": "Mahouteq!"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q135046159",
+          "quality_score": 99.09,
+          "steam_total": 4913,
+          "title": "Strange Jigsaws"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q135079959",
+          "quality_score": 98.92,
+          "steam_total": 2397,
+          "title": "Ye Guild Clerk!"
+        }
+      ],
+      "total": 12815
+    },
+    "2026": {
+      "both": 233,
+      "ranked": 755,
+      "scored": 2811,
+      "top5": [
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q135058236",
+          "quality_score": 99.56,
+          "steam_total": 12129,
+          "title": "Creature Kitchen"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q142313037",
+          "quality_score": 99.53,
+          "steam_total": 2947,
+          "title": "20 More, Somehow Even Smaller, Mazes"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q142220176",
+          "quality_score": 99.41,
+          "steam_total": 1344,
+          "title": "Milki Delivery"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q142313134",
+          "quality_score": 99.04,
+          "steam_total": 1546,
+          "title": "Mesmalie"
+        },
+        {
+          "confidence": "medium",
+          "critic_score": "",
+          "id": "Q135045711",
+          "quality_score": 99.03,
+          "steam_total": 10744,
+          "title": "Endacopia"
+        }
+      ],
+      "total": 5336
+    }
+  }
+}
