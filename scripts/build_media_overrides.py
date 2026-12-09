@@ -128,5 +128,85 @@ for y,id,note in [
 ]:
     assert any(r[2]==id for r in pool[y]),(y,id)
     patch.setdefault(y,{})[id]={'video':None,'note':note}
+# v0.35: confirmed title variants; preserve the selection identities.
+for y,id,t,a in [
+ ('1951','kp2CU6x3Ewk','Aladim','Isaura Garcia'),
+ ('1956','A5FETSuHHcw','Ventura Distante','Carlos Gonzaga'),
+ ('1956','5LfAoz4bGjo','Tomo y Obligo','Albertinho Fortuna'),
+ ('1965','5YvYOaSIGpw','Carro do Papai','Ed Wilson'),
+ ('1971','N9N1ymZObCg','É Impossível Acreditar Que Perdi Você','Márcio Greyck'),
+ ('1974','DUM0BbrdwTE','Disritmia','Martinho da Vila'),
+ ('1978','xjt9Naoh4is',"I'm Sagittarius",'Roberta Kelly'),
+ ('2011','JVHaN0FGFEc',"I'm Into You",'Jennifer Lopez feat. Lil Wayne'),
+ ('2022','zhaTkKdovgM','50%','Naiara Azevedo feat. Marília Mendonça')
+]:
+    assert any(r[2]==id for r in pool[y]),(y,id)
+    patch.setdefault(y,{})[id]={'title':t,'artist':a,'note':'Variante de título ou crédito conforme metadados. O vídeo pode ser ao vivo ou de outra edição; ano e gravação exata não confirmados.'}
+# v0.36: clear metadata variants and explicit wrong-recording exclusions.
+for y,id,t,a in [
+ ('1951','ZmGmusM4_pQ','Harbor Lights','Ken Griffin'),
+ ('1954','Qx8_f__EZw8','Granada','Frankie Laine'),
+ ('1956','818sPNoF2cw','Treze de Maio','Moreno e Moreninho'),
+ ('1956','5p2k55F-uag','Only You','The Platters'),
+ ('1962','JgjE9ROyabM','Onde Estás Coração','Rinaldo Calheiros & Silvana'),
+ ('1964','agjMlvueaPI','O Relógio','Adilson Ramos'),
+ ('1964','oG2thj58ITE','Juca do Braz','Leila Silva'),
+ ('1965','Xu9bxPuuAH4','Jerônimo','Os Incríveis'),
+ ('1968','SoFZPzRMiEs','São São Paulo','Tom Zé'),
+ ('1969','p_K6cuC_Qdk','Trains & Boats & Planes','The Box Tops'),
+ ('1969','9HrgRrJatWo','Levanta a Cabeça','Osvaldo Nunes'),
+ ('1970','xLy2SaSQAtA','Instant Karma!','John Lennon'),
+ ('1970','YYRDvIjj5Mk','Não Quero Nem Saber','Manhoso'),
+ ('1970','Eucp9qqKG0o',"Baby, I'm For Real",'The Originals'),
+ ('1971','BDbdVOYDDc4','Último Romântico','Agnaldo Timóteo'),
+ ('1971','bfLeePqwPk0','Ei, Meu Pai','Demétrius'),
+ ('1973','5RemAqe5L4I','No More Trouble','Sharif Dean'),
+ ('1975','zuPRK--xjnk','Miracle','The Stylistics'),
+ ('1976','9dAbyPXtV_E','Tenderness','The Twins'),
+ ('1979','z5NbDPI6_xk',"I'd Rather Hurt Myself",'Randy Brown'),
+ ('1981','7skQvj-aBV8','Stars On 45','Stars On 45'),
+ ('1981','s07ecafQRcQ','Meu Bem, Meu Mal','Gal Costa'),
+ ('1984','DQ32BbwQC_k','Eva','Umberto Tozzi'),
+ ('1984','SgUDtMlzmew','Veneno','Marina Lima'),
+ ('1985','CIinuKoeypo','Só Pra O Vento','Ritchie'),
+ ('1986','0IDYkO5JFWU','Casa','Lulu Santos'),
+ ('1986','l1DIV8V_zwQ','Maria Magdalena','Sandra'),
+ ('1993','kZzBd41NuZw','Boom Shack-A-Lak','Apache Indian'),
+ ('1993','QbW3oX_wDaM','Essa Tal Felicidade','Tim Maia'),
+ ('1995','TsY9XTKW-H8','Trilhas','Guilherme Arantes'),
+ ('1999','mdBnm0pUiYk','Garçom','Reginaldo Rossi'),
+ ('2000','jJJH08kkuc0','Tchan na Selva','É o Tchan'),
+ ('2005','1Q_sKsUh4jo','Além da Onda','Cidade Negra'),
+ ('2009','SQDLAWPCuIQ',"I'm So Paid",'Akon'),
+ ('2009','6mEx9FtuN0k','Dead & Gone','T.I. feat. Justin Timberlake'),
+ ('2011','HpH1Lk22WsE','Volta pro Meu Coração','João Carreiro e Capataz'),
+ ('2011','EPo5wWmKEaI','Give Me Everything','Pitbull feat. Ne-Yo, Afrojack, Nayer'),
+ ('2011','LQl45BaZmrw','Tchubirabirom','Parangolé'),
+ ('2012','3jNlIGDRkvQ','Blow Me','P!nk'),
+ ('2015','9xzTycDOV_A','Mais Amor Menos Saudade','Ricardo Barbosa'),
+ ('2016','JB5japtUoD8','Não Existe Amor Sem Briga','Israel & Rodolffo'),
+ ('2016','WrJp0C3LWXs','Sobre Você e Eu','Anselmo & Rafael'),
+ ('2020','dUVwwRIsEtQ','O Brasil Tem Que Te Ver','Turma do Pagode feat. Kevinho'),
+ ('2021','KPM_BYl-EaQ','Watermelon Sugar','Harry Styles'),
+ ('2022','T1r8p2VTU8k','Um Sonhador / Não Precisa / Não Aprendi a Dizer Adeus','Lauana Prado'),
+ ('2022','SsVhRfEH3Iw','Ferra Minha Vida','Raffa Torres'),
+ ('2022','wa5gkHMqbls','As It Was','Harry Styles'),
+ ('2024','Rl5PfqGSUIM','O Que É Que Eu Sou Pra Você','Thiago Carvalho'),
+ ('2025','sJlcbJYO0ts','À Moda Antiga','Breno Ferreira, Léo Foguete, Alexandre Pires')
+]:
+    assert any(r[2]==id for r in pool[y]),(y,id)
+    patch.setdefault(y,{})[id]={'title':t,'artist':a,'note':'Variante de título ou crédito conforme metadados; ano e edição exata não confirmados.'}
+for y,id,note in [
+ ('1966','mzOmP9SvVi4','O vídeo aponta para Eu Te Agradeço, de Silvio Cesar, não Eu te amo, de José Ricardo. Mantida busca externa.'),
+ ('1967','eN1X7fNgwaA','O vídeo aponta para o LP completo de João Dias, não a faixa isolada. Mantida busca externa.'),
+ ('1972','27dCoilky1Q','O título do vídeo é Quem Vê Cara Não Vê Coração, não Casa e Comida. Mantida busca externa.'),
+ ('1973','5IDxhhg4nyg','O vídeo aponta para a trilha sonora completa de Cavalo de Aço, não a faixa isolada. Mantida busca externa.'),
+ ('1975','0ir1qkPXPVM','O vídeo aponta para Prisoner de Miley Cyrus e Dua Lipa, não a gravação de Paul Jones. Mantida busca externa.'),
+ ('1988','0NVTpBlr0bY','O título do vídeo é Só Nós Dois, não Sonhos. Mantida busca externa.'),
+ ('1993','PcFZnbN8ytE','O vídeo aponta para um comercial do LP Olho no Olho, não a música isolada. Mantida busca externa.')
+]:
+    assert any(r[2]==id for r in pool[y]),(y,id)
+    patch.setdefault(y,{})[id]={'video':None,'note':note}
+patch['1999']['mdBnm0pUiYk']['note']='Preservado o título Garçom da fonte; o vídeo usa a grafia Garçon. Correspondência mantida em revisão.'
 (root/'public/media-overrides.json').write_text(json.dumps(patch,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 print('PLACEHOLDER IDS',len(placeholders),'affected entries',sum(v.get('video','') is None for rows in patch.values() for v in rows.values()),'total corrections',sum(map(len,patch.values())))

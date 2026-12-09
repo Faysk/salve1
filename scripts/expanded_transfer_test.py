@@ -58,6 +58,14 @@ with sync_playwright() as p:
         failure.wait_for_function("document.getElementById('status').textContent.includes('Não foi possível carregar')")
         assert json.loads(failure.evaluate("localStorage.getItem('salve1:v2')"))==full
         failure.close()
+        failure=browser.new_page()
+        failure.route('https://**/*',lambda route:route.abort())
+        failure.route('**/pool-media-status.json',lambda route:route.fulfill(status=503,body='unavailable'))
+        failure.add_init_script("localStorage.setItem('salve1:v2',"+json.dumps(json.dumps(full))+")")
+        failure.goto(url)
+        failure.wait_for_function("document.getElementById('status').textContent.includes('Não foi possível carregar')")
+        assert json.loads(failure.evaluate("localStorage.getItem('salve1:v2')"))==full
+        failure.close()
         assert not errors,errors
         print('PASS',w,'77 expanded choices, share, backup/restore, HTML, ranking, failed catalogue load preserves selection',flush=True)
     browser.close()
