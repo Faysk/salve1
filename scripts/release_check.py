@@ -6,6 +6,9 @@ def sha(b):return hashlib.sha256(b).hexdigest()
 def snapshot():
     return {p.name:sha(p.read_bytes()) for p in sorted(public.iterdir()) if p.is_file() and p.name!='release.json' and not p.name.startswith('_')}
 def validate():
+    games_index=public/"games"/"catalog-index.json"
+    if games_index.exists():
+        assert not json.loads(games_index.read_text(encoding="utf-8-sig")).get("prototype"),"Games prototype must not be deployed"
     cat=json.loads((public/'catalog.json').read_text(encoding='utf-8'))
     ev=json.loads((public/'evidence.json').read_text(encoding='utf-8'))
     identity=json.loads((root/'docs/catalog-identity.json').read_text(encoding='utf-8'))
@@ -117,3 +120,4 @@ elif args.mode=='check':
     assert json.loads(manifest.read_text(encoding='utf-8'))['files']==snapshot(),'Manifest stale'
     print('PASS manifest hashes',flush=True)
 else:verify_remote()
+
