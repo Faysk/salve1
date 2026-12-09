@@ -1,0 +1,2578 @@
+[
+  {
+    "id": "Q4037583",
+    "title": "Dragon Age: Inquisition",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 81.91,
+    "confidence": "high",
+    "critic_score": 86.0,
+    "steam_reviews": 21753,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4037583",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Age%3A_Inquisition",
+      "igdb": "https://www.igdb.com/games/dragon-age-inquisition",
+      "steam": "https://store.steampowered.com/app/1222690",
+      "mobygames": "https://www.mobygames.com/game/70317"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dragon Age Inquisition.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dragon_Age_Inquisition.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q15709637",
+    "title": "Middle-earth: Shadow of Mordor",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 88.01,
+    "confidence": "high",
+    "critic_score": 85.0,
+    "steam_reviews": 98270,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15709637",
+      "wikipedia": "https://en.wikipedia.org/wiki/Middle-earth%3A_Shadow_of_Mordor",
+      "igdb": "https://www.igdb.com/games/middle-earth-shadow-of-mordor",
+      "steam": "https://store.steampowered.com/app/241930",
+      "mobygames": "https://www.mobygames.com/game/68721"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q13427106",
+    "title": "Mario Kart 8",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 85.5,
+    "confidence": "medium",
+    "critic_score": 85.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q13427106",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+      "igdb": "https://www.igdb.com/games/mario-kart-8"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Mario Kart 8 - Monochrome logo (1).svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Kart_8_-_Monochrome_logo_(1).svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q3702740",
+    "title": "Dark Souls II",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 88.05,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 47031,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3702740",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dark_Souls_II",
+      "igdb": "https://www.igdb.com/games/dark-souls-ii",
+      "steam": "https://store.steampowered.com/app/236430"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q210275",
+    "title": "Destiny",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 75.0,
+    "confidence": "medium",
+    "critic_score": 75.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q210275",
+      "wikipedia": "https://en.wikipedia.org/wiki/Destiny_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/destiny",
+      "mobygames": "https://www.mobygames.com/game/68327"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Destiny Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Destiny_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q15613717",
+    "title": "Alien: Isolation",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 85.24,
+    "confidence": "high",
+    "critic_score": 80.0,
+    "steam_reviews": 67830,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15613717",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alien%3A_Isolation",
+      "igdb": "https://www.igdb.com/games/alien-isolation",
+      "steam": "https://store.steampowered.com/app/214490",
+      "mobygames": "https://www.mobygames.com/game/68903"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "H.R. Giger’s Xenomorph (Ank Kumar ) 04.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:H.R._Giger%E2%80%99s_Xenomorph_(Ank_Kumar_)_04.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Alien Isolation logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Alien_Isolation_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q16267631",
+    "title": "The Binding of Isaac: Rebirth",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.7,
+    "confidence": "high",
+    "critic_score": 88.5,
+    "steam_reviews": 474638,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q17679679",
+        "name": "New Nintendo 3DS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16267631",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac%3A_Rebirth",
+      "igdb": "https://www.igdb.com/games/the-binding-of-isaac-rebirth",
+      "steam": "https://store.steampowered.com/app/250900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Binding of Isaac logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Binding_of_Isaac_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17182448",
+    "title": "Halo: The Master Chief Collection",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.58,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 265176,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17182448",
+      "wikipedia": "https://en.wikipedia.org/wiki/Halo%3A_The_Master_Chief_Collection",
+      "igdb": "https://www.igdb.com/games/halo-the-master-chief-collection",
+      "steam": "https://store.steampowered.com/app/976730",
+      "mobygames": "https://www.mobygames.com/game/69673"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Halo MCC banner.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Halo_MCC_banner.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124066642",
+    "title": "Hidden in Plain Sight",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.51,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 987,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124066642",
+      "igdb": "https://www.igdb.com/games/hidden-in-plain-sight",
+      "steam": "https://store.steampowered.com/app/303590",
+      "mobygames": "https://www.mobygames.com/game/140102"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15553298",
+    "title": "Monument Valley",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.06,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9023,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15553298",
+      "wikipedia": "https://en.wikipedia.org/wiki/Monument_Valley_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/monument-valley",
+      "steam": "https://store.steampowered.com/app/1927720"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Monument Valley basic.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Monument_Valley_basic.svg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q19824819",
+    "title": "One Finger Death Punch",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.84,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 16345,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q19824819",
+      "wikipedia": "https://en.wikipedia.org/wiki/One_Finger_Death_Punch",
+      "igdb": "https://www.igdb.com/games/one-finger-death-punch",
+      "steam": "https://store.steampowered.com/app/264200",
+      "mobygames": "https://www.mobygames.com/game/65754"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q63892894",
+    "title": "Princess Remedy in a World of Hurt",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.62,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2924,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q63892894",
+      "igdb": "https://www.igdb.com/games/princess-remedy-in-a-world-of-hurt",
+      "steam": "https://store.steampowered.com/app/407900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q76689831",
+    "title": "The Expendabros",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.2,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 18270,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q76689831",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Expendabros",
+      "igdb": "https://www.igdb.com/games/the-expendabros",
+      "steam": "https://store.steampowered.com/app/312990",
+      "mobygames": "https://www.mobygames.com/game/69956"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q114881647",
+    "title": "Chicken Invaders 4",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.92,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 629,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q114881647",
+      "igdb": "https://www.igdb.com/games/chicken-invaders-4",
+      "steam": "https://store.steampowered.com/app/301300",
+      "mobygames": "https://www.mobygames.com/game/109549"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q60764538",
+    "title": "Hexcells",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.89,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5957,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q60764538",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hexcells",
+      "igdb": "https://www.igdb.com/games/hexcells",
+      "steam": "https://store.steampowered.com/app/265890"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q70829063",
+    "title": "Hexcells Infinite",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.84,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4726,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q70829063",
+      "igdb": "https://www.igdb.com/games/hexcells-infinite",
+      "steam": "https://store.steampowered.com/app/304410",
+      "mobygames": "https://www.mobygames.com/game/70368"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q31970514",
+    "title": "Epic Battle Fantasy 4",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.77,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3354,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q31970514",
+      "igdb": "https://www.igdb.com/games/epic-battle-fantasy-4",
+      "steam": "https://store.steampowered.com/app/265610",
+      "mobygames": "https://www.mobygames.com/game/82719"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7043922",
+    "title": "NoLimits 2 Roller Coaster Simulation",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.63,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1699,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7043922",
+      "igdb": "https://www.igdb.com/games/no-limits-2",
+      "steam": "https://store.steampowered.com/app/301320",
+      "mobygames": "https://www.mobygames.com/game/131333"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22344573",
+    "title": "Don't Starve Together",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 94.88,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 552436,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22344573",
+      "igdb": "https://www.igdb.com/games/dont-starve-together",
+      "steam": "https://store.steampowered.com/app/322330",
+      "mobygames": "https://www.mobygames.com/game/83253"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q19057897",
+    "title": "The Last of Us Remastered",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 94.0,
+    "confidence": "medium",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q19057897",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Last_of_Us_Remastered",
+      "igdb": "https://www.igdb.com/games/the-last-of-us-remastered"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Last of Us Remastered logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Last_of_Us_Remastered_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3233480",
+    "title": "Bayonetta 2",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3233480",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bayonetta_2",
+      "igdb": "https://www.igdb.com/games/bayonetta-2",
+      "mobygames": "https://www.mobygames.com/game/70372"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q41359742",
+    "title": "Super Smash Bros. for Wii U",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q41359742",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Smash_Bros._for_Wii_U"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123158447",
+    "title": "Shovel Knight: Treasure Trove",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.58,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 16966,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123158447",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shovel_Knight%3A_Treasure_Trove",
+      "igdb": "https://www.igdb.com/games/shovel-knight-treasure-trove",
+      "steam": "https://store.steampowered.com/app/250760"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17501827",
+    "title": "Unturned",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 565736,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17501827",
+      "wikipedia": "https://en.wikipedia.org/wiki/Unturned",
+      "igdb": "https://www.igdb.com/games/unturned--1",
+      "steam": "https://store.steampowered.com/app/304930"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Unturned.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Unturned.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q13427374",
+    "title": "Shovel Knight",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.79,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 1021,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q13427374",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shovel_Knight",
+      "igdb": "https://www.igdb.com/games/shovel-knight",
+      "steam": "https://store.steampowered.com/app/589500"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Shovel Knight logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Shovel_Knight_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5284389",
+    "title": "Divinity: Original Sin",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.05,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 11925,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5284389",
+      "wikipedia": "https://en.wikipedia.org/wiki/Divinity%3A_Original_Sin",
+      "igdb": "https://www.igdb.com/games/divinity-original-sin",
+      "steam": "https://store.steampowered.com/app/230230",
+      "mobygames": "https://www.mobygames.com/game/66558"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q21039915",
+    "title": "Subnautica",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.24,
+    "confidence": "high",
+    "critic_score": 84.0,
+    "steam_reviews": 384710,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q21039915",
+      "wikipedia": "https://en.wikipedia.org/wiki/Subnautica",
+      "igdb": "https://www.igdb.com/games/subnautica",
+      "steam": "https://store.steampowered.com/app/264710",
+      "mobygames": "https://www.mobygames.com/game/77259"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Subnautica logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Subnautica_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q30897883",
+    "title": "Monster Hunter 4 Ultimate",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.5,
+    "confidence": "medium",
+    "critic_score": 88.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30897883",
+      "igdb": "https://www.igdb.com/games/monster-hunter-4-ultimate",
+      "mobygames": "https://www.mobygames.com/game/92997"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q106358489",
+    "title": "Out of the Park Baseball 15",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q106358489",
+      "igdb": "https://www.igdb.com/games/out-of-the-park-baseball-15",
+      "steam": "https://store.steampowered.com/app/272670"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126721203",
+    "title": "Gotta Protectors",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126721203",
+      "igdb": "https://www.igdb.com/games/gotta-protectors",
+      "mobygames": "https://www.mobygames.com/game/100495"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17156024",
+    "title": "Forza Horizon 2",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17156024",
+      "wikipedia": "https://en.wikipedia.org/wiki/Forza_Horizon_2",
+      "igdb": "https://www.igdb.com/games/forza-horizon-2",
+      "mobygames": "https://www.mobygames.com/game/68893"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q8262784",
+    "title": "Hearthstone",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q8262784",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hearthstone",
+      "igdb": "https://www.igdb.com/games/hearthstone"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Pyrkon 2018 Heartstone Cosplay.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pyrkon_2018_Heartstone_Cosplay.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16743212",
+    "title": "This War of Mine",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.31,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 98394,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16743212",
+      "wikipedia": "https://en.wikipedia.org/wiki/This_War_of_Mine",
+      "igdb": "https://www.igdb.com/games/this-war-of-mine",
+      "steam": "https://store.steampowered.com/app/282070",
+      "mobygames": "https://www.mobygames.com/game/70551"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q92203899",
+    "title": "Metro 2033 Redux",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.29,
+    "confidence": "medium",
+    "critic_score": 84.0,
+    "steam_reviews": 146433,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q92203899",
+      "igdb": "https://www.igdb.com/games/metro-2033-redux",
+      "steam": "https://store.steampowered.com/app/286690",
+      "mobygames": "https://www.mobygames.com/game/68065"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20714333",
+    "title": "AdVenture Capitalist",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 87.25,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 60744,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20714333",
+      "wikipedia": "https://en.wikipedia.org/wiki/AdVenture_Capitalist",
+      "igdb": "https://www.igdb.com/games/adventure-capitalist",
+      "steam": "https://store.steampowered.com/app/346900",
+      "mobygames": "https://www.mobygames.com/game/74081"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15934711",
+    "title": "A Hat in Time",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 86.81,
+    "confidence": "high",
+    "critic_score": 79.5,
+    "steam_reviews": 53649,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15934711",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Hat_in_Time",
+      "igdb": "https://www.igdb.com/games/a-hat-in-time",
+      "steam": "https://store.steampowered.com/app/253230",
+      "mobygames": "https://www.mobygames.com/game/99343"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q107526503",
+    "title": "TRI: Of Friendship and Madness",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.5,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 513,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q107526503",
+      "igdb": "https://www.igdb.com/games/tri-of-friendship-and-madness",
+      "steam": "https://store.steampowered.com/app/293660"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2357719",
+    "title": "Smite",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.97,
+    "confidence": "high",
+    "critic_score": 82.5,
+    "steam_reviews": 119866,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      },
+      {
+        "id": "Q99582374",
+        "name": "Amazon Luna"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2357719",
+      "wikipedia": "https://en.wikipedia.org/wiki/Smite_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/smite",
+      "steam": "https://store.steampowered.com/app/386360",
+      "mobygames": "https://www.mobygames.com/game/71180"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Smite logo simplified.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Smite_logo_simplified.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15733337",
+    "title": "Age of Wonders III",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 79.44,
+    "confidence": "high",
+    "critic_score": 81.0,
+    "steam_reviews": 13356,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15733337",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Wonders_III",
+      "igdb": "https://www.igdb.com/games/age-of-wonders-iii",
+      "steam": "https://store.steampowered.com/app/226840",
+      "mobygames": "https://www.mobygames.com/game/65265"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17385447",
+    "title": "Insurgency",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.68,
+    "confidence": "medium",
+    "critic_score": 70.0,
+    "steam_reviews": 124478,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17385447",
+      "wikipedia": "https://en.wikipedia.org/wiki/Insurgency_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/insurgency",
+      "steam": "https://store.steampowered.com/app/222880"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Insurgency Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Insurgency_Logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18052744",
+    "title": "A Bird Story",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 78.39,
+    "confidence": "medium",
+    "critic_score": 74.0,
+    "steam_reviews": 10876,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18052744",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Bird_Story",
+      "igdb": "https://www.igdb.com/games/a-bird-story",
+      "steam": "https://store.steampowered.com/app/327410",
+      "mobygames": "https://www.mobygames.com/game/73533"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4980843",
+    "title": "Elite Dangerous",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.34,
+    "confidence": "high",
+    "critic_score": 79.0,
+    "steam_reviews": 108838,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4980843",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elite_Dangerous",
+      "igdb": "https://www.igdb.com/games/elite-dangerous",
+      "steam": "https://store.steampowered.com/app/359320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1188904",
+    "title": "The Elder Scrolls Online",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.75,
+    "confidence": "high",
+    "critic_score": 74.0,
+    "steam_reviews": 162420,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1188904",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_Online",
+      "igdb": "https://www.igdb.com/games/the-elder-scrolls-online",
+      "steam": "https://store.steampowered.com/app/306130",
+      "mobygames": "https://www.mobygames.com/game/65271"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Elder Scrolls Online logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Elder_Scrolls_Online_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q12579896",
+    "title": "The Sims 4",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.54,
+    "confidence": "high",
+    "critic_score": 70.0,
+    "steam_reviews": 204093,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q12579896",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Sims_4",
+      "igdb": "https://www.igdb.com/games/the-sims-4",
+      "steam": "https://store.steampowered.com/app/1222670"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "TheSims4NewLogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:TheSims4NewLogo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Sims 4 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sims_4_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Logo of The Sims 4.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_of_The_Sims_4.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q47044629",
+    "title": "VRChat",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 73.35,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 277531,
+    "platforms": [
+      {
+        "id": "Q124650763",
+        "name": "Meta Horizon OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q47044629",
+      "wikipedia": "https://en.wikipedia.org/wiki/VRChat",
+      "igdb": "https://www.igdb.com/games/vrchat",
+      "steam": "https://store.steampowered.com/app/438100"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "VRChat Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:VRChat_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22262001",
+    "title": "Brawlhalla",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 72.56,
+    "confidence": "medium",
+    "critic_score": 68.0,
+    "steam_reviews": 417675,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22262001",
+      "wikipedia": "https://en.wikipedia.org/wiki/Brawlhalla",
+      "igdb": "https://www.igdb.com/games/brawlhalla",
+      "steam": "https://store.steampowered.com/app/291550",
+      "mobygames": "https://www.mobygames.com/game/91446"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Brawlhalla Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brawlhalla_Logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15147454",
+    "title": "Akiba's Trip: Undead & Undressed",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 71.12,
+    "confidence": "high",
+    "critic_score": 62.0,
+    "steam_reviews": 3427,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15147454",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akiba%27s_Trip%3A_Undead_%26_Undressed",
+      "igdb": "https://www.igdb.com/games/akiba-s-trip-undead-undressed",
+      "steam": "https://store.steampowered.com/app/333980",
+      "mobygames": "https://www.mobygames.com/game/72896"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17989013",
+    "title": "Abyss Odyssey",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 65.23,
+    "confidence": "high",
+    "critic_score": 67.0,
+    "steam_reviews": 2540,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17989013",
+      "wikipedia": "https://en.wikipedia.org/wiki/Abyss_Odyssey",
+      "igdb": "https://www.igdb.com/games/abyss-odyssey",
+      "steam": "https://store.steampowered.com/app/255070",
+      "mobygames": "https://www.mobygames.com/game/79570"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Abyss Odyssey - Screenshot 06.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Abyss_Odyssey_-_Screenshot_06.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "Abyss Odyssey - Screenshot 01.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Abyss_Odyssey_-_Screenshot_01.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16970498",
+    "title": "Adventure Time: The Secret of the Nameless Kingdom",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 64.0,
+    "confidence": "low",
+    "critic_score": 64.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16970498",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_Time%3A_The_Secret_of_the_Nameless_Kingdom",
+      "igdb": "https://www.igdb.com/games/adventure-time-the-secret-of-the-nameless-kingdom",
+      "steam": "https://store.steampowered.com/app/298890",
+      "mobygames": "https://www.mobygames.com/game/78215"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15621213",
+    "title": "2014 FIFA World Cup Brazil",
+    "year": 2014,
+    "source_year": 2014,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15621213",
+      "wikipedia": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Brazil_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/2014-fifa-world-cup-brazil",
+      "mobygames": "https://www.mobygames.com/game/66180"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

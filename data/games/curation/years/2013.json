@@ -1,0 +1,2401 @@
+[
+  {
+    "id": "Q17452",
+    "title": "Grand Theft Auto V",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 94.0,
+    "confidence": "medium",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "shared_steam_id"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17452",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+      "igdb": "https://www.igdb.com/games/grand-theft-auto-v",
+      "steam": "https://store.steampowered.com/app/271590",
+      "mobygames": "https://www.mobygames.com/game/62275"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1986744",
+    "title": "The Last of Us",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 91.55,
+    "confidence": "medium",
+    "critic_score": 91.55,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1986744",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Last_of_Us_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-last-of-us",
+      "mobygames": "https://www.mobygames.com/game/60922"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Last of Us logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Last_of_Us_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2074746",
+    "title": "BioShock Infinite",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.68,
+    "confidence": "high",
+    "critic_score": 90.5,
+    "steam_reviews": 146330,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2074746",
+      "wikipedia": "https://en.wikipedia.org/wiki/BioShock_Infinite",
+      "igdb": "https://www.igdb.com/games/bioshock-infinite",
+      "steam": "https://store.steampowered.com/app/8870",
+      "mobygames": "https://www.mobygames.com/game/60152"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1757876",
+    "title": "Tomb Raider",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 89.4,
+    "confidence": "high",
+    "critic_score": 85.0,
+    "steam_reviews": 274487,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1757876",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tomb_Raider_%282013_video_game%29",
+      "igdb": "https://www.igdb.com/games/tomb-raider--2",
+      "steam": "https://store.steampowered.com/app/203160",
+      "mobygames": "https://www.mobygames.com/game/60034"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Tomb Raider (2013) zweifarbig.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Tomb_Raider_(2013)_zweifarbig.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q6052688",
+    "title": "Assassin's Creed IV: Black Flag",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 86.92,
+    "confidence": "high",
+    "critic_score": 86.0,
+    "steam_reviews": 78853,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6052688",
+      "wikipedia": "https://en.wikipedia.org/wiki/Assassin%27s_Creed_IV%3A_Black_Flag",
+      "igdb": "https://www.igdb.com/games/assassins-creed-iv-black-flag",
+      "steam": "https://store.steampowered.com/app/242050",
+      "mobygames": "https://www.mobygames.com/game/62288"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Assassin's Creed IV - Black Flag logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Assassin%27s_Creed_IV_-_Black_Flag_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q771541",
+    "title": "Dota 2",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 86.73,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": 2845080,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q771541",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dota_2",
+      "igdb": "https://www.igdb.com/games/dota-2",
+      "steam": "https://store.steampowered.com/app/570",
+      "mobygames": "https://www.mobygames.com/game/62741"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dota 2 - cropped logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dota_2_-_cropped_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q19581568",
+    "title": "RimWorld",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 97.86,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 251915,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q19581568",
+      "wikipedia": "https://en.wikipedia.org/wiki/RimWorld",
+      "igdb": "https://www.igdb.com/games/rimworld",
+      "steam": "https://store.steampowered.com/app/294100"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Rimworld logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rimworld_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16987803",
+    "title": "BeamNG.drive",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 97.19,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 436902,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16987803",
+      "wikipedia": "https://en.wikipedia.org/wiki/BeamNG.drive",
+      "igdb": "https://www.igdb.com/games/beamng-dot-drive",
+      "steam": "https://store.steampowered.com/app/284160",
+      "mobygames": "https://www.mobygames.com/game/84551"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "BeamNG.drive logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:BeamNG.drive_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16267780",
+    "title": "Age of Empires II: HD Edition",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality",
+      "wiki_attention"
+    ],
+    "quality_score": 95.83,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 103100,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16267780",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Empires_II%3A_HD_Edition",
+      "igdb": "https://www.igdb.com/games/age-of-empires-ii-hd-edition",
+      "steam": "https://store.steampowered.com/app/221380",
+      "mobygames": "https://www.mobygames.com/game/60252"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Age of Empires HD logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Age_of_Empires_HD_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q27700820",
+    "title": "Steins;Gate: Linear Bounded Phenogram",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.09,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2867,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q27700820",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steins%3BGate%3A_Linear_Bounded_Phenogram",
+      "igdb": "https://www.igdb.com/games/steins-gate-linear-bounded-phenogram",
+      "steam": "https://store.steampowered.com/app/930910",
+      "mobygames": "https://www.mobygames.com/game/99388"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5427938",
+    "title": "The Wolf Among Us",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.87,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 40425,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5427938",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Wolf_Among_Us",
+      "igdb": "https://www.igdb.com/games/the-wolf-among-us",
+      "steam": "https://store.steampowered.com/app/250320",
+      "mobygames": "https://www.mobygames.com/game/63185"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Wolf Among Us (2013) logo official (SGDB 9726).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Wolf_Among_Us_(2013)_logo_official_(SGDB_9726).png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16267792",
+    "title": "The Room Two",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.49,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 21961,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16267792",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Room_Two",
+      "igdb": "https://www.igdb.com/games/the-room-two",
+      "steam": "https://store.steampowered.com/app/425580"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q52293301",
+    "title": "Enigmatis 2: The Mists of Ravenwood",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.9,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1624,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q52293301",
+      "igdb": "https://www.igdb.com/games/enigmatis-2-the-mists-of-ravenwood",
+      "steam": "https://store.steampowered.com/app/284770",
+      "mobygames": "https://www.mobygames.com/game/80538"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3274141",
+    "title": "The Walking Dead: Season Two",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.58,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 34120,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1391641",
+        "name": "Ouya"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3274141",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Walking_Dead%3A_Season_Two",
+      "igdb": "https://www.igdb.com/games/the-walking-dead-season-two",
+      "steam": "https://store.steampowered.com/app/261030",
+      "mobygames": "https://www.mobygames.com/game/66066"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15103408",
+    "title": "Cookie Clicker",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.4,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 95041,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15103408",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cookie_Clicker",
+      "igdb": "https://www.igdb.com/games/cookie-clicker",
+      "steam": "https://store.steampowered.com/app/1454400",
+      "mobygames": "https://www.mobygames.com/game/65478"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Cookie Clicker logo 2023 black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Cookie_Clicker_logo_2023_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15916871",
+    "title": "Charlie Murder",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.74,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2983,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15916871",
+      "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Murder",
+      "igdb": "https://www.igdb.com/games/charlie-murder",
+      "steam": "https://store.steampowered.com/app/405290"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Charlie Murder screenshot 8.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_8.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "Charlie Murder screenshot 9.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_9.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "Charlie Murder screenshot 5.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_5.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3603390",
+    "title": "Project Zomboid",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 93.79,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 505936,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3603390",
+      "wikipedia": "https://en.wikipedia.org/wiki/Project_Zomboid",
+      "igdb": "https://www.igdb.com/games/project-zomboid",
+      "steam": "https://store.steampowered.com/app/108600"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q13426947",
+    "title": "Super Mario 3D World",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.5,
+    "confidence": "medium",
+    "critic_score": 93.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q13426947",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_3D_World",
+      "igdb": "https://www.igdb.com/games/super-mario-3d-world"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Super Mario 3D World logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_3D_World_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q14900378",
+    "title": "The Legend of Zelda: The Wind Waker HD",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q14900378",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_The_Wind_Waker_HD",
+      "igdb": "https://www.igdb.com/games/the-legend-of-zelda-the-wind-waker-hd",
+      "mobygames": "https://www.mobygames.com/game/67969"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Legend of Zelda The Wind Waker HD.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_The_Wind_Waker_HD.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16190030",
+    "title": "Geometry Dash",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 92.9,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 669720,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16190030",
+      "wikipedia": "https://en.wikipedia.org/wiki/Geometry_Dash",
+      "igdb": "https://www.igdb.com/games/geometry-dash",
+      "steam": "https://store.steampowered.com/app/322170"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Geometry Dash.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Geometry_Dash.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q14565978",
+    "title": "Papers, Please",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.72,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 81132,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q14565978",
+      "wikipedia": "https://en.wikipedia.org/wiki/Papers%2C_Please",
+      "igdb": "https://www.igdb.com/games/papers-please",
+      "steam": "https://store.steampowered.com/app/239030",
+      "mobygames": "https://www.mobygames.com/game/62666"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Papers Please - Title Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Papers_Please_-_Title_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7766240",
+    "title": "The Stanley Parable",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.38,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 45874,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7766240",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Stanley_Parable",
+      "igdb": "https://www.igdb.com/games/the-stanley-parable",
+      "steam": "https://store.steampowered.com/app/221910"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo The Stanley Parable.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_The_Stanley_Parable.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2255492",
+    "title": "Rayman Legends",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.96,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 12557,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2255492",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rayman_Legends",
+      "igdb": "https://www.igdb.com/games/rayman-legends",
+      "steam": "https://store.steampowered.com/app/242550",
+      "mobygames": "https://www.mobygames.com/game/64620"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2662707",
+    "title": "Pikmin 3",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2662707",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pikmin_3",
+      "igdb": "https://www.igdb.com/games/pikmin-3"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11300470",
+    "title": "The Legend of Zelda: A Link Between Worlds",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.5,
+    "confidence": "medium",
+    "critic_score": 88.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11300470",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_Between_Worlds",
+      "igdb": "https://www.igdb.com/games/the-legend-of-zelda-a-link-between-worlds",
+      "mobygames": "https://www.mobygames.com/game/62785"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Legend of Zelda A Link Between Worlds.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_A_Link_Between_Worlds.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5305045",
+    "title": "Dragon's Crown",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5305045",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dragon%27s_Crown",
+      "igdb": "https://www.igdb.com/games/dragon-s-crown"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7691755",
+    "title": "Tearaway",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7691755",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tearaway_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/tearaway",
+      "mobygames": "https://www.mobygames.com/game/75001"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "TearawayLogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:TearawayLogo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17013575",
+    "title": "Final Fantasy X/X-2 HD Remaster",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.95,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 24066,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17013575",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_X%2FX-2_HD_Remaster",
+      "igdb": "https://www.igdb.com/games/final-fantasy-x-slash-x-2-hd-remaster",
+      "steam": "https://store.steampowered.com/app/359870",
+      "mobygames": "https://www.mobygames.com/game/62684"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2625075",
+    "title": "Europa Universalis IV",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.5,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 135631,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2625075",
+      "wikipedia": "https://en.wikipedia.org/wiki/Europa_Universalis_IV",
+      "igdb": "https://www.igdb.com/games/europa-universalis-iv",
+      "steam": "https://store.steampowered.com/app/236850",
+      "mobygames": "https://www.mobygames.com/game/62023"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Europa Universalis IV logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Europa_Universalis_IV_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17988981",
+    "title": "A Dark Room",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 85.42,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 76,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17988981",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Dark_Room",
+      "igdb": "https://www.igdb.com/games/a-dark-room--1",
+      "steam": "https://store.steampowered.com/app/2460660",
+      "mobygames": "https://www.mobygames.com/game/65127"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "A dark room logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:A_dark_room_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q14838050",
+    "title": "Outlast",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.58,
+    "confidence": "high",
+    "critic_score": 75.0,
+    "steam_reviews": 142631,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q14838050",
+      "wikipedia": "https://en.wikipedia.org/wiki/Outlast",
+      "igdb": "https://www.igdb.com/games/outlast",
+      "steam": "https://store.steampowered.com/app/238320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3790509",
+    "title": "Path of Exile",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.32,
+    "confidence": "medium",
+    "critic_score": 79.5,
+    "steam_reviews": 251747,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3790509",
+      "wikipedia": "https://en.wikipedia.org/wiki/Path_of_Exile",
+      "igdb": "https://www.igdb.com/games/path-of-exile",
+      "steam": "https://store.steampowered.com/app/238960",
+      "mobygames": "https://www.mobygames.com/game/65225"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7156711",
+    "title": "Payday 2",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.96,
+    "confidence": "high",
+    "critic_score": 77.0,
+    "steam_reviews": 677107,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7156711",
+      "wikipedia": "https://en.wikipedia.org/wiki/Payday_2",
+      "igdb": "https://www.igdb.com/games/payday-2",
+      "steam": "https://store.steampowered.com/app/218620",
+      "mobygames": "https://www.mobygames.com/game/61717"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Payday 2.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Payday_2.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15665645",
+    "title": "140",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 80.19,
+    "confidence": "medium",
+    "critic_score": 72.0,
+    "steam_reviews": 4710,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15665645",
+      "wikipedia": "https://en.wikipedia.org/wiki/140_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/140",
+      "steam": "https://store.steampowered.com/app/242820",
+      "mobygames": "https://www.mobygames.com/game/66660"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "140 (video game) Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:140_(video_game)_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q676123",
+    "title": "ARMA 3",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.64,
+    "confidence": "medium",
+    "critic_score": 72.44,
+    "steam_reviews": 297080,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q676123",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arma_3",
+      "igdb": "https://www.igdb.com/games/arma-3",
+      "steam": "https://store.steampowered.com/app/107410"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "ArmA 3 Logo (Black Transparent) (SVG).svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:ArmA_3_Logo_(Black_Transparent)_(SVG).svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7969348",
+    "title": "Warframe",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.93,
+    "confidence": "high",
+    "critic_score": 73.0,
+    "steam_reviews": 684790,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7969348",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warframe",
+      "igdb": "https://www.igdb.com/games/warframe",
+      "steam": "https://store.steampowered.com/app/230410",
+      "mobygames": "https://www.mobygames.com/game/65285"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "WarframeLogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:WarframeLogo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q10896671",
+    "title": "Assetto Corsa",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.56,
+    "confidence": "high",
+    "critic_score": 69.0,
+    "steam_reviews": 177037,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q10896671",
+      "wikipedia": "https://en.wikipedia.org/wiki/Assetto_Corsa",
+      "igdb": "https://www.igdb.com/games/assetto-corsa",
+      "steam": "https://store.steampowered.com/app/244210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Assetto Corsa Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Assetto_Corsa_Logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q14753828",
+    "title": "7 Days to Die",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 59.07,
+    "confidence": "high",
+    "critic_score": 40.5,
+    "steam_reviews": 405629,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q14753828",
+      "wikipedia": "https://en.wikipedia.org/wiki/7_Days_to_Die",
+      "igdb": "https://www.igdb.com/games/7-days-to-die",
+      "steam": "https://store.steampowered.com/app/251570"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q10279881",
+    "title": "DayZ",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 55.79,
+    "confidence": "medium",
+    "critic_score": 41.0,
+    "steam_reviews": 475069,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q10279881",
+      "wikipedia": "https://en.wikipedia.org/wiki/DayZ_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/dayz",
+      "steam": "https://store.steampowered.com/app/221100",
+      "mobygames": "https://www.mobygames.com/game/63155"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "DayZ.webp",
+        "source_page": "https://commons.wikimedia.org/wiki/File:DayZ.webp",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16001915",
+    "title": "Adventure Time: Explore the Dungeon Because I Don't Know!",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 39.5,
+    "confidence": "medium",
+    "critic_score": 39.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16001915",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_Time%3A_Explore_the_Dungeon_Because_I_Don%27t_Know%21",
+      "igdb": "https://www.igdb.com/games/adventure-time-explore-the-dungeon-because-i-don-t-know",
+      "steam": "https://store.steampowered.com/app/243560",
+      "mobygames": "https://www.mobygames.com/game/91443"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20031725",
+    "title": "Air Conflicts: Vietnam",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 34.54,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 339,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20031725",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Conflicts%3A_Vietnam",
+      "igdb": "https://www.igdb.com/games/air-conflicts-vietnam",
+      "steam": "https://store.steampowered.com/app/233210",
+      "mobygames": "https://www.mobygames.com/game/82871"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16740899",
+    "title": "4 Pics 1 Word",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16740899",
+      "wikipedia": "https://en.wikipedia.org/wiki/4_Pics_1_Word",
+      "igdb": "https://www.igdb.com/games/4-pics-1-word",
+      "mobygames": "https://www.mobygames.com/game/232532"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2756880",
+    "title": "A Good Librarian Like a Good Shepherd",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2756880",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Good_Librarian_Like_a_Good_Shepherd",
+      "igdb": "https://www.igdb.com/games/a-good-librarian-like-a-good-shepherd"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2826525",
+    "title": "Age of Wulin",
+    "year": 2013,
+    "source_year": 2013,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2826525",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Wushu",
+      "igdb": "https://www.igdb.com/games/age-of-wulin",
+      "mobygames": "https://www.mobygames.com/game/61905"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

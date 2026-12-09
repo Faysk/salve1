@@ -1,0 +1,1592 @@
+[
+  {
+    "id": "Q853143",
+    "title": "Super Mario World",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 97.0,
+    "confidence": "low",
+    "critic_score": 97.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q17679679",
+        "name": "New Nintendo 3DS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q909092",
+        "name": "Nintendo Super System"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q853143",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_World",
+      "igdb": "https://www.igdb.com/games/super-mario-world"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Super Mario World box logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_World_box_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1198491",
+    "title": "F-Zero",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 93.5,
+    "confidence": "low",
+    "critic_score": 93.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1198491",
+      "wikipedia": "https://en.wikipedia.org/wiki/F-Zero_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/f-zero"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "F-Zero (1990) in-game logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:F-Zero_(1990)_in-game_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q179247",
+    "title": "The Secret of Monkey Island",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q531896",
+        "name": "FM Towns"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q179247",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+      "igdb": "https://www.igdb.com/games/the-secret-of-monkey-island",
+      "mobygames": "https://www.mobygames.com/game/616"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Thesecretofmonkeyisland-logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Thesecretofmonkeyisland-logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2014874",
+    "title": "Mega Man 3",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2014874",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mega_Man_3",
+      "igdb": "https://www.igdb.com/games/mega-man-3",
+      "mobygames": "https://www.mobygames.com/game/1558"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Mega Man III logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mega_Man_III_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q150146",
+    "title": "Fire Emblem: Shadow Dragon and the Blade of Light",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 64.0,
+    "confidence": "medium",
+    "critic_score": 64.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q150146",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fire_Emblem%3A_Shadow_Dragon_and_the_Blade_of_Light",
+      "igdb": "https://www.igdb.com/games/fire-emblem-ankoku-ryuu-to-hikari-no-tsurugi",
+      "mobygames": "https://www.mobygames.com/game/18647"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1098202",
+    "title": "Block Hole",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 100.0,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1098202",
+      "wikipedia": "https://en.wikipedia.org/wiki/Block_Hole",
+      "igdb": "https://www.igdb.com/games/quarth"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1198580",
+    "title": "Dr. Mario",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 100.0,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1198580",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dr._Mario",
+      "igdb": "https://www.igdb.com/games/dr-mario",
+      "mobygames": "https://www.mobygames.com/game/6116"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Vsdrmario.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Vsdrmario.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Dr Mario logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dr_Mario_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2039855",
+    "title": "Air Buster",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 100.0,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2039855",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Buster",
+      "igdb": "https://www.igdb.com/games/air-buster"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2110427",
+    "title": "Super Monaco GP",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 100.0,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2110427",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Monaco_GP",
+      "igdb": "https://www.igdb.com/games/super-monaco-gp"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Super Monaco GP.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Monaco_GP.jpg",
+        "license_code": "cc-by-sa-2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q971188",
+    "title": "Gargoyle's Quest",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 100.0,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q971188",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gargoyle%27s_Quest",
+      "igdb": "https://www.igdb.com/games/gargoyles-quest"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Gargoyles quest logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gargoyles_quest_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1025077",
+    "title": "Cadaver",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 97.0,
+    "confidence": "low",
+    "critic_score": 97.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q41357",
+        "name": "Acorn Archimedes"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1025077",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cadaver_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/cadaver",
+      "mobygames": "https://www.mobygames.com/game/1980"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2026413",
+    "title": "James Bond 007: The Stealth Affair",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 97.0,
+    "confidence": "low",
+    "critic_score": 97.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2026413",
+      "wikipedia": "https://en.wikipedia.org/wiki/Operation_Stealth",
+      "igdb": "https://www.igdb.com/games/james-bond-007-the-stealth-affair",
+      "mobygames": "https://www.mobygames.com/game/2236"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3300211",
+    "title": "Maupiti Island",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 97.0,
+    "confidence": "low",
+    "critic_score": 97.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3300211",
+      "wikipedia": "https://en.wikipedia.org/wiki/Maupiti_Island_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/maupiti-island",
+      "mobygames": "https://www.mobygames.com/game/2567"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1305295",
+    "title": "Pilotwings",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1305295",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pilotwings_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/pilotwings"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Pilotwings series logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pilotwings_series_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1959814",
+    "title": "Captive",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1959814",
+      "wikipedia": "https://en.wikipedia.org/wiki/Captive_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/captive",
+      "mobygames": "https://www.mobygames.com/game/5330"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q343033",
+    "title": "ActRaiser",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q17517",
+        "name": "mobile phone"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q909092",
+        "name": "Nintendo Super System"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q343033",
+      "wikipedia": "https://en.wikipedia.org/wiki/ActRaiser",
+      "igdb": "https://www.igdb.com/games/actraiser"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q672380",
+    "title": "Loom",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.19,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": 724,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q531896",
+        "name": "FM Towns"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q672380",
+      "wikipedia": "https://en.wikipedia.org/wiki/Loom_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/loom",
+      "steam": "https://store.steampowered.com/app/32340",
+      "mobygames": "https://www.mobygames.com/game/176"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1892345",
+    "title": "Kick Off 2",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 98.0,
+    "confidence": "low",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1892345",
+      "igdb": "https://www.igdb.com/games/kick-off-2",
+      "mobygames": "https://www.mobygames.com/game/2790"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q137260946",
+    "title": "Formation Soccer: Human Cup '90",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q137260946",
+      "mobygames": "https://www.mobygames.com/game/251337"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1255124",
+    "title": "DragonStrike",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": 30,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q1758277",
+        "name": "Sharp X68000"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1255124",
+      "wikipedia": "https://en.wikipedia.org/wiki/DragonStrike_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/dragonstrike",
+      "steam": "https://store.steampowered.com/app/2350520"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3028989",
+    "title": "Out Zone",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.46,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 76,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3028989",
+      "wikipedia": "https://en.wikipedia.org/wiki/Out_Zone",
+      "igdb": "https://www.igdb.com/games/out-zone",
+      "steam": "https://store.steampowered.com/app/2022920"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1053093",
+    "title": "1941: Counter Attack",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q202375",
+        "name": "PC Engine SuperGrafx"
+      },
+      {
+        "id": "Q667808",
+        "name": "Motorola 68000"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1053093",
+      "wikipedia": "https://en.wikipedia.org/wiki/1941%3A_Counter_Attack",
+      "igdb": "https://www.igdb.com/games/1941-counter-attack",
+      "mobygames": "https://www.mobygames.com/game/34268"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4868454",
+    "title": "BatMUD",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.33,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 190,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q174666",
+        "name": "cross-platform"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4868454",
+      "wikipedia": "https://en.wikipedia.org/wiki/BatMUD",
+      "igdb": "https://www.igdb.com/games/batmud",
+      "steam": "https://store.steampowered.com/app/616920",
+      "mobygames": "https://www.mobygames.com/game/150460"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q8028768",
+    "title": "Wizardry VI: Bane of the Cosmic Forge",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 77.24,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 292,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q8028768",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wizardry_VI%3A_Bane_of_the_Cosmic_Forge",
+      "igdb": "https://www.igdb.com/games/wizardry-bane-of-the-cosmic-forge",
+      "steam": "https://store.steampowered.com/app/245410",
+      "mobygames": "https://www.mobygames.com/game/724"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3144969",
+    "title": "Silent Service II",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 72.97,
+    "confidence": "low",
+    "critic_score": 76.0,
+    "steam_reviews": 75,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3144969",
+      "wikipedia": "https://en.wikipedia.org/wiki/Silent_Service_II",
+      "igdb": "https://www.igdb.com/games/silent-service-ii",
+      "steam": "https://store.steampowered.com/app/329670",
+      "mobygames": "https://www.mobygames.com/game/261"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5179287",
+    "title": "Covert Action",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 71.81,
+    "confidence": "low",
+    "critic_score": 61.0,
+    "steam_reviews": 172,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5179287",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sid_Meier%27s_Covert_Action",
+      "igdb": "https://www.igdb.com/games/sid-meiers-covert-action",
+      "steam": "https://store.steampowered.com/app/327390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2742036",
+    "title": "Air Diver",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 30.0,
+    "confidence": "low",
+    "critic_score": 30.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2742036",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Diver",
+      "igdb": "https://www.igdb.com/games/air-diver",
+      "mobygames": "https://www.mobygames.com/game/31838"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1915791",
+    "title": "Alex Kidd in Shinobi World",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1915791",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alex_Kidd_in_Shinobi_World",
+      "igdb": "https://www.igdb.com/games/alex-kidd-in-shinobi-world",
+      "mobygames": "https://www.mobygames.com/game/8548"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2441363",
+    "title": "A Nightmare on Elm Street",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2441363",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/a-nightmare-on-elm-street--1",
+      "mobygames": "https://www.mobygames.com/game/44868"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4638891",
+    "title": "4D Sports Tennis",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      },
+      {
+        "id": "Q531896",
+        "name": "FM Towns"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4638891",
+      "wikipedia": "https://en.wikipedia.org/wiki/4D_Sports_Tennis",
+      "igdb": "https://www.igdb.com/games/4d-sports-tennis",
+      "mobygames": "https://www.mobygames.com/game/19025"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4697849",
+    "title": "Air Duel",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4697849",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Duel",
+      "igdb": "https://www.igdb.com/games/air-duel",
+      "mobygames": "https://www.mobygames.com/game/75253"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4698041",
+    "title": "Air Inferno",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4698041",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Inferno",
+      "igdb": "https://www.igdb.com/games/air-inferno"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55517958",
+    "title": "9 Lives",
+    "year": 1990,
+    "source_year": 1990,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55517958",
+      "wikipedia": "https://en.wikipedia.org/wiki/9_Lives_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/9-lives",
+      "mobygames": "https://www.mobygames.com/game/33518"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

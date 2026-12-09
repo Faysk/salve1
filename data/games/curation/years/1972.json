@@ -1,0 +1,409 @@
+[
+  {
+    "id": "Q216293",
+    "title": "Pong",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q216293",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pong",
+      "igdb": "https://www.igdb.com/games/pong",
+      "mobygames": "https://www.mobygames.com/game/64135"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Signed Pong Cabinet.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Signed_Pong_Cabinet.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q104816388",
+    "title": "Analogic",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q744987",
+        "name": "Odyssey"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q104816388",
+      "igdb": "https://www.igdb.com/games/analogic"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q117462957",
+    "title": "Hockey",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q744987",
+        "name": "Odyssey"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q117462957",
+      "igdb": "https://www.igdb.com/games/hockey--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123498393",
+    "title": "Soccer",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q744987",
+        "name": "Odyssey"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123498393",
+      "igdb": "https://www.igdb.com/games/soccer",
+      "mobygames": "https://www.mobygames.com/game/38316"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q140619785",
+    "title": "Volleyball",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q744987",
+        "name": "Odyssey"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q140619785",
+      "mobygames": "https://www.mobygames.com/game/38307"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4736818",
+    "title": "Alto Trek",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1140061",
+        "name": "Xerox Alto"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4736818",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alto_Trek",
+      "igdb": "https://www.igdb.com/games/alto-trek"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5051084",
+    "title": "Cat and Mouse",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q744987",
+        "name": "Odyssey"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5051084"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q52685075",
+    "title": "Invasion",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q744987",
+        "name": "Odyssey"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q52685075",
+      "igdb": "https://www.igdb.com/games/invasion--6",
+      "mobygames": "https://www.mobygames.com/game/38306"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5374054",
+    "title": "Empire",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1259157",
+        "name": "HP 3000"
+      },
+      {
+        "id": "Q1327833",
+        "name": "PDP-11"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q1616633",
+        "name": "HP 2100"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5374054",
+      "wikipedia": "https://en.wikipedia.org/wiki/Empire_%281972_video_game%29",
+      "igdb": "https://www.igdb.com/games/empire"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q56042289",
+    "title": "Table Tennis",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q744987",
+        "name": "Odyssey"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q56042289",
+      "igdb": "https://www.igdb.com/games/table-tennis"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7601037",
+    "title": "Star Trek",
+    "year": 1972,
+    "source_year": 1972,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q177234",
+        "name": "mainframe computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7601037",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Trek_%28script_game%29",
+      "igdb": "https://www.igdb.com/games/star-trek--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

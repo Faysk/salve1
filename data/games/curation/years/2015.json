@@ -1,0 +1,2201 @@
+[
+  {
+    "id": "Q4267401",
+    "title": "The Witcher 3: Wild Hunt",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 94.37,
+    "confidence": "high",
+    "critic_score": 93.0,
+    "steam_reviews": 926765,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4267401",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Witcher_3%3A_Wild_Hunt",
+      "igdb": "https://www.igdb.com/games/the-witcher-3-wild-hunt",
+      "steam": "https://store.steampowered.com/app/292030"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "The Witcher 3 - Standard Edition Unboxing (Official Trailer) cover.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Witcher_3_-_Standard_Edition_Unboxing_(Official_Trailer)_cover.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "EN The-Witcher-3 Logo-Black RGB.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:EN_The-Witcher-3_Logo-Black_RGB.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q17154554",
+    "title": "Bloodborne",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17154554",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bloodborne",
+      "igdb": "https://www.igdb.com/games/bloodborne",
+      "mobygames": "https://www.mobygames.com/game/72089"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Bloodborne logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bloodborne_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q717600",
+    "title": "Metal Gear Solid V: The Phantom Pain",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 91.31,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 109315,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q717600",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_V%3A_The_Phantom_Pain",
+      "igdb": "https://www.igdb.com/games/metal-gear-solid-v-the-phantom-pain",
+      "steam": "https://store.steampowered.com/app/287700",
+      "mobygames": "https://www.mobygames.com/game/75522"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Metal Gear Solid V - The Phantom Pain.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Metal_Gear_Solid_V_-_The_Phantom_Pain.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q10493813",
+    "title": "Fallout 4",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 82.29,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 432266,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q10493813",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fallout_4",
+      "igdb": "https://www.igdb.com/games/fallout-4",
+      "steam": "https://store.steampowered.com/app/377160",
+      "mobygames": "https://www.mobygames.com/game/75861"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q21039924",
+    "title": "Undertale",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 95.0,
+    "confidence": "high",
+    "critic_score": 94.0,
+    "steam_reviews": 350004,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q21039924",
+      "wikipedia": "https://en.wikipedia.org/wiki/Undertale",
+      "igdb": "https://www.igdb.com/games/undertale",
+      "steam": "https://store.steampowered.com/app/391540"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Undertale vector logo on black borders.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Undertale_vector_logo_on_black_borders.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q20031743",
+    "title": "Rocket League",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 87.24,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 580733,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20031743",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rocket_League",
+      "igdb": "https://www.igdb.com/games/rocket-league",
+      "steam": "https://store.steampowered.com/app/252950"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Rocket League coverart.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rocket_League_coverart.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Rocket League logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rocket_League_logo.svg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q22344575",
+    "title": "Dark Souls II: Scholar of the First Sin",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 86.92,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 135529,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22344575",
+      "igdb": "https://www.igdb.com/games/dark-souls-ii-scholar-of-the-first-sin",
+      "steam": "https://store.steampowered.com/app/335300",
+      "mobygames": "https://www.mobygames.com/game/72129"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48816135",
+    "title": "Hylics",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.06,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9308,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48816135",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hylics",
+      "igdb": "https://www.igdb.com/games/hylics",
+      "steam": "https://store.steampowered.com/app/397740",
+      "mobygames": "https://www.mobygames.com/game/83020"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q19891042",
+    "title": "Touhou Kanjuden ~ Legacy of Lunatic Kingdom",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.54,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1650,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q19891042",
+      "wikipedia": "https://en.wikipedia.org/wiki/Legacy_of_Lunatic_Kingdom",
+      "igdb": "https://www.igdb.com/games/touhou-kanjuden-legacy-of-lunatic-kingdom",
+      "steam": "https://store.steampowered.com/app/937580"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q31742413",
+    "title": "Eternal Senia",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.42,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 12063,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q31742413",
+      "igdb": "https://www.igdb.com/games/eternal-senia",
+      "steam": "https://store.steampowered.com/app/351640",
+      "mobygames": "https://www.mobygames.com/game/73761"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113031716",
+    "title": "Tsuki ni Yorisou Otome no Sahou",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.37,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4617,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113031716",
+      "igdb": "https://www.igdb.com/games/tsuki-ni-yorisou-otome-no-sahou",
+      "steam": "https://store.steampowered.com/app/1776970"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q307199",
+    "title": "Eden*",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.29,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5322,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q307199",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eden%2A",
+      "igdb": "https://www.igdb.com/games/eden-star--1",
+      "steam": "https://store.steampowered.com/app/315810",
+      "mobygames": "https://www.mobygames.com/game/97305"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Eden* Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Eden*_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q90471387",
+    "title": "Hook",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.89,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 8929,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q90471387",
+      "igdb": "https://www.igdb.com/games/hook--1",
+      "steam": "https://store.steampowered.com/app/367580"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q24870119",
+    "title": "A Sky Full of Stars",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.67,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1032,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24870119",
+      "igdb": "https://www.igdb.com/games/a-sky-full-of-stars",
+      "steam": "https://store.steampowered.com/app/745960"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q120751021",
+    "title": "Higurashi When They Cry Hou - Ch.2 Watanagashi",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.65,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2042,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q120751021",
+      "igdb": "https://www.igdb.com/games/higurashi-when-they-cry-hou-ch-dot-2-watanagashi",
+      "steam": "https://store.steampowered.com/app/410890",
+      "mobygames": "https://www.mobygames.com/game/102611"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20538681",
+    "title": "TIS-100",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.62,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4123,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20538681",
+      "wikipedia": "https://en.wikipedia.org/wiki/TIS-100",
+      "igdb": "https://www.igdb.com/games/tis-100",
+      "steam": "https://store.steampowered.com/app/370360",
+      "mobygames": "https://www.mobygames.com/game/79879"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Tis-100-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tis-100-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124065464",
+    "title": "Endless ATC",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.48,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 548,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124065464",
+      "igdb": "https://www.igdb.com/games/endless-atc",
+      "steam": "https://store.steampowered.com/app/666610",
+      "mobygames": "https://www.mobygames.com/game/209605"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q68208636",
+    "title": "Caves of Qud",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.98,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 12970,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q68208636",
+      "wikipedia": "https://en.wikipedia.org/wiki/Caves_of_Qud",
+      "igdb": "https://www.igdb.com/games/caves-of-qud",
+      "steam": "https://store.steampowered.com/app/333640",
+      "mobygames": "https://www.mobygames.com/game/99752"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17513672",
+    "title": "Ori and the Blind Forest",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.49,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 60550,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17513672",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ori_and_the_Blind_Forest",
+      "igdb": "https://www.igdb.com/games/ori-and-the-blind-forest",
+      "steam": "https://store.steampowered.com/app/261570",
+      "mobygames": "https://www.mobygames.com/game/72146"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112064594",
+    "title": "DmC: Definitive Edition",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112064594",
+      "wikipedia": "https://en.wikipedia.org/wiki/DmC%3A_Devil_May_Cry_Definitive_Edition",
+      "igdb": "https://www.igdb.com/games/dmc-devil-may-cry-definitive-edition"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18536859",
+    "title": "The Legend of Zelda: Majora's Mask 3D",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18536859",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora%27s_Mask_3D",
+      "igdb": "https://www.igdb.com/games/the-legend-of-zelda-majoras-mask-3d"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "PAX South 2015 - DS gaming (16165177458).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_DS_gaming_(16165177458).jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q92204031",
+    "title": "Divinity: Original Sin - Enhanced Edition",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.35,
+    "confidence": "high",
+    "critic_score": 89.5,
+    "steam_reviews": 33708,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q92204031",
+      "igdb": "https://www.igdb.com/games/divinity-original-sin-enhanced-edition",
+      "steam": "https://store.steampowered.com/app/373420",
+      "mobygames": "https://www.mobygames.com/game/75485"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17154489",
+    "title": "Rise of the Tomb Raider",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.27,
+    "confidence": "high",
+    "critic_score": 86.0,
+    "steam_reviews": 159463,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17154489",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rise_of_the_Tomb_Raider",
+      "igdb": "https://www.igdb.com/games/rise-of-the-tomb-raider",
+      "steam": "https://store.steampowered.com/app/391220"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Rise of the Tomb Raider logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rise_of_the_Tomb_Raider_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17164955",
+    "title": "Super Mario Maker",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17164955",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_Maker",
+      "igdb": "https://www.igdb.com/games/super-mario-maker",
+      "mobygames": "https://www.mobygames.com/game/74669"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Super Mario Maker logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_Maker_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2617930",
+    "title": "Pillars of Eternity",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.8,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 26304,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2617930",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pillars_of_Eternity",
+      "steam": "https://store.steampowered.com/app/291650",
+      "mobygames": "https://www.mobygames.com/game/71924"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q30646476",
+    "title": "868-HACK",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 88.08,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 131,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30646476",
+      "wikipedia": "https://en.wikipedia.org/wiki/868-HACK",
+      "igdb": "https://www.igdb.com/games/868-hack",
+      "steam": "https://store.steampowered.com/app/274700",
+      "mobygames": "https://www.mobygames.com/game/136041"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "868 hack logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:868_hack_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1471545",
+    "title": "Kerbal Space Program",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.06,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 149349,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1471545",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kerbal_Space_Program",
+      "igdb": "https://www.igdb.com/games/kerbal-space-program",
+      "steam": "https://store.steampowered.com/app/220200"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q106358675",
+    "title": "Out of the Park Baseball 16",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q106358675",
+      "igdb": "https://www.igdb.com/games/out-of-the-park-baseball-16",
+      "steam": "https://store.steampowered.com/app/333820"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18811551",
+    "title": "Forza Motorsport 6",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18811551",
+      "wikipedia": "https://en.wikipedia.org/wiki/Forza_Motorsport_6",
+      "igdb": "https://www.igdb.com/games/forza-motorsport-6",
+      "mobygames": "https://www.mobygames.com/game/75709"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Forza Motorsport logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Forza_Motorsport_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15891648",
+    "title": "Batman: Arkham Knight",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.53,
+    "confidence": "high",
+    "critic_score": 86.0,
+    "steam_reviews": 162872,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15891648",
+      "wikipedia": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_Knight",
+      "igdb": "https://www.igdb.com/games/batman-arkham-knight",
+      "steam": "https://store.steampowered.com/app/208650"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18149274",
+    "title": "Cities: Skylines",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.9,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 292792,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18149274",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cities%3A_Skylines",
+      "igdb": "https://www.igdb.com/games/cities-skylines",
+      "steam": "https://store.steampowered.com/app/255710",
+      "mobygames": "https://www.mobygames.com/game/71672"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Cities Skylines logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Cities_Skylines_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18536861",
+    "title": "Life Is Strange",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.11,
+    "confidence": "medium",
+    "critic_score": 76.0,
+    "steam_reviews": 177430,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18536861",
+      "wikipedia": "https://en.wikipedia.org/wiki/Life_Is_Strange_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/life-is-strange",
+      "steam": "https://store.steampowered.com/app/319630"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Life Is Strange.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Life_Is_Strange.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q13415292",
+    "title": "Dying Light",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.68,
+    "confidence": "high",
+    "critic_score": 76.0,
+    "steam_reviews": 501629,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q13415292",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dying_Light",
+      "igdb": "https://www.igdb.com/games/dying-light",
+      "steam": "https://store.steampowered.com/app/239140",
+      "mobygames": "https://www.mobygames.com/game/77702"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q19792993",
+    "title": "Squad",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.15,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 247602,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q19792993",
+      "wikipedia": "https://en.wikipedia.org/wiki/Squad_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/squad",
+      "steam": "https://store.steampowered.com/app/393380",
+      "mobygames": "https://www.mobygames.com/game/101720"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17183996",
+    "title": "Tom Clancy's Rainbow Six Siege",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.2,
+    "confidence": "high",
+    "critic_score": 79.0,
+    "steam_reviews": 1578374,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17183996",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_Rainbow_Six_Siege",
+      "igdb": "https://www.igdb.com/games/rainbow-six-siege",
+      "steam": "https://store.steampowered.com/app/359550",
+      "mobygames": "https://www.mobygames.com/game/75778"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Rainbow Six siege photo 2014-06-14 17-51.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rainbow_Six_siege_photo_2014-06-14_17-51.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4053252",
+    "title": "World of Warships",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.68,
+    "confidence": "medium",
+    "critic_score": 81.5,
+    "steam_reviews": 162509,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4053252",
+      "wikipedia": "https://en.wikipedia.org/wiki/World_of_Warships",
+      "igdb": "https://www.igdb.com/games/world-of-warships",
+      "steam": "https://store.steampowered.com/app/552990",
+      "mobygames": "https://www.mobygames.com/game/75491"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Tokyo Game Show 2014 (15295640695).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tokyo_Game_Show_2014_(15295640695).jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q33806278",
+    "title": "Absolute Drift",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 77.55,
+    "confidence": "medium",
+    "critic_score": 71.0,
+    "steam_reviews": 3214,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q33806278",
+      "wikipedia": "https://en.wikipedia.org/wiki/Absolute_Drift",
+      "igdb": "https://www.igdb.com/games/absolute-drift",
+      "steam": "https://store.steampowered.com/app/320140",
+      "mobygames": "https://www.mobygames.com/game/76365"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q19789342",
+    "title": "Call of Duty: Black Ops III",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.39,
+    "confidence": "high",
+    "critic_score": 70.5,
+    "steam_reviews": 236256,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q19789342",
+      "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Black_Ops_III",
+      "igdb": "https://www.igdb.com/games/call-of-duty-black-ops-iii",
+      "steam": "https://store.steampowered.com/app/311210",
+      "mobygames": "https://www.mobygames.com/game/75621"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Call of Duty Black Ops III.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Call_of_Duty_Black_Ops_III.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23303396",
+    "title": "60 Seconds!",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 68.75,
+    "confidence": "medium",
+    "critic_score": 58.0,
+    "steam_reviews": 11709,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23303396",
+      "wikipedia": "https://en.wikipedia.org/wiki/60_Seconds%21",
+      "igdb": "https://www.igdb.com/games/60-seconds",
+      "steam": "https://store.steampowered.com/app/368360",
+      "mobygames": "https://www.mobygames.com/game/76546"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "60 Seconds!.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:60_Seconds!.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q19824577",
+    "title": "Adventure Time: Finn & Jake Investigations",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 64.0,
+    "confidence": "low",
+    "critic_score": 64.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q19824577",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_Time%3A_Finn_%26_Jake_Investigations",
+      "igdb": "https://www.igdb.com/games/adventure-time-finn-and-jake-investigations",
+      "steam": "https://store.steampowered.com/app/369300",
+      "mobygames": "https://www.mobygames.com/game/82855"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23783492",
+    "title": "Afro Samurai 2",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 21.0,
+    "confidence": "low",
+    "critic_score": 21.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23783492",
+      "wikipedia": "https://en.wikipedia.org/wiki/Afro_Samurai_2",
+      "igdb": "https://www.igdb.com/games/afro-samurai-2-revenge-of-kuma",
+      "steam": "https://store.steampowered.com/app/322160",
+      "mobygames": "https://www.mobygames.com/game/165682"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q108684907",
+    "title": "8:46",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q108684907",
+      "wikipedia": "https://en.wikipedia.org/wiki/8%3A46_%28video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q24863502",
+    "title": "100 Sleeping Princes and the Kingdom of Dreams",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24863502",
+      "wikipedia": "https://en.wikipedia.org/wiki/100_Sleeping_Princes_and_the_Kingdom_of_Dreams",
+      "igdb": "https://www.igdb.com/games/yume-oukoku-to-nemureru-100-nin-no-ouji-sama"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q61820618",
+    "title": "Age of Empires: World Domination",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q61820618",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Empires%3A_World_Domination",
+      "igdb": "https://www.igdb.com/games/age-of-empires-world-domination"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

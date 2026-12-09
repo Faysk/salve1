@@ -1,0 +1,33 @@
+{
+  "Q49740": {
+    "source_year": 2009,
+    "game_year": 2011,
+    "title": "Minecraft",
+    "reason": "First public version 2009, full release 2011; use full release for early-access/alpha cases.",
+    "evidence": [
+      "https://www.minecraft.net/en-us/about-minecraft?mobile=2",
+      "https://www.minecraft.net/en-us/15th-anniversary"
+    ],
+    "reviewed_at": "2026-12-09"
+  },
+  "Q59756366": {
+    "source_year": 2018,
+    "game_year": 2020,
+    "title": "Hades",
+    "reason": "Early Access 2018; developer confirms v1.0 on September 17, 2020.",
+    "evidence": [
+      "https://www.supergiantgames.com/blog/hades-now-out-of-early-access/"
+    ],
+    "reviewed_at": "2026-12-09"
+  },
+  "Q64441774": {
+    "source_year": 2020,
+    "game_year": 2023,
+    "title": "Baldur's Gate 3",
+    "reason": "Early Access 2020; Larian FAQ confirms full release August 3, 2023.",
+    "evidence": [
+      "https://forums.larian.com/ubbthreads.php?Number=874803&ubb=showflat"
+    ],
+    "reviewed_at": "2026-12-09"
+  }
+}

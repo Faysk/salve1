@@ -1,0 +1,1974 @@
+[
+  {
+    "id": "Q27950674",
+    "title": "The Last of Us Part II",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q27950674",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_II",
+      "igdb": "https://www.igdb.com/games/the-last-of-us-part-ii",
+      "mobygames": "https://www.mobygames.com/game/146798"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "TLOU P2 Box Art 2.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:TLOU_P2_Box_Art_2.png",
+        "license_code": null,
+        "license_url": null,
+        "reuse_hint": null,
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "The Last of Us Part II logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Last_of_Us_Part_II_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q42564798",
+    "title": "Ghost of Tsushima",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 84.0,
+    "confidence": "medium",
+    "critic_score": 84.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q42564798",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ghost_of_Tsushima",
+      "igdb": "https://www.igdb.com/games/ghost-of-tsushima",
+      "mobygames": "https://www.mobygames.com/game/146988"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "GOT Logo-Black.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:GOT_Logo-Black.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q3182559",
+    "title": "Cyberpunk 2077",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 80.5,
+    "confidence": "high",
+    "critic_score": 76.0,
+    "steam_reviews": 1017001,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3182559",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+      "igdb": "https://www.igdb.com/games/cyberpunk-2077",
+      "steam": "https://store.steampowered.com/app/1091500"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Cyberpunk 2077 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Cyberpunk_2077_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q59756366",
+    "title": "Hades",
+    "year": 2020,
+    "source_year": 2018,
+    "release_override": {
+      "source_year": 2018,
+      "game_year": 2020,
+      "title": "Hades",
+      "reason": "Early Access 2018; developer confirms v1.0 on September 17, 2020.",
+      "evidence": [
+        "https://www.supergiantgames.com/blog/hades-now-out-of-early-access/"
+      ],
+      "reviewed_at": "2026-12-09"
+    },
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 95.29,
+    "confidence": "high",
+    "critic_score": 93.5,
+    "steam_reviews": 311909,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q59756366",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hades_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/hades--1",
+      "steam": "https://store.steampowered.com/app/1145360",
+      "mobygames": "https://www.mobygames.com/game/122190"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Hades logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hades_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q64566657",
+    "title": "Animal Crossing: New Horizons",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q64566657",
+      "wikipedia": "https://en.wikipedia.org/wiki/Animal_Crossing%3A_New_Horizons",
+      "igdb": "https://www.igdb.com/games/animal-crossing-new-horizons",
+      "mobygames": "https://www.mobygames.com/game/141533"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q55662649",
+    "title": "Doom Eternal",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.35,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 218568,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55662649",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doom_Eternal",
+      "igdb": "https://www.igdb.com/games/doom-eternal",
+      "steam": "https://store.steampowered.com/app/782330"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Doom – Game’s logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Doom_%E2%80%93_Game%E2%80%99s_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q30325568",
+    "title": "Ori and the Will of the Wisps",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.34,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 155000,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30325568",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ori_and_the_Will_of_the_Wisps",
+      "igdb": "https://www.igdb.com/games/ori-and-the-will-of-the-wisps",
+      "steam": "https://store.steampowered.com/app/1057090"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Ori and the Will of the Wisps logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ori_and_the_Will_of_the_Wisps_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q71701894",
+    "title": "Crusader Kings III",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.15,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 147256,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q71701894",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crusader_Kings_III",
+      "igdb": "https://www.igdb.com/games/crusader-kings-iii",
+      "steam": "https://store.steampowered.com/app/1158310"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q98323514",
+    "title": "The Henry Stickmin Collection",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.68,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 60212,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q98323514",
+      "igdb": "https://www.igdb.com/games/the-henry-stickmin-collection",
+      "steam": "https://store.steampowered.com/app/1089980",
+      "mobygames": "https://www.mobygames.com/game/149077"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q106859276",
+    "title": "Hoshizora Tetsudou to Shiro no Tabi",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.45,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 6502,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q106859276",
+      "igdb": "https://www.igdb.com/games/hoshizora-testudou-to-shiro-no-tabi",
+      "steam": "https://store.steampowered.com/app/1567800"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122378954",
+    "title": "The Supper",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.37,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4472,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122378954",
+      "igdb": "https://www.igdb.com/games/the-supper",
+      "steam": "https://store.steampowered.com/app/1171370",
+      "mobygames": "https://www.mobygames.com/game/143280"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q97275837",
+    "title": "Atri: My Dear Moments",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.35,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 23757,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q97275837",
+      "wikipedia": "https://en.wikipedia.org/wiki/Atri%3A_My_Dear_Moments",
+      "igdb": "https://www.igdb.com/games/atri-my-dear-moments",
+      "steam": "https://store.steampowered.com/app/1230140",
+      "mobygames": "https://www.mobygames.com/game/177054"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q130754666",
+    "title": "像素女友",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.02,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1397,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q130754666",
+      "steam": "https://store.steampowered.com/app/1368860"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q63224920",
+    "title": "Flowers -Le volume sur automne-",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.88,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 782,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q63224920",
+      "igdb": "https://www.igdb.com/games/flowers-le-volume-sur-automne",
+      "steam": "https://store.steampowered.com/app/1238730"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122385103",
+    "title": "It Steals",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.84,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2437,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122385103",
+      "igdb": "https://www.igdb.com/games/it-steals",
+      "steam": "https://store.steampowered.com/app/1349060",
+      "mobygames": "https://www.mobygames.com/game/215573"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113031707",
+    "title": "Maitetsu:Last Run!!",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.8,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5126,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113031707",
+      "steam": "https://store.steampowered.com/app/1434480"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113158367",
+    "title": "Tales from Off-Peak City Vol. 1",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.8,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 617,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113158367",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tales_From_Off-Peak_City_Vol._1",
+      "igdb": "https://www.igdb.com/games/tales-from-off-peak-city-vol-1",
+      "steam": "https://store.steampowered.com/app/1129920",
+      "mobygames": "https://www.mobygames.com/game/144115"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126697796",
+    "title": "Matsuro Palette",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.8,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 570,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126697796",
+      "igdb": "https://www.igdb.com/games/molu-tiaoseban",
+      "steam": "https://store.steampowered.com/app/1321120"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q95000088",
+    "title": "Helltaker",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 97.67,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 128384,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q95000088",
+      "wikipedia": "https://en.wikipedia.org/wiki/Helltaker",
+      "igdb": "https://www.igdb.com/games/helltaker",
+      "steam": "https://store.steampowered.com/app/1289310",
+      "mobygames": "https://www.mobygames.com/game/145450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Helltaker logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Helltaker_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q107921253",
+    "title": "Ultrakill",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 97.37,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 254220,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q107921253",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ultrakill",
+      "igdb": "https://www.igdb.com/games/ultrakill",
+      "steam": "https://store.steampowered.com/app/1229490"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Ultrakill Gameplay.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ultrakill_Gameplay.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q75653574",
+    "title": "Half-Life: Alyx",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 94.5,
+    "confidence": "high",
+    "critic_score": 92.0,
+    "steam_reviews": 106549,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q75653574",
+      "wikipedia": "https://en.wikipedia.org/wiki/Half-Life%3A_Alyx",
+      "igdb": "https://www.igdb.com/games/half-life-alyx",
+      "steam": "https://store.steampowered.com/app/546560",
+      "mobygames": "https://www.mobygames.com/game/143668"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Half-Life Alyx Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Half-Life_Alyx_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22000976",
+    "title": "Dreams",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22000976",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dreams_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/dreams",
+      "mobygames": "https://www.mobygames.com/game/141439"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q96227146",
+    "title": "Demon's Souls",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96227146",
+      "wikipedia": "https://en.wikipedia.org/wiki/Demon%27s_Souls_%282020_video_game%29",
+      "igdb": "https://www.igdb.com/games/demons-souls"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111235204",
+    "title": "Until You Fall",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.98,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 3323,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111235204",
+      "wikipedia": "https://en.wikipedia.org/wiki/Until_You_Fall",
+      "igdb": "https://www.igdb.com/games/until-you-fall",
+      "steam": "https://store.steampowered.com/app/858260",
+      "mobygames": "https://www.mobygames.com/game/134146"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q100440421",
+    "title": "Spider-Man Remastered",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.91,
+    "confidence": "high",
+    "critic_score": 87.5,
+    "steam_reviews": 148800,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q100440421",
+      "wikipedia": "https://en.wikipedia.org/wiki/Spider-Man%3A_Remastered",
+      "igdb": "https://www.igdb.com/games/marvels-spider-man-remastered",
+      "steam": "https://store.steampowered.com/app/1817070",
+      "mobygames": "https://www.mobygames.com/game/136147"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105047819",
+    "title": "Rogue Legacy 2",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.33,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 15213,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105047819",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rogue_Legacy_2",
+      "igdb": "https://www.igdb.com/games/rogue-legacy-2",
+      "steam": "https://store.steampowered.com/app/1253920",
+      "mobygames": "https://www.mobygames.com/game/149441"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q90726620",
+    "title": "Mission: It's Complicated",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.74,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": 242,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q90726620",
+      "igdb": "https://www.igdb.com/games/mission-its-complicated",
+      "steam": "https://store.steampowered.com/app/1041210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q94587084",
+    "title": "Tony Hawk's Pro Skater 1 + 2",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.6,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 4690,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q94587084",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_1_%2B_2",
+      "igdb": "https://www.igdb.com/games/tony-hawks-pro-skater-1-plus-2",
+      "steam": "https://store.steampowered.com/app/2395210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Tony Hawk's Pro Skater 1+2 (black).svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tony_Hawk%27s_Pro_Skater_1%2B2_(black).svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55381944",
+    "title": "Deep Rock Galactic",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.24,
+    "confidence": "high",
+    "critic_score": 84.0,
+    "steam_reviews": 385834,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55381944",
+      "wikipedia": "https://en.wikipedia.org/wiki/Deep_Rock_Galactic",
+      "igdb": "https://www.igdb.com/games/deep-rock-galactic",
+      "steam": "https://store.steampowered.com/app/548430",
+      "mobygames": "https://www.mobygames.com/game/104266"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q106974926",
+    "title": "Xenoblade Chronicles: Definitive Edition",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q106974926",
+      "wikipedia": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles%3A_Definitive_Edition",
+      "igdb": "https://www.igdb.com/games/xenoblade-chronicles-definitive-edition",
+      "mobygames": "https://www.mobygames.com/game/145915"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105423873",
+    "title": "A Monster's Expedition",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 88.73,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 1780,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q20965967",
+        "name": "tvOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105423873",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Monster%27s_Expedition",
+      "igdb": "https://www.igdb.com/games/a-monsters-expedition",
+      "steam": "https://store.steampowered.com/app/1052990",
+      "mobygames": "https://www.mobygames.com/game/150359"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q211229",
+    "title": "Black Mesa",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.37,
+    "confidence": "medium",
+    "critic_score": 84.0,
+    "steam_reviews": 146636,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q211229",
+      "wikipedia": "https://en.wikipedia.org/wiki/Black_Mesa_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/black-mesa",
+      "steam": "https://store.steampowered.com/app/362890",
+      "mobygames": "https://www.mobygames.com/game/57824"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Black-mesa-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Black-mesa-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q82791936",
+    "title": "Teardown",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.34,
+    "confidence": "high",
+    "critic_score": 80.0,
+    "steam_reviews": 139679,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q82791936",
+      "wikipedia": "https://en.wikipedia.org/wiki/Teardown_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/teardown",
+      "steam": "https://store.steampowered.com/app/1167630"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Teardown logotype.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Teardown_logotype.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q69523972",
+    "title": "Microsoft Flight Simulator",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.09,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 73811,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q69523972",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_Flight_Simulator_%282020_video_game%29",
+      "igdb": "https://www.igdb.com/games/microsoft-flight-simulator",
+      "steam": "https://store.steampowered.com/app/1250410"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Microsoft Flight Simulator (2020) logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Microsoft_Flight_Simulator_(2020)_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112153166",
+    "title": "Stumble Guys",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.12,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 140392,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112153166",
+      "igdb": "https://www.igdb.com/games/stumble-guys",
+      "steam": "https://store.steampowered.com/app/1677740"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q99990957",
+    "title": "Phasmophobia",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.53,
+    "confidence": "medium",
+    "critic_score": 78.0,
+    "steam_reviews": 846218,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q99990957",
+      "wikipedia": "https://en.wikipedia.org/wiki/Phasmophobia_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/phasmophobia",
+      "steam": "https://store.steampowered.com/app/739630",
+      "mobygames": "https://www.mobygames.com/game/151580"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Phasmophobia logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Phasmophobia_logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18361009",
+    "title": "Mount & Blade II: Bannerlord",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 82.21,
+    "confidence": "high",
+    "critic_score": 78.5,
+    "steam_reviews": 303322,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18361009",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mount_%26_Blade_II%3A_Bannerlord",
+      "igdb": "https://www.igdb.com/games/mount-and-blade-ii-bannerlord",
+      "steam": "https://store.steampowered.com/app/261550",
+      "mobygames": "https://www.mobygames.com/game/144059"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Mount & Blade II Bannerlord logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mount_%26_Blade_II_Bannerlord_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q66914544",
+    "title": "Airborne Kingdom",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 81.05,
+    "confidence": "high",
+    "critic_score": 77.5,
+    "steam_reviews": 2426,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q66914544",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airborne_Kingdom",
+      "igdb": "https://www.igdb.com/games/airborne-kingdom",
+      "steam": "https://store.steampowered.com/app/982290",
+      "mobygames": "https://www.mobygames.com/game/167880"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q78059950",
+    "title": "Resident Evil 3",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.82,
+    "confidence": "high",
+    "critic_score": 79.0,
+    "steam_reviews": 129986,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q78059950",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_3_%282020_video_game%29",
+      "igdb": "https://www.igdb.com/games/resident-evil-3",
+      "steam": "https://store.steampowered.com/app/952060",
+      "mobygames": "https://www.mobygames.com/game/140612"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q108855009",
+    "title": "112 Operator",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 77.43,
+    "confidence": "medium",
+    "critic_score": 70.0,
+    "steam_reviews": 7399,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q75687",
+        "name": "Mac"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q108855009",
+      "wikipedia": "https://en.wikipedia.org/wiki/112_Operator",
+      "igdb": "https://www.igdb.com/games/112-operator",
+      "steam": "https://store.steampowered.com/app/793460",
+      "mobygames": "https://www.mobygames.com/game/144816"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q96743182",
+    "title": "AO Tennis 2",
+    "year": 2020,
+    "source_year": 2020,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 70.14,
+    "confidence": "high",
+    "critic_score": 70.5,
+    "steam_reviews": 1713,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96743182",
+      "wikipedia": "https://en.wikipedia.org/wiki/AO_Tennis_2",
+      "igdb": "https://www.igdb.com/games/ao-tennis-2",
+      "steam": "https://store.steampowered.com/app/1072500",
+      "mobygames": "https://www.mobygames.com/game/140214"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

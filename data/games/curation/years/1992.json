@@ -1,0 +1,2084 @@
+[
+  {
+    "id": "Q150294",
+    "title": "Mortal Kombat",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1047516",
+        "name": "Sega CD/Mega CD"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q150294",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mortal_Kombat_%281992_video_game%29",
+      "igdb": "https://www.igdb.com/games/mortal-kombat--2",
+      "mobygames": "https://www.mobygames.com/game/599"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "MortalKombat1992LegacyScreenshot.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MortalKombat1992LegacyScreenshot.png",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "MortalKombat1992Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MortalKombat1992Logo.png",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q18940",
+    "title": "Wolfenstein 3D",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 93.32,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4395,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1202514",
+        "name": "RISC OS"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q1574899",
+        "name": "Atari TOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      },
+      {
+        "id": "Q202712",
+        "name": "IBM Personal Computer"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      },
+      {
+        "id": "Q29758",
+        "name": "Pocket PC"
+      },
+      {
+        "id": "Q380526",
+        "name": "AmigaOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q41357",
+        "name": "Acorn Archimedes"
+      },
+      {
+        "id": "Q471094",
+        "name": "Amiga 1200"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q646795",
+        "name": "MorphOS"
+      },
+      {
+        "id": "Q650601",
+        "name": "Atari Jaguar"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18940",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wolfenstein_3D",
+      "igdb": "https://www.igdb.com/games/wolfenstein-3d",
+      "steam": "https://store.steampowered.com/app/2270",
+      "mobygames": "https://www.mobygames.com/game/306"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1061560",
+    "title": "Super Mario Kart",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1061560",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_Kart",
+      "igdb": "https://www.igdb.com/games/super-mario-kart"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Super-Mario-Kart-Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super-Mario-Kart-Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q596631",
+    "title": "Dune II",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 91.5,
+    "confidence": "low",
+    "critic_score": 91.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q596631",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dune_II"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Frank Herbert's Dune logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Herbert%27s_Dune_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2376909",
+    "title": "Ultima VII: The Black Gate",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2376909",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ultima_VII%3A_The_Black_Gate",
+      "igdb": "https://www.igdb.com/games/ultima-vii-the-black-gate",
+      "steam": "https://store.steampowered.com/app/3067540",
+      "mobygames": "https://www.mobygames.com/game/608"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1984146",
+    "title": "Heimdall",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1047516",
+        "name": "Sega CD/Mega CD"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q41357",
+        "name": "Acorn Archimedes"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1984146",
+      "wikipedia": "https://en.wikipedia.org/wiki/Heimdall_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/heimdall"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5402741",
+    "title": "Eternam",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": 18,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5402741",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eternam",
+      "igdb": "https://www.igdb.com/games/eternam",
+      "steam": "https://store.steampowered.com/app/781250",
+      "mobygames": "https://www.mobygames.com/game/1368"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q880202",
+    "title": "Black Crypt",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      }
+    ],
+    "flags": [
+      "no_english_title",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q880202",
+      "wikipedia": "https://en.wikipedia.org/wiki/Black_Crypt",
+      "igdb": "https://www.igdb.com/games/black-crypt"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4880211",
+    "title": "Beetlejuice",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4880211",
+      "wikipedia": "https://en.wikipedia.org/wiki/Beetlejuice_%281992_video_game%29",
+      "igdb": "https://www.igdb.com/games/beetlejuice"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7881930",
+    "title": "UnReal World",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 93.93,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1396,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7881930",
+      "wikipedia": "https://en.wikipedia.org/wiki/UnReal_World",
+      "igdb": "https://www.igdb.com/games/unreal-world",
+      "steam": "https://store.steampowered.com/app/351700",
+      "mobygames": "https://www.mobygames.com/game/55735"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1265597",
+    "title": "Dune",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 93.5,
+    "confidence": "low",
+    "critic_score": 93.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1047516",
+        "name": "Sega CD/Mega CD"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1265597",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dune_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/dune"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1112568",
+    "title": "Agony",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1112568",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agony_%281992_video_game%29",
+      "igdb": "https://www.igdb.com/games/agony"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2101442",
+    "title": "Epic",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2101442",
+      "wikipedia": "https://en.wikipedia.org/wiki/Epic_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/epic",
+      "mobygames": "https://www.mobygames.com/game/2080"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3504264",
+    "title": "Super R.C. Pro-Am",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3504264",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_R.C._Pro-Am",
+      "igdb": "https://www.igdb.com/games/super-rc-pro-am",
+      "mobygames": "https://www.mobygames.com/game/5348"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1192945",
+    "title": "The Dagger of Amon Ra",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1192945",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Dagger_of_Amon_Ra",
+      "igdb": "https://www.igdb.com/games/the-dagger-of-amon-ra",
+      "mobygames": "https://www.mobygames.com/game/462"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SierraOnLine-Box-DaggerofAmonRa.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-DaggerofAmonRa.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6517712",
+    "title": "Legend",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6517712",
+      "wikipedia": "https://en.wikipedia.org/wiki/Legend_%281992_video_game%29",
+      "igdb": "https://www.igdb.com/games/legend",
+      "mobygames": "https://www.mobygames.com/game/2073"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q74401",
+    "title": "Indiana Jones and the Fate of Atlantis",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.71,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 1569,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q74401",
+      "wikipedia": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Fate_of_Atlantis",
+      "igdb": "https://www.igdb.com/games/indiana-jones-and-the-fate-of-atlantis--1",
+      "steam": "https://store.steampowered.com/app/6010",
+      "mobygames": "https://www.mobygames.com/game/316"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Indiana Jones and the Fate of Atlantis.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Indiana_Jones_and_the_Fate_of_Atlantis.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1001925",
+    "title": "Flashback",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 85.01,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 612,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1023103",
+        "name": "Philips CD-i"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      },
+      {
+        "id": "Q41357",
+        "name": "Acorn Archimedes"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1001925",
+      "wikipedia": "https://en.wikipedia.org/wiki/Flashback_%281992_video_game%29",
+      "igdb": "https://www.igdb.com/games/flashback-the-quest-for-identity",
+      "steam": "https://store.steampowered.com/app/961620",
+      "mobygames": "https://www.mobygames.com/game/555"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2589086",
+    "title": "RoboCop 3",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      }
+    ],
+    "flags": [
+      "imprecise_date",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2589086",
+      "igdb": "https://www.igdb.com/games/robocop-3",
+      "mobygames": "https://www.mobygames.com/game/10167"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q128007009",
+    "title": "Syd Mead's Terraforming",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q128007009",
+      "wikipedia": "https://en.wikipedia.org/wiki/Syd_Mead%27s_Terraforming",
+      "igdb": "https://www.igdb.com/games/syd-meads-terraforming"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3127480",
+    "title": "Harlequin",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3127480",
+      "wikipedia": "https://en.wikipedia.org/wiki/Harlequin_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/harlequin",
+      "mobygames": "https://www.mobygames.com/game/13744"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7509774",
+    "title": "Siege",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7509774",
+      "wikipedia": "https://en.wikipedia.org/wiki/Siege_%28video_game%29",
+      "mobygames": "https://www.mobygames.com/game/5205"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7628779",
+    "title": "Stunt Island",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7628779",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stunt_Island",
+      "igdb": "https://www.igdb.com/games/stunt-island",
+      "steam": "https://store.steampowered.com/app/602970",
+      "mobygames": "https://www.mobygames.com/game/885"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3968313",
+    "title": "Star Trek: 25th Anniversary",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.05,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": 156,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3968313",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Trek%3A_25th_Anniversary_%28computer_game%29",
+      "igdb": "https://www.igdb.com/games/star-trek-25th-anniversary",
+      "steam": "https://store.steampowered.com/app/359650"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1159321",
+    "title": "Cosmo's Cosmic Adventure",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.8,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 156,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1159321",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cosmo%27s_Cosmic_Adventure",
+      "igdb": "https://www.igdb.com/games/cosmos-cosmic-adventure",
+      "steam": "https://store.steampowered.com/app/358250",
+      "mobygames": "https://www.mobygames.com/game/910"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5075219",
+    "title": "Alone in the Dark",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.39,
+    "confidence": "low",
+    "critic_score": 81.5,
+    "steam_reviews": 458,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      },
+      {
+        "id": "Q41357",
+        "name": "Acorn Archimedes"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q531896",
+        "name": "FM Towns"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5075219",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_%281992_video_game%29",
+      "igdb": "https://www.igdb.com/games/alone-in-the-dark",
+      "steam": "https://store.steampowered.com/app/548090"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Alone-in-the-dark-50f5afe03af91.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Alone-in-the-dark-50f5afe03af91.png",
+        "license_code": "cc0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20054566",
+    "title": "Putt-Putt Joins the Parade",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.77,
+    "confidence": "low",
+    "critic_score": 79.5,
+    "steam_reviews": 349,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20054566",
+      "wikipedia": "https://en.wikipedia.org/wiki/Putt-Putt_Joins_the_Parade",
+      "igdb": "https://www.igdb.com/games/putt-putt-joins-the-parade",
+      "steam": "https://store.steampowered.com/app/283920"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3954072",
+    "title": "Secret Agent",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.46,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 113,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3954072",
+      "wikipedia": "https://en.wikipedia.org/wiki/Secret_Agent_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/secret-agent",
+      "steam": "https://store.steampowered.com/app/358350",
+      "mobygames": "https://www.mobygames.com/game/982"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3053294",
+    "title": "Steel Empire",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 82.58,
+    "confidence": "low",
+    "critic_score": 87.0,
+    "steam_reviews": 113,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3053294",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steel_Empire",
+      "steam": "https://store.steampowered.com/app/563260"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q8028771",
+    "title": "Wizardry VII: Crusaders of the Dark Savant",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.18,
+    "confidence": "low",
+    "critic_score": 77.0,
+    "steam_reviews": 282,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q8028771",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wizardry_VII%3A_Crusaders_of_the_Dark_Savant",
+      "igdb": "https://www.igdb.com/games/wizardry-crusaders-of-the-dark-savant",
+      "steam": "https://store.steampowered.com/app/245430"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2482386",
+    "title": "Realms of Arkania: Blade of Destiny",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 77.67,
+    "confidence": "low",
+    "critic_score": 81.0,
+    "steam_reviews": 152,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2482386",
+      "wikipedia": "https://en.wikipedia.org/wiki/Realms_of_Arkania%3A_Blade_of_Destiny",
+      "igdb": "https://www.igdb.com/games/realms-of-arkania-blade-of-destiny",
+      "steam": "https://store.steampowered.com/app/267670",
+      "mobygames": "https://www.mobygames.com/game/3437"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4655016",
+    "title": "AV-8B Harrier Assault",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 77.5,
+    "confidence": "low",
+    "critic_score": 77.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4655016",
+      "wikipedia": "https://en.wikipedia.org/wiki/AV-8B_Harrier_Assault",
+      "igdb": "https://www.igdb.com/games/av8b-harrier-assault",
+      "mobygames": "https://www.mobygames.com/game/12933"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q985099",
+    "title": "Romancing SaGa",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.75,
+    "confidence": "low",
+    "critic_score": 72.0,
+    "steam_reviews": 402,
+    "platforms": [
+      {
+        "id": "Q1048035",
+        "name": "WonderSwan Color"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q11198087",
+        "name": "EZweb"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q284305",
+        "name": "i-mode"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q985099",
+      "wikipedia": "https://en.wikipedia.org/wiki/Romancing_SaGa",
+      "igdb": "https://www.igdb.com/games/romancing-saga",
+      "steam": "https://store.steampowered.com/app/1793030",
+      "mobygames": "https://www.mobygames.com/game/9337"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4020810",
+    "title": "Word Rescue",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 74.42,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 109,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4020810",
+      "wikipedia": "https://en.wikipedia.org/wiki/Word_Rescue",
+      "igdb": "https://www.igdb.com/games/word-rescue",
+      "steam": "https://store.steampowered.com/app/358340"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2260930",
+    "title": "Baseball Stars 2",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 74.13,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 123,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2260930",
+      "wikipedia": "https://en.wikipedia.org/wiki/Baseball_Stars_2",
+      "igdb": "https://www.igdb.com/games/baseball-stars-2",
+      "steam": "https://store.steampowered.com/app/366230",
+      "mobygames": "https://www.mobygames.com/game/10281"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q202810",
+    "title": "1869",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 70.0,
+    "confidence": "low",
+    "critic_score": 70.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q202810",
+      "wikipedia": "https://en.wikipedia.org/wiki/1869_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/1869",
+      "mobygames": "https://www.mobygames.com/game/2068"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "1869 Hart am Wind - Erlebte Geschichte Teil I.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:1869_Hart_am_Wind_-_Erlebte_Geschichte_Teil_I.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q129876389",
+    "title": "7 Grand Dad",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q129876389",
+      "wikipedia": "https://en.wikipedia.org/wiki/7_Grand_Dad",
+      "igdb": "https://www.igdb.com/games/7-grand-dad"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "7 Grand Dad (Primitive Mario) logo - Blue background.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:7_Grand_Dad_(Primitive_Mario)_logo_-_Blue_background.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2526874",
+    "title": "Aerobiz",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2526874",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aerobiz",
+      "igdb": "https://www.igdb.com/games/aerobiz",
+      "mobygames": "https://www.mobygames.com/game/7139"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2825577",
+    "title": "Aerial Assault",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2825577",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aerial_Assault",
+      "igdb": "https://www.igdb.com/games/aerial-assault",
+      "mobygames": "https://www.mobygames.com/game/15716"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q339348",
+    "title": "Abandoned Places",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q339348",
+      "wikipedia": "https://en.wikipedia.org/wiki/Abandoned_Places%3A_A_Time_for_Heroes",
+      "igdb": "https://www.igdb.com/games/abandoned-places-a-time-for-heroes",
+      "mobygames": "https://www.mobygames.com/game/4133"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4642073",
+    "title": "64th Street: A Detective Story",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4642073",
+      "wikipedia": "https://en.wikipedia.org/wiki/64th_Street",
+      "igdb": "https://www.igdb.com/games/64th-street-a-detective-story",
+      "mobygames": "https://www.mobygames.com/game/63736"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4698274",
+    "title": "Air Zonk",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4698274",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Zonk",
+      "igdb": "https://www.igdb.com/games/air-zonk",
+      "mobygames": "https://www.mobygames.com/game/23730"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

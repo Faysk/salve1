@@ -1,0 +1,1713 @@
+[
+  {
+    "id": "Q214232",
+    "title": "Final Fantasy VII",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 81.89,
+    "confidence": "high",
+    "critic_score": 81.0,
+    "steam_reviews": 2847,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q214232",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+      "igdb": "https://www.igdb.com/games/final-fantasy-vii",
+      "mobygames": "https://www.mobygames.com/game/858"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Final Fantasy VII wordmark.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VII_wordmark.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q369086",
+    "title": "GoldenEye 007",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 83.0,
+    "confidence": "low",
+    "critic_score": 83.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q369086",
+      "wikipedia": "https://en.wikipedia.org/wiki/GoldenEye_007",
+      "igdb": "https://www.igdb.com/games/goldeneye-007",
+      "mobygames": "https://www.mobygames.com/game/3528"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2007022",
+    "title": "Castlevania: Symphony of the Night",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2007022",
+      "wikipedia": "https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night",
+      "igdb": "https://www.igdb.com/games/castlevania-symphony-of-the-night",
+      "mobygames": "https://www.mobygames.com/game/3739"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Castlevania Symphony of the Night logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Castlevania_Symphony_of_the_Night_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q220767",
+    "title": "Age of Empires",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q220767",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Empires_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/age-of-empires",
+      "mobygames": "https://www.mobygames.com/game/384"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Age of Empires franchise logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Age_of_Empires_franchise_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q60102",
+    "title": "Fallout",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality",
+      "retro_reference"
+    ],
+    "quality_score": 92.89,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": 25391,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q60102",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fallout_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/fallout-a-post-nuclear-role-playing-game",
+      "steam": "https://store.steampowered.com/app/38400",
+      "mobygames": "https://www.mobygames.com/game/223"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Fallout logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Fallout_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q737103",
+    "title": "Quake II",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality",
+      "retro_reference"
+    ],
+    "quality_score": 91.55,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 10479,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q737103",
+      "wikipedia": "https://en.wikipedia.org/wiki/Quake_II",
+      "steam": "https://store.steampowered.com/app/2320",
+      "mobygames": "https://www.mobygames.com/game/405"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q816451",
+    "title": "Tomb Raider II",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 85.29,
+    "confidence": "medium",
+    "critic_score": 84.45,
+    "steam_reviews": 2371,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q816451",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tomb_Raider_II",
+      "igdb": "https://www.igdb.com/games/tomb-raider-ii",
+      "steam": "https://store.steampowered.com/app/225300",
+      "mobygames": "https://www.mobygames.com/game/487"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1071278",
+    "title": "Doom 64",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 82.62,
+    "confidence": "high",
+    "critic_score": 76.0,
+    "steam_reviews": 8892,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1071278",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doom_64",
+      "igdb": "https://www.igdb.com/games/doom-64",
+      "steam": "https://store.steampowered.com/app/1148590",
+      "mobygames": "https://www.mobygames.com/game/5195"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1137217",
+    "title": "The Curse of Monkey Island",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.93,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3109,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1137217",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Curse_of_Monkey_Island",
+      "igdb": "https://www.igdb.com/games/the-curse-of-monkey-island",
+      "steam": "https://store.steampowered.com/app/730820"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Thecurseofmonkeyisland-logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Thecurseofmonkeyisland-logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q951384",
+    "title": "Total Annihilation",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.28,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3796,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q951384",
+      "wikipedia": "https://en.wikipedia.org/wiki/Total_Annihilation",
+      "igdb": "https://www.igdb.com/games/total-annihilation",
+      "steam": "https://store.steampowered.com/app/298030"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1049783",
+    "title": "Postal",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.57,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 14622,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1049783",
+      "wikipedia": "https://en.wikipedia.org/wiki/Postal_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/postal",
+      "steam": "https://store.steampowered.com/app/232770",
+      "mobygames": "https://www.mobygames.com/game/2924"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Postal logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Postal_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110160523",
+    "title": "Broken Sword II: The Smoking Mirror: Remastered",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.6,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1618,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110160523",
+      "igdb": "https://www.igdb.com/games/broken-sword-the-smoking-mirror-remastered",
+      "steam": "https://store.steampowered.com/app/33600",
+      "mobygames": "https://www.mobygames.com/game/49610"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q339222",
+    "title": "Blast Corps",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q339222",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blast_Corps",
+      "igdb": "https://www.igdb.com/games/blast-corps",
+      "mobygames": "https://www.mobygames.com/game/3623"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q65117669",
+    "title": "Jetfighter III",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q65117669",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jetfighter_III",
+      "igdb": "https://www.igdb.com/games/jetfighter-iii"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5519847",
+    "title": "Game Dev Story",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 89.86,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1528,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5519847",
+      "wikipedia": "https://en.wikipedia.org/wiki/Game_Dev_Story",
+      "igdb": "https://www.igdb.com/games/game-dev-story",
+      "steam": "https://store.steampowered.com/app/1847240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1141963",
+    "title": "Star Fox 64",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 89.01,
+    "confidence": "low",
+    "critic_score": 89.01,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q285025",
+        "name": "iQue Player"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1141963",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Fox_64",
+      "igdb": "https://www.igdb.com/games/star-fox-64",
+      "mobygames": "https://www.mobygames.com/game/3536"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7935020",
+    "title": "Virtual Pool",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7935020",
+      "wikipedia": "https://en.wikipedia.org/wiki/Virtual_Pool_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/virtual-pool",
+      "mobygames": "https://www.mobygames.com/game/3328"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q9195598",
+    "title": "Comanche 3",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q9195598",
+      "wikipedia": "https://en.wikipedia.org/wiki/Comanche_3",
+      "igdb": "https://www.igdb.com/games/comanche-3",
+      "mobygames": "https://www.mobygames.com/game/1346"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1930787",
+    "title": "Shadow Warrior",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 82.56,
+    "confidence": "high",
+    "critic_score": 76.0,
+    "steam_reviews": 1653,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1930787",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shadow_Warrior_%281997_video_game%29",
+      "igdb": "https://www.igdb.com/games/shadow-warrior",
+      "steam": "https://store.steampowered.com/app/238070",
+      "mobygames": "https://www.mobygames.com/game/387"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3276912",
+    "title": "Magical Drop III",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 82.0,
+    "confidence": "low",
+    "critic_score": 82.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184372",
+        "name": "Zeebo"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q1977455",
+        "name": "Neo Geo Pocket Color"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3276912",
+      "wikipedia": "https://en.wikipedia.org/wiki/Magical_Drop_III",
+      "igdb": "https://www.igdb.com/games/magical-drop-iii"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2380244",
+    "title": "Little Big Adventure 2",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.99,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 944,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2380244",
+      "wikipedia": "https://en.wikipedia.org/wiki/Little_Big_Adventure_2",
+      "igdb": "https://www.igdb.com/games/twinsens-little-big-adventure-2-classic",
+      "steam": "https://store.steampowered.com/app/398000",
+      "mobygames": "https://www.mobygames.com/game/1765"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3161366",
+    "title": "Spy Fox in \"Dry Cereal\"",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.83,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 715,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3161366",
+      "wikipedia": "https://en.wikipedia.org/wiki/Spy_Fox_in_%22Dry_Cereal%22",
+      "igdb": "https://www.igdb.com/games/spy-fox-in-dry-cereal",
+      "steam": "https://store.steampowered.com/app/283980",
+      "mobygames": "https://www.mobygames.com/game/21014"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2273623",
+    "title": "Lords of Magic",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 91.52,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 558,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2273623",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lords_of_Magic",
+      "steam": "https://store.steampowered.com/app/404040",
+      "mobygames": "https://www.mobygames.com/game/2082"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122190430",
+    "title": "Shadow Warrior Classic Redux",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.3,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3671,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122190430",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shadow_Warrior_Classic_Redux",
+      "igdb": "https://www.igdb.com/games/shadow-warrior-classic-redux",
+      "steam": "https://store.steampowered.com/app/225160",
+      "mobygames": "https://www.mobygames.com/game/61193"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2265002",
+    "title": "Riven",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.19,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1441,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2265002",
+      "wikipedia": "https://en.wikipedia.org/wiki/Riven",
+      "igdb": "https://www.igdb.com/games/riven-the-sequel-to-myst",
+      "steam": "https://store.steampowered.com/app/63610",
+      "mobygames": "https://www.mobygames.com/game/1262"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1064350",
+    "title": "Oddworld: Abe's Oddysee",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.36,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4562,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1064350",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oddworld%3A_Abe%27s_Oddysee",
+      "igdb": "https://www.igdb.com/games/oddworld-abe-s-oddysee",
+      "steam": "https://store.steampowered.com/app/15700"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55291",
+    "title": "Star Wars Jedi Knight: Dark Forces II",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.93,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2287,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55291",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight%3A_Dark_Forces_II",
+      "igdb": "https://www.igdb.com/games/star-wars-jedi-knight-dark-forces-ii",
+      "steam": "https://store.steampowered.com/app/32380",
+      "mobygames": "https://www.mobygames.com/game/372"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dark forces II.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dark_forces_II.JPG",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1490023",
+    "title": "Shock Troopers",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 77.43,
+    "confidence": "low",
+    "critic_score": 74.0,
+    "steam_reviews": 290,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1490023",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shock_Troopers",
+      "igdb": "https://www.igdb.com/games/shock-troopers",
+      "steam": "https://store.steampowered.com/app/366270",
+      "mobygames": "https://www.mobygames.com/game/16881"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q21825342",
+    "title": "Princess Maker: Faery Tales Come True",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 64.0,
+    "confidence": "low",
+    "critic_score": 64.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q21825342",
+      "wikipedia": "https://en.wikipedia.org/wiki/Princess_Maker%3A_Faery_Tales_Come_True",
+      "igdb": "https://www.igdb.com/games/princess-maker-3-fairy-tales-come-true",
+      "steam": "https://store.steampowered.com/app/650110",
+      "mobygames": "https://www.mobygames.com/game/11643"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2818442",
+    "title": "7th Legion",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 58.97,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 97,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2818442",
+      "wikipedia": "https://en.wikipedia.org/wiki/7th_Legion_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/7th-legion",
+      "steam": "https://store.steampowered.com/app/327910",
+      "mobygames": "https://www.mobygames.com/game/1682"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q14761493",
+    "title": "Aero Fighters Assault",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q14761493",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aero_Fighters_Assault",
+      "igdb": "https://www.igdb.com/games/aerofighters-assault",
+      "mobygames": "https://www.mobygames.com/game/4923"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2266230",
+    "title": "64 de hakken!! Tamagotchi - Min'na de Tamagotchi World",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2266230",
+      "wikipedia": "https://en.wikipedia.org/wiki/64_de_Hakken%21%21_Tamagotchi%3A_Minna_de_Tamagotchi_World",
+      "igdb": "https://www.igdb.com/games/tamagotchi-64-minna-de-tamagotchi-world",
+      "mobygames": "https://www.mobygames.com/game/246746"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2712783",
+    "title": "64 Ōzumō",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2712783",
+      "wikipedia": "https://en.wikipedia.org/wiki/64_%C5%8Czum%C5%8D",
+      "igdb": "https://www.igdb.com/games/64-oozumou-2",
+      "mobygames": "https://www.mobygames.com/game/55998"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4676391",
+    "title": "Acrophobia",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4676391",
+      "wikipedia": "https://en.wikipedia.org/wiki/Acrophobia_%28game%29",
+      "mobygames": "https://www.mobygames.com/game/41276"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4689601",
+    "title": "Africa Trail",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4689601",
+      "wikipedia": "https://en.wikipedia.org/wiki/Africa_Trail",
+      "igdb": "https://www.igdb.com/games/africa-trail",
+      "mobygames": "https://www.mobygames.com/game/12053"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q668397",
+    "title": "AeroGauge",
+    "year": 1997,
+    "source_year": 1997,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q668397",
+      "wikipedia": "https://en.wikipedia.org/wiki/AeroGauge",
+      "igdb": "https://www.igdb.com/games/aerogauge",
+      "mobygames": "https://www.mobygames.com/game/8450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

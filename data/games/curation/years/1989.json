@@ -1,0 +1,2052 @@
+[
+  {
+    "id": "Q4047361",
+    "title": "Prince of Persia",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1047516",
+        "name": "Sega CD/Mega CD"
+      },
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1188778",
+        "name": "SAM Coupé"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4047361",
+      "wikipedia": "https://en.wikipedia.org/wiki/Prince_of_Persia_%281989_video_game%29",
+      "igdb": "https://www.igdb.com/games/prince-of-persia--2",
+      "mobygames": "https://www.mobygames.com/game/196"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Prince of Persia 1 - Macintosh - Starting screen.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Prince_of_Persia_1_-_Macintosh_-_Starting_screen.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q7798922",
+    "title": "SimCity",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 100.0,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q11368",
+        "name": "Unix"
+      },
+      {
+        "id": "Q1153036",
+        "name": "DESQview"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q13931",
+        "name": "OLPC XO-1"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14094",
+        "name": "IPod touch"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q17517",
+        "name": "mobile phone"
+      },
+      {
+        "id": "Q178481",
+        "name": "X Window System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      },
+      {
+        "id": "Q189794",
+        "name": "OS/2"
+      },
+      {
+        "id": "Q193321",
+        "name": "Java virtual machine"
+      },
+      {
+        "id": "Q200647",
+        "name": "EPOC"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q274582",
+        "name": "Palm OS"
+      },
+      {
+        "id": "Q342163",
+        "name": "Acorn Electron"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q41357",
+        "name": "Acorn Archimedes"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q483318",
+        "name": "Symbian"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q531896",
+        "name": "FM Towns"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q821067",
+        "name": "Virtual Console"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q955368",
+        "name": "CDTV"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7798922",
+      "wikipedia": "https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29",
+      "igdb": "https://www.igdb.com/games/simcity",
+      "mobygames": "https://www.mobygames.com/game/848"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SimCity-Indigo.gif",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SimCity-Indigo.gif",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1141946",
+    "title": "Final Fight",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 82.0,
+    "confidence": "low",
+    "critic_score": 82.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1047516",
+        "name": "Sega CD/Mega CD"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1141946",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fight_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/final-fight",
+      "mobygames": "https://www.mobygames.com/game/5088"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1046574",
+    "title": "Golden Axe",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 84.0,
+    "confidence": "low",
+    "critic_score": 84.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1046574",
+      "wikipedia": "https://en.wikipedia.org/wiki/Golden_Axe_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/golden-axe",
+      "steam": "https://store.steampowered.com/app/34276",
+      "mobygames": "https://www.mobygames.com/game/199"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q647249",
+    "title": "Super Mario Land",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 80.0,
+    "confidence": "low",
+    "critic_score": 80.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q647249",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_Land",
+      "igdb": "https://www.igdb.com/games/super-mario-land",
+      "mobygames": "https://www.mobygames.com/game/4275"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Supermarioland-Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Supermarioland-Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q933328",
+    "title": "DuckTales",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 70.0,
+    "confidence": "low",
+    "critic_score": 70.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q933328",
+      "wikipedia": "https://en.wikipedia.org/wiki/DuckTales_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/disneys-ducktales--2",
+      "mobygames": "https://www.mobygames.com/game/8606"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Ducktales cartridge.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ducktales_cartridge.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "DuckTales 80s logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:DuckTales_80s_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1571232",
+    "title": "Indiana Jones and the Last Crusade: The Graphic Adventure",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 90.72,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": 381,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q531896",
+        "name": "FM Towns"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q955368",
+        "name": "CDTV"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1571232",
+      "wikipedia": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade%3A_The_Graphic_Adventure",
+      "igdb": "https://www.igdb.com/games/indiana-jones-and-the-last-crusade-the-graphic-adventure",
+      "steam": "https://store.steampowered.com/app/32310"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3519191",
+    "title": "Tetris",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 100.0,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3519191",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tetris_%28Game_Boy_video_game%29",
+      "igdb": "https://www.igdb.com/games/tetris--1",
+      "mobygames": "https://www.mobygames.com/game/42121"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Game Boy with Tetris cartridge.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Game_Boy_with_Tetris_cartridge.jpg",
+        "license_code": "cc0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q643018",
+    "title": "The Final Fantasy Legend",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 100.0,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q643018",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Final_Fantasy_Legend",
+      "igdb": "https://www.igdb.com/games/the-final-fantasy-legend",
+      "mobygames": "https://www.mobygames.com/game/5936"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3521310",
+    "title": "The Hound of Shadow",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 99.0,
+    "confidence": "low",
+    "critic_score": 99.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3521310",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Hound_of_Shadow",
+      "igdb": "https://www.igdb.com/games/the-hound-of-shadow"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5447839",
+    "title": "Fighter Bomber",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 99.0,
+    "confidence": "low",
+    "critic_score": 99.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5447839",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fighter_Bomber",
+      "igdb": "https://www.igdb.com/games/fighter-bomber"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1634660",
+    "title": "Future Wars",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 98.0,
+    "confidence": "low",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q1758277",
+        "name": "Sharp X68000"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1634660",
+      "wikipedia": "https://en.wikipedia.org/wiki/Future_Wars",
+      "igdb": "https://www.igdb.com/games/future-wars"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2400082",
+    "title": "Federation of Free Traders",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 98.0,
+    "confidence": "low",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2400082",
+      "wikipedia": "https://en.wikipedia.org/wiki/Federation_of_Free_Traders",
+      "igdb": "https://www.igdb.com/games/foft-federation-of-free-traders"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2876613",
+    "title": "B.A.T.",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 98.0,
+    "confidence": "low",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2876613",
+      "wikipedia": "https://en.wikipedia.org/wiki/B.A.T._%28video_game%29",
+      "igdb": "https://www.igdb.com/games/b-a-t",
+      "mobygames": "https://www.mobygames.com/game/2200"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6056318",
+    "title": "Interphase",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 98.0,
+    "confidence": "low",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6056318",
+      "wikipedia": "https://en.wikipedia.org/wiki/Interphase_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/interphase--1",
+      "steam": "https://store.steampowered.com/app/1157850",
+      "mobygames": "https://www.mobygames.com/game/14569"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q687360",
+    "title": "Indianapolis 500: The Simulation",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 98.0,
+    "confidence": "low",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q687360",
+      "wikipedia": "https://en.wikipedia.org/wiki/Indianapolis_500%3A_The_Simulation",
+      "igdb": "https://www.igdb.com/games/indianapolis-500-the-simulation",
+      "mobygames": "https://www.mobygames.com/game/5"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2370268",
+    "title": "Archipelagos",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 97.0,
+    "confidence": "low",
+    "critic_score": 97.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2370268",
+      "wikipedia": "https://en.wikipedia.org/wiki/Archipelagos_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/archipelagos"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2746450",
+    "title": "Chip's Challenge",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 83.62,
+    "confidence": "medium",
+    "critic_score": 79.5,
+    "steam_reviews": 980,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q753657",
+        "name": "Atari Lynx"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2746450",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chip%27s_Challenge",
+      "igdb": "https://www.igdb.com/games/chips-challenge-1",
+      "steam": "https://store.steampowered.com/app/346850"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Tile world level1.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tile_world_level1.png",
+        "license_code": null,
+        "license_url": "http://www.gnu.org/licenses/gpl.html",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2300687",
+    "title": "Toki",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 73.77,
+    "confidence": "high",
+    "critic_score": 66.0,
+    "steam_reviews": 556,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2300687",
+      "wikipedia": "https://en.wikipedia.org/wiki/Toki_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/toki",
+      "steam": "https://store.steampowered.com/app/1058320",
+      "mobygames": "https://www.mobygames.com/game/140614"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126184300",
+    "title": "Falcon Mission Disk - Operation: Counterstrike",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 100.0,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126184300"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3221709",
+    "title": "Bio Challenge",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 98.0,
+    "confidence": "low",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3221709",
+      "igdb": "https://www.igdb.com/games/bio-challenge",
+      "mobygames": "https://www.mobygames.com/game/10482"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q508004",
+    "title": "Kick Off",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 98.0,
+    "confidence": "low",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q508004",
+      "igdb": "https://www.igdb.com/games/kick-off",
+      "mobygames": "https://www.mobygames.com/game/12994"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111656861",
+    "title": "Wall $treet Raider",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 91.34,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 257,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111656861",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wall_Street_Raider",
+      "steam": "https://store.steampowered.com/app/3525620"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q257540",
+    "title": "688 Attack Sub",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q257540",
+      "wikipedia": "https://en.wikipedia.org/wiki/688_Attack_Sub",
+      "igdb": "https://www.igdb.com/games/688-attack-sub",
+      "mobygames": "https://www.mobygames.com/game/2099"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "688AS logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:688AS_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1239244",
+    "title": "Populous",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.86,
+    "confidence": "low",
+    "critic_score": 95.5,
+    "steam_reviews": 66,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q1758277",
+        "name": "Sharp X68000"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q41357",
+        "name": "Acorn Archimedes"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1239244",
+      "wikipedia": "https://en.wikipedia.org/wiki/Populous_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/populous",
+      "steam": "https://store.steampowered.com/app/2203860",
+      "mobygames": "https://www.mobygames.com/game/613"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4925375",
+    "title": "Blast Off",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.17,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 421,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4925375",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blast_Off_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/blast-off",
+      "steam": "https://store.steampowered.com/app/391140",
+      "mobygames": "https://www.mobygames.com/game/101385"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q191965",
+    "title": "Zero Wing",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 82.67,
+    "confidence": "low",
+    "critic_score": 81.0,
+    "steam_reviews": 88,
+    "platforms": [
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q191965",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zero_Wing",
+      "igdb": "https://www.igdb.com/games/zero-wing",
+      "steam": "https://store.steampowered.com/app/2011900",
+      "mobygames": "https://www.mobygames.com/game/6605"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5174090",
+    "title": "Cosmic Osmo and the Worlds Beyond the Mackerel",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 77.94,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 116,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5174090",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cosmic_Osmo_and_the_Worlds_Beyond_the_Mackerel",
+      "igdb": "https://www.igdb.com/games/cosmic-osmo-and-the-worlds-beyond-the-mackerel",
+      "steam": "https://store.steampowered.com/app/63620"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7659316",
+    "title": "Sword of the Samurai",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 72.44,
+    "confidence": "low",
+    "critic_score": 62.0,
+    "steam_reviews": 165,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7659316",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sword_of_the_Samurai_%281989_video_game%29",
+      "igdb": "https://www.igdb.com/games/sword-of-the-samurai",
+      "steam": "https://store.steampowered.com/app/327950",
+      "mobygames": "https://www.mobygames.com/game/246"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3303799",
+    "title": "Mean Streets",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 69.55,
+    "confidence": "low",
+    "critic_score": 68.0,
+    "steam_reviews": 108,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3303799",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mean_Streets_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/tex-murphy-mean-streets",
+      "steam": "https://store.steampowered.com/app/302330",
+      "mobygames": "https://www.mobygames.com/game/221"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Mean Streets (1989) logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mean_Streets_(1989)_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2313010",
+    "title": "Alex Kidd in the Enchanted Castle",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 60.0,
+    "confidence": "low",
+    "critic_score": 60.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2313010",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alex_Kidd_in_the_Enchanted_Castle",
+      "igdb": "https://www.igdb.com/games/alex-kidd-in-the-enchanted-castle",
+      "steam": "https://store.steampowered.com/app/34283",
+      "mobygames": "https://www.mobygames.com/game/6743"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11283021",
+    "title": "Act-Fancer",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 50.0,
+    "confidence": "low",
+    "critic_score": 50.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11283021",
+      "wikipedia": "https://en.wikipedia.org/wiki/Act-Fancer",
+      "igdb": "https://www.igdb.com/games/act-fancer-cybernetick-hyper-weapon",
+      "mobygames": "https://www.mobygames.com/game/66352"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q109367443",
+    "title": "Aleste Gaiden",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q11232203",
+        "name": "MSX 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q109367443",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aleste_Gaiden",
+      "igdb": "https://www.igdb.com/games/aleste-gaiden"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111595238",
+    "title": "A Day at the Races",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111595238",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Day_at_the_Races_%28video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2347056",
+    "title": "Aleste 2",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2347056",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aleste_2",
+      "igdb": "https://www.igdb.com/games/aleste-2",
+      "mobygames": "https://www.mobygames.com/game/19701"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q423722",
+    "title": "Akuma-kun",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q423722",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akuma-kun",
+      "igdb": "https://www.igdb.com/games/akuma-kun-makai-no-wana",
+      "mobygames": "https://www.mobygames.com/game/13426"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q88255",
+    "title": "750cc Grand Prix",
+    "year": 1989,
+    "source_year": 1989,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q88255",
+      "wikipedia": "https://en.wikipedia.org/wiki/750cc_Grand_Prix",
+      "igdb": "https://www.igdb.com/games/750cc-grand-prix",
+      "mobygames": "https://www.mobygames.com/game/16256"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

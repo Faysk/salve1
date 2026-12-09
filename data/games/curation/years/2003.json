@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "Q247210",
+    "title": "Need for Speed: Underground",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q247210",
+      "wikipedia": "https://en.wikipedia.org/wiki/Need_for_Speed%3A_Underground",
+      "igdb": "https://www.igdb.com/games/need-for-speed-underground",
+      "mobygames": "https://www.mobygames.com/game/11175"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "NFSU.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:NFSU.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q211096",
+    "title": "Call of Duty",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 85.84,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 7921,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q336434",
+        "name": "N-Gage"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q211096",
+      "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/call-of-duty",
+      "steam": "https://store.steampowered.com/app/2620",
+      "mobygames": "https://www.mobygames.com/game/10826"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q725902",
+    "title": "Star Wars: Knights of the Old Republic",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 86.22,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 34294,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q725902",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_Knights_of_the_Old_Republic_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/star-wars-knights-of-the-old-republic",
+      "steam": "https://store.steampowered.com/app/32370",
+      "mobygames": "https://www.mobygames.com/game/9734"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q946795",
+    "title": "Max Payne 2: The Fall of Max Payne",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 92.33,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": 14985,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q946795",
+      "wikipedia": "https://en.wikipedia.org/wiki/Max_Payne_2%3A_The_Fall_of_Max_Payne",
+      "igdb": "https://www.igdb.com/games/max-payne-2-the-fall-of-max-payne",
+      "steam": "https://store.steampowered.com/app/12150"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Max-Payne-2-Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Max-Payne-2-Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q605842",
+    "title": "Zuma",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 95.46,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7053,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q605842",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zuma_%28video_game%29",
+      "steam": "https://store.steampowered.com/app/3330"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q300580",
+    "title": "A Tale in the Desert",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "wiki_attention"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q300580",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Tale_in_the_Desert",
+      "igdb": "https://www.igdb.com/games/a-tale-in-the-desert",
+      "mobygames": "https://www.mobygames.com/game/42628"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q214142",
+    "title": "The Battle for Wesnoth",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 94.15,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 6062,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q214142",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Battle_for_Wesnoth",
+      "igdb": "https://www.igdb.com/games/battle-for-wesnoth",
+      "steam": "https://store.steampowered.com/app/599390",
+      "mobygames": "https://www.mobygames.com/game/21895"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "The Battle for Wesnoth 1.12 title screen.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Battle_for_Wesnoth_1.12_title_screen.png",
+        "license_code": null,
+        "license_url": "http://www.gnu.org/licenses/gpl.html",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Battle for Wesnoth logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Battle_for_Wesnoth_logo.png",
+        "license_code": null,
+        "license_url": "http://www.gnu.org/licenses/gpl.html",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q820217",
+    "title": "Command & Conquer: Generals",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_quality"
+    ],
+    "quality_score": 93.07,
+    "confidence": "medium",
+    "critic_score": 97.0,
+    "steam_reviews": 2243,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q820217",
+      "wikipedia": "https://en.wikipedia.org/wiki/Command_%26_Conquer%3A_Generals",
+      "steam": "https://store.steampowered.com/app/2229870"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Cncgenerals-logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Cncgenerals-logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q884508",
+    "title": "Blitzkrieg",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_quality"
+    ],
+    "quality_score": 90.57,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": 1578,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q884508",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blitzkrieg_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/blitzkrieg",
+      "steam": "https://store.steampowered.com/app/313480"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q454621",
+    "title": "Rise of Nations",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 89.45,
+    "confidence": "medium",
+    "critic_score": 86.0,
+    "steam_reviews": 16145,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q454621",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rise_of_Nations",
+      "steam": "https://store.steampowered.com/app/287450",
+      "mobygames": "https://www.mobygames.com/game/9227"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q719670",
+    "title": "SimCity 4",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 88.1,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": 9970,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q719670",
+      "wikipedia": "https://en.wikipedia.org/wiki/SimCity_4",
+      "igdb": "https://www.igdb.com/games/simcity-4",
+      "steam": "https://store.steampowered.com/app/24780"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4033717",
+    "title": "Alien Shooter",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.36,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4808,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4033717",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alien_Shooter",
+      "igdb": "https://www.igdb.com/games/alien-shooter",
+      "steam": "https://store.steampowered.com/app/33100",
+      "mobygames": "https://www.mobygames.com/game/24685"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1155391",
+    "title": "Vietcong",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1155391",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vietcong_%28video_game%29",
+      "mobygames": "https://www.mobygames.com/game/9562"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1206651",
+    "title": "Devastation",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1206651",
+      "wikipedia": "https://en.wikipedia.org/wiki/Devastation_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/devastation",
+      "mobygames": "https://www.mobygames.com/game/8823"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3282025",
+    "title": "NBA Live 2004",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3282025",
+      "wikipedia": "https://en.wikipedia.org/wiki/NBA_Live_2004",
+      "igdb": "https://www.igdb.com/games/nba-live-2004",
+      "mobygames": "https://www.mobygames.com/game/10665"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7801510",
+    "title": "Tiger Woods PGA Tour 2004",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q336434",
+        "name": "N-Gage"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7801510",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tiger_Woods_PGA_Tour_2004",
+      "mobygames": "https://www.mobygames.com/game/10424"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q937066",
+    "title": "Freelancer",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q937066",
+      "wikipedia": "https://en.wikipedia.org/wiki/Freelancer_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/freelancer",
+      "mobygames": "https://www.mobygames.com/game/8565"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3563096",
+    "title": "Voodoo Vince",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 91.53,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 582,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3563096",
+      "wikipedia": "https://en.wikipedia.org/wiki/Voodoo_Vince",
+      "igdb": "https://www.igdb.com/games/voodoo-vince",
+      "steam": "https://store.steampowered.com/app/545980"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2293593",
+    "title": "Geometry Wars: Retro Evolved",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 91.02,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1127,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2293593",
+      "wikipedia": "https://en.wikipedia.org/wiki/Geometry_Wars%3A_Retro_Evolved",
+      "igdb": "https://www.igdb.com/games/geometry-wars-retro-evolved",
+      "steam": "https://store.steampowered.com/app/8400",
+      "mobygames": "https://www.mobygames.com/game/23390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1255578",
+    "title": "IL-2 Sturmovik: Forgotten Battles",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1255578",
+      "wikipedia": "https://en.wikipedia.org/wiki/IL-2_Sturmovik%3A_Forgotten_Battles",
+      "igdb": "https://www.igdb.com/games/il-2-sturmovik-forgotten-battles"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1331028",
+    "title": "Homeworld 2",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1331028",
+      "wikipedia": "https://en.wikipedia.org/wiki/Homeworld_2",
+      "igdb": "https://www.igdb.com/games/homeworld-2"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1416931",
+    "title": "Rayman 3: Hoodlum Havoc",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1416931",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rayman_3%3A_Hoodlum_Havoc",
+      "igdb": "https://www.igdb.com/games/rayman-3-hoodlum-havoc",
+      "mobygames": "https://www.mobygames.com/game/8681"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Rayman3HoodlumHavocLogo.webp",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rayman3HoodlumHavocLogo.webp",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2271529",
+    "title": "Tropico 2: Pirate Cove",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2271529",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tropico_2%3A_Pirate_Cove",
+      "igdb": "https://www.igdb.com/games/tropico-2-pirate-cove"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2736882",
+    "title": "Ghost Master",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 89.43,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1966,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q744171",
+        "name": "OnLive"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2736882",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ghost_Master",
+      "igdb": "https://www.igdb.com/games/ghost-master",
+      "steam": "https://store.steampowered.com/app/6200",
+      "mobygames": "https://www.mobygames.com/game/9400"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q890707",
+    "title": "The Song of Saya",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.13,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 10508,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q890707",
+      "wikipedia": "https://en.wikipedia.org/wiki/Saya_no_Uta%3A_The_Song_of_Saya",
+      "igdb": "https://www.igdb.com/games/saya-no-uta",
+      "steam": "https://store.steampowered.com/app/702050"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q771553",
+    "title": "Day of Defeat",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.25,
+    "confidence": "medium",
+    "critic_score": 82.0,
+    "steam_reviews": 7397,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q771553",
+      "wikipedia": "https://en.wikipedia.org/wiki/Day_of_Defeat",
+      "igdb": "https://www.igdb.com/games/day-of-defeat",
+      "steam": "https://store.steampowered.com/app/30",
+      "mobygames": "https://www.mobygames.com/game/9240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q428715",
+    "title": "American Conquest",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 84.75,
+    "confidence": "medium",
+    "critic_score": 96.0,
+    "steam_reviews": 699,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q483881",
+        "name": "Windows 2000"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q428715",
+      "wikipedia": "https://en.wikipedia.org/wiki/American_Conquest",
+      "igdb": "https://www.igdb.com/games/american-conquest",
+      "steam": "https://store.steampowered.com/app/115210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1974968",
+    "title": "Postal 2",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.98,
+    "confidence": "medium",
+    "critic_score": 72.0,
+    "steam_reviews": 140361,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1974968",
+      "wikipedia": "https://en.wikipedia.org/wiki/Postal_2",
+      "igdb": "https://www.igdb.com/games/postal-2",
+      "steam": "https://store.steampowered.com/app/223470",
+      "mobygames": "https://www.mobygames.com/game/8952"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Postal 2 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Postal_2_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55295",
+    "title": "Star Wars Jedi Knight: Jedi Academy",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.69,
+    "confidence": "medium",
+    "critic_score": 70.5,
+    "steam_reviews": 13863,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55295",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight%3A_Jedi_Academy",
+      "igdb": "https://www.igdb.com/games/star-wars-jedi-knight-jedi-academy",
+      "steam": "https://store.steampowered.com/app/6020",
+      "mobygames": "https://www.mobygames.com/game/10374"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Jedi Knight Jedi Academy.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Jedi_Knight_Jedi_Academy.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q336177",
+    "title": "EVE Online",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.9,
+    "confidence": "medium",
+    "critic_score": 79.25,
+    "steam_reviews": 40085,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q336177",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eve_Online",
+      "igdb": "https://www.igdb.com/games/eve-online",
+      "steam": "https://store.steampowered.com/app/8500"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "EVE Online - Caldari Freighters.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:EVE_Online_-_Caldari_Freighters.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Eve online logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Eve_online_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q853344",
+    "title": "Manhunt",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 75.32,
+    "confidence": "medium",
+    "critic_score": 78.0,
+    "steam_reviews": 9851,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q853344",
+      "wikipedia": "https://en.wikipedia.org/wiki/Manhunt_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/manhunt",
+      "steam": "https://store.steampowered.com/app/12130",
+      "mobygames": "https://www.mobygames.com/game/11164"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Manhunt logo.PNG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Manhunt_logo.PNG",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q487975",
+    "title": "Grand Chase",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 66.15,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 26269,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q487975",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Chase",
+      "steam": "https://store.steampowered.com/app/985810"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q569624",
+    "title": "MapleStory",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 60.56,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 16721,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q569624",
+      "wikipedia": "https://en.wikipedia.org/wiki/MapleStory",
+      "igdb": "https://www.igdb.com/games/maplestory",
+      "steam": "https://store.steampowered.com/app/216150",
+      "mobygames": "https://www.mobygames.com/game/43867"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "MapleStory.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MapleStory.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3598734",
+    "title": "2nd Super Robot Wars Alpha",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3598734",
+      "wikipedia": "https://en.wikipedia.org/wiki/2nd_Super_Robot_Wars_Alpha",
+      "mobygames": "https://www.mobygames.com/game/67376"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4690445",
+    "title": "After...",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4690445",
+      "wikipedia": "https://en.wikipedia.org/wiki/After..._%28video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4698957",
+    "title": "Airport Tycoon 2",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4698957",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airport_Tycoon_2",
+      "igdb": "https://www.igdb.com/games/airport-tycoon-2",
+      "mobygames": "https://www.mobygames.com/game/15488"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q596340",
+    "title": "1080° Avalanche",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q596340",
+      "wikipedia": "https://en.wikipedia.org/wiki/1080%C2%B0_Avalanche",
+      "igdb": "https://www.igdb.com/games/1080-avalanche",
+      "mobygames": "https://www.mobygames.com/game/11232"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q625946",
+    "title": "Age of Wanderer",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q625946",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Wanderer",
+      "igdb": "https://www.igdb.com/games/age-of-wanderer"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

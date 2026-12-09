@@ -1,0 +1,2206 @@
+[
+  {
+    "id": "Q105038239",
+    "title": "It Takes Two",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.58,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 277097,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105038239",
+      "wikipedia": "https://en.wikipedia.org/wiki/It_Takes_Two_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/it-takes-two",
+      "steam": "https://store.steampowered.com/app/1426210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q107214683",
+    "title": "Forza Horizon 5",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.29,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 286202,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q107214683",
+      "wikipedia": "https://en.wikipedia.org/wiki/Forza_Horizon_5",
+      "igdb": "https://www.igdb.com/games/forza-horizon-5",
+      "steam": "https://store.steampowered.com/app/1551360"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q96216515",
+    "title": "Resident Evil Village",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 88.07,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 159603,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96216515",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_Village",
+      "igdb": "https://www.igdb.com/games/resident-evil-village",
+      "steam": "https://store.steampowered.com/app/1196590",
+      "mobygames": "https://www.mobygames.com/game/161834"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Resident Evil Village.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Resident_Evil_Village.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q22019734",
+    "title": "Psychonauts 2",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 91.6,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 14640,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22019734",
+      "wikipedia": "https://en.wikipedia.org/wiki/Psychonauts_2",
+      "igdb": "https://www.igdb.com/games/psychonauts-2",
+      "steam": "https://store.steampowered.com/app/607080",
+      "mobygames": "https://www.mobygames.com/game/170037"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Psychonauts 2 - Levitating in The Quarry.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Psychonauts_2_-_Levitating_in_The_Quarry.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Psychonauts2 Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Psychonauts2_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q17006956",
+    "title": "Metroid Dread",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 87.0,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17006956",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metroid_Dread",
+      "igdb": "https://www.igdb.com/games/metroid-dread",
+      "mobygames": "https://www.mobygames.com/game/172841"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Metroid Dread Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Metroid_Dread_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q54913666",
+    "title": "Halo Infinite",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 84.0,
+    "confidence": "medium",
+    "critic_score": 84.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title",
+      "shared_steam_id"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q54913666",
+      "wikipedia": "https://en.wikipedia.org/wiki/Halo_Infinite",
+      "igdb": "https://www.igdb.com/games/halo-infinite",
+      "steam": "https://store.steampowered.com/app/1240440"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Halo Infinite logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Halo_Infinite_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q105100327",
+    "title": "Valheim",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.46,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 598276,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105100327",
+      "wikipedia": "https://en.wikipedia.org/wiki/Valheim",
+      "igdb": "https://www.igdb.com/games/valheim",
+      "steam": "https://store.steampowered.com/app/892970"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q130751786",
+    "title": "Project Kat - Paper Lily Prologue",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.15,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5961,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q130751786",
+      "igdb": "https://www.igdb.com/games/project-kat-paper-lily-prologue",
+      "steam": "https://store.steampowered.com/app/1698960",
+      "mobygames": "https://www.mobygames.com/game/200189"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142313079",
+    "title": "Aventura Copilului Albastru și Urât",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.06,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2535,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142313079",
+      "igdb": "https://www.igdb.com/games/aventura-copilului-albastru-si-urat",
+      "steam": "https://store.steampowered.com/app/1530140"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q114905157",
+    "title": "Purrgatory",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.75,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5080,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q114905157",
+      "igdb": "https://www.igdb.com/games/purrgatory",
+      "steam": "https://store.steampowered.com/app/1713610",
+      "mobygames": "https://www.mobygames.com/game/215705"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142313002",
+    "title": "Word Game: Episode 0",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.62,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4550,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142313002",
+      "igdb": "https://www.igdb.com/games/word-game-episode-0",
+      "steam": "https://store.steampowered.com/app/1507970"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112125305",
+    "title": "Touhou Mystia's Izakaya",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.53,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 33350,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q75687",
+        "name": "Mac"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112125305",
+      "igdb": "https://www.igdb.com/games/touhou-mystias-izakaya",
+      "steam": "https://store.steampowered.com/app/1584090",
+      "mobygames": "https://www.mobygames.com/game/183784"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q130723163",
+    "title": "Our Life: Now & Forever",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.46,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1018,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q130723163",
+      "igdb": "https://www.igdb.com/games/our-life-now-and-forever",
+      "steam": "https://store.steampowered.com/app/1622130"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122384901",
+    "title": "Milo and the Magpies",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.25,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3460,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122384901",
+      "igdb": "https://www.igdb.com/games/milo-and-the-magpies",
+      "steam": "https://store.steampowered.com/app/1407420",
+      "mobygames": "https://www.mobygames.com/game/172554"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111535683",
+    "title": "Purrfect Apawcalypse: Love at Furst Bite",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.09,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 924,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111535683",
+      "igdb": "https://www.igdb.com/games/purrfect-apawcalypse-love-at-furst-bite",
+      "steam": "https://store.steampowered.com/app/1532510"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110013785",
+    "title": "Sam & Max: Beyond Time and Space Remastered",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.06,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 546,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110013785",
+      "igdb": "https://www.igdb.com/games/sam-and-max-beyond-time-and-space",
+      "steam": "https://store.steampowered.com/app/1747050",
+      "mobygames": "https://www.mobygames.com/game/175705"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q114860317",
+    "title": "SuchArt: Creative Space",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.88,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7155,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q114860317",
+      "igdb": "https://www.igdb.com/games/suchart-genius-artist-simulator",
+      "steam": "https://store.steampowered.com/app/1469280"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q107303071",
+    "title": "Muck",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 93.28,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 185144,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q107303071",
+      "igdb": "https://www.igdb.com/games/muck",
+      "steam": "https://store.steampowered.com/app/1625450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105576412",
+    "title": "Rhythm Doctor",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.64,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 27233,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105576412",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rhythm_Doctor",
+      "igdb": "https://www.igdb.com/games/rhythm-doctor",
+      "steam": "https://store.steampowered.com/app/774181",
+      "mobygames": "https://www.mobygames.com/game/159429"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111962863",
+    "title": "Against the Storm",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.76,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 38385,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111962863",
+      "wikipedia": "https://en.wikipedia.org/wiki/Against_the_Storm_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/against-the-storm",
+      "steam": "https://store.steampowered.com/app/1336490"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q85751910",
+    "title": "Chicory: A Colorful Tale",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.72,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 4023,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q85751910",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chicory%3A_A_Colorful_Tale",
+      "igdb": "https://www.igdb.com/games/chicory-a-colorful-tale",
+      "steam": "https://store.steampowered.com/app/1123450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110726215",
+    "title": "Vampire Survivors — First Survivaton",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 91.52,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 269036,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110726215",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vampire_Survivors",
+      "igdb": "https://www.igdb.com/games/vampire-survivors",
+      "steam": "https://store.steampowered.com/app/1794680",
+      "mobygames": "https://www.mobygames.com/game/178788"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Garlic-filled skeleton at Vampire Survivors booth at the WASD Gaming Expo, London - March 2023.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Garlic-filled_skeleton_at_Vampire_Survivors_booth_at_the_WASD_Gaming_Expo,_London_-_March_2023.jpg",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Vampire Survivors logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Vampire_Survivors_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q109522186",
+    "title": "Crab Game",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 91.32,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 150810,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q109522186",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crab_Game",
+      "igdb": "https://www.igdb.com/games/crab-game",
+      "steam": "https://store.steampowered.com/app/1782210",
+      "mobygames": "https://www.mobygames.com/game/174435"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Crab Game.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Crab_Game.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q109051201",
+    "title": "Inscryption",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.92,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 150879,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q109051201",
+      "wikipedia": "https://en.wikipedia.org/wiki/Inscryption",
+      "igdb": "https://www.igdb.com/games/inscryption",
+      "steam": "https://store.steampowered.com/app/1092790"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q121009380",
+    "title": "Tetris Effect: Connected",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.5,
+    "confidence": "medium",
+    "critic_score": 90.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "shared_steam_id"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q121009380",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tetris_Effect%3A_Connected",
+      "igdb": "https://www.igdb.com/games/tetris-effect-connected",
+      "steam": "https://store.steampowered.com/app/1003590"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q104627268",
+    "title": "Tsukihime: A piece of blue glass moon",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q104627268",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tsukihime%3A_A_Piece_of_Blue_Glass_Moon",
+      "igdb": "https://www.igdb.com/games/tsukihime-a-piece-of-blue-glass-moon"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q107376501",
+    "title": "Death's Door",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.94,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 23794,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q107376501",
+      "wikipedia": "https://en.wikipedia.org/wiki/Death%27s_Door_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/deaths-door",
+      "steam": "https://store.steampowered.com/app/894020"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q96217480",
+    "title": "Ratchet & Clank: Rift Apart",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.05,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 18606,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96217480",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank%3A_Rift_Apart",
+      "igdb": "https://www.igdb.com/games/ratchet-and-clank-rift-apart",
+      "steam": "https://store.steampowered.com/app/1895880",
+      "mobygames": "https://www.mobygames.com/game/166282"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105106422",
+    "title": "Super Mario 3D World + Bowser's Fury",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105106422",
+      "igdb": "https://www.igdb.com/games/super-mario-3d-world-plus-bowsers-fury",
+      "mobygames": "https://www.mobygames.com/game/158999"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q107089412",
+    "title": "Overboard!",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.66,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 685,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q107089412",
+      "wikipedia": "https://en.wikipedia.org/wiki/Overboard%21_%282021_video_game%29",
+      "igdb": "https://www.igdb.com/games/overboard--2",
+      "steam": "https://store.steampowered.com/app/1546920",
+      "mobygames": "https://www.mobygames.com/game/165815"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q109278524",
+    "title": "Poppy Playtime",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.14,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 145308,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q109278524",
+      "wikipedia": "https://en.wikipedia.org/wiki/Poppy_Playtime",
+      "igdb": "https://www.igdb.com/games/poppy-playtime",
+      "steam": "https://store.steampowered.com/app/1721470"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Poppy Playtime Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Poppy_Playtime_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q106020068",
+    "title": "Jack Jeanne",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q106020068",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jack_Jeanne",
+      "igdb": "https://www.igdb.com/games/jack-jeanne",
+      "mobygames": "https://www.mobygames.com/game/143125"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105430974",
+    "title": "30XX",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 86.16,
+    "confidence": "high",
+    "critic_score": 83.5,
+    "steam_reviews": 2830,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105430974",
+      "wikipedia": "https://en.wikipedia.org/wiki/30XX",
+      "igdb": "https://www.igdb.com/games/30xx",
+      "steam": "https://store.steampowered.com/app/1029210",
+      "mobygames": "https://www.mobygames.com/game/165217"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q99441852",
+    "title": "Monster Hunter Rise",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.67,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 129517,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q99441852",
+      "wikipedia": "https://en.wikipedia.org/wiki/Monster_Hunter_Rise",
+      "igdb": "https://www.igdb.com/games/monster-hunter-rise",
+      "steam": "https://store.steampowered.com/app/1446780"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q107421398",
+    "title": "Overcooked! All You Can Eat",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 81.93,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 8589,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q107421398",
+      "igdb": "https://www.igdb.com/games/overcooked-all-you-can-eat",
+      "steam": "https://store.steampowered.com/app/1243830",
+      "mobygames": "https://www.mobygames.com/game/153414"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q50424297",
+    "title": "Ready or Not",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.41,
+    "confidence": "high",
+    "critic_score": 79.5,
+    "steam_reviews": 355582,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q50424297",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ready_or_Not_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/ready-or-not",
+      "steam": "https://store.steampowered.com/app/1144200"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Ready or Not logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ready_or_Not_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110159038",
+    "title": "Aeterna Noctis",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 72.86,
+    "confidence": "high",
+    "critic_score": 72.0,
+    "steam_reviews": 2208,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110159038",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aeterna_Noctis",
+      "igdb": "https://www.igdb.com/games/aeterna-noctis",
+      "steam": "https://store.steampowered.com/app/1517970",
+      "mobygames": "https://www.mobygames.com/game/176651"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q104817349",
+    "title": "Naraka: Bladepoint",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 71.32,
+    "confidence": "high",
+    "critic_score": 70.0,
+    "steam_reviews": 304626,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q104817349",
+      "wikipedia": "https://en.wikipedia.org/wiki/Naraka%3A_Bladepoint",
+      "igdb": "https://www.igdb.com/games/naraka-bladepoint",
+      "steam": "https://store.steampowered.com/app/1203220",
+      "mobygames": "https://www.mobygames.com/game/169275"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q96743139",
+    "title": "Alex Kidd in Miracle World DX",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 70.82,
+    "confidence": "high",
+    "critic_score": 66.0,
+    "steam_reviews": 960,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96743139",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alex_Kidd_in_Miracle_World_DX",
+      "igdb": "https://www.igdb.com/games/alex-kidd-in-miracle-world-dx",
+      "steam": "https://store.steampowered.com/app/1333470",
+      "mobygames": "https://www.mobygames.com/game/166680"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q107160862",
+    "title": "Alfred Hitchcock – Vertigo",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 69.88,
+    "confidence": "high",
+    "critic_score": 62.0,
+    "steam_reviews": 1084,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q107160862",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Hitchcock_%E2%80%93_Vertigo",
+      "igdb": "https://www.igdb.com/games/alfred-hitchcock-vertigo",
+      "steam": "https://store.steampowered.com/app/1449320",
+      "mobygames": "https://www.mobygames.com/game/176786"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q61643718",
+    "title": "New World",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 68.32,
+    "confidence": "high",
+    "critic_score": 69.5,
+    "steam_reviews": 297700,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q61643718",
+      "wikipedia": "https://en.wikipedia.org/wiki/New_World_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/new-world-aeternum--1",
+      "steam": "https://store.steampowered.com/app/1063730",
+      "mobygames": "https://www.mobygames.com/game/172875"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q106686950",
+    "title": "Battlefield 2042",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 56.69,
+    "confidence": "high",
+    "critic_score": 63.0,
+    "steam_reviews": 326150,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q106686950",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battlefield_2042",
+      "igdb": "https://www.igdb.com/games/battlefield-2042",
+      "steam": "https://store.steampowered.com/app/1517290",
+      "mobygames": "https://www.mobygames.com/game/175320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Battlefield 2042 logo - black color version.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Battlefield_2042_logo_-_black_color_version.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105366554",
+    "title": "Tale of Immortal",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 55.72,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 225005,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105366554",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tale_of_Immortal",
+      "igdb": "https://www.igdb.com/games/tale-of-immortal",
+      "steam": "https://store.steampowered.com/app/1468810",
+      "mobygames": "https://www.mobygames.com/game/158592"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116564527",
+    "title": "Agony of a Dying MMO",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116564527",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agony_of_a_Dying_MMO",
+      "igdb": "https://www.igdb.com/games/agony-of-a-dying-mmo"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q161234",
+    "title": "0 A.D.",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q34264",
+        "name": "Berkeley Software Distribution"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q161234",
+      "wikipedia": "https://en.wikipedia.org/wiki/0_A.D._%28video_game%29",
+      "igdb": "https://www.igdb.com/games/0-a-d",
+      "mobygames": "https://www.mobygames.com/game/188257"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "0 A.D. Seleukiden-Stadt Ken Wood 23.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:0_A.D._Seleukiden-Stadt_Ken_Wood_23.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "0 A.D. logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:0_A.D._logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

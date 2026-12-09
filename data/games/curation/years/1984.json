@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "Q55815",
+    "title": "Elite",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 97.0,
+    "confidence": "low",
+    "critic_score": 97.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1188778",
+        "name": "SAM Coupé"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q1759524",
+        "name": "Tatung Einstein"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q342163",
+        "name": "Acorn Electron"
+      },
+      {
+        "id": "Q41357",
+        "name": "Acorn Archimedes"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55815",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elite_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/elite",
+      "mobygames": "https://www.mobygames.com/game/1324"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Elite Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Elite_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1742194",
+    "title": "King's Quest I",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1742194",
+      "wikipedia": "https://en.wikipedia.org/wiki/King%27s_Quest_I",
+      "igdb": "https://www.igdb.com/games/roberta-williams-kings-quest-i-quest-for-the-crown"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SierraOnLine-Box-KingsQuest1.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest1.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q146124",
+    "title": "Excitebike",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1338888",
+        "name": "NEC PC-8800 series"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q2710884",
+        "name": "Sharp X1"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q146124",
+      "wikipedia": "https://en.wikipedia.org/wiki/Excitebike",
+      "igdb": "https://www.igdb.com/games/excitebike",
+      "mobygames": "https://www.mobygames.com/game/7469"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q764069",
+    "title": "Duck Hunt",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 60.0,
+    "confidence": "low",
+    "critic_score": 60.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q764069",
+      "wikipedia": "https://en.wikipedia.org/wiki/Duck_Hunt",
+      "igdb": "https://www.igdb.com/games/duck-hunt",
+      "mobygames": "https://www.mobygames.com/game/7312"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Duck hunt title.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Duck_hunt_title.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Nintendo NES Duck Hunt 1985 Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Nintendo_NES_Duck_Hunt_1985_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2353348",
+    "title": "Karateka",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 68.0,
+    "confidence": "low",
+    "critic_score": 68.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2353348",
+      "wikipedia": "https://en.wikipedia.org/wiki/Karateka_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/karateka",
+      "mobygames": "https://www.mobygames.com/game/1268"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1748800",
+    "title": "Hogan's Alley",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1748800",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hogan%27s_Alley_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/hogan-s-alley",
+      "mobygames": "https://www.mobygames.com/game/8055"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q582642",
+    "title": "Marble Madness",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q582642",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marble_Madness",
+      "igdb": "https://www.igdb.com/games/marble-madness",
+      "mobygames": "https://www.mobygames.com/game/466"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2700588",
+    "title": "Tennis",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2700588",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tennis_%281984_video_game%29",
+      "igdb": "https://www.igdb.com/games/tennis--1",
+      "mobygames": "https://www.mobygames.com/game/4279"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3488162",
+    "title": "Starquake",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3488162",
+      "wikipedia": "https://en.wikipedia.org/wiki/Starquake_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/starquake",
+      "mobygames": "https://www.mobygames.com/game/510"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2532009",
+    "title": "Wrecking Crew",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2532009",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wrecking_Crew_%28video_game%29",
+      "mobygames": "https://www.mobygames.com/game/7681"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Wrecking Crew Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Wrecking_Crew_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q511995",
+    "title": "Pinball",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q511995",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pinball_%281984_video_game%29",
+      "igdb": "https://www.igdb.com/games/vs-pinball"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Pinball (1984) Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pinball_(1984)_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1188338",
+    "title": "Mappy",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 80.0,
+    "confidence": "low",
+    "critic_score": 80.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1545600",
+        "name": "Motorola 6809"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      },
+      {
+        "id": "Q8018077",
+        "name": "Super Cassette Vision"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1188338",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mappy",
+      "igdb": "https://www.igdb.com/games/mappy"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Mappy logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mappy_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2381277",
+    "title": "Timeball",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 80.0,
+    "confidence": "low",
+    "critic_score": 80.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q1758277",
+        "name": "Sharp X68000"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q2710884",
+        "name": "Sharp X1"
+      },
+      {
+        "id": "Q454390",
+        "name": "Texas Instruments TI-99/4A"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2381277",
+      "wikipedia": "https://en.wikipedia.org/wiki/Timeball",
+      "igdb": "https://www.igdb.com/games/timeball"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1201014",
+    "title": "Balloon Fight",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 79.0,
+    "confidence": "low",
+    "critic_score": 79.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q166841",
+        "name": "Sharp Zaurus"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q1993197",
+        "name": "Nintendo e-Reader"
+      },
+      {
+        "id": "Q203315",
+        "name": "Zilog Z80"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q26706777",
+        "name": "NES Classic Edition"
+      },
+      {
+        "id": "Q370601",
+        "name": "PlayChoice-10"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1201014",
+      "wikipedia": "https://en.wikipedia.org/wiki/Balloon_Fight",
+      "igdb": "https://www.igdb.com/games/balloon-fight",
+      "mobygames": "https://www.mobygames.com/game/8391"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "バルーンファイト ロゴ.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:%E3%83%90%E3%83%AB%E3%83%BC%E3%83%B3%E3%83%95%E3%82%A1%E3%82%A4%E3%83%88_%E3%83%AD%E3%82%B4.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q684629",
+    "title": "F-15 Strike Eagle",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 78.5,
+    "confidence": "low",
+    "critic_score": 78.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q684629",
+      "wikipedia": "https://en.wikipedia.org/wiki/F-15_Strike_Eagle_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/f-15-strike-eagle"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q610968",
+    "title": "Mario Bros.",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 78.0,
+    "confidence": "low",
+    "critic_score": 78.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1338888",
+        "name": "NEC PC-8800 series"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q2379925",
+        "name": "FM-7"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q8207936",
+        "name": "Atari 520 ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q610968",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mario_Bros.",
+      "igdb": "https://www.igdb.com/games/mario-bros",
+      "mobygames": "https://www.mobygames.com/game/7301"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Mario Bros. cabinet at PAX East 2014.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._cabinet_at_PAX_East_2014.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "MarioBros-sideart.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MarioBros-sideart.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2115825",
+    "title": "Psion Chess",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2115825",
+      "mobygames": "https://www.mobygames.com/game/32235"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1946230",
+    "title": "Montezuma's Revenge",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.07,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 89,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1946230",
+      "wikipedia": "https://en.wikipedia.org/wiki/Montezuma%27s_Revenge_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/montezumas-revenge-featuring-panama-joe",
+      "steam": "https://store.steampowered.com/app/1421120",
+      "mobygames": "https://www.mobygames.com/game/1178"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2410147",
+    "title": "The Castles of Dr. Creep",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.11,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 52,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2410147",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Castles_of_Dr._Creep",
+      "igdb": "https://www.igdb.com/games/the-castles-of-doctor-creep",
+      "steam": "https://store.steampowered.com/app/517930",
+      "mobygames": "https://www.mobygames.com/game/34631"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2107567",
+    "title": "Clu Clu Land",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 78.0,
+    "confidence": "low",
+    "critic_score": 78.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2107567",
+      "wikipedia": "https://en.wikipedia.org/wiki/Clu_Clu_Land",
+      "igdb": "https://www.igdb.com/games/clu-clu-land",
+      "mobygames": "https://www.mobygames.com/game/10182"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1239831",
+    "title": "Donald Duck's Playground",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 75.0,
+    "confidence": "low",
+    "critic_score": 75.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1239831",
+      "wikipedia": "https://en.wikipedia.org/wiki/Donald_Duck%27s_Playground",
+      "igdb": "https://www.igdb.com/games/donald-ducks-playground",
+      "mobygames": "https://www.mobygames.com/game/3491"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1081894",
+    "title": "Space Ace",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 65.87,
+    "confidence": "low",
+    "critic_score": 57.0,
+    "steam_reviews": 172,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1023103",
+        "name": "Philips CD-i"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1081894",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Ace",
+      "igdb": "https://www.igdb.com/games/space-ace",
+      "steam": "https://store.steampowered.com/app/240340"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2764120",
+    "title": "Agent USA",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2764120",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agent_USA",
+      "igdb": "https://www.igdb.com/games/agent-usa",
+      "mobygames": "https://www.mobygames.com/game/8950"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3222511",
+    "title": "3D Bomb Alley",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q342163",
+        "name": "Acorn Electron"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3222511",
+      "wikipedia": "https://en.wikipedia.org/wiki/3D_Bomb_Alley",
+      "igdb": "https://www.igdb.com/games/3d-bomb-alley"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4639069",
+    "title": "4 Nin Uchi Mahjong",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4639069",
+      "wikipedia": "https://en.wikipedia.org/wiki/4_Nin_Uchi_Mahjong",
+      "igdb": "https://www.igdb.com/games/4-nin-uchi-mahjong",
+      "mobygames": "https://www.mobygames.com/game/8309"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4675292",
+    "title": "Acrobatic Dog-Fight",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4675292",
+      "wikipedia": "https://en.wikipedia.org/wiki/Acrobatic_Dog-Fight",
+      "igdb": "https://www.igdb.com/games/acrobatic-dog-fight",
+      "mobygames": "https://www.mobygames.com/game/68732"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55532",
+    "title": "1942",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55532",
+      "wikipedia": "https://en.wikipedia.org/wiki/1942_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/1942",
+      "mobygames": "https://www.mobygames.com/game/7949"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "P-38 2.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:P-38_2.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55565",
+    "title": "3-D Monster Chase",
+    "year": 1984,
+    "source_year": 1984,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55565",
+      "wikipedia": "https://en.wikipedia.org/wiki/3-D_Monster_Chase",
+      "igdb": "https://www.igdb.com/games/3-d-monster-chase",
+      "mobygames": "https://www.mobygames.com/game/68717"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

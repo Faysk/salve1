@@ -1,0 +1,2111 @@
+[
+  {
+    "id": "Q64441774",
+    "title": "Baldur's Gate 3",
+    "year": 2023,
+    "source_year": 2020,
+    "release_override": {
+      "source_year": 2020,
+      "game_year": 2023,
+      "title": "Baldur's Gate 3",
+      "reason": "Early Access 2020; Larian FAQ confirms full release August 3, 2023.",
+      "evidence": [
+        "https://forums.larian.com/ubbthreads.php?Number=874803&ubb=showflat"
+      ],
+      "reviewed_at": "2026-12-09"
+    },
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 96.32,
+    "confidence": "high",
+    "critic_score": 96.0,
+    "steam_reviews": 876665,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q64441774",
+      "wikipedia": "https://en.wikipedia.org/wiki/Baldur%27s_Gate_3",
+      "igdb": "https://www.igdb.com/games/baldurs-gate-iii",
+      "steam": "https://store.steampowered.com/app/1086940",
+      "mobygames": "https://www.mobygames.com/game/150689"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Baldurs Gate stacked logo circa Enhanced Edition.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Baldurs_Gate_stacked_logo_circa_Enhanced_Edition.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q64577191",
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 95.0,
+    "confidence": "medium",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q64577191",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom",
+      "igdb": "https://www.igdb.com/games/the-legend-of-zelda-tears-of-the-kingdom",
+      "mobygames": "https://www.mobygames.com/game/203119"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Legend of Zelda Tears of the Kingdom.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_Tears_of_the_Kingdom.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q108417001",
+    "title": "Alan Wake 2",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "wiki_attention"
+    ],
+    "quality_score": 86.0,
+    "confidence": "medium",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q108417001",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alan_Wake_2",
+      "igdb": "https://www.igdb.com/games/alan-wake-ii",
+      "mobygames": "https://www.mobygames.com/game/210927"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Alan Wake II logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Alan_Wake_II_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q112231148",
+    "title": "Resident Evil 4",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 92.35,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 291785,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112231148",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_4_%282023_video_game%29",
+      "igdb": "https://www.igdb.com/games/resident-evil-4--1",
+      "steam": "https://store.steampowered.com/app/2050650",
+      "mobygames": "https://www.mobygames.com/game/200900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Resident Evil 4 logo (2023).svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Resident_Evil_4_logo_(2023).svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q119819453",
+    "title": "Super Mario Bros. Wonder",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q119819453",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_Bros._Wonder",
+      "igdb": "https://www.igdb.com/games/super-mario-bros-wonder",
+      "mobygames": "https://www.mobygames.com/game/210462"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Super Mario Bros. Wonder Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros._Wonder_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q55286432",
+    "title": "Starfield",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 73.17,
+    "confidence": "high",
+    "critic_score": 84.0,
+    "steam_reviews": 176526,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55286432",
+      "wikipedia": "https://en.wikipedia.org/wiki/Starfield_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/starfield",
+      "steam": "https://store.steampowered.com/app/1716740"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Starfield - Abandoned Hangar.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Starfield_-_Abandoned_Hangar.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Starfield logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Starfield_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q120808873",
+    "title": "Aimlabs",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "wiki_attention"
+    ],
+    "quality_score": 90.68,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 139841,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q120808873",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aimlabs",
+      "igdb": "https://www.igdb.com/games/aimlabs",
+      "steam": "https://store.steampowered.com/app/714010",
+      "mobygames": "https://www.mobygames.com/game/187670"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124050637",
+    "title": "Cats Hidden in Jingle Jam",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.29,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 10524,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124050637",
+      "igdb": "https://www.igdb.com/games/travellin-cats-in-jingle-jam",
+      "steam": "https://store.steampowered.com/app/2608050",
+      "mobygames": "https://www.mobygames.com/game/216209"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q125353051",
+    "title": "Papa's Freezeria Deluxe",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.2,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 13481,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125353051",
+      "igdb": "https://www.igdb.com/games/papas-freezeria-deluxe",
+      "steam": "https://store.steampowered.com/app/2291760",
+      "mobygames": "https://www.mobygames.com/game/201209"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q120693586",
+    "title": "Cats Hidden in Paris",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.86,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 18155,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q120693586",
+      "igdb": "https://www.igdb.com/games/travellin-cats-in-paris",
+      "steam": "https://store.steampowered.com/app/2313250",
+      "mobygames": "https://www.mobygames.com/game/205879"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124050703",
+    "title": "Picayune Dreams",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.74,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4734,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124050703",
+      "igdb": "https://www.igdb.com/games/picayune-dreams",
+      "steam": "https://store.steampowered.com/app/2088840",
+      "mobygames": "https://www.mobygames.com/game/213373"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q120670264",
+    "title": "Steam Engine Simulator",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.65,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9070,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q120670264",
+      "igdb": "https://www.igdb.com/games/steam-engine-simulator",
+      "steam": "https://store.steampowered.com/app/2381620",
+      "mobygames": "https://www.mobygames.com/game/204348"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122379680",
+    "title": "Moonleap",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.64,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1522,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122379680",
+      "igdb": "https://www.igdb.com/games/moonleap",
+      "steam": "https://store.steampowered.com/app/2166050"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122371911",
+    "title": "Handshakes",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.63,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2971,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122371911",
+      "igdb": "https://www.igdb.com/games/handshakes",
+      "steam": "https://store.steampowered.com/app/2171690"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q120201072",
+    "title": "South Scrimshaw, Part One",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.56,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1650,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q120201072",
+      "igdb": "https://www.igdb.com/games/south-scrimshaw-part-one",
+      "steam": "https://store.steampowered.com/app/2443110",
+      "mobygames": "https://www.mobygames.com/game/208307"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124050693",
+    "title": "Juice Galaxy",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.45,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 10695,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124050693",
+      "igdb": "https://www.igdb.com/games/juice-galaxy",
+      "steam": "https://store.steampowered.com/app/1708150"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126697622",
+    "title": "VPet-Simulator",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.27,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 52059,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126697622",
+      "igdb": "https://www.igdb.com/games/vpet-simulator",
+      "steam": "https://store.steampowered.com/app/1920960"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124050038",
+    "title": "A Date with Death",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 97.9,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 15136,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124050038",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Date_with_Death",
+      "igdb": "https://www.igdb.com/games/a-date-with-death",
+      "steam": "https://store.steampowered.com/app/2415010",
+      "mobygames": "https://www.mobygames.com/game/213532"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123404756",
+    "title": "Lethal Company",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 96.93,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 512324,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123404756",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lethal_Company",
+      "igdb": "https://www.igdb.com/games/lethal-company",
+      "steam": "https://store.steampowered.com/app/1966720",
+      "mobygames": "https://www.mobygames.com/game/211474"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116734030",
+    "title": "Metroid Prime Remastered",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 94.5,
+    "confidence": "medium",
+    "critic_score": 94.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116734030",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metroid_Prime_Remastered",
+      "igdb": "https://www.igdb.com/games/metroid-prime-remastered"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116590057",
+    "title": "Pizza Tower",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.91,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": 73519,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116590057",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pizza_Tower",
+      "igdb": "https://www.igdb.com/games/pizza-tower",
+      "steam": "https://store.steampowered.com/app/2231450",
+      "mobygames": "https://www.mobygames.com/game/198390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q117472689",
+    "title": "Slay the Princess",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.32,
+    "confidence": "high",
+    "critic_score": 89.5,
+    "steam_reviews": 35872,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q117472689",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slay_the_Princess",
+      "igdb": "https://www.igdb.com/games/slay-the-princess",
+      "steam": "https://store.steampowered.com/app/1989270",
+      "mobygames": "https://www.mobygames.com/game/210676"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116439515",
+    "title": "Hi-Fi Rush",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.16,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 36120,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116439515",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hi-Fi_Rush",
+      "igdb": "https://www.igdb.com/games/hi-fi-rush",
+      "steam": "https://store.steampowered.com/app/1817230",
+      "mobygames": "https://www.mobygames.com/game/198497"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Hi-Fi Rush gameplay.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hi-Fi_Rush_gameplay.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Hi-Fi Rush logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hi-Fi_Rush_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123404035",
+    "title": "Cobalt Core",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.75,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 4484,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123404035",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cobalt_Core",
+      "igdb": "https://www.igdb.com/games/cobalt-core",
+      "steam": "https://store.steampowered.com/app/2179850",
+      "mobygames": "https://www.mobygames.com/game/211535"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q118645498",
+    "title": "The Talos Principle 2",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.19,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 13956,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q118645498",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Talos_Principle_2",
+      "igdb": "https://www.igdb.com/games/the-talos-principle-ii",
+      "steam": "https://store.steampowered.com/app/835960",
+      "mobygames": "https://www.mobygames.com/game/211252"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123699109",
+    "title": "Asgard's Wrath 2",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123699109",
+      "wikipedia": "https://en.wikipedia.org/wiki/Asgard%27s_Wrath_2",
+      "igdb": "https://www.igdb.com/games/asgards-wrath-ii"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124357453",
+    "title": "Spiritfall",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.33,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 2014,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124357453",
+      "igdb": "https://www.igdb.com/games/spiritfall",
+      "steam": "https://store.steampowered.com/app/1835240",
+      "mobygames": "https://www.mobygames.com/game/203831"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135043754",
+    "title": "Age",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135043754",
+      "igdb": "https://www.igdb.com/games/age--2",
+      "steam": "https://store.steampowered.com/app/2618190"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q107616212",
+    "title": "Dead Space",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.59,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 73842,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q107616212",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dead_Space_%282023_video_game%29",
+      "igdb": "https://www.igdb.com/games/dead-space--1",
+      "steam": "https://store.steampowered.com/app/1693980",
+      "mobygames": "https://www.mobygames.com/game/198508"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dead Space logo (2023).svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dead_Space_logo_(2023).svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116375292",
+    "title": "A Space for the Unbound",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 88.59,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 7981,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116375292",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Space_for_the_Unbound",
+      "igdb": "https://www.igdb.com/games/a-space-for-the-unbound",
+      "steam": "https://store.steampowered.com/app/1201270",
+      "mobygames": "https://www.mobygames.com/game/143045"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo A Space for The Unbound.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_A_Space_for_The_Unbound.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124254764",
+    "title": "Buckshot Roulette",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.41,
+    "confidence": "medium",
+    "critic_score": 84.0,
+    "steam_reviews": 130302,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124254764",
+      "wikipedia": "https://en.wikipedia.org/wiki/Buckshot_Roulette",
+      "igdb": "https://www.igdb.com/games/buckshot-roulette",
+      "steam": "https://store.steampowered.com/app/2835570"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Buckshot Roulette logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Buckshot_Roulette_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110999026",
+    "title": "Street Fighter 6",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.1,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 84049,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110999026",
+      "wikipedia": "https://en.wikipedia.org/wiki/Street_Fighter_6",
+      "igdb": "https://www.igdb.com/games/street-fighter-6",
+      "steam": "https://store.steampowered.com/app/1364780",
+      "mobygames": "https://www.mobygames.com/game/203910"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Street Fighter 6 gameplay.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Street_Fighter_6_gameplay.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116970602",
+    "title": "Limbus Company",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.06,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 134365,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116970602",
+      "wikipedia": "https://en.wikipedia.org/wiki/Limbus_Company",
+      "igdb": "https://www.igdb.com/games/limbus-company",
+      "steam": "https://store.steampowered.com/app/1973530"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q99397854",
+    "title": "Hogwarts Legacy",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.67,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 380537,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q99397854",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hogwarts_Legacy",
+      "igdb": "https://www.igdb.com/games/hogwarts-legacy",
+      "steam": "https://store.steampowered.com/app/990080"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Hogwarts Legacy promotional photo horizontal.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hogwarts_Legacy_promotional_photo_horizontal.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q125506015",
+    "title": "9 R.I.P.",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 83.0,
+    "confidence": "low",
+    "critic_score": 83.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125506015",
+      "wikipedia": "https://en.wikipedia.org/wiki/9_R.I.P.",
+      "mobygames": "https://www.mobygames.com/game/232121"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111165107",
+    "title": "Counter-Strike 2",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 82.59,
+    "confidence": "medium",
+    "critic_score": 80.5,
+    "steam_reviews": 10017188,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111165107",
+      "wikipedia": "https://en.wikipedia.org/wiki/Counter-Strike_2",
+      "igdb": "https://www.igdb.com/games/counter-strike-2",
+      "steam": "https://store.steampowered.com/app/730"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Counter-Strike 2 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Counter-Strike_2_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110379185",
+    "title": "Sons of the Forest",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 82.22,
+    "confidence": "medium",
+    "critic_score": 78.0,
+    "steam_reviews": 327589,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110379185",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sons_of_the_Forest",
+      "igdb": "https://www.igdb.com/games/sons-of-the-forest",
+      "steam": "https://store.steampowered.com/app/1326470",
+      "mobygames": "https://www.mobygames.com/game/199747"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q77666947",
+    "title": "The Outlast Trials",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.66,
+    "confidence": "high",
+    "critic_score": 74.5,
+    "steam_reviews": 131830,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q77666947",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Outlast_Trials",
+      "igdb": "https://www.igdb.com/games/the-outlast-trials",
+      "steam": "https://store.steampowered.com/app/1304930"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q118136551",
+    "title": "Age of Wonders 4",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 81.54,
+    "confidence": "high",
+    "critic_score": 82.0,
+    "steam_reviews": 24089,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q118136551",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Wonders_4",
+      "igdb": "https://www.igdb.com/games/age-of-wonders-4",
+      "steam": "https://store.steampowered.com/app/1669000",
+      "mobygames": "https://www.mobygames.com/game/202495"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q119846458",
+    "title": "BattleBit Remastered",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.3,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 146403,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q119846458",
+      "wikipedia": "https://en.wikipedia.org/wiki/BattleBit_Remastered",
+      "igdb": "https://www.igdb.com/games/battlebit-remastered",
+      "steam": "https://store.steampowered.com/app/671860",
+      "mobygames": "https://www.mobygames.com/game/204470"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113586393",
+    "title": "The Finals",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.29,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 283081,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113586393",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Finals",
+      "igdb": "https://www.igdb.com/games/the-finals",
+      "steam": "https://store.steampowered.com/app/2073850",
+      "mobygames": "https://www.mobygames.com/game/213673"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Finals logo stacked.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Finals_logo_stacked.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q115641681",
+    "title": "After Us",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 76.18,
+    "confidence": "high",
+    "critic_score": 71.0,
+    "steam_reviews": 522,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q115641681",
+      "wikipedia": "https://en.wikipedia.org/wiki/After_Us_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/after-us",
+      "steam": "https://store.steampowered.com/app/1406810",
+      "mobygames": "https://www.mobygames.com/game/203994"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116303945",
+    "title": "9 Years of Shadows",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 74.99,
+    "confidence": "high",
+    "critic_score": 74.0,
+    "steam_reviews": 3412,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116303945",
+      "wikipedia": "https://en.wikipedia.org/wiki/9_Years_of_Shadows",
+      "igdb": "https://www.igdb.com/games/9-years-of-shadows",
+      "steam": "https://store.steampowered.com/app/1402120",
+      "mobygames": "https://www.mobygames.com/game/201016"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q118252143",
+    "title": "Ark: Survival Ascended",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 60.02,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 123147,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q118252143",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ark%3A_Survival_Ascended",
+      "igdb": "https://www.igdb.com/games/ark-survival-ascended",
+      "steam": "https://store.steampowered.com/app/2399830"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q134718569",
+    "title": "Mirror2:Project X",
+    "year": 2023,
+    "source_year": 2023,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 24.38,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 115503,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q134718569",
+      "igdb": "https://www.igdb.com/games/mirror-2-project-x",
+      "steam": "https://store.steampowered.com/app/1832640"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

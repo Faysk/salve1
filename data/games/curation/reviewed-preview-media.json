@@ -1,0 +1,18 @@
+{
+  "Q216293": {
+    "status": "approved",
+    "kind": "historical_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Signed_Pong_Cabinet.jpg/330px-Signed_Pong_Cabinet.jpg",
+    "width": 330,
+    "height": 542,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Signed_Pong_Cabinet.jpg",
+    "rights_evidence": "https://commons.wikimedia.org/wiki/File:Signed_Pong_Cabinet.jpg#Licensing",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Chris Rand / Wikimedia Commons",
+    "reviewed_at": "2026-12-09",
+    "display_allowed": true,
+    "share_allowed": false,
+    "note": "Historical arcade cabinet photo, not original box art. Unmodified thumbnail; no endorsement. Share-alike adaptations not enabled."
+  }
+}

@@ -25,9 +25,9 @@ with sync_playwright() as p:
         assert page.locator("#cards .cover").count()==10
         page.get_by_role("button",name="Salvar Grand Theft Auto: San Andreas — 2004").focus()
         page.keyboard.press("Enter")
-        page.wait_for_function("document.getElementById('year').textContent==='2018'")
+        page.wait_for_function("document.getElementById('year').textContent==='2005'")
         assert page.locator("#count").inner_text()=="1 / 55"
-        page.reload();page.wait_for_function("document.getElementById('year').textContent==='2018'")
+        page.reload();page.wait_for_function("document.getElementById('year').textContent==='2005'")
         assert page.locator("#count").inner_text()=="1 / 55"
         page.locator("#collection").click();page.locator("#saved .cover").wait_for()
         assert "San Andreas" in page.locator("#saved").inner_text()
@@ -39,11 +39,12 @@ with sync_playwright() as p:
         page.locator("#back").click();page.locator("#yearSelect").select_option("2004")
         page.locator("#cards .cover[aria-pressed=true]").wait_for()
         page.locator("#undo").click();page.wait_for_function("document.getElementById('count').textContent==='0 / 55'")
-        page.locator("#yearSelect").select_option("1973");page.get_by_text("Este ano ainda está em curadoria.").wait_for()
+        page.locator("#yearSelect").select_option("1973");page.wait_for_function("document.querySelectorAll('#cards .cover').length===9")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert not errors,errors
-        print(f"PASS {width}x{height}: selection, shuffle, keyboard, reload, guest isolation, undo, pending year, music isolation, overflow")
+        print(f"PASS {width}x{height}: selection, shuffle, keyboard, reload, guest isolation, undo, short year, music isolation, overflow")
         page.close()
     browser.close()
 server.shutdown()
+
 

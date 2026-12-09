@@ -1,0 +1,2030 @@
+[
+  {
+    "id": "Q518987",
+    "title": "Donkey Kong Country",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q17679679",
+        "name": "New Nintendo 3DS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q30827691",
+        "name": "Super NES Classic Edition"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q518987",
+      "wikipedia": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+      "igdb": "https://www.igdb.com/games/donkey-kong-country",
+      "mobygames": "https://www.mobygames.com/game/5199"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Donkey Kong Country Logo.webp",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_Country_Logo.webp",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1194825",
+    "title": "Super Metroid",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q17679679",
+        "name": "New Nintendo 3DS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1194825",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Metroid",
+      "igdb": "https://www.igdb.com/games/super-metroid",
+      "mobygames": "https://www.mobygames.com/game/6627"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Super-Metroid-Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super-Metroid-Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q535940",
+    "title": "Final Fantasy VI",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q821067",
+        "name": "Virtual Console"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q535940",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_VI",
+      "igdb": "https://www.igdb.com/games/final-fantasy-iii--7",
+      "steam": "https://store.steampowered.com/app/382900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Final Fantasy VI wordmark.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_wordmark.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Final Fantasy VI wordmark.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_wordmark.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1142893",
+    "title": "Tekken",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q442891",
+        "name": "Namco System 11"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1142893",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tekken_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/tekken",
+      "mobygames": "https://www.mobygames.com/game/3612"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Tekken Jp.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tekken_Jp.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q755186",
+    "title": "Doom II",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q189794",
+        "name": "OS/2"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q308993",
+        "name": "NeXT"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q755186",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doom_II",
+      "igdb": "https://www.igdb.com/games/doom-ii-hell-on-earth",
+      "steam": "https://store.steampowered.com/app/2300",
+      "mobygames": "https://www.mobygames.com/game/299"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Doom 2 (screenshot of game-ending red window).PNG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Doom_2_(screenshot_of_game-ending_red_window).PNG",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q207885",
+    "title": "Warcraft: Orcs & Humans",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q207885",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warcraft%3A_Orcs_%26_Humans",
+      "igdb": "https://www.igdb.com/games/warcraft-orcs-humans",
+      "mobygames": "https://www.mobygames.com/game/371"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1261715",
+    "title": "UFO: Enemy Unknown",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality",
+      "retro_reference"
+    ],
+    "quality_score": 93.16,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": 4021,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q471094",
+        "name": "Amiga 1200"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1261715",
+      "wikipedia": "https://en.wikipedia.org/wiki/UFO%3A_Enemy_Unknown",
+      "igdb": "https://www.igdb.com/games/x-com-ufo-defense",
+      "steam": "https://store.steampowered.com/app/7760"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Ufo-enemy-unknown-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ufo-enemy-unknown-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55312",
+    "title": "Star Wars: TIE Fighter",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality",
+      "retro_reference"
+    ],
+    "quality_score": 88.58,
+    "confidence": "medium",
+    "critic_score": 94.0,
+    "steam_reviews": 645,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55312",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_TIE_Fighter",
+      "igdb": "https://www.igdb.com/games/star-wars-tie-fighter",
+      "steam": "https://store.steampowered.com/app/355250",
+      "mobygames": "https://www.mobygames.com/game/240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1621509",
+    "title": "Under a Killing Moon",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 94.31,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": 173,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1621509",
+      "wikipedia": "https://en.wikipedia.org/wiki/Under_a_Killing_Moon",
+      "igdb": "https://www.igdb.com/games/tex-murphy-under-a-killing-moon",
+      "steam": "https://store.steampowered.com/app/302350",
+      "mobygames": "https://www.mobygames.com/game/850"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Under a Killing Moon logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Under_a_Killing_Moon_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1395352",
+    "title": "Ultima VIII: Pagan",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 98.0,
+    "confidence": "low",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1395352",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ultima_VIII%3A_Pagan",
+      "igdb": "https://www.igdb.com/games/ultima-viii-pagan",
+      "steam": "https://store.steampowered.com/app/3067550"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18150456",
+    "title": "Freddi Fish and the Case of the Missing Kelp Seeds",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.24,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 751,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18150456",
+      "wikipedia": "https://en.wikipedia.org/wiki/Freddi_Fish_and_the_Case_of_the_Missing_Kelp_Seeds",
+      "igdb": "https://www.igdb.com/games/freddi-fish-and-the-case-of-the-missing-kelp-seeds",
+      "steam": "https://store.steampowered.com/app/283940"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q634293",
+    "title": "Magic Carpet",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q634293",
+      "wikipedia": "https://en.wikipedia.org/wiki/Magic_Carpet_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/magic-carpet-plus"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16247895",
+    "title": "Inferno",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16247895",
+      "wikipedia": "https://en.wikipedia.org/wiki/Inferno_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/inferno-the-odyssey-continues",
+      "mobygames": "https://www.mobygames.com/game/3409"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3047109",
+    "title": "Ecstatica",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3047109",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ecstatica",
+      "igdb": "https://www.igdb.com/games/ecstatica",
+      "mobygames": "https://www.mobygames.com/game/741"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q856562",
+    "title": "Sonic the Hedgehog 3",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q856562",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3",
+      "igdb": "https://www.igdb.com/games/sonic-the-hedgehog-3"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Sonic the Hedgehog 3 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sonic_the_Hedgehog_3_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1632099",
+    "title": "Pacific Strike",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1632099",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pacific_Strike",
+      "igdb": "https://www.igdb.com/games/pacific-strike",
+      "mobygames": "https://www.mobygames.com/game/2123"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1959943",
+    "title": "NBA Jam",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1047516",
+        "name": "Sega CD/Mega CD"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1959943",
+      "wikipedia": "https://en.wikipedia.org/wiki/NBA_Jam_%281993_video_game%29",
+      "igdb": "https://www.igdb.com/games/nba-jam--1",
+      "mobygames": "https://www.mobygames.com/game/6609"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20875674",
+    "title": "Inca II: Wiracocha",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20875674",
+      "wikipedia": "https://en.wikipedia.org/wiki/Inca_II%3A_Wiracocha",
+      "igdb": "https://www.igdb.com/games/inca-ii-nations-of-immortality",
+      "mobygames": "https://www.mobygames.com/game/4553"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q795399",
+    "title": "Marathon",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.23,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1321,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q15015195",
+        "name": "Apple Pippin"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q621312",
+        "name": "Apple Bandai Pippin"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q795399",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marathon_%281994_video_game%29",
+      "igdb": "https://www.igdb.com/games/marathon",
+      "steam": "https://store.steampowered.com/app/2398450",
+      "mobygames": "https://www.mobygames.com/game/22079"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q816823",
+    "title": "Beneath a Steel Sky",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.09,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": 601,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q695161",
+        "name": "Amiga CD32"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q816823",
+      "wikipedia": "https://en.wikipedia.org/wiki/Beneath_a_Steel_Sky",
+      "igdb": "https://www.igdb.com/games/beneath-a-steel-sky",
+      "steam": "https://store.steampowered.com/app/1368340",
+      "mobygames": "https://www.mobygames.com/game/386"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q864943",
+    "title": "Sid Meier's Colonization",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 89.27,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 1181,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q380526",
+        "name": "AmigaOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q471094",
+        "name": "Amiga 1200"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q864943",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sid_Meier%27s_Colonization",
+      "igdb": "https://www.igdb.com/games/sid-meiers-colonization",
+      "steam": "https://store.steampowered.com/app/327400",
+      "mobygames": "https://www.mobygames.com/game/366"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Colonization logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Colonization_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1229899",
+    "title": "Super 3D Noah's Ark",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 87.5,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 916,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1229899",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_3D_Noah%27s_Ark",
+      "igdb": "https://www.igdb.com/games/super-noahs-ark-3d",
+      "steam": "https://store.steampowered.com/app/371180",
+      "mobygames": "https://www.mobygames.com/game/11300"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1798032",
+    "title": "The Elder Scrolls: Arena",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 86.72,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": 2630,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1798032",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Elder_Scrolls%3A_Arena",
+      "steam": "https://store.steampowered.com/app/1812290",
+      "mobygames": "https://www.mobygames.com/game/803"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q489337",
+    "title": "Ancient Domains of Mystery",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 83.73,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1621,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q189794",
+        "name": "OS/2"
+      },
+      {
+        "id": "Q245",
+        "name": "Raspberry Pi"
+      },
+      {
+        "id": "Q34215",
+        "name": "OpenBSD"
+      },
+      {
+        "id": "Q34225",
+        "name": "NetBSD"
+      },
+      {
+        "id": "Q34236",
+        "name": "FreeBSD"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q62563",
+        "name": "BeOS"
+      },
+      {
+        "id": "Q7715973",
+        "name": "Debian"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q489337",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ancient_Domains_of_Mystery",
+      "igdb": "https://www.igdb.com/games/adom-ancient-domains-of-mystery",
+      "steam": "https://store.steampowered.com/app/333300",
+      "mobygames": "https://www.mobygames.com/game/1781"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1665503",
+    "title": "The Horde",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1665503",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Horde_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-horde"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2757541",
+    "title": "Mr. Nutz",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2757541",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mr._Nutz",
+      "igdb": "https://www.igdb.com/games/mr-nutz",
+      "mobygames": "https://www.mobygames.com/game/12494"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7828002",
+    "title": "Total Eclipse",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7828002",
+      "wikipedia": "https://en.wikipedia.org/wiki/Total_Eclipse_%281994_video_game%29",
+      "mobygames": "https://www.mobygames.com/game/31030"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124075558",
+    "title": "Umihara Kawase",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.6,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 246,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124075558",
+      "wikipedia": "https://en.wikipedia.org/wiki/Umihara_Kawase_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/umihara-kawase",
+      "steam": "https://store.steampowered.com/app/384690",
+      "mobygames": "https://www.mobygames.com/game/19777"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2829264",
+    "title": "Al-Qadim: The Genie's Curse",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 87.0,
+    "confidence": "low",
+    "critic_score": 87.0,
+    "steam_reviews": 39,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2829264",
+      "wikipedia": "https://en.wikipedia.org/wiki/Al-Qadim%3A_The_Genie%27s_Curse",
+      "igdb": "https://www.igdb.com/games/al-qadim-the-genie-s-curse",
+      "steam": "https://store.steampowered.com/app/1904640",
+      "mobygames": "https://www.mobygames.com/game/1169"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2292666",
+    "title": "Hocus Pocus",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.14,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 207,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2292666",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hocus_Pocus_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/hocus-pocus",
+      "steam": "https://store.steampowered.com/app/358290"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4686191",
+    "title": "Advanced Dungeons & Dragons: Slayer",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 79.0,
+    "confidence": "low",
+    "critic_score": 79.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4686191",
+      "wikipedia": "https://en.wikipedia.org/wiki/Advanced_Dungeons_%26_Dragons%3A_Slayer",
+      "igdb": "https://www.igdb.com/games/advanced-dungeons-and-dragons-slayer",
+      "mobygames": "https://www.mobygames.com/game/12669"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2811781",
+    "title": "1942: The Pacific Air War",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 77.24,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": 52,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2811781",
+      "wikipedia": "https://en.wikipedia.org/wiki/1942%3A_The_Pacific_Air_War",
+      "steam": "https://store.steampowered.com/app/347230",
+      "mobygames": "https://www.mobygames.com/game/1170"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1518663",
+    "title": "Wacky Wheels",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 75.17,
+    "confidence": "low",
+    "critic_score": 74.0,
+    "steam_reviews": 175,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1518663",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wacky_Wheels",
+      "igdb": "https://www.igdb.com/games/wacky-wheels",
+      "steam": "https://store.steampowered.com/app/358380",
+      "mobygames": "https://www.mobygames.com/game/433"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55612385",
+    "title": "Gazillionaire",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 57.7,
+    "confidence": "low",
+    "critic_score": 34.0,
+    "steam_reviews": 351,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55612385",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gazillionaire",
+      "igdb": "https://www.igdb.com/games/gazillionaire",
+      "steam": "https://store.steampowered.com/app/1169100"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q727139",
+    "title": "Earthworm Jim",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 52.76,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 179,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q727139",
+      "wikipedia": "https://en.wikipedia.org/wiki/Earthworm_Jim_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/earthworm-jim",
+      "steam": "https://store.steampowered.com/app/38480",
+      "mobygames": "https://www.mobygames.com/game/2927"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q12051285",
+    "title": "7 dní a 7 nocí",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q12051285",
+      "wikipedia": "https://en.wikipedia.org/wiki/7_dn%C3%AD_a_7_noc%C3%AD",
+      "igdb": "https://www.igdb.com/games/7-dni-a-7-noci",
+      "mobygames": "https://www.mobygames.com/game/41724"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2245967",
+    "title": "Aggressors of Dark Kombat",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2245967",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aggressors_of_Dark_Kombat",
+      "igdb": "https://www.igdb.com/games/aggressors-of-dark-kombat",
+      "mobygames": "https://www.mobygames.com/game/32603"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2629633",
+    "title": "Aero the Acro-Bat 2",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2629633",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aero_the_Acro-Bat_2",
+      "igdb": "https://www.igdb.com/games/aero-the-acro-bat-2",
+      "mobygames": "https://www.mobygames.com/game/6992"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4672971",
+    "title": "Ace Driver",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4672971",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Driver",
+      "igdb": "https://www.igdb.com/games/ace-driver-victory-lap",
+      "mobygames": "https://www.mobygames.com/game/245363"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q634502",
+    "title": "Master Takahashi's Adventure Island IV",
+    "year": 1994,
+    "source_year": 1994,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q634502",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_Island_IV",
+      "igdb": "https://www.igdb.com/games/eisei-meijin-vi",
+      "mobygames": "https://www.mobygames.com/game/23685"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

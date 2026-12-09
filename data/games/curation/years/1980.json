@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "Q173626",
+    "title": "Pac-Man",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14094",
+        "name": "IPod touch"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q1977455",
+        "name": "Neo Geo Pocket Color"
+      },
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      },
+      {
+        "id": "Q202712",
+        "name": "IBM Personal Computer"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q454390",
+        "name": "Texas Instruments TI-99/4A"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q173626",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pac-Man",
+      "mobygames": "https://www.mobygames.com/game/138"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Pac-Man gameplay (1x pixel-perfect recreation).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pac-Man_gameplay_(1x_pixel-perfect_recreation).png",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1192794",
+    "title": "Missile Command",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q255528",
+        "name": "MOS Technology 6502"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1192794",
+      "wikipedia": "https://en.wikipedia.org/wiki/Missile_Command",
+      "igdb": "https://www.igdb.com/games/missile-command"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Missile Command.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Missile_Command.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Missile-command-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Missile-command-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q55616",
+    "title": "Battlezone",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55616",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battlezone_%281980_video_game%29",
+      "igdb": "https://www.igdb.com/games/battlezone--1",
+      "mobygames": "https://www.mobygames.com/game/360"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Musée Mécanique 205.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_205.JPG",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2140407",
+    "title": "Rogue",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": 83.38,
+    "confidence": "medium",
+    "critic_score": 76.5,
+    "steam_reviews": 520,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q177234",
+        "name": "mainframe computer"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2140407",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rogue_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/rogue",
+      "steam": "https://store.steampowered.com/app/1443430"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Rogue Screen Shot CAR.PNG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rogue_Screen_Shot_CAR.PNG",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20874798",
+    "title": "Horse Racing",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": 42.0,
+    "confidence": "low",
+    "critic_score": 42.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20874798",
+      "wikipedia": "https://en.wikipedia.org/wiki/Horse_Racing_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/horse-racing",
+      "mobygames": "https://www.mobygames.com/game/30428"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q379915",
+    "title": "Adventure",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q379915",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_%281980_video_game%29",
+      "igdb": "https://www.igdb.com/games/adventure",
+      "mobygames": "https://www.mobygames.com/game/11162"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Atari Adventure Easter Egg on Atari (Jakks Pacific) Port.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Easter_Egg_on_Atari_(Jakks_Pacific)_Port.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "Atari Adventure Protagonist - Correct Sword.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Protagonist_-_Correct_Sword.png",
+        "license_code": "cc0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105626635",
+    "title": "Othello",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105626635",
+      "wikipedia": "https://en.wikipedia.org/wiki/Othello_%281981_video_game%29",
+      "igdb": "https://www.igdb.com/games/othello--3",
+      "mobygames": "https://www.mobygames.com/game/43520"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1468720",
+    "title": "Space Panic",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1468720",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Panic",
+      "igdb": "https://www.igdb.com/games/space-panic",
+      "mobygames": "https://www.mobygames.com/game/10309"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Space Panic Logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Space_Panic_Logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16259118",
+    "title": "Red Baron",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16259118",
+      "wikipedia": "https://en.wikipedia.org/wiki/Red_Baron_%281981_video_game%29",
+      "igdb": "https://www.igdb.com/games/red-baron--1",
+      "mobygames": "https://www.mobygames.com/game/106859"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1751498",
+    "title": "Mystery House",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1338888",
+        "name": "NEC PC-8800 series"
+      },
+      {
+        "id": "Q183505",
+        "name": "NEC PC-9800 series"
+      },
+      {
+        "id": "Q2379925",
+        "name": "FM-7"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1751498",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mystery_House",
+      "igdb": "https://www.igdb.com/games/mystery-house",
+      "mobygames": "https://www.mobygames.com/game/9312"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "On-Line Systems-01-Mystery House.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:On-Line_Systems-01-Mystery_House.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Mystery House - Apple II - 0.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mystery_House_-_Apple_II_-_0.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18907822",
+    "title": "Galactic Attack",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18907822",
+      "wikipedia": "https://en.wikipedia.org/wiki/Galactic_Attack",
+      "igdb": "https://www.igdb.com/games/galactic-attack",
+      "mobygames": "https://www.mobygames.com/game/32574"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20054564",
+    "title": "Midway Campaign",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20054564",
+      "wikipedia": "https://en.wikipedia.org/wiki/Midway_Campaign",
+      "igdb": "https://www.igdb.com/games/midway-campaign",
+      "mobygames": "https://www.mobygames.com/game/14840"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2589426",
+    "title": "Warlords",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2589426",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warlords_%281981_video_game%29",
+      "igdb": "https://www.igdb.com/games/warlords",
+      "mobygames": "https://www.mobygames.com/game/9143"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2438302",
+    "title": "King & Balloon",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2438302",
+      "wikipedia": "https://en.wikipedia.org/wiki/King_%26_Balloon",
+      "igdb": "https://www.igdb.com/games/king-and-balloon",
+      "mobygames": "https://www.mobygames.com/game/19630"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q25377021",
+    "title": "Space Invaders Part II",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q25377021",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Invaders_Part_II",
+      "igdb": "https://www.igdb.com/games/deluxe-space-invaders",
+      "mobygames": "https://www.mobygames.com/game/63076"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2589892",
+    "title": "Eamon",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2589892",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eamon_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/eamon",
+      "mobygames": "https://www.mobygames.com/game/9588"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2862337",
+    "title": "Armor Attack",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q767631",
+        "name": "Vectrex"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2862337",
+      "wikipedia": "https://en.wikipedia.org/wiki/Armor_Attack",
+      "igdb": "https://www.igdb.com/games/armor-attack",
+      "mobygames": "https://www.mobygames.com/game/12420"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2939793",
+    "title": "Carnival",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2939793",
+      "wikipedia": "https://en.wikipedia.org/wiki/Carnival_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/carnival",
+      "mobygames": "https://www.mobygames.com/game/9766"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q29884402",
+    "title": "North Atlantic Convoy Raider",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q29884402",
+      "wikipedia": "https://en.wikipedia.org/wiki/North_Atlantic_Convoy_Raider",
+      "igdb": "https://www.igdb.com/games/north-atlantic-convoy-raider",
+      "mobygames": "https://www.mobygames.com/game/14774"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55602922",
+    "title": "ABM",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55602922",
+      "wikipedia": "https://en.wikipedia.org/wiki/ABM_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/abm",
+      "mobygames": "https://www.mobygames.com/game/63061"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

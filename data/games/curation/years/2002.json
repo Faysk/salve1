@@ -1,0 +1,1795 @@
+[
+  {
+    "id": "Q94671",
+    "title": "Grand Theft Auto: Vice City",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q94671",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_Vice_City",
+      "igdb": "https://www.igdb.com/games/grand-theft-auto-vice-city",
+      "steam": "https://store.steampowered.com/app/12110",
+      "mobygames": "https://www.mobygames.com/game/7626"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Grand Theft Auto Vice City logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_Vice_City_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q718448",
+    "title": "The Elder Scrolls III: Morrowind",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 92.09,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 28992,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q718448",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_III%3A_Morrowind",
+      "igdb": "https://www.igdb.com/games/the-elder-scrolls-iii-morrowind",
+      "steam": "https://store.steampowered.com/app/22320",
+      "mobygames": "https://www.mobygames.com/game/6280"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Elder Scrolls III - Morrowind - Text Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Elder_Scrolls_III_-_Morrowind_-_Text_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q207948",
+    "title": "Warcraft III: Reign of Chaos",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q207948",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warcraft_III%3A_Reign_of_Chaos",
+      "igdb": "https://www.igdb.com/games/warcraft-iii-reign-of-chaos",
+      "mobygames": "https://www.mobygames.com/game/6860"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1765733",
+    "title": "Metroid Prime",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1765733",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metroid_Prime",
+      "igdb": "https://www.igdb.com/games/metroid-prime",
+      "mobygames": "https://www.mobygames.com/game/7783"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Metroid-Prime-Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Metroid-Prime-Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q225912",
+    "title": "Kingdom Hearts",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q225912",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_Hearts_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/kingdom-hearts",
+      "mobygames": "https://www.mobygames.com/game/7341"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Kingdom Hearts wordmark the first game of the series.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Kingdom_Hearts_wordmark_the_first_game_of_the_series.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q213217",
+    "title": "Mafia",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.4,
+    "confidence": "medium",
+    "critic_score": 94.0,
+    "steam_reviews": 16414,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q213217",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mafia_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/mafia",
+      "steam": "https://store.steampowered.com/app/40990",
+      "mobygames": "https://www.mobygames.com/game/7190"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Mafia.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Mafia.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q717733",
+    "title": "Arx Fatalis",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.37,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": 2671,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q717733",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arx_Fatalis",
+      "igdb": "https://www.igdb.com/games/arx-fatalis",
+      "steam": "https://store.steampowered.com/app/1700",
+      "mobygames": "https://www.mobygames.com/game/7189"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q377242",
+    "title": "Tom Clancy's Splinter Cell",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.3,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": 4096,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q336434",
+        "name": "N-Gage"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q377242",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_Splinter_Cell_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/tom-clancy-s-splinter-cell",
+      "steam": "https://store.steampowered.com/app/13560",
+      "mobygames": "https://www.mobygames.com/game/7780"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1037042",
+    "title": "Hitman 2: Silent Assassin",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 89.26,
+    "confidence": "medium",
+    "critic_score": 94.0,
+    "steam_reviews": 4962,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1037042",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hitman_2%3A_Silent_Assassin",
+      "igdb": "https://www.igdb.com/games/hitman-2-silent-assassin",
+      "steam": "https://store.steampowered.com/app/6850"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q271062",
+    "title": "Age of Mythology",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "wiki_attention"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q271062",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Mythology",
+      "igdb": "https://www.igdb.com/games/age-of-mythology",
+      "mobygames": "https://www.mobygames.com/game/7662"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Age of Mythology promotional logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Age_of_Mythology_promotional_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q622336",
+    "title": "Resident Evil",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 92.29,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 37752,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q622336",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_%282002_video_game%29",
+      "igdb": "https://www.igdb.com/games/resident-evil--1",
+      "steam": "https://store.steampowered.com/app/304240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Resident Evil Remake logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Resident_Evil_Remake_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1456987",
+    "title": "Gothic II",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.36,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 18209,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1456987",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gothic_II",
+      "igdb": "https://www.igdb.com/games/gothic-ii",
+      "steam": "https://store.steampowered.com/app/39510",
+      "mobygames": "https://www.mobygames.com/game/7866"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Gothic2logo2002.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gothic2logo2002.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1501405",
+    "title": "Unreal Tournament 2003",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 99.0,
+    "confidence": "low",
+    "critic_score": 99.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1501405",
+      "wikipedia": "https://en.wikipedia.org/wiki/Unreal_Tournament_2003",
+      "igdb": "https://www.igdb.com/games/unreal-tournament-2003"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q549217",
+    "title": "Neverwinter Nights",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 97.0,
+    "confidence": "low",
+    "critic_score": 97.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q549217",
+      "wikipedia": "https://en.wikipedia.org/wiki/Neverwinter_Nights_%282002_video_game%29",
+      "igdb": "https://www.igdb.com/games/neverwinter-nights"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q751167",
+    "title": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 97.0,
+    "confidence": "low",
+    "critic_score": 97.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q751167",
+      "wikipedia": "https://en.wikipedia.org/wiki/No_One_Lives_Forever_2%3A_A_Spy_in_H.A.R.M.%27s_Way",
+      "igdb": "https://www.igdb.com/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q791439",
+    "title": "Battlefield 1942",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q791439",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battlefield_1942",
+      "igdb": "https://www.igdb.com/games/battlefield-1942",
+      "mobygames": "https://www.mobygames.com/game/7213"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q840206",
+    "title": "Serious Sam: The Second Encounter",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.74,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2117,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q840206",
+      "wikipedia": "https://en.wikipedia.org/wiki/Serious_Sam%3A_The_Second_Encounter",
+      "igdb": "https://www.igdb.com/games/serious-sam-the-second-encounter",
+      "steam": "https://store.steampowered.com/app/41060",
+      "mobygames": "https://www.mobygames.com/game/5623"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3334242",
+    "title": "NBA Live 2003",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3334242",
+      "wikipedia": "https://en.wikipedia.org/wiki/NBA_Live_2003",
+      "igdb": "https://www.igdb.com/games/nba-live-2003",
+      "mobygames": "https://www.mobygames.com/game/9182"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q604532",
+    "title": "Soldat",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 93.93,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1792,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q604532",
+      "wikipedia": "https://en.wikipedia.org/wiki/Soldat_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/soldat",
+      "steam": "https://store.steampowered.com/app/638490"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Soldat v1.7 killed.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Soldat_v1.7_killed.png",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1155913",
+    "title": "TOCA Race Driver",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1155913",
+      "wikipedia": "https://en.wikipedia.org/wiki/TOCA_Race_Driver",
+      "igdb": "https://www.igdb.com/games/pro-race-driver",
+      "mobygames": "https://www.mobygames.com/game/8767"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2866500",
+    "title": "Asheron's Call 2: Fallen Kings",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2866500",
+      "wikipedia": "https://en.wikipedia.org/wiki/Asheron%27s_Call_2%3A_Fallen_Kings",
+      "igdb": "https://www.igdb.com/games/asherons-call-2-fallen-kings",
+      "mobygames": "https://www.mobygames.com/game/8011"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4047059",
+    "title": "Platypus",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 90.2,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 582,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4047059",
+      "wikipedia": "https://en.wikipedia.org/wiki/Platypus_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/platypus",
+      "steam": "https://store.steampowered.com/app/307340",
+      "mobygames": "https://www.mobygames.com/game/13586"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1230674",
+    "title": "Divine Divinity",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.49,
+    "confidence": "medium",
+    "critic_score": 84.0,
+    "steam_reviews": 4089,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1230674",
+      "wikipedia": "https://en.wikipedia.org/wiki/Divine_Divinity",
+      "igdb": "https://www.igdb.com/games/divine-divinity",
+      "steam": "https://store.steampowered.com/app/214170",
+      "mobygames": "https://www.mobygames.com/game/8080"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q187894",
+    "title": "Robin Hood: The Legend of Sherwood",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 84.51,
+    "confidence": "medium",
+    "critic_score": 96.0,
+    "steam_reviews": 1679,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q187894",
+      "wikipedia": "https://en.wikipedia.org/wiki/Robin_Hood%3A_The_Legend_of_Sherwood",
+      "igdb": "https://www.igdb.com/games/robin-hood-the-legend-of-sherwood",
+      "steam": "https://store.steampowered.com/app/46560",
+      "mobygames": "https://www.mobygames.com/game/7907"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2645302",
+    "title": "Ty the Tasmanian Tiger",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.03,
+    "confidence": "medium",
+    "critic_score": 75.0,
+    "steam_reviews": 2744,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2645302",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ty_the_Tasmanian_Tiger",
+      "igdb": "https://www.igdb.com/games/ty-the-tasmanian-tiger",
+      "steam": "https://store.steampowered.com/app/411960",
+      "mobygames": "https://www.mobygames.com/game/10595"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q580202",
+    "title": "Syberia",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 82.65,
+    "confidence": "medium",
+    "critic_score": 79.0,
+    "steam_reviews": 6883,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q580202",
+      "wikipedia": "https://en.wikipedia.org/wiki/Syberia_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/syberia",
+      "steam": "https://store.steampowered.com/app/46500"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Syberia 02 - Oscar.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Syberia_02_-_Oscar.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "Syberia 04 - Valadilène.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Syberia_04_-_Valadil%C3%A8ne.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Syberia-logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Syberia-logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2665901",
+    "title": "Age of Wonders II: The Wizard's Throne",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 82.53,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 415,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2665901",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Wonders_II%3A_The_Wizard%27s_Throne",
+      "igdb": "https://www.igdb.com/games/age-of-wonders-ii-the-wizard-s-throne",
+      "steam": "https://store.steampowered.com/app/61510",
+      "mobygames": "https://www.mobygames.com/game/6708"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q866349",
+    "title": "Dungeon Siege",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.95,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4301,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q866349",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dungeon_Siege",
+      "igdb": "https://www.igdb.com/games/dungeon-siege",
+      "steam": "https://store.steampowered.com/app/39190",
+      "mobygames": "https://www.mobygames.com/game/6088"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1340068",
+    "title": "Enclave",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.62,
+    "confidence": "medium",
+    "critic_score": 83.0,
+    "steam_reviews": 6654,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1340068",
+      "wikipedia": "https://en.wikipedia.org/wiki/Enclave_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/enclave",
+      "steam": "https://store.steampowered.com/app/253980",
+      "mobygames": "https://www.mobygames.com/game/7181"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1056069",
+    "title": "Resident Evil Zero",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.86,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 20366,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1056069",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_Zero",
+      "steam": "https://store.steampowered.com/app/339340",
+      "mobygames": "https://www.mobygames.com/game/7746"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q928874",
+    "title": "RollerCoaster Tycoon 2",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 74.83,
+    "confidence": "medium",
+    "critic_score": 65.0,
+    "steam_reviews": 5895,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q928874",
+      "wikipedia": "https://en.wikipedia.org/wiki/RollerCoaster_Tycoon_2",
+      "igdb": "https://www.igdb.com/games/rollercoaster-tycoon-2",
+      "steam": "https://store.steampowered.com/app/285330",
+      "mobygames": "https://www.mobygames.com/game/7491"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "RollerCoaster Tycoon 2 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:RollerCoaster_Tycoon_2_logo.svg",
+        "license_code": "cc0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55298",
+    "title": "Star Wars Jedi Knight II: Jedi Outcast",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 73.59,
+    "confidence": "medium",
+    "critic_score": 62.0,
+    "steam_reviews": 4983,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55298",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight_II%3A_Jedi_Outcast",
+      "igdb": "https://www.igdb.com/games/star-wars-jedi-knight-ii-jedi-outcast",
+      "steam": "https://store.steampowered.com/app/6030",
+      "mobygames": "https://www.mobygames.com/game/6073"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Jedi Knight Jedi Outcast.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Jedi_Knight_Jedi_Outcast.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q102187969",
+    "title": "Aero Elite: Combat Academy",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q102187969",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aero_Elite%3A_Combat_Academy",
+      "igdb": "https://www.igdb.com/games/aero-elite-combat-academy",
+      "mobygames": "https://www.mobygames.com/game/34835"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2322709",
+    "title": "2002 FIFA World Cup",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2322709",
+      "wikipedia": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/2002-fifa-world-cup",
+      "mobygames": "https://www.mobygames.com/game/6498"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3235182",
+    "title": "AdventureQuest",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3235182",
+      "wikipedia": "https://en.wikipedia.org/wiki/AdventureQuest",
+      "igdb": "https://www.igdb.com/games/adventurequest",
+      "mobygames": "https://www.mobygames.com/game/34889"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "AdventureQuest logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:AdventureQuest_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4654949",
+    "title": "ATV Offroad Fury 2",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4654949",
+      "wikipedia": "https://en.wikipedia.org/wiki/ATV_Offroad_Fury_2",
+      "igdb": "https://www.igdb.com/games/atv-offroad-fury-2",
+      "mobygames": "https://www.mobygames.com/game/10685"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4701173",
+    "title": "Akira Psycho Ball",
+    "year": 2002,
+    "source_year": 2002,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4701173",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akira_Psycho_Ball",
+      "igdb": "https://www.igdb.com/games/akira-psycho-ball",
+      "mobygames": "https://www.mobygames.com/game/66690"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

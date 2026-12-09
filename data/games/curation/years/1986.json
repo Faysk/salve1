@@ -1,0 +1,1611 @@
+[
+  {
+    "id": "Q12395",
+    "title": "The Legend of Zelda",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 99.0,
+    "confidence": "low",
+    "critic_score": 99.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q821067",
+        "name": "Virtual Console"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q12395",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-legend-of-zelda",
+      "mobygames": "https://www.mobygames.com/game/3393"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "The Legend of Zelda - Golden Catridge.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_-_Golden_Catridge.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "The Legend of Zelda logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2530723",
+    "title": "Metroid",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 99.0,
+    "confidence": "low",
+    "critic_score": 99.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2530723",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metroid_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/metroid"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Metroid-Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Metroid-Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1043375",
+    "title": "Castlevania",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1043375",
+      "wikipedia": "https://en.wikipedia.org/wiki/Castlevania_%281986_video_game%29",
+      "igdb": "https://www.igdb.com/games/castlevania",
+      "mobygames": "https://www.mobygames.com/game/2062"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Castlevania logo original.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Castlevania_logo_original.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1142287",
+    "title": "Out Run",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 78.0,
+    "confidence": "low",
+    "critic_score": 78.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q667808",
+        "name": "Motorola 68000"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1142287",
+      "wikipedia": "https://en.wikipedia.org/wiki/Out_Run",
+      "igdb": "https://www.igdb.com/games/outrun"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Outrun-sit-down-cabinet.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Outrun-sit-down-cabinet.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q88759",
+    "title": "Bubble Bobble",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q88759",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bubble_Bobble_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/bubble-bobble",
+      "mobygames": "https://www.mobygames.com/game/787"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Bubble Bobble arcade machine.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_arcade_machine.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2313869",
+    "title": "Dragon Quest",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q11232203",
+        "name": "MSX 2"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q17517",
+        "name": "mobile phone"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2313869",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Quest_%28video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q55536",
+    "title": "10th Frame",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "wiki_attention",
+      "retro_reference"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55536",
+      "wikipedia": "https://en.wikipedia.org/wiki/10th_Frame",
+      "igdb": "https://www.igdb.com/games/10th-frame",
+      "mobygames": "https://www.mobygames.com/game/15116"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1354273",
+    "title": "Alex Kidd in Miracle World",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 99.0,
+    "confidence": "low",
+    "critic_score": 99.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1354273",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alex_Kidd_in_Miracle_World",
+      "igdb": "https://www.igdb.com/games/alex-kidd-in-miracle-world"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q980719",
+    "title": "The Sentinel",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 96.5,
+    "confidence": "low",
+    "critic_score": 96.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q980719",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Sentinel_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-sentinel",
+      "mobygames": "https://www.mobygames.com/game/16639"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q29919381",
+    "title": "Warship",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q29919381",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warship_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/warship"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1142493",
+    "title": "Kid Icarus",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1142493",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kid_Icarus",
+      "igdb": "https://www.igdb.com/games/kid-icarus",
+      "mobygames": "https://www.mobygames.com/game/10072"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q780496",
+    "title": "Wonder Boy",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1136956",
+        "name": "SG-1000"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q751719",
+        "name": "Game Gear"
+      },
+      {
+        "id": "Q841012",
+        "name": "CoreGrafX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q780496",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wonder_Boy_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/wonder-boy",
+      "mobygames": "https://www.mobygames.com/game/12585"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15036769",
+    "title": "Shanghai",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15036769",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shanghai_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/shanghai",
+      "mobygames": "https://www.mobygames.com/game/4272"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q91282",
+    "title": "Arkanoid",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q91282",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arkanoid",
+      "igdb": "https://www.igdb.com/games/arkanoid",
+      "mobygames": "https://www.mobygames.com/game/1087"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q62275872",
+    "title": "Arthur",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q62275872"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4357590",
+    "title": "Athletic World",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4357590",
+      "igdb": "https://www.igdb.com/games/athletic-world"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11458625",
+    "title": "James Clavell's Shogun",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11458625",
+      "mobygames": "https://www.mobygames.com/game/1645"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17709318",
+    "title": "The Chessmaster 2000",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17709318",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chessmaster_2000",
+      "igdb": "https://www.igdb.com/games/the-chessmaster-2000",
+      "mobygames": "https://www.mobygames.com/game/10"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1894954",
+    "title": "Quartet",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1894954",
+      "wikipedia": "https://en.wikipedia.org/wiki/Quartet_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/quartet",
+      "mobygames": "https://www.mobygames.com/game/12584"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q61654515",
+    "title": "Strike Force Harrier",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q61654515",
+      "wikipedia": "https://en.wikipedia.org/wiki/Strike_Force_Harrier",
+      "igdb": "https://www.igdb.com/games/strike-force-harrier",
+      "mobygames": "https://www.mobygames.com/game/18415"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1523204",
+    "title": "Uninvited",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.47,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": 81,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1523204",
+      "wikipedia": "https://en.wikipedia.org/wiki/Uninvited_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/uninvited",
+      "steam": "https://store.steampowered.com/app/343810",
+      "mobygames": "https://www.mobygames.com/game/1071"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2411036",
+    "title": "Action Fighter",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 60.0,
+    "confidence": "low",
+    "critic_score": 60.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q909109",
+        "name": "Sega System 16"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2411036",
+      "wikipedia": "https://en.wikipedia.org/wiki/Action_Fighter",
+      "igdb": "https://www.igdb.com/games/action-fighter",
+      "mobygames": "https://www.mobygames.com/game/8921"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2817141",
+    "title": "500cc Grand Prix",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 60.0,
+    "confidence": "low",
+    "critic_score": 60.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2817141",
+      "wikipedia": "https://en.wikipedia.org/wiki/500_cc_Grand_Prix",
+      "igdb": "https://www.igdb.com/games/grand-prix-500-cc",
+      "mobygames": "https://www.mobygames.com/game/18792"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2064091",
+    "title": "Alex Kidd: The Lost Stars",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2064091",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alex_Kidd%3A_The_Lost_Stars",
+      "igdb": "https://www.igdb.com/games/alex-kidd-the-lost-stars",
+      "mobygames": "https://www.mobygames.com/game/8421"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q340141",
+    "title": "Ace of Aces",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q340141",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_of_Aces_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/ace-of-aces",
+      "mobygames": "https://www.mobygames.com/game/10090"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4698709",
+    "title": "Airheart",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4698709",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airheart",
+      "igdb": "https://www.igdb.com/games/airheart--1",
+      "mobygames": "https://www.mobygames.com/game/24411"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55537",
+    "title": "180",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55537",
+      "wikipedia": "https://en.wikipedia.org/wiki/180_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/180-darts",
+      "mobygames": "https://www.mobygames.com/game/20417"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q88240",
+    "title": "720°",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q74026278",
+        "name": "Atari System 2"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q88240",
+      "wikipedia": "https://en.wikipedia.org/wiki/720%C2%B0",
+      "igdb": "https://www.igdb.com/games/720-degrees",
+      "mobygames": "https://www.mobygames.com/game/10257"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

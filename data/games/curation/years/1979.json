@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "Q748890",
+    "title": "Asteroids",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q255528",
+        "name": "MOS Technology 6502"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q748890",
+      "wikipedia": "https://en.wikipedia.org/wiki/Asteroids_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/asteroids",
+      "mobygames": "https://www.mobygames.com/game/8872"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Del Tilt al Byte - 8.jpeg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Del_Tilt_al_Byte_-_8.jpeg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Asteroids arcade logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Asteroids_arcade_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1192514",
+    "title": "Galaxian",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q193321",
+        "name": "Java virtual machine"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1192514",
+      "wikipedia": "https://en.wikipedia.org/wiki/Galaxian",
+      "igdb": "https://www.igdb.com/games/galaxian",
+      "mobygames": "https://www.mobygames.com/game/137"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Midway (USA) Galaxian arcade machine.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Midway_(USA)_Galaxian_arcade_machine.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Galaxian logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Galaxian_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2590391",
+    "title": "Lunar Lander",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2590391",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lunar_Lander_%281979_video_game%29",
+      "igdb": "https://www.igdb.com/games/lunar-lander--2",
+      "mobygames": "https://www.mobygames.com/game/65163"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1592239",
+    "title": "Head On",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q203315",
+        "name": "Zilog Z80"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1592239",
+      "wikipedia": "https://en.wikipedia.org/wiki/Head_On_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/head-on"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q43304588",
+    "title": "Pigskin",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": 70.0,
+    "confidence": "low",
+    "critic_score": 70.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q43304588",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pigskin_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/pigskin"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q102303",
+    "title": "Akalabeth: World of Doom",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q102303",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akalabeth%3A_World_of_Doom",
+      "igdb": "https://www.igdb.com/games/akalabeth-world-of-doom",
+      "mobygames": "https://www.mobygames.com/game/1256"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1054993",
+    "title": "Sheriff",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1054993",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sheriff_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/sheriff",
+      "mobygames": "https://www.mobygames.com/game/64019"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logotipo de Sheriff.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logotipo_de_Sheriff.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105730657",
+    "title": "Space Battle",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105730657",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Battle",
+      "igdb": "https://www.igdb.com/games/space-battle",
+      "mobygames": "https://www.mobygames.com/game/8888"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105763900",
+    "title": "Slot Machine",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105763900",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slot_Machine_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/slot-machine",
+      "mobygames": "https://www.mobygames.com/game/166534"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105957938",
+    "title": "Bally Pin",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q805385",
+        "name": "Bally Astrocade"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105957938",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bally_Pin",
+      "igdb": "https://www.igdb.com/games/bally-pin",
+      "mobygames": "https://www.mobygames.com/game/71368"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11264779",
+    "title": "Yosaku",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11264779",
+      "mobygames": "https://www.mobygames.com/game/169210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11305017",
+    "title": "Submarine",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q442392",
+        "name": "Namco System 12"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11305017",
+      "wikipedia": "https://en.wikipedia.org/wiki/Submarine_%28arcade_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11314070",
+    "title": "ZunZun Block",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11314070",
+      "wikipedia": "https://en.wikipedia.org/wiki/ZunZun_Block",
+      "igdb": "https://www.igdb.com/games/zunzun-block"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11332579",
+    "title": "Field Goal",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11332579",
+      "wikipedia": "https://en.wikipedia.org/wiki/Field_Goal_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/field-goal",
+      "mobygames": "https://www.mobygames.com/game/169072"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1136685",
+    "title": "Star Raiders",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1136685",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Raiders",
+      "igdb": "https://www.igdb.com/games/star-raiders"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Star raider cart.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Star_raider_cart.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q118531196",
+    "title": "Space War",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q15613992",
+        "name": "arcade"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q118531196",
+      "mobygames": "https://www.mobygames.com/game/168309"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123397743",
+    "title": "4-Player Bowling Alley",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123397743",
+      "igdb": "https://www.igdb.com/games/4-player-bowling-alley"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q132188341",
+    "title": "Wilderness Campaign",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q132188341",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wilderness_Campaign_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/wilderness-campaign"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q138331828",
+    "title": "Gobang",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q138331828"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16259279",
+    "title": "Space Fever",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16259279",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Fever",
+      "igdb": "https://www.igdb.com/games/space-fever",
+      "mobygames": "https://www.mobygames.com/game/63045"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16259282",
+    "title": "Starhawk",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q767631",
+        "name": "Vectrex"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16259282",
+      "wikipedia": "https://en.wikipedia.org/wiki/Starhawk_%281979_video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Starhawk cart.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Starhawk_cart.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2390105",
+    "title": "Star Fire",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2390105",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Fire",
+      "igdb": "https://www.igdb.com/games/star-fire"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q24953578",
+    "title": "Fire One",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24953578"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q25218914",
+    "title": "Basketball",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q25218914",
+      "wikipedia": "https://en.wikipedia.org/wiki/Basketball_%281979_video_game%29",
+      "igdb": "https://www.igdb.com/games/atari-basketball"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2549831",
+    "title": "Warrior",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2549831",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warrior_%28arcade_game%29",
+      "igdb": "https://www.igdb.com/games/warrior",
+      "mobygames": "https://www.mobygames.com/game/201313"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q26207296",
+    "title": "Dog Star Adventure",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q26207296",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dog_Star_Adventure",
+      "igdb": "https://www.igdb.com/games/dog-star-adventure"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q27962184",
+    "title": "FS1 Flight Simulator",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      },
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q27962184",
+      "wikipedia": "https://en.wikipedia.org/wiki/Flight_Simulator_%281980_video_game%29",
+      "igdb": "https://www.igdb.com/games/flight-simulator"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28126689",
+    "title": "Invasion Force",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q14523564",
+        "name": "TRS-80"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28126689",
+      "wikipedia": "https://en.wikipedia.org/wiki/Invasion_Force",
+      "mobygames": "https://www.mobygames.com/game/42806"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2819018",
+    "title": "ABPA Backgammon",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2819018",
+      "wikipedia": "https://en.wikipedia.org/wiki/ABPA_Backgammon",
+      "igdb": "https://www.igdb.com/games/abpa-backgammon",
+      "mobygames": "https://www.mobygames.com/game/30426"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q29715",
+    "title": "Superman",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q29715",
+      "wikipedia": "https://en.wikipedia.org/wiki/Superman_%281979_video_game%29",
+      "igdb": "https://www.igdb.com/games/superman--3",
+      "mobygames": "https://www.mobygames.com/game/13581"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Superman (Atari) logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Superman_(Atari)_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q29881763",
+    "title": "Galactic Empires",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q29881763",
+      "wikipedia": "https://en.wikipedia.org/wiki/Galactic_Empires_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/galactic-empires"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q30899767",
+    "title": "Sargon II",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30899767",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sargon_II_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/sargon-ii"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3119249",
+    "title": "Invasion Orion",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q946661",
+        "name": "Commodore PET"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3119249",
+      "wikipedia": "https://en.wikipedia.org/wiki/Invasion_Orion",
+      "igdb": "https://www.igdb.com/games/invasion-orion",
+      "mobygames": "https://www.mobygames.com/game/53423"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3153941",
+    "title": "Invinco!",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "no_english_title",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3153941"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3218250",
+    "title": "Las Vegas Poker & Blackjack",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3218250",
+      "igdb": "https://www.igdb.com/games/las-vegas-poker-and-blackjack",
+      "mobygames": "https://www.mobygames.com/game/10587"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3320087",
+    "title": "Monaco GP",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1136956",
+        "name": "SG-1000"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3320087",
+      "wikipedia": "https://en.wikipedia.org/wiki/Monaco_GP_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/monaco-gp",
+      "mobygames": "https://www.mobygames.com/game/82587"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Musée Mécanique 207.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_207.JPG",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3323543",
+    "title": "Moon Alien",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3323543",
+      "mobygames": "https://www.mobygames.com/game/232543"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3359224",
+    "title": "Ozma Wars",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3359224",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ozma_Wars",
+      "igdb": "https://www.igdb.com/games/ozma-wars",
+      "mobygames": "https://www.mobygames.com/game/53787"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3461252",
+    "title": "Safari Rally",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3461252",
+      "igdb": "https://www.igdb.com/games/safari-rally",
+      "mobygames": "https://www.mobygames.com/game/169315"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3538394",
+    "title": "Trek-80",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3538394",
+      "wikipedia": "https://en.wikipedia.org/wiki/Trek-80_%281979_video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3869390",
+    "title": "NASL Soccer",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3869390",
+      "wikipedia": "https://en.wikipedia.org/wiki/NASL_Soccer",
+      "igdb": "https://www.igdb.com/games/nasl-soccer"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4726405",
+    "title": "Alien Attack",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q5082128",
+        "name": "mobile device"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4726405",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alien_Attack"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4811504",
+    "title": "Astro Fighter",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4811504",
+      "wikipedia": "https://en.wikipedia.org/wiki/Astro_Fighter",
+      "igdb": "https://www.igdb.com/games/astro-fighter",
+      "mobygames": "https://www.mobygames.com/game/68805"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4863581",
+    "title": "Barrier",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4863581",
+      "wikipedia": "https://en.wikipedia.org/wiki/Barrier_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/barrier"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4876174",
+    "title": "Beam Invader",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4876174"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48893700",
+    "title": "Hockey! / Soccer!",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48893700",
+      "igdb": "https://www.igdb.com/games/hockey-slash-soccer",
+      "mobygames": "https://www.mobygames.com/game/32771"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48969741",
+    "title": "Lost Dutchman's Gold",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48969741",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lost_Dutchman%27s_Gold",
+      "igdb": "https://www.igdb.com/games/lost-dutchmans-gold",
+      "mobygames": "https://www.mobygames.com/game/12293"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48969743",
+    "title": "Global War",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48969743",
+      "wikipedia": "https://en.wikipedia.org/wiki/Global_War_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/global-war"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48969745",
+    "title": "Starbase Hyperion",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48969745",
+      "wikipedia": "https://en.wikipedia.org/wiki/Starbase_Hyperion",
+      "igdb": "https://www.igdb.com/games/starbase-hyperion"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48969748",
+    "title": "Three Mile Island",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48969748",
+      "wikipedia": "https://en.wikipedia.org/wiki/Three_Mile_Island_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/three-mile-island",
+      "mobygames": "https://www.mobygames.com/game/64995"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48969750",
+    "title": "Westward 1847",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48969750",
+      "wikipedia": "https://en.wikipedia.org/wiki/Westward_1847",
+      "mobygames": "https://www.mobygames.com/game/166845"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48988793",
+    "title": "Ants!!!",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48988793",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ants%21%21%21"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48988795",
+    "title": "Atlantic Balloon Crossing",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48988795",
+      "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_Balloon_Crossing"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48998578",
+    "title": "Simutek Package One",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48998578",
+      "wikipedia": "https://en.wikipedia.org/wiki/Simutek_Package_One"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48998580",
+    "title": "Star Trek III.4",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48998580",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Trek_III.4"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48998628",
+    "title": "Round the Horn",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48998628",
+      "wikipedia": "https://en.wikipedia.org/wiki/Round_the_Horn_%28video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48999113",
+    "title": "Flying Saucers",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48999113",
+      "wikipedia": "https://en.wikipedia.org/wiki/Flying_Saucers_%28video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48999336",
+    "title": "Who-Dun-It?",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48999336",
+      "wikipedia": "https://en.wikipedia.org/wiki/Who-Dun-It%3F"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q49001483",
+    "title": "Pork Barrel",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q49001483",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pork_Barrel_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/pork-barrel",
+      "mobygames": "https://www.mobygames.com/game/94430"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4927133",
+    "title": "Block Buster",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1475303",
+        "name": "Microvision"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4927133",
+      "wikipedia": "https://en.wikipedia.org/wiki/Block_Buster_%28Microvision%29",
+      "igdb": "https://www.igdb.com/games/block-buster--8",
+      "mobygames": "https://www.mobygames.com/game/53895"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Milton-Bradley-Microvision-Handheld-FL.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Milton-Bradley-Microvision-Handheld-FL.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "Microvision - Block Buster (1979) - Gameplay screenshot.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Microvision_-_Block_Buster_(1979)_-_Gameplay_screenshot.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4940405",
+    "title": "Bomb Bee",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4940405",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bomb_Bee",
+      "igdb": "https://www.igdb.com/games/bomb-bee"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4951133",
+    "title": "Bowling",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4951133",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bowling_%281979_video_game%29",
+      "igdb": "https://www.igdb.com/games/bowling",
+      "mobygames": "https://www.mobygames.com/game/14960"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5157201",
+    "title": "Compu-Read",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5157201",
+      "wikipedia": "https://en.wikipedia.org/wiki/Compu-Read"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5196850",
+    "title": "Cutie Q",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5196850",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cutie_Q",
+      "igdb": "https://www.igdb.com/games/cutie-q"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5250293",
+    "title": "Deep Scan",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5250293",
+      "wikipedia": "https://en.wikipedia.org/wiki/Deep_Scan",
+      "igdb": "https://www.igdb.com/games/deep-scan"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5315330",
+    "title": "Dunjonquest",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5315330",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dunjonquest",
+      "igdb": "https://www.igdb.com/games/dunjonquest-temple-of-apshai"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5326647",
+    "title": "Early Edu-Ware products",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5326647",
+      "wikipedia": "https://en.wikipedia.org/wiki/Early_Edu-Ware_products"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5465780",
+    "title": "NFL Football",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5465780",
+      "wikipedia": "https://en.wikipedia.org/wiki/NFL_Football_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/football-for-the-trs-80-coco",
+      "mobygames": "https://www.mobygames.com/game/10394"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5518147",
+    "title": "Galaxy Wars",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5518147",
+      "wikipedia": "https://en.wikipedia.org/wiki/Galaxy_Wars",
+      "igdb": "https://www.igdb.com/games/galaxy-wars",
+      "mobygames": "https://www.mobygames.com/game/39392"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55623053",
+    "title": "Microsoft Adventure",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q202712",
+        "name": "IBM Personal Computer"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q3512353",
+        "name": "TRSDOS"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q621234",
+        "name": "Apple DOS"
+      },
+      {
+        "id": "Q863568",
+        "name": "IBM PC DOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55623053",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_Adventure",
+      "igdb": "https://www.igdb.com/games/microsoft-adventure",
+      "mobygames": "https://www.mobygames.com/game/4074"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5580554",
+    "title": "Golf",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5580554",
+      "wikipedia": "https://en.wikipedia.org/wiki/Computer_Golf%21",
+      "igdb": "https://www.igdb.com/games/golf--11"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5628984",
+    "title": "Haunt",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1568240",
+        "name": "PDP-10"
+      },
+      {
+        "id": "Q3011188",
+        "name": "DECSYSTEM-20"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5628984",
+      "wikipedia": "https://en.wikipedia.org/wiki/HAUNT"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5689198",
+    "title": "Head On N",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5689198",
+      "wikipedia": "https://en.wikipedia.org/wiki/Head_On_N",
+      "igdb": "https://www.igdb.com/games/head-on-n"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q58465463",
+    "title": "Human Cannonball",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q58465463",
+      "wikipedia": "https://en.wikipedia.org/wiki/Human_Cannonball_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/human-cannonball"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Human Cannonball Atari 2600.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Human_Cannonball_Atari_2600.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q59848016",
+    "title": "Secret Mission",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1115913",
+        "name": "Commodore 16"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q342163",
+        "name": "Acorn Electron"
+      },
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q59848016",
+      "igdb": "https://www.igdb.com/games/secret-mission",
+      "mobygames": "https://www.mobygames.com/game/9820"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q60792311",
+    "title": "Starfighter",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q60792311",
+      "wikipedia": "https://en.wikipedia.org/wiki/Starfighter_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/starfighter"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6703707",
+    "title": "Lunar Rescue",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6703707",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lunar_Rescue",
+      "igdb": "https://www.igdb.com/games/lunar-rescue"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6900773",
+    "title": "Monkey Magic",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6900773",
+      "wikipedia": "https://en.wikipedia.org/wiki/Monkey_Magic_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/monkey-magic--2"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7194857",
+    "title": "Pinball",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1475303",
+        "name": "Microvision"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7194857",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pinball_%28Microvision%29",
+      "igdb": "https://www.igdb.com/games/pinball--10",
+      "mobygames": "https://www.mobygames.com/game/61297"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7197781",
+    "title": "Pirate Adventure",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1238768",
+        "name": "Dragon 32/64"
+      },
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7197781",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pirate_Adventure",
+      "igdb": "https://www.igdb.com/games/pirate-adventure",
+      "mobygames": "https://www.mobygames.com/game/9819"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7263240",
+    "title": "Pyramid 2000",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1411846",
+        "name": "TRS-80 Color Computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7263240",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pyramid_2000"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7392101",
+    "title": "SOS",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7392101",
+      "wikipedia": "https://en.wikipedia.org/wiki/SOS_%28arcade_game%29",
+      "igdb": "https://www.igdb.com/games/sos--2"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7413085",
+    "title": "Samurai",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7413085",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dynasty%21"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q753581",
+    "title": "BASIC Programming",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q753581",
+      "wikipedia": "https://en.wikipedia.org/wiki/BASIC_Programming",
+      "igdb": "https://www.igdb.com/games/basic-programming"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7575475",
+    "title": "Speed Freak",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7575475",
+      "wikipedia": "https://en.wikipedia.org/wiki/Speed_Freak",
+      "igdb": "https://www.igdb.com/games/speed-freak"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7600990",
+    "title": "Star Trek: Phaser Strike",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1475303",
+        "name": "Microvision"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7600990",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Trek%3A_Phaser_Strike",
+      "igdb": "https://www.igdb.com/games/star-trek-phaser-strike"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7639152",
+    "title": "Sundance",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7639152",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sundance_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/sundance"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7642466",
+    "title": "Super Invader",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7642466",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Invader"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Super invader 1979.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_invader_1979.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7676061",
+    "title": "Tail Gunner",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7676061",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tail_Gunner",
+      "igdb": "https://www.igdb.com/games/tail-gunner"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7698710",
+    "title": "Temple of Apshai",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q946661",
+        "name": "Commodore PET"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7698710",
+      "wikipedia": "https://en.wikipedia.org/wiki/Temple_of_Apshai",
+      "igdb": "https://www.igdb.com/games/dunjonquest-temple-of-apshai"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7927809",
+    "title": "Video Chess",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7927809",
+      "wikipedia": "https://en.wikipedia.org/wiki/Video_Chess",
+      "igdb": "https://www.igdb.com/games/video-chess"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q85744832",
+    "title": "Backgammon",
+    "year": 1979,
+    "source_year": 1979,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q85744832",
+      "wikipedia": "https://en.wikipedia.org/wiki/Backgammon_%281979_video_game%29",
+      "igdb": "https://www.igdb.com/games/backgammon--3"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Backgammon Atari 2600.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Backgammon_Atari_2600.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

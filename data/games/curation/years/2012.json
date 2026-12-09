@@ -1,0 +1,2207 @@
+[
+  {
+    "id": "Q323264",
+    "title": "Dishonored",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 92.46,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 89334,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q323264",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dishonored",
+      "igdb": "https://www.igdb.com/games/dishonored",
+      "steam": "https://store.steampowered.com/app/205100",
+      "mobygames": "https://www.mobygames.com/game/58218"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dishonored logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dishonored_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q796529",
+    "title": "Far Cry 3",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.02,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 136674,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q796529",
+      "wikipedia": "https://en.wikipedia.org/wiki/Far_Cry_3",
+      "igdb": "https://www.igdb.com/games/far-cry-3",
+      "steam": "https://store.steampowered.com/app/220240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Far Cry 3 - Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Far_Cry_3_-_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q753511",
+    "title": "Mass Effect 3",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 83.7,
+    "confidence": "high",
+    "critic_score": 88.5,
+    "steam_reviews": 2824,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q753511",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mass_Effect_3",
+      "igdb": "https://www.igdb.com/games/mass-effect-3",
+      "steam": "https://store.steampowered.com/app/1238020",
+      "mobygames": "https://www.mobygames.com/game/55078"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q677274",
+    "title": "Journey",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 93.42,
+    "confidence": "high",
+    "critic_score": 93.0,
+    "steam_reviews": 39080,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q677274",
+      "wikipedia": "https://en.wikipedia.org/wiki/Journey_%282012_video_game%29",
+      "igdb": "https://www.igdb.com/games/journey",
+      "steam": "https://store.steampowered.com/app/638230",
+      "mobygames": "https://www.mobygames.com/game/55167"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo - Journey.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_-_Journey.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q893422",
+    "title": "Borderlands 2",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 87.43,
+    "confidence": "high",
+    "critic_score": 86.0,
+    "steam_reviews": 313884,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q893422",
+      "wikipedia": "https://en.wikipedia.org/wiki/Borderlands_2",
+      "igdb": "https://www.igdb.com/games/borderlands-2",
+      "steam": "https://store.steampowered.com/app/49520",
+      "mobygames": "https://www.mobygames.com/game/57909"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q26097",
+    "title": "XCOM: Enemy Unknown",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.73,
+    "confidence": "medium",
+    "critic_score": 89.09,
+    "steam_reviews": 58994,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q26097",
+      "wikipedia": "https://en.wikipedia.org/wiki/XCOM%3A_Enemy_Unknown",
+      "igdb": "https://www.igdb.com/games/xcom-enemy-unknown",
+      "steam": "https://store.steampowered.com/app/200510",
+      "mobygames": "https://www.mobygames.com/game/59018"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2632206",
+    "title": "Euro Truck Simulator 2",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 97.44,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 960909,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2632206",
+      "wikipedia": "https://en.wikipedia.org/wiki/Euro_Truck_Simulator_2",
+      "igdb": "https://www.igdb.com/games/euro-truck-simulator-2",
+      "steam": "https://store.steampowered.com/app/227300",
+      "mobygames": "https://www.mobygames.com/game/62541"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q63228434",
+    "title": "Persona 4: Golden",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 93.12,
+    "confidence": "medium",
+    "critic_score": 90.5,
+    "steam_reviews": 88721,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q63228434",
+      "wikipedia": "https://en.wikipedia.org/wiki/Persona_4%3A_Golden",
+      "igdb": "https://www.igdb.com/games/persona-4-golden",
+      "steam": "https://store.steampowered.com/app/1113000"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Persona 4 Golden logo.webp",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Persona_4_Golden_logo.webp",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4308783",
+    "title": "FTL: Faster Than Light",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.81,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 79289,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4308783",
+      "wikipedia": "https://en.wikipedia.org/wiki/FTL%3A_Faster_Than_Light",
+      "igdb": "https://www.igdb.com/games/ftl-faster-than-light",
+      "steam": "https://store.steampowered.com/app/212680",
+      "mobygames": "https://www.mobygames.com/game/57826"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "FTL Faster Than Light Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FTL_Faster_Than_Light_Logo.svg",
+        "license_code": "cc0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5229912",
+    "title": "Dracu-riot!",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.34,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1547,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q751046",
+        "name": "IBM PC compatible"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5229912",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dracu-riot%21",
+      "igdb": "https://www.igdb.com/games/dracu-riot",
+      "steam": "https://store.steampowered.com/app/1340140"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16267556",
+    "title": "Perspective",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.77,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1457,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16267556",
+      "wikipedia": "https://en.wikipedia.org/wiki/Perspective_%28video_game%29",
+      "steam": "https://store.steampowered.com/app/1109410",
+      "mobygames": "https://www.mobygames.com/game/68771"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q13409492",
+    "title": "The Room",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.72,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 31946,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q13409492",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Room_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-room--1",
+      "steam": "https://store.steampowered.com/app/288160",
+      "mobygames": "https://www.mobygames.com/game/60395"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1735675",
+    "title": "Katawa Shoujo",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.47,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 6356,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1735675",
+      "wikipedia": "https://en.wikipedia.org/wiki/Katawa_Shoujo",
+      "igdb": "https://www.igdb.com/games/katawa-shoujo",
+      "steam": "https://store.steampowered.com/app/3068300"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Katawa Shoujo logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Katawa_Shoujo_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16574736",
+    "title": "Mad Father",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.22,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 6914,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16574736",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mad_Father",
+      "igdb": "https://www.igdb.com/games/mad-father",
+      "steam": "https://store.steampowered.com/app/483980"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "MadFather Logo 2012.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MadFather_Logo_2012.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3178569",
+    "title": "SCP - Containment Breach",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.91,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3214,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3178569",
+      "wikipedia": "https://en.wikipedia.org/wiki/SCP_%E2%80%93_Containment_Breach",
+      "igdb": "https://www.igdb.com/games/scp-containment-breach",
+      "steam": "https://store.steampowered.com/app/2178380"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "SCP - Containment Breach.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SCP_-_Containment_Breach.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q32972126",
+    "title": "Guilty Gear XX Accent Core Plus R",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.15,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7772,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q32972126",
+      "wikipedia": "https://en.wikipedia.org/wiki/Guilty_Gear_XX_Accent_Core_Plus_R",
+      "igdb": "https://www.igdb.com/games/guilty-gear-xx-accent-core-plus-r",
+      "steam": "https://store.steampowered.com/app/348550",
+      "mobygames": "https://www.mobygames.com/game/86266"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q76916723",
+    "title": "WorldBox",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.38,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 58303,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q76916723",
+      "wikipedia": "https://en.wikipedia.org/wiki/WorldBox",
+      "igdb": "https://www.igdb.com/games/worldbox",
+      "steam": "https://store.steampowered.com/app/1206560"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q13077230",
+    "title": "Game Dev Tycoon",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.16,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 45230,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q13077230",
+      "wikipedia": "https://en.wikipedia.org/wiki/Game_Dev_Tycoon",
+      "igdb": "https://www.igdb.com/games/game-dev-tycoon",
+      "steam": "https://store.steampowered.com/app/239820",
+      "mobygames": "https://www.mobygames.com/game/82820"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22129090",
+    "title": "The House in Fata Morgana",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.66,
+    "confidence": "medium",
+    "critic_score": 93.0,
+    "steam_reviews": 6886,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22129090",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_House_in_Fata_Morgana",
+      "igdb": "https://www.igdb.com/games/the-house-in-fata-morgana",
+      "steam": "https://store.steampowered.com/app/303310"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The house in fata morgana logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_house_in_fata_morgana_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3294300",
+    "title": "Mark of the Ninja",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.79,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 15875,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3294300",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mark_of_the_Ninja",
+      "igdb": "https://www.igdb.com/games/mark-of-the-ninja",
+      "steam": "https://store.steampowered.com/app/214560"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q218568",
+    "title": "Super Hexagon",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.73,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 25197,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q879989",
+        "name": "BlackBerry 10"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q218568",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Hexagon",
+      "igdb": "https://www.igdb.com/games/super-hexagon",
+      "steam": "https://store.steampowered.com/app/221640",
+      "mobygames": "https://www.mobygames.com/game/59493"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Super Hexagon - iPad Hexagon 02.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Hexagon_-_iPad_Hexagon_02.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Super Hexagon (2012) logo official (SGDB 93715).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Hexagon_(2012)_logo_official_(SGDB_93715).png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q83843",
+    "title": "Forza Horizon",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.5,
+    "confidence": "medium",
+    "critic_score": 91.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q83843",
+      "wikipedia": "https://en.wikipedia.org/wiki/Forza_Horizon",
+      "igdb": "https://www.igdb.com/games/forza-horizon",
+      "mobygames": "https://www.mobygames.com/game/58675"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Forza Horizon logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Forza_Horizon_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3072790",
+    "title": "Fire Emblem Awakening",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3072790",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fire_Emblem_Awakening",
+      "igdb": "https://www.igdb.com/games/fire-emblem-awakening",
+      "mobygames": "https://www.mobygames.com/game/61666"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7679260",
+    "title": "Tales from Space: Mutant Blobs Attack",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.57,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 1112,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7679260",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tales_from_Space%3A_Mutant_Blobs_Attack",
+      "igdb": "https://www.igdb.com/games/tales-from-space-mutant-blobs-attack",
+      "steam": "https://store.steampowered.com/app/206370",
+      "mobygames": "https://www.mobygames.com/game/70293"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2581523",
+    "title": "Fez",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.44,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 16369,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2581523",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fez_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/fez",
+      "steam": "https://store.steampowered.com/app/224760",
+      "mobygames": "https://www.mobygames.com/game/55694"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Fez (video game) cover art.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Fez_(video_game)_cover_art.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "FEZ Logo vector.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FEZ_Logo_vector.svg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11750190",
+    "title": "10000000",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 89.95,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2378,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11750190",
+      "wikipedia": "https://en.wikipedia.org/wiki/10000000_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/10000000",
+      "steam": "https://store.steampowered.com/app/227580",
+      "mobygames": "https://www.mobygames.com/game/60208"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q45028",
+    "title": "Halo 4",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q45028",
+      "wikipedia": "https://en.wikipedia.org/wiki/Halo_4",
+      "igdb": "https://www.igdb.com/games/halo-4",
+      "steam": "https://store.steampowered.com/app/1064273",
+      "mobygames": "https://www.mobygames.com/game/58779"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Halo 4 gameplay.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Halo_4_gameplay.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Halo 4 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Halo_4_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q677869",
+    "title": "Crusader Kings II",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.31,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": 74046,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q677869",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crusader_Kings_II",
+      "igdb": "https://www.igdb.com/games/crusader-kings-ii",
+      "steam": "https://store.steampowered.com/app/203770"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3389836",
+    "title": "Hotline Miami",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.61,
+    "confidence": "medium",
+    "critic_score": 81.5,
+    "steam_reviews": 130627,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3389836",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hotline_Miami",
+      "igdb": "https://www.igdb.com/games/hotline-miami",
+      "steam": "https://store.steampowered.com/app/219150",
+      "mobygames": "https://www.mobygames.com/game/58347"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q129277",
+    "title": "Hitman: Absolution",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.29,
+    "confidence": "high",
+    "critic_score": 80.0,
+    "steam_reviews": 64848,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q129277",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hitman%3A_Absolution",
+      "igdb": "https://www.igdb.com/games/hitman-absolution",
+      "steam": "https://store.steampowered.com/app/203140",
+      "mobygames": "https://www.mobygames.com/game/59022"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Hitman Absolution logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hitman_Absolution_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q736040",
+    "title": "Max Payne 3",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.63,
+    "confidence": "medium",
+    "critic_score": 83.0,
+    "steam_reviews": 65477,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q736040",
+      "wikipedia": "https://en.wikipedia.org/wiki/Max_Payne_3",
+      "igdb": "https://www.igdb.com/games/max-payne-3",
+      "steam": "https://store.steampowered.com/app/204100",
+      "mobygames": "https://www.mobygames.com/game/55986"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q333367",
+    "title": "PlanetSide 2",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.93,
+    "confidence": "medium",
+    "critic_score": 78.0,
+    "steam_reviews": 75021,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q333367",
+      "wikipedia": "https://en.wikipedia.org/wiki/PlanetSide_2",
+      "igdb": "https://www.igdb.com/games/planetside-2",
+      "steam": "https://store.steampowered.com/app/218230",
+      "mobygames": "https://www.mobygames.com/game/59801"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "E3 2013 (9082478203).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:E3_2013_(9082478203).jpg",
+        "license_code": "cc-by-sa-2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q939588",
+    "title": "The Walking Dead: Season One",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 77.93,
+    "confidence": "medium",
+    "critic_score": 65.0,
+    "steam_reviews": 81194,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q939588",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Walking_Dead_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-walking-dead",
+      "steam": "https://store.steampowered.com/app/207610",
+      "mobygames": "https://www.mobygames.com/game/55762"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4052939",
+    "title": "War Thunder",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 75.31,
+    "confidence": "medium",
+    "critic_score": 78.0,
+    "steam_reviews": 810720,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4052939",
+      "wikipedia": "https://en.wikipedia.org/wiki/War_Thunder",
+      "igdb": "https://www.igdb.com/games/war-thunder",
+      "steam": "https://store.steampowered.com/app/236390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2502055",
+    "title": "Alan Wake's American Nightmare",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 74.11,
+    "confidence": "high",
+    "critic_score": 73.7,
+    "steam_reviews": 11087,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2502055",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alan_Wake%27s_American_Nightmare",
+      "igdb": "https://www.igdb.com/games/alan-wake-s-american-nightmare",
+      "steam": "https://store.steampowered.com/app/202750",
+      "mobygames": "https://www.mobygames.com/game/54877"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113289",
+    "title": "Chivalry: Medieval Warfare",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 70.23,
+    "confidence": "medium",
+    "critic_score": 62.0,
+    "steam_reviews": 64993,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113289",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chivalry%3A_Medieval_Warfare",
+      "igdb": "https://www.igdb.com/games/chivalry-medieval-warfare",
+      "steam": "https://store.steampowered.com/app/219640",
+      "mobygames": "https://www.mobygames.com/game/58791"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4697825",
+    "title": "Air Conflicts: Pacific Carriers",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 54.56,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 572,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4697825",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Conflicts%3A_Pacific_Carriers",
+      "igdb": "https://www.igdb.com/games/air-conflicts-pacific-carriers",
+      "steam": "https://store.steampowered.com/app/214910",
+      "mobygames": "https://www.mobygames.com/game/61058"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q161192",
+    "title": "007 Legends",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 41.6,
+    "confidence": "medium",
+    "critic_score": 41.6,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q161192",
+      "wikipedia": "https://en.wikipedia.org/wiki/007_Legends",
+      "igdb": "https://www.igdb.com/games/007-legends",
+      "mobygames": "https://www.mobygames.com/game/62371"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q13424603",
+    "title": "Ace Combat: Assault Horizon Legacy",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q13424603",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Combat%3A_Assault_Horizon_Legacy",
+      "igdb": "https://www.igdb.com/games/ace-combat-assault-horizon-legacy",
+      "mobygames": "https://www.mobygames.com/game/53794"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16743037",
+    "title": "A Slower Speed of Light",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16743037",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Slower_Speed_of_Light",
+      "igdb": "https://www.igdb.com/games/a-slower-speed-of-light"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4633928",
+    "title": "2nd Super Robot Wars Original Generation",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4633928",
+      "wikipedia": "https://en.wikipedia.org/wiki/2nd_Super_Robot_Wars_OG"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q620733",
+    "title": "Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q620733",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_Time%3A_Hey_Ice_King%21_Why%27d_You_Steal_Our_Garbage%3F%21%21",
+      "igdb": "https://www.igdb.com/games/adventure-time-hey-ice-king-why-d-you-steal-our-garbage",
+      "mobygames": "https://www.mobygames.com/game/87135"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

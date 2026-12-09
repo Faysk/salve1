@@ -1,0 +1,1789 @@
+[
+  {
+    "id": "Q126462072",
+    "title": "Clair Obscur: Expedition 33",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 92.98,
+    "confidence": "high",
+    "critic_score": 91.5,
+    "steam_reviews": 285975,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126462072",
+      "wikipedia": "https://en.wikipedia.org/wiki/Clair_Obscur%3A_Expedition_33",
+      "igdb": "https://www.igdb.com/games/clair-obscur-expedition-33",
+      "steam": "https://store.steampowered.com/app/1903340",
+      "mobygames": "https://www.mobygames.com/game/241065"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q125430996",
+    "title": "Kingdom Come: Deliverance II",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.24,
+    "confidence": "high",
+    "critic_score": 89.5,
+    "steam_reviews": 204148,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125430996",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_Come%3A_Deliverance_II",
+      "igdb": "https://www.igdb.com/games/kingdom-come-deliverance-ii",
+      "steam": "https://store.steampowered.com/app/1771300",
+      "mobygames": "https://www.mobygames.com/game/236887"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Kingdom Come Deliverance schwarz.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Kingdom_Come_Deliverance_schwarz.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q115641709",
+    "title": "Death Stranding 2: On the Beach",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 92.56,
+    "confidence": "high",
+    "critic_score": 90.5,
+    "steam_reviews": 33723,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q115641709",
+      "wikipedia": "https://en.wikipedia.org/wiki/Death_Stranding_2%3A_On_the_Beach",
+      "igdb": "https://www.igdb.com/games/death-stranding-2-on-the-beach",
+      "steam": "https://store.steampowered.com/app/3280350",
+      "mobygames": "https://www.mobygames.com/game/244242"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Death Stranding 2 On the Beach 2024 vector logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Death_Stranding_2_On_the_Beach_2024_vector_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q123699158",
+    "title": "Monster Hunter Wilds",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 73.23,
+    "confidence": "high",
+    "critic_score": 88.5,
+    "steam_reviews": 337887,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123699158",
+      "wikipedia": "https://en.wikipedia.org/wiki/Monster_Hunter_Wilds",
+      "igdb": "https://www.igdb.com/games/monster-hunter-wilds",
+      "steam": "https://store.steampowered.com/app/2246340"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q63294487",
+    "title": "Hollow Knight: Silksong",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.65,
+    "confidence": "high",
+    "critic_score": 89.5,
+    "steam_reviews": 441176,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q63294487",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hollow_Knight%3A_Silksong",
+      "igdb": "https://www.igdb.com/games/hollow-knight-silksong",
+      "steam": "https://store.steampowered.com/app/1030300"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Hollow Knight Silksong text-only logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hollow_Knight_Silksong_text-only_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q131433899",
+    "title": "Split Fiction",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 93.34,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 130278,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q131433899",
+      "wikipedia": "https://en.wikipedia.org/wiki/Split_Fiction",
+      "igdb": "https://www.igdb.com/games/split-fiction",
+      "steam": "https://store.steampowered.com/app/2001120",
+      "mobygames": "https://www.mobygames.com/game/238381"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135071332",
+    "title": "Kabuto Park",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.33,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4741,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135071332",
+      "igdb": "https://www.igdb.com/games/kabuto-park",
+      "steam": "https://store.steampowered.com/app/3376990",
+      "mobygames": "https://www.mobygames.com/game/243002"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135073807",
+    "title": "Poco",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.27,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 10511,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135073807",
+      "igdb": "https://www.igdb.com/games/poco",
+      "steam": "https://store.steampowered.com/app/3454610",
+      "mobygames": "https://www.mobygames.com/game/244599"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142313153",
+    "title": "Mahouteq!",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.15,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1627,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142313153",
+      "igdb": "https://www.igdb.com/games/mahouteq",
+      "steam": "https://store.steampowered.com/app/3793580"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135046159",
+    "title": "Strange Jigsaws",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.09,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4913,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135046159",
+      "wikipedia": "https://en.wikipedia.org/wiki/Strange_Jigsaws",
+      "igdb": "https://www.igdb.com/games/strange-jigsaws",
+      "steam": "https://store.steampowered.com/app/2702170"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135079959",
+    "title": "Ye Guild Clerk!",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.92,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2397,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135079959",
+      "igdb": "https://www.igdb.com/games/ye-guild-clerk",
+      "steam": "https://store.steampowered.com/app/3715020"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142313452",
+    "title": "Chronigma",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.92,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 628,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142313452",
+      "igdb": "https://www.igdb.com/games/chronigma",
+      "steam": "https://store.steampowered.com/app/4051150"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q133366631",
+    "title": "Chicken Hill",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.86,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1212,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q133366631",
+      "igdb": "https://www.igdb.com/games/chicken-hill",
+      "steam": "https://store.steampowered.com/app/1422650"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135047157",
+    "title": "of the Devil",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.82,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2782,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135047157",
+      "wikipedia": "https://en.wikipedia.org/wiki/Of_the_Devil",
+      "igdb": "https://www.igdb.com/games/of-the-devil",
+      "steam": "https://store.steampowered.com/app/2739630",
+      "mobygames": "https://www.mobygames.com/game/251368"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135050847",
+    "title": "Monster Prom 4: Monster Con",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.81,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2169,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135050847",
+      "igdb": "https://www.igdb.com/games/monster-prom-4-monster-con",
+      "steam": "https://store.steampowered.com/app/2869860"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142311963",
+    "title": "Shelldiver",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.69,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 18959,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142311963",
+      "igdb": "https://www.igdb.com/games/shelldiver",
+      "steam": "https://store.steampowered.com/app/3862670"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q133695442",
+    "title": "Schedule I",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 97.78,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 324726,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q133695442",
+      "wikipedia": "https://en.wikipedia.org/wiki/Schedule_I_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/schedule-i",
+      "steam": "https://store.steampowered.com/app/3164500",
+      "mobygames": "https://www.mobygames.com/game/239536"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135072640",
+    "title": "Bongo Cat",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 96.61,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 118702,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135072640",
+      "igdb": "https://www.igdb.com/games/bongo-cat",
+      "steam": "https://store.steampowered.com/app/3419430"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Bongo Cat.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bongo_Cat.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q133247101",
+    "title": "R.E.P.O.",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 96.0,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 447163,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q133247101",
+      "wikipedia": "https://en.wikipedia.org/wiki/R.E.P.O.",
+      "igdb": "https://www.igdb.com/games/repo",
+      "steam": "https://store.steampowered.com/app/3241660",
+      "mobygames": "https://www.mobygames.com/game/238836"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135864822",
+    "title": "Öoo",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.71,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 7105,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135864822",
+      "wikipedia": "https://en.wikipedia.org/wiki/%C3%96oo",
+      "igdb": "https://www.igdb.com/games/ooo--1",
+      "steam": "https://store.steampowered.com/app/2721890"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135019515",
+    "title": "Sektori",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.9,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 994,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135019515",
+      "igdb": "https://www.igdb.com/games/sektori",
+      "steam": "https://store.steampowered.com/app/2105620"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q133264173",
+    "title": "Heroes of Hammerwatch II",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.7,
+    "confidence": "medium",
+    "critic_score": 100.0,
+    "steam_reviews": 6717,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q133264173",
+      "igdb": "https://www.igdb.com/games/heroes-of-hammerwatch-ii",
+      "steam": "https://store.steampowered.com/app/619820"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q129920219",
+    "title": "Trails in the Sky 1st Chapter",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.99,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 5700,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q129920219",
+      "wikipedia": "https://en.wikipedia.org/wiki/Trails_in_the_Sky_1st_Chapter",
+      "igdb": "https://www.igdb.com/games/trails-in-the-sky-1st-chapter",
+      "steam": "https://store.steampowered.com/app/3375780"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q131436199",
+    "title": "Dispatch",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 91.79,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 186645,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q131436199",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dispatch_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/dispatch--3",
+      "steam": "https://store.steampowered.com/app/2592160",
+      "mobygames": "https://www.mobygames.com/game/243630"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q133308121",
+    "title": "The Séance of Blake Manor",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.45,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 4275,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q133308121",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_S%C3%A9ance_of_Blake_Manor",
+      "igdb": "https://www.igdb.com/games/the-seance-of-blake-manor",
+      "steam": "https://store.steampowered.com/app/1395520"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q133804475",
+    "title": "Donkey Kong Bananza",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q133804475",
+      "wikipedia": "https://en.wikipedia.org/wiki/Donkey_Kong_Bananza",
+      "igdb": "https://www.igdb.com/games/donkey-kong-bananza"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q134981391",
+    "title": "Shujinkou",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": 29,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q134981391",
+      "igdb": "https://www.igdb.com/games/shujinkou",
+      "steam": "https://store.steampowered.com/app/1386630"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q134718469",
+    "title": "Final Fantasy Tactics - The Ivalice Chronicles",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.76,
+    "confidence": "high",
+    "critic_score": 88.5,
+    "steam_reviews": 7117,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q134718469",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_Tactics%3A_The_Ivalice_Chronicles",
+      "igdb": "https://www.igdb.com/games/final-fantasy-tactics-the-ivalice-chronicles",
+      "steam": "https://store.steampowered.com/app/1004640"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q125131501",
+    "title": "Blue Prince",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.17,
+    "confidence": "high",
+    "critic_score": 89.5,
+    "steam_reviews": 21098,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125131501",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blue_Prince",
+      "igdb": "https://www.igdb.com/games/blue-prince",
+      "steam": "https://store.steampowered.com/app/1569580"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q134992929",
+    "title": "Peak",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.61,
+    "confidence": "medium",
+    "critic_score": 83.0,
+    "steam_reviews": 396049,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q134992929",
+      "wikipedia": "https://en.wikipedia.org/wiki/Peak_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/peak--1",
+      "steam": "https://store.steampowered.com/app/3527290"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Peak game logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Peak_game_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110029330",
+    "title": "ARC Raiders",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.79,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 440919,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110029330",
+      "wikipedia": "https://en.wikipedia.org/wiki/ARC_Raiders",
+      "igdb": "https://www.igdb.com/games/arc-raiders",
+      "steam": "https://store.steampowered.com/app/1808500"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q132801799",
+    "title": "Grand Theft Auto V Enhanced",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.66,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 260011,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q132801799",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V_Enhanced",
+      "igdb": "https://www.igdb.com/games/grand-theft-auto-v-enhanced--3",
+      "steam": "https://store.steampowered.com/app/3240220"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q131435228",
+    "title": "Elden Ring Nightreign",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.69,
+    "confidence": "high",
+    "critic_score": 80.0,
+    "steam_reviews": 194121,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q131435228",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elden_Ring_Nightreign",
+      "igdb": "https://www.igdb.com/games/elden-ring-nightreign",
+      "steam": "https://store.steampowered.com/app/2622380"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q132198211",
+    "title": "A Game About Digging a Hole",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 80.66,
+    "confidence": "medium",
+    "critic_score": 75.0,
+    "steam_reviews": 20411,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q132198211",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Game_About_Digging_a_Hole",
+      "igdb": "https://www.igdb.com/games/a-game-about-digging-a-hole",
+      "steam": "https://store.steampowered.com/app/3244220"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124635973",
+    "title": "2XKO",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 80.0,
+    "confidence": "low",
+    "critic_score": 80.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124635973",
+      "wikipedia": "https://en.wikipedia.org/wiki/2XKO",
+      "igdb": "https://www.igdb.com/games/2xko"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "2XKO game logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:2XKO_game_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q133252193",
+    "title": "Afterlove EP",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 79.62,
+    "confidence": "medium",
+    "critic_score": 73.5,
+    "steam_reviews": 221,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q133252193",
+      "wikipedia": "https://en.wikipedia.org/wiki/Afterlove_EP",
+      "igdb": "https://www.igdb.com/games/afterlove-ep",
+      "steam": "https://store.steampowered.com/app/1599780"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q132178505",
+    "title": "Battlefield 6",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 75.34,
+    "confidence": "high",
+    "critic_score": 83.5,
+    "steam_reviews": 385241,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q132178505",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battlefield_6",
+      "igdb": "https://www.igdb.com/games/battlefield-6",
+      "steam": "https://store.steampowered.com/app/2807960",
+      "mobygames": "https://www.mobygames.com/game/245535"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Battlefield 6 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Battlefield_6_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q137804703",
+    "title": "Agreeee",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 74.56,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1411,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q137804703",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agreeee",
+      "igdb": "https://www.igdb.com/games/agreeee",
+      "steam": "https://store.steampowered.com/app/3757210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q119361054",
+    "title": "33 Immortals",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 72.39,
+    "confidence": "medium",
+    "critic_score": 73.0,
+    "steam_reviews": 2412,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q119361054",
+      "wikipedia": "https://en.wikipedia.org/wiki/33_Immortals",
+      "igdb": "https://www.igdb.com/games/33-immortals",
+      "steam": "https://store.steampowered.com/app/958520",
+      "mobygames": "https://www.mobygames.com/game/239220"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q133883890",
+    "title": "AFL 26",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 68.41,
+    "confidence": "low",
+    "critic_score": 75.0,
+    "steam_reviews": 209,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q133883890",
+      "wikipedia": "https://en.wikipedia.org/wiki/AFL_26",
+      "igdb": "https://www.igdb.com/games/afl-26",
+      "steam": "https://store.steampowered.com/app/3468640"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135144851",
+    "title": "EA Sports FC 26",
+    "year": 2025,
+    "source_year": 2025,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 68.41,
+    "confidence": "high",
+    "critic_score": 79.5,
+    "steam_reviews": 113460,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135144851",
+      "wikipedia": "https://en.wikipedia.org/wiki/EA_Sports_FC_26",
+      "igdb": "https://www.igdb.com/games/ea-sports-fc-26",
+      "steam": "https://store.steampowered.com/app/3405690"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "FC 26 Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FC_26_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

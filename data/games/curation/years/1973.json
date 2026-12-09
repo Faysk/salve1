@@ -1,0 +1,388 @@
+[
+  {
+    "id": "Q2006880",
+    "title": "Space Race",
+    "year": 1973,
+    "source_year": 1973,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q207922",
+        "name": "Atari"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2006880",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Race_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/space-race",
+      "mobygames": "https://www.mobygames.com/game/65832"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q4039627",
+    "title": "Gotcha",
+    "year": 1973,
+    "source_year": 1973,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4039627",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gotcha_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/gotcha"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Vp4a front.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Vp4a_front.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q106591441",
+    "title": "Winner",
+    "year": 1973,
+    "source_year": 1973,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q106591441"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Midway - Winner IV (1973).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Midway_-_Winner_IV_(1973).jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16267549",
+    "title": "Mugwump",
+    "year": 1973,
+    "source_year": 1973,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q42979",
+        "name": "BASIC"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16267549",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mugwump_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/mugwump",
+      "mobygames": "https://www.mobygames.com/game/62756"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Mugwump video game screenshot.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mugwump_video_game_screenshot.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1638078",
+    "title": "Hunt the Wumpus",
+    "year": 1973,
+    "source_year": 1973,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q177234",
+        "name": "mainframe computer"
+      },
+      {
+        "id": "Q454390",
+        "name": "Texas Instruments TI-99/4A"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1638078",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hunt_the_Wumpus",
+      "igdb": "https://www.igdb.com/games/hunt-the-wumpus",
+      "mobygames": "https://www.mobygames.com/game/16103"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "GOT THE WUMPUS.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:GOT_THE_WUMPUS.svg",
+        "license_code": null,
+        "license_url": "http://opensource.org/licenses/bsd-license.php",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Wumpus.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Wumpus.svg",
+        "license_code": null,
+        "license_url": "http://opensource.org/licenses/bsd-license.php",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q21282709",
+    "title": "Animal",
+    "year": 1973,
+    "source_year": 1973,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1327833",
+        "name": "PDP-11"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q21282709"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5374015",
+    "title": "Empire",
+    "year": 1973,
+    "source_year": 1973,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q177234",
+        "name": "mainframe computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5374015",
+      "wikipedia": "https://en.wikipedia.org/wiki/Empire_%281973_video_game%29",
+      "igdb": "https://www.igdb.com/games/empire--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6521381",
+    "title": "Lemonade Stand",
+    "year": 1973,
+    "source_year": 1973,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6521381",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lemonade_Stand",
+      "igdb": "https://www.igdb.com/games/lemonade-stand"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Lemonade Stand 1.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lemonade_Stand_1.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7837934",
+    "title": "Trek73",
+    "year": 1973,
+    "source_year": 1973,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q177234",
+        "name": "mainframe computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7837934",
+      "wikipedia": "https://en.wikipedia.org/wiki/Trek73",
+      "igdb": "https://www.igdb.com/games/trek73"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Trek73 video game screenshot.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Trek73_video_game_screenshot.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

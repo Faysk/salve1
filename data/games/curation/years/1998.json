@@ -1,0 +1,1958 @@
+[
+  {
+    "id": "Q279744",
+    "title": "Half-Life",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.48,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 166419,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q279744",
+      "wikipedia": "https://en.wikipedia.org/wiki/Half-Life_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/half-life",
+      "steam": "https://store.steampowered.com/app/70",
+      "mobygames": "https://www.mobygames.com/game/155"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Half-Life 1 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Half-Life_1_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q213911",
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.5,
+    "confidence": "low",
+    "critic_score": 92.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q285025",
+        "name": "iQue Player"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q821067",
+        "name": "Virtual Console"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q213911",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
+      "igdb": "https://www.igdb.com/games/the-legend-of-zelda-ocarina-of-time",
+      "mobygames": "https://www.mobygames.com/game/3549"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Legend of Zelda Ocarina of Time.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_Ocarina_of_Time.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q6582527",
+    "title": "Metal Gear Solid",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6582527",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/metal-gear-solid",
+      "mobygames": "https://www.mobygames.com/game/2511"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Metal Gear Solid logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Metal_Gear_Solid_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q165929",
+    "title": "StarCraft",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q165929",
+      "wikipedia": "https://en.wikipedia.org/wiki/StarCraft_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/starcraft",
+      "mobygames": "https://www.mobygames.com/game/378"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Starcraft Gamescom 2017 (36851382835).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Starcraft_Gamescom_2017_(36851382835).jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "StarCraft Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:StarCraft_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q733992",
+    "title": "Resident Evil 2",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.57,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2755,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q733992",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_2",
+      "igdb": "https://www.igdb.com/games/resident-evil-2",
+      "steam": "https://store.steampowered.com/app/4249110"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Resident Evil 2 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Resident_Evil_2_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q129000",
+    "title": "Banjo-Kazooie",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q129000",
+      "wikipedia": "https://en.wikipedia.org/wiki/Banjo-Kazooie_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/banjo-kazooie",
+      "mobygames": "https://www.mobygames.com/game/3583"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Banjo Kazooie logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Banjo_Kazooie_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q592507",
+    "title": "Grim Fandango",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": 6,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q592507",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grim_Fandango",
+      "igdb": "https://www.igdb.com/games/grim-fandango"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Grim Fandango Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Grim_Fandango_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q910938",
+    "title": "Fallout 2",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 89.74,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": 17602,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q910938",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fallout_2",
+      "igdb": "https://www.igdb.com/games/fallout-2",
+      "steam": "https://store.steampowered.com/app/38410",
+      "mobygames": "https://www.mobygames.com/game/239"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Fallout 2 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Fallout_2_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2386012",
+    "title": "Oddworld: Abe's Exoddus",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 94.42,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1701,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2386012",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oddworld%3A_Abe%27s_Exoddus",
+      "igdb": "https://www.igdb.com/games/oddworld-abe-s-exoddus",
+      "steam": "https://store.steampowered.com/app/15710",
+      "mobygames": "https://www.mobygames.com/game/3077"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4103296",
+    "title": "Vangers",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 93.23,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1399,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      },
+      {
+        "id": "Q34236",
+        "name": "FreeBSD"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4103296",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vangers",
+      "igdb": "https://www.igdb.com/games/vangers",
+      "steam": "https://store.steampowered.com/app/264080"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q908008",
+    "title": "Caesar III",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 92.53,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2297,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q908008",
+      "wikipedia": "https://en.wikipedia.org/wiki/Caesar_III",
+      "igdb": "https://www.igdb.com/games/caesar-iii",
+      "steam": "https://store.steampowered.com/app/517790",
+      "mobygames": "https://www.mobygames.com/game/1567"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Caesar III (logo).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Caesar_III_(logo).jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q931737",
+    "title": "Thief: The Dark Project",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 92.28,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4214,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q931737",
+      "wikipedia": "https://en.wikipedia.org/wiki/Thief%3A_The_Dark_Project",
+      "igdb": "https://www.igdb.com/games/thief-the-dark-project",
+      "steam": "https://store.steampowered.com/app/211600",
+      "mobygames": "https://www.mobygames.com/game/357"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1069059",
+    "title": "Sonic Adventure",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.63,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 18986,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1069059",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sonic_Adventure",
+      "igdb": "https://www.igdb.com/games/sonic-adventure",
+      "steam": "https://store.steampowered.com/app/71250",
+      "mobygames": "https://www.mobygames.com/game/3530"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Sonic Adventure monochromatic logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sonic_Adventure_monochromatic_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Sonic Adventure monochromatic logo (alt).svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sonic_Adventure_monochromatic_logo_(alt).svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2278202",
+    "title": "Commandos: Behind Enemy Lines",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.01,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4075,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2278202",
+      "wikipedia": "https://en.wikipedia.org/wiki/Commandos%3A_Behind_Enemy_Lines",
+      "igdb": "https://www.igdb.com/games/commandos-behind-enemy-lines",
+      "steam": "https://store.steampowered.com/app/6800"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Commandos Behind Enemy Lines logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Commandos_Behind_Enemy_Lines_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3416463",
+    "title": "Radiant Silvergun",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": 227,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3416463",
+      "wikipedia": "https://en.wikipedia.org/wiki/Radiant_Silvergun",
+      "igdb": "https://www.igdb.com/games/radiant-silvergun",
+      "steam": "https://store.steampowered.com/app/2450820"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2906326",
+    "title": "Blazing Star",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 83.0,
+    "confidence": "low",
+    "critic_score": 83.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2906326",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blazing_Star",
+      "igdb": "https://www.igdb.com/games/blazing-star",
+      "mobygames": "https://www.mobygames.com/game/57589"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1201183",
+    "title": "DethKarz",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 81.74,
+    "confidence": "low",
+    "critic_score": 74.84,
+    "steam_reviews": 81,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1201183",
+      "wikipedia": "https://en.wikipedia.org/wiki/DethKarz",
+      "igdb": "https://www.igdb.com/games/dethkarz",
+      "steam": "https://store.steampowered.com/app/1257910",
+      "mobygames": "https://www.mobygames.com/game/3167"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1053098",
+    "title": "Real Bout Fatal Fury 2: The Newcomers",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 79.53,
+    "confidence": "low",
+    "critic_score": 79.0,
+    "steam_reviews": 107,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q2703883",
+        "name": "Neo Geo CD"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1053098",
+      "wikipedia": "https://en.wikipedia.org/wiki/Real_Bout_Fatal_Fury_2%3A_The_Newcomers",
+      "igdb": "https://www.igdb.com/games/real-bout-fatal-fury-2-the-newcomers",
+      "steam": "https://store.steampowered.com/app/3359900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q198096",
+    "title": "The King of Fighters '98",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 78.0,
+    "confidence": "low",
+    "critic_score": 78.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q198096",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_King_of_Fighters_%2798",
+      "igdb": "https://www.igdb.com/games/the-king-of-fighters-98",
+      "mobygames": "https://www.mobygames.com/game/5030"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "KOF-98 arcade cabinet.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:KOF-98_arcade_cabinet.jpg",
+        "license_code": "cc-by-sa-2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q94501",
+    "title": "Grand Theft Auto",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 72.0,
+    "confidence": "low",
+    "critic_score": 72.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q94501",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/grand-theft-auto",
+      "mobygames": "https://www.mobygames.com/game/417"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2579674",
+    "title": "The Settlers III",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 69.0,
+    "confidence": "low",
+    "critic_score": 69.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2579674",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Settlers_III",
+      "igdb": "https://www.igdb.com/games/the-settlers-iii",
+      "mobygames": "https://www.mobygames.com/game/2286"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Settlers III logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Settlers_III_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16267781",
+    "title": "Circuit Breakers",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 56.0,
+    "confidence": "low",
+    "critic_score": 56.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "shared_steam_id"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16267781",
+      "wikipedia": "https://en.wikipedia.org/wiki/Circuit_Breakers_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/circuit-breakers--1",
+      "steam": "https://store.steampowered.com/app/390870",
+      "mobygames": "https://www.mobygames.com/game/33470"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q9193133",
+    "title": "Clash",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 35.0,
+    "confidence": "low",
+    "critic_score": 35.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q9193133",
+      "wikipedia": "https://en.wikipedia.org/wiki/Clash_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/clash--2",
+      "mobygames": "https://www.mobygames.com/game/36981"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5206573",
+    "title": "DX-Ball 2",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.4,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 523,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5206573",
+      "wikipedia": "https://en.wikipedia.org/wiki/DX-Ball_2",
+      "igdb": "https://www.igdb.com/games/dx-ball-2-20th-anniversary-edition",
+      "steam": "https://store.steampowered.com/app/922400",
+      "mobygames": "https://www.mobygames.com/game/1731"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q586267",
+    "title": "Sanitarium",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 92.66,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1384,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q586267",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sanitarium_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/sanitarium",
+      "steam": "https://store.steampowered.com/app/284050",
+      "mobygames": "https://www.mobygames.com/game/572"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Sanitarium-logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sanitarium-logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3098037",
+    "title": "Turok 2: Seeds of Evil",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.52,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2863,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3098037",
+      "wikipedia": "https://en.wikipedia.org/wiki/Turok_2%3A_Seeds_of_Evil",
+      "igdb": "https://www.igdb.com/games/turok-2-seeds-of-evil",
+      "steam": "https://store.steampowered.com/app/405830",
+      "mobygames": "https://www.mobygames.com/game/2204"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3179631",
+    "title": "Railroad Tycoon II",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.5,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1408,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3179631",
+      "wikipedia": "https://en.wikipedia.org/wiki/Railroad_Tycoon_II",
+      "igdb": "https://www.igdb.com/games/railroad-tycoon-ii",
+      "steam": "https://store.steampowered.com/app/7620"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q972627",
+    "title": "Metal Slug 2",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.5,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1467,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q972627",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Slug_2",
+      "igdb": "https://www.igdb.com/games/metal-slug-2",
+      "steam": "https://store.steampowered.com/app/366260"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q628362",
+    "title": "Knights and Merchants: The Shattered Kingdom",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.17,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4984,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q628362",
+      "wikipedia": "https://en.wikipedia.org/wiki/Knights_and_Merchants%3A_The_Shattered_Kingdom",
+      "igdb": "https://www.igdb.com/games/knights-and-merchants-the-shattered-kingdom",
+      "steam": "https://store.steampowered.com/app/253900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Knights and Merchants Logo.gif",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Knights_and_Merchants_Logo.gif",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1123794",
+    "title": "Tomb Raider III",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.72,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1546,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1123794",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tomb_Raider_III",
+      "igdb": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft",
+      "steam": "https://store.steampowered.com/app/225320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11317274",
+    "title": "Double Cast",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 77.5,
+    "confidence": "low",
+    "critic_score": 77.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11317274",
+      "igdb": "https://www.igdb.com/games/yarudora-series-vol-1-double-cast",
+      "mobygames": "https://www.mobygames.com/game/102321"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Double Cast logo white.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Double_Cast_logo_white.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q54297",
+    "title": "Star Wars: Rogue Squadron",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 73.0,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1406,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q54297",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_Rogue_Squadron",
+      "igdb": "https://www.igdb.com/games/star-wars-rogue-squadron",
+      "steam": "https://store.steampowered.com/app/455910",
+      "mobygames": "https://www.mobygames.com/game/345"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1114451",
+    "title": "Addiction Pinball",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date",
+      "shared_steam_id"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1114451",
+      "wikipedia": "https://en.wikipedia.org/wiki/Addiction_Pinball",
+      "igdb": "https://www.igdb.com/games/worms-pinball",
+      "steam": "https://store.steampowered.com/app/70660",
+      "mobygames": "https://www.mobygames.com/game/13933"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113900857",
+    "title": "Advan Racing",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113900857",
+      "wikipedia": "https://en.wikipedia.org/wiki/Advan_Racing",
+      "igdb": "https://www.igdb.com/games/advan-racing",
+      "mobygames": "https://www.mobygames.com/game/24943"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124654178",
+    "title": "Abala Burn",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124654178",
+      "wikipedia": "https://en.wikipedia.org/wiki/AbalaBurn",
+      "igdb": "https://www.igdb.com/games/abalaburn"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q168615",
+    "title": "1080° Snowboarding",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q168615",
+      "wikipedia": "https://en.wikipedia.org/wiki/1080%C2%B0_Snowboarding",
+      "igdb": "https://www.igdb.com/games/1080-snowboarding",
+      "mobygames": "https://www.mobygames.com/game/8384"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2271204",
+    "title": "Air Boarder 64",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2271204",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Boarder_64",
+      "igdb": "https://www.igdb.com/games/air-boarder-64",
+      "mobygames": "https://www.mobygames.com/game/36275"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3283369",
+    "title": "3D Maze Man: Amazing Adventures",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3283369",
+      "wikipedia": "https://en.wikipedia.org/wiki/3D_Maze_Man%3A_Amazing_Adventures",
+      "igdb": "https://www.igdb.com/games/3d-maze-man-amazing-adventures",
+      "mobygames": "https://www.mobygames.com/game/54764"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q408798",
+    "title": "Airline Tycoon",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q408798",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airline_Tycoon",
+      "igdb": "https://www.igdb.com/games/airline-tycoon",
+      "mobygames": "https://www.mobygames.com/game/3035"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4677812",
+    "title": "Actua Golf 2",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4677812",
+      "wikipedia": "https://en.wikipedia.org/wiki/Actua_Golf_2",
+      "igdb": "https://www.igdb.com/games/fox-sports-golf-99",
+      "mobygames": "https://www.mobygames.com/game/4742"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

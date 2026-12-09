@@ -1,0 +1,732 @@
+[
+  {
+    "id": "Q1432978",
+    "title": "Gun Fight",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1432978",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gun_Fight",
+      "igdb": "https://www.igdb.com/games/gun-fight",
+      "mobygames": "https://www.mobygames.com/game/63990"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "December 1975 advertisement for Gun Fight by Midway.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:December_1975_advertisement_for_Gun_Fight_by_Midway.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q287985",
+    "title": "dnd",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1755406",
+        "name": "PLATO"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q287985",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dnd_%281975_video_game%29",
+      "igdb": "https://www.igdb.com/games/the-game-of-dungeons"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dnd8won.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dnd8won.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q131615735",
+    "title": "Dead Heat",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q113726751",
+        "name": "arcade game"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q131615735"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1431716",
+    "title": "Whac-A-Mole",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1431716",
+      "wikipedia": "https://en.wikipedia.org/wiki/Whac-A-Mole",
+      "igdb": "https://www.igdb.com/games/whac-a-mole--1",
+      "mobygames": "https://www.mobygames.com/game/25840"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Whac-A-Mole-Dog.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Whac-A-Mole-Dog.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16743240",
+    "title": "Destruction Derby",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16743240",
+      "wikipedia": "https://en.wikipedia.org/wiki/Destruction_Derby_%281975_video_game%29",
+      "igdb": "https://www.igdb.com/games/destruction-derby--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3025663",
+    "title": "Dungeon",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1568240",
+        "name": "PDP-10"
+      },
+      {
+        "id": "Q177234",
+        "name": "mainframe computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3025663",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dungeon_%28video_game%29",
+      "mobygames": "https://www.mobygames.com/game/101760"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3153102",
+    "title": "Interceptor",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3153102"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q39056741",
+    "title": "Nürburgring 1",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q39056741",
+      "wikipedia": "https://en.wikipedia.org/wiki/N%C3%BCrburgring_1",
+      "igdb": "https://www.igdb.com/games/nurburgring-1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4774098",
+    "title": "Anti-Aircraft",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4774098",
+      "wikipedia": "https://en.wikipedia.org/wiki/Anti-Aircraft_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/anti-aircraft"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5182323",
+    "title": "Crash 'N Score",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5182323",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crash_%27N_Score",
+      "igdb": "https://www.igdb.com/games/crash-n-score"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5287372",
+    "title": "Doctor Pong",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5287372",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doctor_Pong"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Pong.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pong.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5750287",
+    "title": "Hi-way",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5750287",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hi-way",
+      "igdb": "https://www.igdb.com/games/hi-way"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6028267",
+    "title": "Indy 800",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6028267",
+      "wikipedia": "https://en.wikipedia.org/wiki/Indy_800",
+      "igdb": "https://www.igdb.com/games/indy-800",
+      "mobygames": "https://www.mobygames.com/game/71015"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6188835",
+    "title": "Jet Fighter",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6188835",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jet_Fighter_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/jet-fighter",
+      "mobygames": "https://www.mobygames.com/game/70333"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6912125",
+    "title": "Moria",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1755406",
+        "name": "PLATO"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6912125",
+      "wikipedia": "https://en.wikipedia.org/wiki/Moria_%281975_video_game%29",
+      "igdb": "https://www.igdb.com/games/moria"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7131761",
+    "title": "Panther",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q177234",
+        "name": "mainframe computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7131761",
+      "wikipedia": "https://en.wikipedia.org/wiki/Panther_%281975_video_game%29",
+      "igdb": "https://www.igdb.com/games/panther--2"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7159302",
+    "title": "Pedit5",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q177234",
+        "name": "mainframe computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7159302",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pedit5"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7261576",
+    "title": "Pursuit",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7261576",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pursuit_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/pursuit",
+      "mobygames": "https://www.mobygames.com/game/67308"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7605932",
+    "title": "Steeplechase",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7605932",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steeplechase_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/steeplechase"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q992485",
+    "title": "Shark Jaws",
+    "year": 1975,
+    "source_year": 1975,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q992485",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shark_Jaws",
+      "igdb": "https://www.igdb.com/games/shark-jaws",
+      "mobygames": "https://www.mobygames.com/game/71077"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

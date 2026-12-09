@@ -1,0 +1,1564 @@
+[
+  {
+    "id": "Q184816",
+    "title": "The Sims",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 73.35,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2532,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q184816",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Sims_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-sims",
+      "steam": "https://store.steampowered.com/app/3314060",
+      "mobygames": "https://www.mobygames.com/game/860"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q244033",
+    "title": "Diablo II",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q244033",
+      "wikipedia": "https://en.wikipedia.org/wiki/Diablo_II",
+      "igdb": "https://www.igdb.com/games/diablo-ii",
+      "mobygames": "https://www.mobygames.com/game/1878"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q644793",
+    "title": "Deus Ex",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.72,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 15769,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q644793",
+      "wikipedia": "https://en.wikipedia.org/wiki/Deus_Ex_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/deus-ex",
+      "steam": "https://store.steampowered.com/app/6910",
+      "mobygames": "https://www.mobygames.com/game/1749"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q474573",
+    "title": "Final Fantasy IX",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 87.54,
+    "confidence": "high",
+    "critic_score": 82.5,
+    "steam_reviews": 14596,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q474573",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_IX",
+      "igdb": "https://www.igdb.com/games/final-fantasy-ix",
+      "steam": "https://store.steampowered.com/app/377840",
+      "mobygames": "https://www.mobygames.com/game/3556"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Final Fantasy IX wordmark.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_IX_wordmark.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q405497",
+    "title": "Air",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality",
+      "wiki_attention"
+    ],
+    "quality_score": 97.32,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 988,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q405497",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/air",
+      "steam": "https://store.steampowered.com/app/2983250",
+      "mobygames": "https://www.mobygames.com/game/14179"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Air logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Air_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q795365",
+    "title": "Thief II",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 93.88,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2154,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q795365",
+      "wikipedia": "https://en.wikipedia.org/wiki/Thief_II",
+      "igdb": "https://www.igdb.com/games/thief-ii-the-metal-age",
+      "steam": "https://store.steampowered.com/app/211740"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15898258",
+    "title": "Xuan-Yuan Sword 3: The Scar of the Sky",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 93.12,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2682,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15898258",
+      "igdb": "https://www.igdb.com/games/xuan-yuan-sword-3-the-scar-of-the-sky",
+      "steam": "https://store.steampowered.com/app/1638220"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1334705",
+    "title": "Metal Slug 3",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 89.76,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9234,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1334705",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Slug_3",
+      "igdb": "https://www.igdb.com/games/metal-slug-3",
+      "steam": "https://store.steampowered.com/app/250180",
+      "mobygames": "https://www.mobygames.com/game/14043"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q528310",
+    "title": "Shogun: Total War",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 88.26,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1190,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q528310",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shogun%3A_Total_War",
+      "igdb": "https://www.igdb.com/games/shogun-total-war",
+      "steam": "https://store.steampowered.com/app/345240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1954442",
+    "title": "Vampire: The Masquerade – Redemption",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 88.14,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1017,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1954442",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vampire%3A_The_Masquerade_%E2%80%93_Redemption",
+      "igdb": "https://www.igdb.com/games/vampire-the-masquerade-redemption",
+      "steam": "https://store.steampowered.com/app/559680",
+      "mobygames": "https://www.mobygames.com/game/1709"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2110246",
+    "title": "Sacrifice",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_quality"
+    ],
+    "quality_score": 87.46,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 714,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2110246",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sacrifice_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/sacrifice",
+      "steam": "https://store.steampowered.com/app/38440"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q756856",
+    "title": "Hitman: Codename 47",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 79.23,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 5208,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q756856",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hitman%3A_Codename_47",
+      "igdb": "https://www.igdb.com/games/hitman-codename-47",
+      "steam": "https://store.steampowered.com/app/6900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q465689",
+    "title": "American McGee's Alice",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q465689",
+      "wikipedia": "https://en.wikipedia.org/wiki/American_McGee%27s_Alice",
+      "igdb": "https://www.igdb.com/games/american-mcgee-s-alice",
+      "mobygames": "https://www.mobygames.com/game/2703"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q804859",
+    "title": "Baldur's Gate II: Shadows of Amn",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.97,
+    "confidence": "low",
+    "critic_score": 93.97,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q804859",
+      "wikipedia": "https://en.wikipedia.org/wiki/Baldur%27s_Gate_II%3A_Shadows_of_Amn",
+      "igdb": "https://www.igdb.com/games/baldurs-gate-ii-shadows-of-amn"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Bg2-logo.gif",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bg2-logo.gif",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2452582",
+    "title": "Tzar: The Burden of the Crown",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 89.97,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 568,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2452582",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tzar%3A_The_Burden_of_the_Crown",
+      "igdb": "https://www.igdb.com/games/tzar-the-burden-of-the-crown",
+      "steam": "https://store.steampowered.com/app/825730"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1538485",
+    "title": "Tony Hawk's Pro Skater 2",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1538485",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2",
+      "igdb": "https://www.igdb.com/games/tony-hawk-s-pro-skater-2",
+      "mobygames": "https://www.mobygames.com/game/2575"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2323444",
+    "title": "Project I.G.I.",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2323444",
+      "wikipedia": "https://en.wikipedia.org/wiki/Project_I.G.I.",
+      "igdb": "https://www.igdb.com/games/project-i-dot-g-i-dot-im-going-in",
+      "mobygames": "https://www.mobygames.com/game/3193"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2734257",
+    "title": "Combat Flight Simulator 2",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2734257",
+      "wikipedia": "https://en.wikipedia.org/wiki/Combat_Flight_Simulator_2",
+      "igdb": "https://www.igdb.com/games/microsoft-combat-flight-simulator-2-wwii-pacific-theater"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q518688",
+    "title": "Crimson Skies",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q518688",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crimson_Skies_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/crimson-skies",
+      "mobygames": "https://www.mobygames.com/game/2320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7935021",
+    "title": "Virtual Pool 3",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7935021",
+      "wikipedia": "https://en.wikipedia.org/wiki/Virtual_Pool_3",
+      "igdb": "https://www.igdb.com/games/virtual-pool-3",
+      "mobygames": "https://www.mobygames.com/game/4914"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q936968",
+    "title": "The Operative: No One Lives Forever",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q936968",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Operative%3A_No_One_Lives_Forever",
+      "igdb": "https://www.igdb.com/games/the-operative-no-one-lives-forever",
+      "mobygames": "https://www.mobygames.com/game/2617"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "No one lives forever 2000.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:No_one_lives_forever_2000.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1457450",
+    "title": "Grandia II",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.28,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2671,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1457450",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grandia_II",
+      "igdb": "https://www.igdb.com/games/grandia-ii-hd-remaster",
+      "steam": "https://store.steampowered.com/app/330390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4003166",
+    "title": "Ultimate Golf",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 84.0,
+    "confidence": "low",
+    "critic_score": 84.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "no_english_title",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4003166"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7144890",
+    "title": "Pathways into Darkness",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 84.0,
+    "confidence": "low",
+    "critic_score": 84.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7144890",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pathways_into_Darkness",
+      "igdb": "https://www.igdb.com/games/pathways-into-darkness",
+      "mobygames": "https://www.mobygames.com/game/22359"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q736865",
+    "title": "Zeus: Master of Olympus",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.42,
+    "confidence": "medium",
+    "critic_score": 70.0,
+    "steam_reviews": 1986,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q736865",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zeus%3A_Master_of_Olympus",
+      "igdb": "https://www.igdb.com/games/zeus-master-of-olympus",
+      "steam": "https://store.steampowered.com/app/566050"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2536656",
+    "title": "Earth 2150",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.52,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1023,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2536656",
+      "wikipedia": "https://en.wikipedia.org/wiki/Earth_2150",
+      "steam": "https://store.steampowered.com/app/253880",
+      "mobygames": "https://www.mobygames.com/game/383"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q684904",
+    "title": "Command & Conquer: Red Alert 2",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.5,
+    "confidence": "medium",
+    "critic_score": 65.0,
+    "steam_reviews": 11175,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q684904",
+      "wikipedia": "https://en.wikipedia.org/wiki/Command_%26_Conquer%3A_Red_Alert_2",
+      "igdb": "https://www.igdb.com/games/command-conquer-red-alert-2",
+      "steam": "https://store.steampowered.com/app/2229850",
+      "mobygames": "https://www.mobygames.com/game/2544"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1164863",
+    "title": "Escape from Monkey Island",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 70.89,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 747,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1164863",
+      "wikipedia": "https://en.wikipedia.org/wiki/Escape_from_Monkey_Island",
+      "igdb": "https://www.igdb.com/games/escape-from-monkey-island",
+      "steam": "https://store.steampowered.com/app/730830"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Escape from Money Island Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Escape_from_Money_Island_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q408702",
+    "title": "Airfix Dogfighter",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 70.0,
+    "confidence": "low",
+    "critic_score": 70.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q408702",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airfix_Dogfighter",
+      "igdb": "https://www.igdb.com/games/airfix-dogfighter",
+      "mobygames": "https://www.mobygames.com/game/2965"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q596596",
+    "title": "Daikatana",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 53.53,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1183,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q596596",
+      "wikipedia": "https://en.wikipedia.org/wiki/Daikatana",
+      "igdb": "https://www.igdb.com/games/daikatana",
+      "steam": "https://store.steampowered.com/app/242980"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Daikatana (2000) logo official (SGDB 2723).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Daikatana_(2000)_logo_official_(SGDB_2723).png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Daikatana (2000) logo official (SGDB 12111).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Daikatana_(2000)_logo_official_(SGDB_12111).png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2816955",
+    "title": "4 Wheel Thunder",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2816955",
+      "wikipedia": "https://en.wikipedia.org/wiki/4_Wheel_Thunder",
+      "igdb": "https://www.igdb.com/games/4-wheel-thunder",
+      "mobygames": "https://www.mobygames.com/game/4524"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2822962",
+    "title": "Aces High",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2822962",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aces_High_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/aces-high--1",
+      "mobygames": "https://www.mobygames.com/game/66348"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2823637",
+    "title": "Action Bass",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2823637",
+      "wikipedia": "https://en.wikipedia.org/wiki/Action_Bass",
+      "igdb": "https://www.igdb.com/games/action-bass",
+      "mobygames": "https://www.mobygames.com/game/47274"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2825592",
+    "title": "AeroWings 2: Airstrike",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2825592",
+      "wikipedia": "https://en.wikipedia.org/wiki/AeroWings_2%3A_Airstrike",
+      "igdb": "https://www.igdb.com/games/aerowings-2-airstrike",
+      "mobygames": "https://www.mobygames.com/game/11624"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3544020",
+    "title": "7 Blades",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3544020",
+      "wikipedia": "https://en.wikipedia.org/wiki/7_Blades",
+      "igdb": "https://www.igdb.com/games/7-blades",
+      "mobygames": "https://www.mobygames.com/game/59865"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q842048",
+    "title": "Airport Tycoon",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q842048",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airport_Tycoon",
+      "igdb": "https://www.igdb.com/games/airport-tycoon",
+      "mobygames": "https://www.mobygames.com/game/4435"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

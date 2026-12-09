@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "Q126199700",
+    "title": "Astro Bot",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 95.0,
+    "confidence": "medium",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126199700",
+      "wikipedia": "https://en.wikipedia.org/wiki/Astro_Bot",
+      "igdb": "https://www.igdb.com/games/astro-bot",
+      "mobygames": "https://www.mobygames.com/game/230088"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Astro Bot Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Astro_Bot_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q124357469",
+    "title": "Balatro",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 94.93,
+    "confidence": "high",
+    "critic_score": 93.0,
+    "steam_reviews": 202554,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q20965967",
+        "name": "tvOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124357469",
+      "wikipedia": "https://en.wikipedia.org/wiki/Balatro",
+      "igdb": "https://www.igdb.com/games/balatro",
+      "steam": "https://store.steampowered.com/app/2379780"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Balatro (2023) logo black (SGDB 108829).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Balatro_(2023)_logo_black_(SGDB_108829).png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Balatro (2023) logo white (SGDB 108829).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Balatro_(2023)_logo_white_(SGDB_108829).png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q98582386",
+    "title": "Black Myth: Wukong",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 87.48,
+    "confidence": "high",
+    "critic_score": 81.5,
+    "steam_reviews": 1219557,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q98582386",
+      "wikipedia": "https://en.wikipedia.org/wiki/Black_Myth%3A_Wukong",
+      "igdb": "https://www.igdb.com/games/black-myth-wukong",
+      "steam": "https://store.steampowered.com/app/2358720",
+      "mobygames": "https://www.mobygames.com/game/229348"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Black Myth Wukong international black logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Black_Myth_Wukong_international_black_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q112617712",
+    "title": "Final Fantasy VII Rebirth",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 84.43,
+    "confidence": "high",
+    "critic_score": 91.5,
+    "steam_reviews": 38712,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112617712",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth",
+      "igdb": "https://www.igdb.com/games/final-fantasy-vii-rebirth",
+      "steam": "https://store.steampowered.com/app/2909400"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q118645527",
+    "title": "Helldivers 2",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 80.23,
+    "confidence": "high",
+    "critic_score": 85.0,
+    "steam_reviews": 1198215,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q118645527",
+      "wikipedia": "https://en.wikipedia.org/wiki/Helldivers_2",
+      "igdb": "https://www.igdb.com/games/helldivers-2",
+      "steam": "https://store.steampowered.com/app/553850",
+      "mobygames": "https://www.mobygames.com/game/217251"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q119362054",
+    "title": "Metaphor: ReFantazio",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 91.61,
+    "confidence": "high",
+    "critic_score": 93.0,
+    "steam_reviews": 44339,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q119362054",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metaphor%3A_ReFantazio",
+      "igdb": "https://www.igdb.com/games/metaphor-refantazio",
+      "steam": "https://store.steampowered.com/app/2679460",
+      "mobygames": "https://www.mobygames.com/game/231733"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q115641620",
+    "title": "Hades II",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 95.3,
+    "confidence": "high",
+    "critic_score": 95.0,
+    "steam_reviews": 126540,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q75687",
+        "name": "Mac"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q115641620",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hades_II",
+      "igdb": "https://www.igdb.com/games/hades-ii",
+      "steam": "https://store.steampowered.com/app/1145350"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Hades II logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hades_II_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142312095",
+    "title": "Shiina Taki's Decameron",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.37,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7471,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142312095",
+      "igdb": "https://www.igdb.com/games/shiina-takis-decameron",
+      "steam": "https://store.steampowered.com/app/3269960"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126278198",
+    "title": "The WereCleaner",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.36,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 13401,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126278198",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_WereCleaner",
+      "igdb": "https://www.igdb.com/games/the-werecleaner",
+      "steam": "https://store.steampowered.com/app/2795000"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126697166",
+    "title": "The Thief, the Witch, the Toad, and the Mushroom.",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.28,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1233,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126697166",
+      "igdb": "https://www.igdb.com/games/the-thief-the-witch-the-toad-and-the-mushroom",
+      "steam": "https://store.steampowered.com/app/2233770"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126692846",
+    "title": "A Tower Full of Cats",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.25,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2499,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126692846",
+      "igdb": "https://www.igdb.com/games/a-tower-full-of-cats",
+      "steam": "https://store.steampowered.com/app/2179170"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126695723",
+    "title": "Paper Lily - Chapter 1",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.04,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9105,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126695723",
+      "igdb": "https://www.igdb.com/games/paper-lily-chapter-1",
+      "steam": "https://store.steampowered.com/app/2220360"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q114968386",
+    "title": "Sheepy: A Short Adventure",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.84,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 25216,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q114968386",
+      "igdb": "https://www.igdb.com/games/sheepy-a-short-adventure",
+      "steam": "https://store.steampowered.com/app/1568400"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q125455449",
+    "title": "20 Small Mazes",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.77,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9759,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125455449",
+      "igdb": "https://www.igdb.com/games/20-small-mazes",
+      "steam": "https://store.steampowered.com/app/2570630",
+      "mobygames": "https://www.mobygames.com/game/220160"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142312056",
+    "title": "Buy a Croquette!",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.66,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9027,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142312056",
+      "igdb": "https://www.igdb.com/games/buy-a-croquette--1",
+      "steam": "https://store.steampowered.com/app/2167960"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q130723106",
+    "title": "The Children of Clay",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.63,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4204,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q130723106",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Children_of_Clay",
+      "igdb": "https://www.igdb.com/games/the-children-of-clay",
+      "steam": "https://store.steampowered.com/app/3478700"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q130613278",
+    "title": "Papa's Pizzeria Deluxe",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.48,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3792,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q130613278",
+      "igdb": "https://www.igdb.com/games/papas-pizzeria-deluxe",
+      "steam": "https://store.steampowered.com/app/3259470",
+      "mobygames": "https://www.mobygames.com/game/237243"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q131382498",
+    "title": "MiSide",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 97.69,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 145187,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q131382498",
+      "wikipedia": "https://en.wikipedia.org/wiki/MiSide",
+      "igdb": "https://www.igdb.com/games/miside",
+      "steam": "https://store.steampowered.com/app/2527500",
+      "mobygames": "https://www.mobygames.com/game/234612"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q125261138",
+    "title": "Content Warning",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 93.7,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 164948,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125261138",
+      "wikipedia": "https://en.wikipedia.org/wiki/Content_Warning",
+      "igdb": "https://www.igdb.com/games/content-warning",
+      "steam": "https://store.steampowered.com/app/2881650"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q130219528",
+    "title": "The Crimson Diamond",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.35,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 709,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q130219528",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Crimson_Diamond",
+      "igdb": "https://www.igdb.com/games/the-crimson-diamond",
+      "steam": "https://store.steampowered.com/app/1098770",
+      "mobygames": "https://www.mobygames.com/game/229162"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116149653",
+    "title": "Animal Well",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.68,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 24827,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116149653",
+      "wikipedia": "https://en.wikipedia.org/wiki/Animal_Well",
+      "igdb": "https://www.igdb.com/games/animal-well",
+      "steam": "https://store.steampowered.com/app/813230"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Animal Well.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Animal_Well.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123739234",
+    "title": "Arco",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.64,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 2348,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123739234",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arco_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/arco",
+      "steam": "https://store.steampowered.com/app/2366970"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q129939088",
+    "title": "Castlevania Dominus Collection",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.34,
+    "confidence": "high",
+    "critic_score": 89.5,
+    "steam_reviews": 2911,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q129939088",
+      "wikipedia": "https://en.wikipedia.org/wiki/Castlevania_Dominus_Collection",
+      "igdb": "https://www.igdb.com/games/castlevania-dominus-collection",
+      "steam": "https://store.steampowered.com/app/2369900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126695556",
+    "title": "News Tower",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.91,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 4743,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126695556",
+      "wikipedia": "https://en.wikipedia.org/wiki/News_Tower",
+      "igdb": "https://www.igdb.com/games/news-tower",
+      "steam": "https://store.steampowered.com/app/1649950",
+      "mobygames": "https://www.mobygames.com/game/217591"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123473426",
+    "title": "The Last of Us Part II Remastered",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.9,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 60674,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123473426",
+      "igdb": "https://www.igdb.com/games/the-last-of-us-part-ii-remastered",
+      "steam": "https://store.steampowered.com/app/2531310",
+      "mobygames": "https://www.mobygames.com/game/216448"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116980062",
+    "title": "Like a Dragon: Infinite Wealth",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.43,
+    "confidence": "high",
+    "critic_score": 90.5,
+    "steam_reviews": 24593,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116980062",
+      "wikipedia": "https://en.wikipedia.org/wiki/Like_a_Dragon%3A_Infinite_Wealth",
+      "igdb": "https://www.igdb.com/games/like-a-dragon-infinite-wealth",
+      "steam": "https://store.steampowered.com/app/2072450",
+      "mobygames": "https://www.mobygames.com/game/216560"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126723238",
+    "title": "Ace Attorney Investigations Collection",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 89.34,
+    "confidence": "high",
+    "critic_score": 84.5,
+    "steam_reviews": 4993,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126723238",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Attorney_Investigations_Collection",
+      "igdb": "https://www.igdb.com/games/ace-attorney-investigations-collection",
+      "steam": "https://store.steampowered.com/app/2401970",
+      "mobygames": "https://www.mobygames.com/game/230077"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q134991579",
+    "title": "10 Dead Doves",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 88.78,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 283,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q134991579",
+      "wikipedia": "https://en.wikipedia.org/wiki/10_Dead_Doves",
+      "igdb": "https://www.igdb.com/games/10-dead-doves",
+      "steam": "https://store.steampowered.com/app/1564540",
+      "mobygames": "https://www.mobygames.com/game/234976"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126696821",
+    "title": "Tents and Trees",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.37,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": 51,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126696821",
+      "igdb": "https://www.igdb.com/games/tents-and-trees--1",
+      "steam": "https://store.steampowered.com/app/2310810"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q125505094",
+    "title": "A Difficult Game About Climbing",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 87.12,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5747,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125505094",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Difficult_Game_About_Climbing",
+      "igdb": "https://www.igdb.com/games/a-difficult-game-about-climbing",
+      "steam": "https://store.steampowered.com/app/2497920",
+      "mobygames": "https://www.mobygames.com/game/219745"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135452709",
+    "title": "Journey",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.03,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": 61,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135452709",
+      "igdb": "https://www.igdb.com/games/journey--2",
+      "steam": "https://store.steampowered.com/app/2408630"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q114858023",
+    "title": "Age of Mythology: Retold",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 85.12,
+    "confidence": "high",
+    "critic_score": 81.5,
+    "steam_reviews": 24254,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q114858023",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Mythology%3A_Retold",
+      "igdb": "https://www.igdb.com/games/age-of-mythology-retold",
+      "steam": "https://store.steampowered.com/app/1934680",
+      "mobygames": "https://www.mobygames.com/game/229716"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122914994",
+    "title": "Enshrouded",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.49,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 122878,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122914994",
+      "wikipedia": "https://en.wikipedia.org/wiki/Enshrouded",
+      "igdb": "https://www.igdb.com/games/enshrouded",
+      "steam": "https://store.steampowered.com/app/1203620"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Enshrouded-Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Enshrouded-Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110055360",
+    "title": "Warhammer 40,000: Space Marine II",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.22,
+    "confidence": "high",
+    "critic_score": 82.5,
+    "steam_reviews": 238074,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110055360",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warhammer_40%2C000%3A_Space_Marine_2",
+      "igdb": "https://www.igdb.com/games/warhammer-40000-space-marine-ii",
+      "steam": "https://store.steampowered.com/app/2183900",
+      "mobygames": "https://www.mobygames.com/game/230234"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q75135732",
+    "title": "Path of Exile 2",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.19,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 232587,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q75135732",
+      "wikipedia": "https://en.wikipedia.org/wiki/Path_of_Exile_2",
+      "igdb": "https://www.igdb.com/games/path-of-exile-2",
+      "steam": "https://store.steampowered.com/app/2694490"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q128996962",
+    "title": "Abathor",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 82.43,
+    "confidence": "low",
+    "critic_score": 78.0,
+    "steam_reviews": 401,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q128996962",
+      "wikipedia": "https://en.wikipedia.org/wiki/Abathor",
+      "igdb": "https://www.igdb.com/games/abathor",
+      "steam": "https://store.steampowered.com/app/2295610"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113989188",
+    "title": "Palworld",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.11,
+    "confidence": "high",
+    "critic_score": 72.0,
+    "steam_reviews": 513607,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113989188",
+      "wikipedia": "https://en.wikipedia.org/wiki/Palworld",
+      "igdb": "https://www.igdb.com/games/palworld",
+      "steam": "https://store.steampowered.com/app/1623730"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q125505215",
+    "title": "AFK Journey",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 78.13,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 899,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125505215",
+      "wikipedia": "https://en.wikipedia.org/wiki/AFK_Journey",
+      "igdb": "https://www.igdb.com/games/afk-journey",
+      "steam": "https://store.steampowered.com/app/4195600"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112609559",
+    "title": "Dragon's Dogma II",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 77.72,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 122191,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112609559",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dragon%27s_Dogma_2",
+      "igdb": "https://www.igdb.com/games/dragons-dogma-ii",
+      "steam": "https://store.steampowered.com/app/2054970"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q125175413",
+    "title": "Marvel Rivals",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 77.05,
+    "confidence": "high",
+    "critic_score": 78.5,
+    "steam_reviews": 430448,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125175413",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marvel_Rivals",
+      "igdb": "https://www.igdb.com/games/marvel-rivals",
+      "steam": "https://store.steampowered.com/app/2767030"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Marvel Rivals.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Marvel_Rivals.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q10865101",
+    "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.85,
+    "confidence": "high",
+    "critic_score": 74.5,
+    "steam_reviews": 146200,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q10865101",
+      "wikipedia": "https://en.wikipedia.org/wiki/S.T.A.L.K.E.R._2%3A_Heart_of_Chornobyl",
+      "igdb": "https://www.igdb.com/games/stalker-2-heart-of-chornobyl",
+      "steam": "https://store.steampowered.com/app/1643320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Stalker2ScreenshotAnomaly.webp",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Stalker2ScreenshotAnomaly.webp",
+        "license_code": null,
+        "license_url": "http://www.gnu.org/copyleft/fdl.html",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105486599",
+    "title": "Tekken 8",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 76.75,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 74225,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105486599",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tekken_8",
+      "igdb": "https://www.igdb.com/games/tekken-8",
+      "steam": "https://store.steampowered.com/app/1778820",
+      "mobygames": "https://www.mobygames.com/game/216563"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Tekken 8 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tekken_8_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124042811",
+    "title": "Once Human",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.51,
+    "confidence": "medium",
+    "critic_score": 74.5,
+    "steam_reviews": 197554,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124042811",
+      "wikipedia": "https://en.wikipedia.org/wiki/Once_Human_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/once-human",
+      "steam": "https://store.steampowered.com/app/2139460",
+      "mobygames": "https://www.mobygames.com/game/227516"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q109274964",
+    "title": "A Quiet Place: The Road Ahead",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 69.09,
+    "confidence": "high",
+    "critic_score": 65.5,
+    "steam_reviews": 2606,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q109274964",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Quiet_Place%3A_The_Road_Ahead",
+      "igdb": "https://www.igdb.com/games/a-quiet-place-the-road-ahead",
+      "steam": "https://store.steampowered.com/app/2233120",
+      "mobygames": "https://www.mobygames.com/game/232037"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123138197",
+    "title": "Delta Force",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 57.67,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 202992,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123138197",
+      "wikipedia": "https://en.wikipedia.org/wiki/Delta_Force_%282025_video_game%29",
+      "igdb": "https://www.igdb.com/games/delta-force--1",
+      "steam": "https://store.steampowered.com/app/2507950"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Delta Force.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Delta_Force.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q127351798",
+    "title": "Ace Force 2",
+    "year": 2024,
+    "source_year": 2024,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q127351798",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aceforce_2",
+      "igdb": "https://www.igdb.com/games/aceforce-2--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

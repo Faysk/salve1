@@ -1,0 +1,1865 @@
+[
+  {
+    "id": "Q83265",
+    "title": "Grand Theft Auto: San Andreas",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q83265",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_San_Andreas",
+      "igdb": "https://www.igdb.com/games/grand-theft-auto-san-andreas",
+      "steam": "https://store.steampowered.com/app/12120",
+      "mobygames": "https://www.mobygames.com/game/15393"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Grand Theft Auto San Andreas logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_San_Andreas_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q193581",
+    "title": "Half-Life 2",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 95.04,
+    "confidence": "medium",
+    "critic_score": 93.32,
+    "steam_reviews": 284024,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q193581",
+      "wikipedia": "https://en.wikipedia.org/wiki/Half-Life_2",
+      "igdb": "https://www.igdb.com/games/half-life-2",
+      "steam": "https://store.steampowered.com/app/220",
+      "mobygames": "https://www.mobygames.com/game/15564"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Half-Life 2 text logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Half-Life_2_text_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q131007",
+    "title": "World of Warcraft",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q131007",
+      "wikipedia": "https://en.wikipedia.org/wiki/World_of_Warcraft",
+      "igdb": "https://www.igdb.com/games/world-of-warcraft",
+      "mobygames": "https://www.mobygames.com/game/15620"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "WoW icon.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:WoW_icon.svg",
+        "license_code": null,
+        "license_url": "http://www.wtfpl.net/about/",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q252804",
+    "title": "Halo 2",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 73.0,
+    "confidence": "low",
+    "critic_score": 73.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q252804",
+      "wikipedia": "https://en.wikipedia.org/wiki/Halo_2",
+      "igdb": "https://www.igdb.com/games/halo-2",
+      "mobygames": "https://www.mobygames.com/game/15499"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Halo2 blackbg logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Halo2_blackbg_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q726190",
+    "title": "Need for Speed: Underground 2",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 80.0,
+    "confidence": "low",
+    "critic_score": 80.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q726190",
+      "wikipedia": "https://en.wikipedia.org/wiki/Need_for_Speed%3A_Underground_2",
+      "igdb": "https://www.igdb.com/games/need-for-speed-underground-2",
+      "mobygames": "https://www.mobygames.com/game/15699"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "NFSU2.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:NFSU2.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q247935",
+    "title": "Metal Gear Solid 3: Snake Eater",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": 7215,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q247935",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater",
+      "igdb": "https://www.igdb.com/games/metal-gear-solid-3-snake-eater",
+      "steam": "https://store.steampowered.com/app/2131650",
+      "mobygames": "https://www.mobygames.com/game/15735"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Metal Gear Solid 3 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Metal_Gear_Solid_3_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q203310",
+    "title": "Doom 3",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 6,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q203310",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doom_3",
+      "igdb": "https://www.igdb.com/games/doom-3",
+      "steam": "https://store.steampowered.com/app/9050",
+      "mobygames": "https://www.mobygames.com/game/14320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q337865",
+    "title": "Far Cry",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 7,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 88.46,
+    "confidence": "medium",
+    "critic_score": 93.0,
+    "steam_reviews": 11993,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q337865",
+      "wikipedia": "https://en.wikipedia.org/wiki/Far_Cry_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/far-cry",
+      "steam": "https://store.steampowered.com/app/13520"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "FarCry Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FarCry_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q182771",
+    "title": "The Sims 2",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 8,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 71.43,
+    "confidence": "medium",
+    "critic_score": 70.0,
+    "steam_reviews": 5360,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q182771",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Sims_2",
+      "igdb": "https://www.igdb.com/games/the-sims-2",
+      "steam": "https://store.steampowered.com/app/3314070",
+      "mobygames": "https://www.mobygames.com/game/14877"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Sims 2 logo (2024).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Sims_2_logo_(2024).png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2079604",
+    "title": "Burnout 3: Takedown",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": 9,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2079604",
+      "wikipedia": "https://en.wikipedia.org/wiki/Burnout_3%3A_Takedown",
+      "igdb": "https://www.igdb.com/games/burnout-3-takedown"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1061708",
+    "title": "Warhammer 40,000: Dawn of War",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.82,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 11979,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1061708",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warhammer_40%2C000%3A_Dawn_of_War",
+      "igdb": "https://www.igdb.com/games/warhammer-40-000-dawn-of-war",
+      "steam": "https://store.steampowered.com/app/4570",
+      "mobygames": "https://www.mobygames.com/game/15117"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1272466",
+    "title": "Sid Meier's Pirates!",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.16,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 7616,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1272466",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sid_Meier%27s_Pirates%21_%282004_video_game%29",
+      "igdb": "https://www.igdb.com/games/sid-meier-s-pirates",
+      "steam": "https://store.steampowered.com/app/3920",
+      "mobygames": "https://www.mobygames.com/game/15645"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q473673",
+    "title": "Counter-Strike: Source",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.3,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 194615,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q473673",
+      "wikipedia": "https://en.wikipedia.org/wiki/Counter-Strike%3A_Source",
+      "igdb": "https://www.igdb.com/games/counter-strike-source",
+      "steam": "https://store.steampowered.com/app/240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2529856",
+    "title": "Yume Nikki",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 94.22,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 10739,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2529856",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yume_Nikki",
+      "igdb": "https://www.igdb.com/games/yume-nikki",
+      "steam": "https://store.steampowered.com/app/650700"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Yume Nikki Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Yume_Nikki_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1325680",
+    "title": "Half-Life 2: Deathmatch",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.67,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 15422,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1325680",
+      "wikipedia": "https://en.wikipedia.org/wiki/Half-Life_2%3A_Deathmatch",
+      "igdb": "https://www.igdb.com/games/half-life-2-deathmatch",
+      "steam": "https://store.steampowered.com/app/320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1755927",
+    "title": "Vampire: The Masquerade – Bloodlines",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.56,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 15579,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1755927",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vampire%3A_The_Masquerade_%E2%80%93_Bloodlines",
+      "igdb": "https://www.igdb.com/games/vampire-the-masquerade-bloodlines",
+      "steam": "https://store.steampowered.com/app/2600",
+      "mobygames": "https://www.mobygames.com/game/15663"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Bloodlines E3 2003.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bloodlines_E3_2003.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Vampiresbloodlines-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Vampiresbloodlines-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q909350",
+    "title": "Symphonic Rain",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.32,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1283,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q909350",
+      "wikipedia": "https://en.wikipedia.org/wiki/Symphonic_Rain",
+      "igdb": "https://www.igdb.com/games/symphonic-rain",
+      "steam": "https://store.steampowered.com/app/629650"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5111288",
+    "title": "Bejeweled 2",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.51,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 782,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q2014637",
+        "name": "WiiWare"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5111288",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bejeweled_2",
+      "igdb": "https://www.igdb.com/games/bejeweled-2",
+      "steam": "https://store.steampowered.com/app/3300"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Bejeweled2Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bejeweled2Logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2645036",
+    "title": "Ty the Tasmanian Tiger 2: Bush Rescue",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 93.86,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 810,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2645036",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ty_the_Tasmanian_Tiger_2%3A_Bush_Rescue",
+      "igdb": "https://www.igdb.com/games/ty-the-tasmanian-tiger-2-bush-rescue",
+      "steam": "https://store.steampowered.com/app/411970",
+      "mobygames": "https://www.mobygames.com/game/86175"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q911827",
+    "title": "SuperTux",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 93.7,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1266,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q225009",
+        "name": "Pandora"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q62563",
+        "name": "BeOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q911827",
+      "wikipedia": "https://en.wikipedia.org/wiki/SuperTux",
+      "igdb": "https://www.igdb.com/games/supertux",
+      "steam": "https://store.steampowered.com/app/1572920"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SuperTux v0.7.0 promotion picture.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SuperTux_v0.7.0_promotion_picture.png",
+        "license_code": null,
+        "license_url": "http://www.gnu.org/licenses/gpl-3.0.html",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "SuperTux Logo 2021.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SuperTux_Logo_2021.png",
+        "license_code": null,
+        "license_url": "http://www.gnu.org/licenses/gpl-3.0.html",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2292483",
+    "title": "Ratchet & Clank: Up Your Arsenal",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2292483",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank%3A_Up_Your_Arsenal",
+      "igdb": "https://www.igdb.com/games/ratchet-clank-up-your-arsenal",
+      "mobygames": "https://www.mobygames.com/game/16121"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4235010",
+    "title": "Space Rangers 2: Rise of the Dominators",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4235010",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Rangers_2%3A_Dominators",
+      "igdb": "https://www.igdb.com/games/space-rangers-2-dominators",
+      "steam": "https://store.steampowered.com/app/46330",
+      "mobygames": "https://www.mobygames.com/game/19891"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110607",
+    "title": "Clannad",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.35,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 11167,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110607",
+      "wikipedia": "https://en.wikipedia.org/wiki/Clannad_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/clannad",
+      "steam": "https://store.steampowered.com/app/324160",
+      "mobygames": "https://www.mobygames.com/game/52365"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Clannad Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Clannad_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1090793",
+    "title": "CS2D",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.22,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 10369,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1090793",
+      "igdb": "https://www.igdb.com/games/cs2d",
+      "steam": "https://store.steampowered.com/app/666220",
+      "mobygames": "https://www.mobygames.com/game/98253"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q976856",
+    "title": "Evil Genius",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.43,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": 3618,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q976856",
+      "wikipedia": "https://en.wikipedia.org/wiki/Evil_Genius_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/evil-genius",
+      "steam": "https://store.steampowered.com/app/3720"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Evilgenius-large.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Evilgenius-large.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4029393",
+    "title": "18 Wheels of Steel: Pedal to the Metal",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 88.64,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 112,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4029393",
+      "wikipedia": "https://en.wikipedia.org/wiki/18_Wheels_of_Steel%3A_Pedal_to_the_Metal",
+      "igdb": "https://www.igdb.com/games/18-wheels-of-steel-pedal-to-the-metal",
+      "steam": "https://store.steampowered.com/app/337460",
+      "mobygames": "https://www.mobygames.com/game/14710"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q843143",
+    "title": "The Legend of Heroes: Trails in the Sky",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.6,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 10429,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q843143",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Heroes%3A_Trails_in_the_Sky",
+      "igdb": "https://www.igdb.com/games/the-legend-of-heroes-trails-in-the-sky",
+      "steam": "https://store.steampowered.com/app/251150"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q471803",
+    "title": "Rome: Total War",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q471803",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rome%3A_Total_War",
+      "igdb": "https://www.igdb.com/games/rome-total-war",
+      "steam": "https://store.steampowered.com/app/4760",
+      "mobygames": "https://www.mobygames.com/game/15182"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1423320",
+    "title": "GTR – FIA GT Racing Game",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.5,
+    "confidence": "low",
+    "critic_score": 100.0,
+    "steam_reviews": 124,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1423320",
+      "wikipedia": "https://en.wikipedia.org/wiki/GTR_%E2%80%93_FIA_GT_Racing_Game",
+      "igdb": "https://www.igdb.com/games/gtr-fia-gt-racing-game",
+      "steam": "https://store.steampowered.com/app/44600"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1855503",
+    "title": "Perimeter",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.38,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": 270,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1855503",
+      "wikipedia": "https://en.wikipedia.org/wiki/Perimeter_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/perimeter",
+      "steam": "https://store.steampowered.com/app/289440"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q74669",
+    "title": "Star Wars Knights of the Old Republic II: The Sith Lords",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.64,
+    "confidence": "high",
+    "critic_score": 77.0,
+    "steam_reviews": 26325,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q74669",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II%3A_The_Sith_Lords",
+      "igdb": "https://www.igdb.com/games/star-wars-knights-of-the-old-republic-ii-the-sith-lords",
+      "steam": "https://store.steampowered.com/app/208580",
+      "mobygames": "https://www.mobygames.com/game/15792"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q847820",
+    "title": "Counter-Strike: Condition Zero",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 75.0,
+    "confidence": "medium",
+    "critic_score": 64.0,
+    "steam_reviews": 28620,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q847820",
+      "wikipedia": "https://en.wikipedia.org/wiki/Counter-Strike%3A_Condition_Zero",
+      "igdb": "https://www.igdb.com/games/counter-strike-condition-zero",
+      "steam": "https://store.steampowered.com/app/80",
+      "mobygames": "https://www.mobygames.com/game/13487"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q495044",
+    "title": "Knight Online",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 50.35,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 11398,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q495044",
+      "wikipedia": "https://en.wikipedia.org/wiki/Knight_Online",
+      "igdb": "https://www.igdb.com/games/knight-online",
+      "steam": "https://store.steampowered.com/app/389430",
+      "mobygames": "https://www.mobygames.com/game/222256"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q160083",
+    "title": ".kkrieger",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q160083",
+      "wikipedia": "https://en.wikipedia.org/wiki/.kkrieger",
+      "igdb": "https://www.igdb.com/games/dot-kkrieger-chapter-1",
+      "mobygames": "https://www.mobygames.com/game/31194"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": ".kkrieger 3.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:.kkrieger_3.jpg",
+        "license_code": null,
+        "license_url": "http://opensource.org/licenses/bsd-license.php",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": ".kkrieger title screen.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:.kkrieger_title_screen.jpg",
+        "license_code": null,
+        "license_url": "http://opensource.org/licenses/bsd-license.php",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3020591",
+    "title": "Airforce Delta Strike",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3020591",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airforce_Delta_Strike",
+      "igdb": "https://www.igdb.com/games/airforce-delta-strike",
+      "mobygames": "https://www.mobygames.com/game/47411"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4686065",
+    "title": "Advance Guardian Heroes",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4686065",
+      "wikipedia": "https://en.wikipedia.org/wiki/Advance_Guardian_Heroes",
+      "igdb": "https://www.igdb.com/games/advance-guardian-heroes",
+      "mobygames": "https://www.mobygames.com/game/17997"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q994428",
+    "title": "Akai Ito",
+    "year": 2004,
+    "source_year": 2004,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q994428",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akai_Ito_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/akai-ito",
+      "mobygames": "https://www.mobygames.com/game/28561"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

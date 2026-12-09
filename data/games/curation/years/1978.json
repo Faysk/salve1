@@ -1,0 +1,1974 @@
+[
+  {
+    "id": "Q220665",
+    "title": "Space Invaders",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1065792",
+        "name": "WonderSwan"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1121542",
+        "name": "mobile game"
+      },
+      {
+        "id": "Q1136956",
+        "name": "SG-1000"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q178794",
+        "name": "watch"
+      },
+      {
+        "id": "Q1797918",
+        "name": "handheld electronic game"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q2416874",
+        "name": "Pelican VG Pocket"
+      },
+      {
+        "id": "Q31087",
+        "name": "calculator"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5249798",
+        "name": "dedicated console"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q220665",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Invaders",
+      "igdb": "https://www.igdb.com/games/space-invaders",
+      "mobygames": "https://www.mobygames.com/game/8806"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Space Invaders - Midway's.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Space_Invaders_-_Midway%27s.JPG",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "Space Invaders.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Space_Invaders.JPG",
+        "license_code": "cc-by-2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Space invaders logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Space_invaders_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q379981",
+    "title": "Adventureland",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1238768",
+        "name": "Dragon 32/64"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q379981",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventureland_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/adventureland",
+      "mobygames": "https://www.mobygames.com/game/9818"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q55641905",
+    "title": "Super Breakout",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55641905",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Breakout",
+      "igdb": "https://www.igdb.com/games/super-breakout"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q3627872",
+    "title": "Atari Football",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3627872",
+      "wikipedia": "https://en.wikipedia.org/wiki/Football_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/atari-football",
+      "mobygames": "https://www.mobygames.com/game/121783"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q105615126",
+    "title": "Home Run",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105615126",
+      "wikipedia": "https://en.wikipedia.org/wiki/Home_Run_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/home-run",
+      "mobygames": "https://www.mobygames.com/game/20198"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q117842315",
+    "title": "Jeu de Flipper",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1894281",
+        "name": "Smaky"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q117842315"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124540344",
+    "title": "Outlaw",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124540344",
+      "wikipedia": "https://en.wikipedia.org/wiki/Outlaw_%281978_video_game%29",
+      "igdb": "https://www.igdb.com/games/outlaw",
+      "mobygames": "https://www.mobygames.com/game/10370"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q132188361",
+    "title": "Dungeon Campaign",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q132188361",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dungeon_Campaign",
+      "igdb": "https://www.igdb.com/games/dungeon-campaign",
+      "mobygames": "https://www.mobygames.com/game/43169"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q132201750",
+    "title": "Escape!",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q132201750",
+      "mobygames": "https://www.mobygames.com/game/63095"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q137388496",
+    "title": "Sea Wolf II",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q137388496"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q141909786",
+    "title": "Matchmaker! / Logix! / Buzzword!",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q141909786",
+      "igdb": "https://www.igdb.com/games/matchmaker-slash-logix-slash-buzzword",
+      "mobygames": "https://www.mobygames.com/game/32760"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15036775",
+    "title": "The Datestones of Ryn",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q946661",
+        "name": "Commodore PET"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15036775",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Datestones_of_Ryn",
+      "igdb": "https://www.igdb.com/games/dunjonquest-the-datestones-of-ryn",
+      "mobygames": "https://www.mobygames.com/game/9878"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2855412",
+    "title": "Family Composer",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2855412",
+      "igdb": "https://www.igdb.com/games/hangman",
+      "mobygames": "https://www.mobygames.com/game/11028"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2887242",
+    "title": "Basketball",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2887242",
+      "wikipedia": "https://en.wikipedia.org/wiki/Basketball_%281978_video_game%29",
+      "igdb": "https://www.igdb.com/games/atari-basketball",
+      "mobygames": "https://www.mobygames.com/game/14905"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2936913",
+    "title": "Canyon Bomber",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2936913",
+      "wikipedia": "https://en.wikipedia.org/wiki/Canyon_Bomber",
+      "igdb": "https://www.igdb.com/games/canyon-bomber",
+      "mobygames": "https://www.mobygames.com/game/22218"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2990911",
+    "title": "Computer Othello",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2990911",
+      "wikipedia": "https://en.wikipedia.org/wiki/Computer_Othello_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/computer-othello--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3020532",
+    "title": "Dead Eye",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3020532",
+      "igdb": "https://www.igdb.com/games/dead-eye"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3283486",
+    "title": "Gee Bee",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3283486",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gee_Bee_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/gee-bee"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3402275",
+    "title": "Take the Money and Run",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3402275",
+      "igdb": "https://www.igdb.com/games/take-the-money-and-run"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3406938",
+    "title": "Computer Programmer",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3406938"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3949220",
+    "title": "Santa Paravia and Fiumaccio",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q946661",
+        "name": "Commodore PET"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3949220",
+      "wikipedia": "https://en.wikipedia.org/wiki/Santa_Paravia_en_Fiumaccio",
+      "igdb": "https://www.igdb.com/games/santa-paravia-and-fiumaccio"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4003254",
+    "title": "Ultra Tank",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4003254",
+      "igdb": "https://www.igdb.com/games/ultra-tank"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q41445478",
+    "title": "Space Battle",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q41445478",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Battle_%28video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q43304587",
+    "title": "Air Raid",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q43304587",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Raid_%281978_video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4634128",
+    "title": "3-D Docking Mission",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4634128",
+      "wikipedia": "https://en.wikipedia.org/wiki/3-D_Docking_Mission",
+      "igdb": "https://www.igdb.com/games/3-d-docking-mission",
+      "mobygames": "https://www.mobygames.com/game/82859"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4656920",
+    "title": "A Game of Concentration",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4656920",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Game_of_Concentration",
+      "igdb": "https://www.igdb.com/games/a-game-of-concentration"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4697619",
+    "title": "Air-Sea War – Battle",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4697619",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air-Sea_War_%E2%80%93_Battle"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4811484",
+    "title": "Astro Battle",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4811484",
+      "wikipedia": "https://en.wikipedia.org/wiki/Astro_Battle_2009",
+      "igdb": "https://www.igdb.com/games/astro-battle"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4827474",
+    "title": "Avalanche",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4827474",
+      "wikipedia": "https://en.wikipedia.org/wiki/Avalanche_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/avalanche"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4887174",
+    "title": "Beneath Apple Manor",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4887174",
+      "wikipedia": "https://en.wikipedia.org/wiki/Beneath_Apple_Manor",
+      "igdb": "https://www.igdb.com/games/beneath-apple-manor"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48969736",
+    "title": "Air Traffic Controller",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48969736",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Traffic_Controller_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/air-traffic-controller--2"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4925442",
+    "title": "Blasto",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4925442",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blasto_%28arcade_game%29",
+      "igdb": "https://www.igdb.com/games/blasto"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4955766",
+    "title": "Brain Games",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4955766",
+      "wikipedia": "https://en.wikipedia.org/wiki/Brain_Games",
+      "igdb": "https://www.igdb.com/games/brain-games"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5048841",
+    "title": "Casino",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5048841",
+      "wikipedia": "https://en.wikipedia.org/wiki/Casino_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/casino"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q512485",
+    "title": "Android Nim",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q946661",
+        "name": "Commodore PET"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q512485",
+      "wikipedia": "https://en.wikipedia.org/wiki/Android_Nim",
+      "mobygames": "https://www.mobygames.com/game/49766"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5174063",
+    "title": "Cosmic Conflict",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5174063",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cosmic_Conflict",
+      "igdb": "https://www.igdb.com/games/cosmic-conflict",
+      "mobygames": "https://www.mobygames.com/game/28704"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5260964",
+    "title": "Depth Charge",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5260964",
+      "wikipedia": "https://en.wikipedia.org/wiki/Depth_Charge_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/depth-charge",
+      "mobygames": "https://www.mobygames.com/game/83703"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5315155",
+    "title": "Dungeon of Death",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q946661",
+        "name": "Commodore PET"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5315155",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dungeon_of_Death",
+      "mobygames": "https://www.mobygames.com/game/29135"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5319164",
+    "title": "Dynasty",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5319164",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dynasty_%28video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5451497",
+    "title": "Fire Truck",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5451497",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fire_Truck_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/fire-truck",
+      "mobygames": "https://www.mobygames.com/game/123032"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5505297",
+    "title": "Frogs",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5505297",
+      "wikipedia": "https://en.wikipedia.org/wiki/Frogs_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/frogs"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5618728",
+    "title": "Gunfighter",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5618728",
+      "wikipedia": "https://en.wikipedia.org/wiki/Showdown_in_2100_A.D.",
+      "igdb": "https://www.igdb.com/games/gunfighter--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5862408",
+    "title": "Flag Capture",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5862408",
+      "wikipedia": "https://en.wikipedia.org/wiki/Flag_Capture",
+      "igdb": "https://www.igdb.com/games/flag-capture",
+      "mobygames": "https://www.mobygames.com/game/14879"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q63107841",
+    "title": "Sprint 1",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q63107841"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6719039",
+    "title": "MUD1",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q177234",
+        "name": "mainframe computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6719039",
+      "wikipedia": "https://en.wikipedia.org/wiki/MUD1",
+      "igdb": "https://www.igdb.com/games/multi-user-dungeon"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7181045",
+    "title": "Phasor Zap",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7181045",
+      "wikipedia": "https://en.wikipedia.org/wiki/Phasor_Zap"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7278984",
+    "title": "Race – Spin-out – Cryptogram",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7278984",
+      "wikipedia": "https://en.wikipedia.org/wiki/Race_%E2%80%93_Spin-out_%E2%80%93_Cryptogram",
+      "igdb": "https://www.igdb.com/games/speedway-slash-spin-out-slash-crypto-logic"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7430846",
+    "title": "Scepter of Goth",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q676052",
+        "name": "QNX"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7430846",
+      "wikipedia": "https://en.wikipedia.org/wiki/Scepter_of_Goth"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7541410",
+    "title": "Slot Racers",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7541410",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slot_Racers",
+      "igdb": "https://www.igdb.com/games/slot-racers"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7572546",
+    "title": "Space War",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7572546",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_War",
+      "igdb": "https://www.igdb.com/games/space-war",
+      "mobygames": "https://www.mobygames.com/game/58239"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7601849",
+    "title": "Starfleet Orion",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q946661",
+        "name": "Commodore PET"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7601849",
+      "wikipedia": "https://en.wikipedia.org/wiki/Starfleet_Orion",
+      "igdb": "https://www.igdb.com/games/starfleet-orion",
+      "mobygames": "https://www.mobygames.com/game/53408"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7829300",
+    "title": "Tournament Table",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7829300",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tournament_Table",
+      "igdb": "https://www.igdb.com/games/tournament-table"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q96240028",
+    "title": "Baseball!",
+    "year": 1978,
+    "source_year": 1978,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "early_year_inventory"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96240028",
+      "wikipedia": "https://en.wikipedia.org/wiki/Baseball%21",
+      "igdb": "https://www.igdb.com/games/baseball--7"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

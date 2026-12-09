@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "Q1573878",
+    "title": "Pitfall!",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q1136956",
+        "name": "SG-1000"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1573878",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pitfall%21",
+      "mobygames": "https://www.mobygames.com/game/8793"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Pitfall! Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pitfall!_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1565343",
+    "title": "Q*bert",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1121542",
+        "name": "mobile game"
+      },
+      {
+        "id": "Q1136956",
+        "name": "SG-1000"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q207539",
+        "name": "Intel 8086"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q454390",
+        "name": "Texas Instruments TI-99/4A"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q576932",
+        "name": "Magnavox Odyssey 2"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1565343",
+      "wikipedia": "https://en.wikipedia.org/wiki/Q%2Abert",
+      "igdb": "https://www.igdb.com/games/q-bert",
+      "mobygames": "https://www.mobygames.com/game/8853"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Commodore 64 at Video Game Museum in Berlin (45946155851).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Commodore_64_at_Video_Game_Museum_in_Berlin_(45946155851).jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q204105",
+    "title": "Dig Dug",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 88.72,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 654,
+    "platforms": [
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q204105",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dig_Dug",
+      "igdb": "https://www.igdb.com/games/dig-dug",
+      "steam": "https://store.steampowered.com/app/403400",
+      "mobygames": "https://www.mobygames.com/game/139"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Dig Dug (Taizo Hori) and Pooka characters.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dig_Dug_(Taizo_Hori)_and_Pooka_characters.png",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Dig Dug-Logo-o.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dig_Dug-Logo-o.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1567550",
+    "title": "Joust",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 80.0,
+    "confidence": "low",
+    "critic_score": 80.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q753657",
+        "name": "Atari Lynx"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1567550",
+      "wikipedia": "https://en.wikipedia.org/wiki/Joust_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/joust"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2141683",
+    "title": "Ms. Pac-Man",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 71.63,
+    "confidence": "low",
+    "critic_score": 60.0,
+    "steam_reviews": 392,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2141683",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ms._Pac-Man",
+      "igdb": "https://www.igdb.com/games/ms-pac-man",
+      "steam": "https://store.steampowered.com/app/403410"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Ms. Pac-Man gameplay Screenshot.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ms._Pac-Man_gameplay_Screenshot.png",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q149612",
+    "title": "Tron",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q149612",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tron_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/tron",
+      "mobygames": "https://www.mobygames.com/game/33983"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "TRON.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:TRON.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q97671323",
+    "title": "Championship Golf",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q97671323",
+      "wikipedia": "https://en.wikipedia.org/wiki/Championship_Golf"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2682583",
+    "title": "Buck Rogers: Planet of Zoom",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q1136956",
+        "name": "SG-1000"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2682583",
+      "wikipedia": "https://en.wikipedia.org/wiki/Buck_Rogers%3A_Planet_of_Zoom",
+      "igdb": "https://www.igdb.com/games/buck-rogers-planet-of-zoom",
+      "mobygames": "https://www.mobygames.com/game/1813"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1736788",
+    "title": "Robotron: 2084",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 82.0,
+    "confidence": "low",
+    "critic_score": 82.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1736788",
+      "wikipedia": "https://en.wikipedia.org/wiki/Robotron%3A_2084",
+      "igdb": "https://www.igdb.com/games/robotron-2084",
+      "mobygames": "https://www.mobygames.com/game/102"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Musée Mécanique 188.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_188.JPG",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q968020",
+    "title": "Millipede",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 80.0,
+    "confidence": "low",
+    "critic_score": 80.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q968020",
+      "wikipedia": "https://en.wikipedia.org/wiki/Millipede_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/millipede",
+      "mobygames": "https://www.mobygames.com/game/9112"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Musée Mécanique 218.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_218.JPG",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Millipediet-logo-blue.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Millipediet-logo-blue.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q47004655",
+    "title": "Bedlam",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 69.0,
+    "confidence": "low",
+    "critic_score": 69.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1411846",
+        "name": "TRS-80 Color Computer"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q47004655",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bedlam_%281982_video_game%29"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2303119",
+    "title": "Popeye",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 67.0,
+    "confidence": "low",
+    "critic_score": 67.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2303119",
+      "wikipedia": "https://en.wikipedia.org/wiki/Popeye_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/popeye"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1327963",
+    "title": "Xevious",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 62.0,
+    "confidence": "low",
+    "critic_score": 62.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q3870048",
+        "name": "Namco Galaga"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1327963",
+      "wikipedia": "https://en.wikipedia.org/wiki/Xevious",
+      "igdb": "https://www.igdb.com/games/xevious",
+      "mobygames": "https://www.mobygames.com/game/11460"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7676257",
+    "title": "Taipan!",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 62.0,
+    "confidence": "low",
+    "critic_score": 62.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7676257",
+      "wikipedia": "https://en.wikipedia.org/wiki/Taipan%21",
+      "igdb": "https://www.igdb.com/games/taipan"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1665781",
+    "title": "Moon Patrol",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 38.0,
+    "confidence": "low",
+    "critic_score": 38.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1665781",
+      "wikipedia": "https://en.wikipedia.org/wiki/Moon_Patrol",
+      "igdb": "https://www.igdb.com/games/moon-patrol",
+      "mobygames": "https://www.mobygames.com/game/575"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Musée Mécanique 017.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_017.JPG",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q10290923",
+    "title": "Grand Prix",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 20.0,
+    "confidence": "low",
+    "critic_score": 20.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q10290923",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Prix_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/grand-prix",
+      "mobygames": "https://www.mobygames.com/game/9802"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q140830895",
+    "title": "Andes Attack",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 68.0,
+    "confidence": "low",
+    "critic_score": 68.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q140830895",
+      "mobygames": "https://www.mobygames.com/game/76594"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q21282752",
+    "title": "Strip Poker: A Sizzling Game of Chance",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 67.0,
+    "confidence": "low",
+    "critic_score": 67.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q76135548",
+        "name": "Commodore 16 and Plus/4"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q21282752",
+      "igdb": "https://www.igdb.com/games/strip-poker-a-sizzling-game-of-chance",
+      "mobygames": "https://www.mobygames.com/game/6539"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3575206",
+    "title": "Zenith",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 44.0,
+    "confidence": "medium",
+    "critic_score": 44.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1023103",
+        "name": "Philips CD-i"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3575206",
+      "igdb": "https://www.igdb.com/games/zenith",
+      "mobygames": "https://www.mobygames.com/game/17996"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q106152711",
+    "title": "Action Quest",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q106152711",
+      "wikipedia": "https://en.wikipedia.org/wiki/Action_Quest",
+      "igdb": "https://www.igdb.com/games/action-quest",
+      "mobygames": "https://www.mobygames.com/game/58593"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q229447",
+    "title": "3D Monster Maze",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q263250",
+        "name": "Sinclair ZX81"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q229447",
+      "wikipedia": "https://en.wikipedia.org/wiki/3D_Monster_Maze",
+      "igdb": "https://www.igdb.com/games/3d-monster-maze",
+      "mobygames": "https://www.mobygames.com/game/42927"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "3D Monster Maze title.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:3D_Monster_Maze_title.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2825363",
+    "title": "Advanced Dungeons & Dragons: Cloudy Mountain",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2825363",
+      "wikipedia": "https://en.wikipedia.org/wiki/Advanced_Dungeons_%26_Dragons%3A_Cloudy_Mountain",
+      "igdb": "https://www.igdb.com/games/advanced-dungeons-and-dragons-cartridge",
+      "mobygames": "https://www.mobygames.com/game/10590"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4686477",
+    "title": "Adventure",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q2043357",
+        "name": "Acorn Atom"
+      },
+      {
+        "id": "Q342163",
+        "name": "Acorn Electron"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4686477",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_%281982_video_game%29",
+      "igdb": "https://www.igdb.com/games/adventure--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4698812",
+    "title": "Airlock",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4698812",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airlock_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/airlock",
+      "mobygames": "https://www.mobygames.com/game/9777"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55566",
+    "title": "3D Tanx",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55566",
+      "wikipedia": "https://en.wikipedia.org/wiki/3D_Tanx",
+      "igdb": "https://www.igdb.com/games/3d-tanx",
+      "mobygames": "https://www.mobygames.com/game/18624"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q56651052",
+    "title": "A.E.",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1108054",
+        "name": "Coleco Adam"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q56651052",
+      "wikipedia": "https://en.wikipedia.org/wiki/A.E._%28video_game%29",
+      "igdb": "https://www.igdb.com/games/ae",
+      "mobygames": "https://www.mobygames.com/game/20369"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q63049663",
+    "title": "Airstrike",
+    "year": 1982,
+    "source_year": 1982,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q63049663",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airstrike_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/airstrike",
+      "mobygames": "https://www.mobygames.com/game/30138"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

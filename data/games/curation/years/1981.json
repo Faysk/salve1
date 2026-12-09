@@ -1,0 +1,1219 @@
+[
+  {
+    "id": "Q12384",
+    "title": "Donkey Kong",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": 58.0,
+    "confidence": "low",
+    "critic_score": 58.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      },
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q1993197",
+        "name": "Nintendo e-Reader"
+      },
+      {
+        "id": "Q202712",
+        "name": "IBM Personal Computer"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q215034",
+        "name": "Game & Watch series"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q454390",
+        "name": "Texas Instruments TI-99/4A"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q954124",
+        "name": "Coleco"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q12384",
+      "wikipedia": "https://en.wikipedia.org/wiki/Donkey_Kong_%281981_video_game%29",
+      "igdb": "https://www.igdb.com/games/donkey-kong",
+      "mobygames": "https://www.mobygames.com/game/574"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Donkey Kong arcade.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_arcade.jpg",
+        "license_code": "cc-by-sa-2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q524267",
+    "title": "Frogger",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1238768",
+        "name": "Dragon 32/64"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q610305",
+        "name": "TRS-80 Model I"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q524267",
+      "wikipedia": "https://en.wikipedia.org/wiki/Frogger",
+      "igdb": "https://www.igdb.com/games/frogger",
+      "mobygames": "https://www.mobygames.com/game/1540"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Vglfrogger.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Vglfrogger.jpg",
+        "license_code": "cc-by-sa-2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Frogger-logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Frogger-logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1043534",
+    "title": "Galaga",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality",
+      "coverage_research"
+    ],
+    "quality_score": 90.29,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 958,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1136956",
+        "name": "SG-1000"
+      },
+      {
+        "id": "Q135321",
+        "name": "Famicom Disk System"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q3870048",
+        "name": "Namco Galaga"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1043534",
+      "wikipedia": "https://en.wikipedia.org/wiki/Galaga",
+      "igdb": "https://www.igdb.com/games/arcade-game-series-galaga",
+      "steam": "https://store.steampowered.com/app/403430"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Galaga arcade gameplay.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Galaga_arcade_gameplay.png",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1340846",
+    "title": "Tempest",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 22.0,
+    "confidence": "low",
+    "critic_score": 22.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q23882",
+        "name": "ZX Spectrum"
+      },
+      {
+        "id": "Q478829",
+        "name": "Amstrad CPC"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1340846",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tempest_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/tempest"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Tempest Logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tempest_Logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2457824",
+    "title": "Ultima I: The First Age of Darkness",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2457824",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ultima_I%3A_The_First_Age_of_Darkness",
+      "igdb": "https://www.igdb.com/games/ultima",
+      "steam": "https://store.steampowered.com/app/3067480",
+      "mobygames": "https://www.mobygames.com/game/8812"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1953575",
+    "title": "Qix",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": 60.0,
+    "confidence": "low",
+    "critic_score": 60.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q753657",
+        "name": "Atari Lynx"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1953575",
+      "wikipedia": "https://en.wikipedia.org/wiki/Qix",
+      "igdb": "https://www.igdb.com/games/qix",
+      "mobygames": "https://www.mobygames.com/game/3476"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Qix Arcade.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Qix_Arcade.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q97356940",
+    "title": "Wall Street",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 77.0,
+    "confidence": "low",
+    "critic_score": 77.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q97356940",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wall_Street_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/wall-street"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4188002",
+    "title": "Asteroids Deluxe",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 12.0,
+    "confidence": "low",
+    "critic_score": 12.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4188002",
+      "wikipedia": "https://en.wikipedia.org/wiki/Asteroids_Deluxe",
+      "igdb": "https://www.igdb.com/games/asteroids-deluxe",
+      "mobygames": "https://www.mobygames.com/game/32333"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1049570",
+    "title": "Castle Wolfenstein",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q201652",
+        "name": "Apple II series"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1049570",
+      "wikipedia": "https://en.wikipedia.org/wiki/Castle_Wolfenstein",
+      "igdb": "https://www.igdb.com/games/castle-wolfenstein",
+      "mobygames": "https://www.mobygames.com/game/3115"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1182593",
+    "title": "Defender",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1419081",
+        "name": "PC booter"
+      },
+      {
+        "id": "Q1797918",
+        "name": "handheld electronic game"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q379965",
+        "name": "Entex Adventure Vision"
+      },
+      {
+        "id": "Q454390",
+        "name": "Texas Instruments TI-99/4A"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1182593",
+      "wikipedia": "https://en.wikipedia.org/wiki/Defender_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/defender",
+      "mobygames": "https://www.mobygames.com/game/140"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Williams Defender Arcade Video Game.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3627661",
+    "title": "Astrosmash",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3627661",
+      "wikipedia": "https://en.wikipedia.org/wiki/Astrosmash",
+      "igdb": "https://www.igdb.com/games/astrosmash",
+      "mobygames": "https://www.mobygames.com/game/10011"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q445221",
+    "title": "Stargate",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q445221",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stargate_%281981_video_game%29",
+      "igdb": "https://www.igdb.com/games/stargate--8",
+      "mobygames": "https://www.mobygames.com/game/5952"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q511974",
+    "title": "Zork II",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q511974",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zork_II",
+      "igdb": "https://www.igdb.com/games/zork-ii-the-wizard-of-frobozz",
+      "mobygames": "https://www.mobygames.com/game/52"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1051875",
+    "title": "Caverns of Mars",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1051875",
+      "wikipedia": "https://en.wikipedia.org/wiki/Caverns_of_Mars",
+      "igdb": "https://www.igdb.com/games/caverns-of-mars",
+      "mobygames": "https://www.mobygames.com/game/29482"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4545526",
+    "title": "005",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4545526",
+      "wikipedia": "https://en.wikipedia.org/wiki/005",
+      "igdb": "https://www.igdb.com/games/005",
+      "mobygames": "https://www.mobygames.com/game/63919"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4793704",
+    "title": "Armored Car",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4793704",
+      "wikipedia": "https://en.wikipedia.org/wiki/Armored_Car_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/armored-car",
+      "mobygames": "https://www.mobygames.com/game/83077"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5148490",
+    "title": "Colony 7",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5148490",
+      "wikipedia": "https://en.wikipedia.org/wiki/Colony_7",
+      "igdb": "https://www.igdb.com/games/colony-7",
+      "mobygames": "https://www.mobygames.com/game/32276"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55603264",
+    "title": "Adventure in Time",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55603264",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_in_Time",
+      "igdb": "https://www.igdb.com/games/adventure-in-time"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6146230",
+    "title": "Threshold",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6146230",
+      "wikipedia": "https://en.wikipedia.org/wiki/Threshold_%281981_video_game%29",
+      "igdb": "https://www.igdb.com/games/threshold",
+      "mobygames": "https://www.mobygames.com/game/15744"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7843344",
+    "title": "Triple Action",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7843344",
+      "wikipedia": "https://en.wikipedia.org/wiki/Triple_Action",
+      "igdb": "https://www.igdb.com/games/triple-action",
+      "mobygames": "https://www.mobygames.com/game/12331"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

@@ -1,0 +1,2130 @@
+[
+  {
+    "id": "Q548203",
+    "title": "Red Dead Redemption",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 86.35,
+    "confidence": "high",
+    "critic_score": 82.25,
+    "steam_reviews": 23183,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q548203",
+      "wikipedia": "https://en.wikipedia.org/wiki/Red_Dead_Redemption",
+      "igdb": "https://www.igdb.com/games/red-dead-redemption",
+      "steam": "https://store.steampowered.com/app/2668510",
+      "mobygames": "https://www.mobygames.com/game/46614"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Red-Dead-Redemption-Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Red-Dead-Redemption-Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q725057",
+    "title": "Mass Effect 2",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 84.8,
+    "confidence": "medium",
+    "critic_score": 89.5,
+    "steam_reviews": 407,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q725057",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mass_Effect_2",
+      "igdb": "https://www.igdb.com/games/mass-effect-2",
+      "mobygames": "https://www.mobygames.com/game/44900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1129452",
+    "title": "God of War III",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1129452",
+      "wikipedia": "https://en.wikipedia.org/wiki/God_of_War_III",
+      "igdb": "https://www.igdb.com/games/god-of-war-iii"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q854487",
+    "title": "Super Mario Galaxy 2",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q854487",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_Galaxy_2",
+      "igdb": "https://www.igdb.com/games/super-mario-galaxy-2"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Galaxy2logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Galaxy2logo.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q239288",
+    "title": "StarCraft II: Wings of Liberty",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q239288",
+      "wikipedia": "https://en.wikipedia.org/wiki/StarCraft_II%3A_Wings_of_Liberty",
+      "igdb": "https://www.igdb.com/games/starcraft-ii-wings-of-liberty",
+      "mobygames": "https://www.mobygames.com/game/47486"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q753749",
+    "title": "Fallout: New Vegas",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.79,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 264290,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q753749",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fallout%3A_New_Vegas",
+      "igdb": "https://www.igdb.com/games/fallout-new-vegas",
+      "steam": "https://store.steampowered.com/app/22380"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Free depiction of the Fallout New Vegas Xbox 360 box art (cropped).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Free_depiction_of_the_Fallout_New_Vegas_Xbox_360_box_art_(cropped).png",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Fallout New Vegas logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Fallout_New_Vegas_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q18881099",
+    "title": "A World of Keflings",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality",
+      "wiki_attention"
+    ],
+    "quality_score": 97.85,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 585,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18881099",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_World_of_Keflings",
+      "igdb": "https://www.igdb.com/games/a-world-of-keflings",
+      "steam": "https://store.steampowered.com/app/3238580",
+      "mobygames": "https://www.mobygames.com/game/49683"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q59154",
+    "title": "Mafia II",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 93.7,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 59343,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q59154",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mafia_II",
+      "igdb": "https://www.igdb.com/games/mafia-ii",
+      "steam": "https://store.steampowered.com/app/50130",
+      "mobygames": "https://www.mobygames.com/game/47964"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1339030",
+    "title": "Limbo",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 92.06,
+    "confidence": "high",
+    "critic_score": 92.0,
+    "steam_reviews": 62374,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1339030",
+      "wikipedia": "https://en.wikipedia.org/wiki/Limbo_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/limbo",
+      "steam": "https://store.steampowered.com/app/48000"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "LIMBO Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:LIMBO_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2385",
+    "title": "Civilization V",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.04,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 211590,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2385",
+      "wikipedia": "https://en.wikipedia.org/wiki/Civilization_V",
+      "igdb": "https://www.igdb.com/games/sid-meier-s-civilization-v",
+      "steam": "https://store.steampowered.com/app/8930",
+      "mobygames": "https://www.mobygames.com/game/49917"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q575505",
+    "title": "Alan Wake",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "wiki_attention"
+    ],
+    "quality_score": 84.85,
+    "confidence": "high",
+    "critic_score": 81.5,
+    "steam_reviews": 61321,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q575505",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alan_Wake",
+      "igdb": "https://www.igdb.com/games/alan-wake",
+      "steam": "https://store.steampowered.com/app/108710",
+      "mobygames": "https://www.mobygames.com/game/46408"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112132373",
+    "title": "Epic Battle Fantasy 3",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.81,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2458,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112132373",
+      "igdb": "https://www.igdb.com/games/epic-battle-fantasy-3",
+      "steam": "https://store.steampowered.com/app/521200"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5962782",
+    "title": "Recettear: An Item Shop's Tale",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.95,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7554,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5962782",
+      "wikipedia": "https://en.wikipedia.org/wiki/Recettear%3A_An_Item_Shop%27s_Tale",
+      "igdb": "https://www.igdb.com/games/recettear-an-item-shops-tale",
+      "steam": "https://store.steampowered.com/app/70400",
+      "mobygames": "https://www.mobygames.com/game/49543"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4881543",
+    "title": "Bejeweled 3",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.85,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 8303,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4881543",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bejeweled_3",
+      "igdb": "https://www.igdb.com/games/bejeweled-3",
+      "steam": "https://store.steampowered.com/app/78000",
+      "mobygames": "https://www.mobygames.com/game/53258"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7121845",
+    "title": "Pac-Man Championship Edition DX",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.45,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 8262,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7121845",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition_DX",
+      "igdb": "https://www.igdb.com/games/pac-man-championship-edition-dx",
+      "steam": "https://store.steampowered.com/app/236450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3282959",
+    "title": "Zillion",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q209868",
+        "name": "Sega Master System"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3282959",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zillion_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/zillion",
+      "mobygames": "https://www.mobygames.com/game/8247"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2681151",
+    "title": "Happy Wheels",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.96,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4958,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2681151",
+      "wikipedia": "https://en.wikipedia.org/wiki/Happy_Wheels",
+      "igdb": "https://www.igdb.com/games/happy-wheels",
+      "steam": "https://store.steampowered.com/app/4705510",
+      "mobygames": "https://www.mobygames.com/game/68107"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Happy Wheels Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Happy_Wheels_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113012980",
+    "title": "Monkey Island 2 Special Edition: LeChuck's Revenge",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.93,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3037,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113012980",
+      "igdb": "https://www.igdb.com/games/monkey-island-2-special-edition-lechuck-s-revenge",
+      "steam": "https://store.steampowered.com/app/32460",
+      "mobygames": "https://www.mobygames.com/game/47210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q31641631",
+    "title": "Melty Blood Actress Again Current Code",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 93.44,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4916,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q31641631",
+      "igdb": "https://www.igdb.com/games/melty-blood-actress-again-current-code",
+      "steam": "https://store.steampowered.com/app/411370"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3674727",
+    "title": "Chime",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 93.05,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 786,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3674727",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chime_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/chime",
+      "steam": "https://store.steampowered.com/app/62100",
+      "mobygames": "https://www.mobygames.com/game/45095"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q283878",
+    "title": "Halo: Reach",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.5,
+    "confidence": "medium",
+    "critic_score": 92.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q283878",
+      "wikipedia": "https://en.wikipedia.org/wiki/Halo%3A_Reach",
+      "igdb": "https://www.igdb.com/games/halo-reach",
+      "steam": "https://store.steampowered.com/app/1064220",
+      "mobygames": "https://www.mobygames.com/game/48291"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Halo Reach.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Halo_Reach.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2629796",
+    "title": "Ghost Trick: Phantom Detective",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.83,
+    "confidence": "high",
+    "critic_score": 86.5,
+    "steam_reviews": 8805,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2629796",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ghost_Trick%3A_Phantom_Detective",
+      "igdb": "https://www.igdb.com/games/ghost-trick-phantom-detective",
+      "steam": "https://store.steampowered.com/app/1967430",
+      "mobygames": "https://www.mobygames.com/game/50004"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2005935",
+    "title": "Metal Gear Solid: Peace Walker",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2005935",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Gear_Solid%3A_Peace_Walker",
+      "igdb": "https://www.igdb.com/games/metal-gear-solid-peace-walker"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Metal Gear Solid Peace Walker logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Metal_Gear_Solid_Peace_Walker_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1035512",
+    "title": "Danganronpa: Trigger Happy Havoc",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.37,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 40614,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1035512",
+      "wikipedia": "https://en.wikipedia.org/wiki/Danganronpa%3A_Trigger_Happy_Havoc",
+      "igdb": "https://www.igdb.com/games/danganronpa-trigger-happy-havoc",
+      "steam": "https://store.steampowered.com/app/413410"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Danganronpa 1 English logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Danganronpa_1_English_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q773395",
+    "title": "Gran Turismo 5",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q773395",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gran_Turismo_5",
+      "igdb": "https://www.igdb.com/games/gran-turismo-5"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Gran turismo square series logo (coloured).svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gran_turismo_square_series_logo_(coloured).svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q676563",
+    "title": "Battlefield: Bad Company 2",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.59,
+    "confidence": "low",
+    "critic_score": 88.59,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q676563",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battlefield%3A_Bad_Company_2",
+      "igdb": "https://www.igdb.com/games/battlefield-bad-company-2",
+      "steam": "https://store.steampowered.com/app/24960"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126474",
+    "title": "Transformice",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.09,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 29115,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126474",
+      "wikipedia": "https://en.wikipedia.org/wiki/Transformice",
+      "igdb": "https://www.igdb.com/games/transformice",
+      "steam": "https://store.steampowered.com/app/335240",
+      "mobygames": "https://www.mobygames.com/game/74027"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1784048",
+    "title": "Super Meat Boy",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.05,
+    "confidence": "high",
+    "critic_score": 84.0,
+    "steam_reviews": 39435,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1784048",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Meat_Boy",
+      "igdb": "https://www.igdb.com/games/super-meat-boy",
+      "steam": "https://store.steampowered.com/app/40800",
+      "mobygames": "https://www.mobygames.com/game/48877"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22986",
+    "title": "Amnesia: The Dark Descent",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.93,
+    "confidence": "high",
+    "critic_score": 83.5,
+    "steam_reviews": 35889,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22986",
+      "wikipedia": "https://en.wikipedia.org/wiki/Amnesia%3A_The_Dark_Descent",
+      "igdb": "https://www.igdb.com/games/amnesia-the-dark-descent",
+      "steam": "https://store.steampowered.com/app/57300",
+      "mobygames": "https://www.mobygames.com/game/48288"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Amnesia The Dark Descent Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Amnesia_The_Dark_Descent_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q906260",
+    "title": "Napoleon: Total War",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.04,
+    "confidence": "high",
+    "critic_score": 84.0,
+    "steam_reviews": 28061,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q906260",
+      "wikipedia": "https://en.wikipedia.org/wiki/Napoleon%3A_Total_War",
+      "igdb": "https://www.igdb.com/games/napoleon-total-war",
+      "steam": "https://store.steampowered.com/app/34030",
+      "mobygames": "https://www.mobygames.com/game/45432"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1302248",
+    "title": "Super Street Fighter IV",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.0,
+    "confidence": "low",
+    "critic_score": 87.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1302248",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Street_Fighter_IV",
+      "igdb": "https://www.igdb.com/games/super-street-fighter-iv"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q207986",
+    "title": "Call of Duty: Black Ops",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.79,
+    "confidence": "high",
+    "critic_score": 84.0,
+    "steam_reviews": 43608,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q207986",
+      "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Black_Ops",
+      "igdb": "https://www.igdb.com/games/call-of-duty-black-ops",
+      "steam": "https://store.steampowered.com/app/42700",
+      "mobygames": "https://www.mobygames.com/game/49001"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Call of Duty Black Ops logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Call_of_Duty_Black_Ops_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q677351",
+    "title": "Assassin's Creed: Brotherhood",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.57,
+    "confidence": "high",
+    "critic_score": 85.5,
+    "steam_reviews": 27312,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q677351",
+      "wikipedia": "https://en.wikipedia.org/wiki/Assassin%27s_Creed%3A_Brotherhood",
+      "igdb": "https://www.igdb.com/games/assassins-creed-brotherhood",
+      "steam": "https://store.steampowered.com/app/48190"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Assassin's Creed Brotherhood logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Assassin%27s_Creed_Brotherhood_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q426939",
+    "title": "FIFA 11",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q193321",
+        "name": "Java virtual machine"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q426939",
+      "wikipedia": "https://en.wikipedia.org/wiki/FIFA_11",
+      "igdb": "https://www.igdb.com/games/fifa-soccer-11"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "FIFA 11 logo official (SGDB 13615).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FIFA_11_logo_official_(SGDB_13615).png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q647855",
+    "title": "Heavy Rain",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.77,
+    "confidence": "high",
+    "critic_score": 82.5,
+    "steam_reviews": 33268,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q647855",
+      "wikipedia": "https://en.wikipedia.org/wiki/Heavy_Rain",
+      "igdb": "https://www.igdb.com/games/heavy-rain",
+      "steam": "https://store.steampowered.com/app/960910"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Heavy Rain blacklogo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Heavy_Rain_blacklogo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1114167",
+    "title": "Just Cause 2",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.01,
+    "confidence": "high",
+    "critic_score": 78.0,
+    "steam_reviews": 51681,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1114167",
+      "wikipedia": "https://en.wikipedia.org/wiki/Just_Cause_2",
+      "igdb": "https://www.igdb.com/games/just-cause-2",
+      "steam": "https://store.steampowered.com/app/8190"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Just Cause 2 - Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Just_Cause_2_-_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q590342",
+    "title": "World of Tanks",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.56,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 103194,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q590342",
+      "wikipedia": "https://en.wikipedia.org/wiki/World_of_Tanks",
+      "igdb": "https://www.igdb.com/games/world-of-tanks",
+      "steam": "https://store.steampowered.com/app/1407200",
+      "mobygames": "https://www.mobygames.com/game/52092"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "E3 2011 - World of Tanks booth (Wargaming.net) (5822683674).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:E3_2011_-_World_of_Tanks_booth_(Wargaming.net)_(5822683674).jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q326798",
+    "title": "A.R.E.S.: Extinction Agenda",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 69.56,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 913,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q326798",
+      "wikipedia": "https://en.wikipedia.org/wiki/A.R.E.S.%3A_Extinction_Agenda",
+      "igdb": "https://www.igdb.com/games/a-dot-r-e-dot-s-extinction-agenda",
+      "steam": "https://store.steampowered.com/app/92300",
+      "mobygames": "https://www.mobygames.com/game/50358"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4658471",
+    "title": "A New Beginning",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 68.04,
+    "confidence": "medium",
+    "critic_score": 64.0,
+    "steam_reviews": 2176,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4658471",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_New_Beginning_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/a-new-beginning",
+      "steam": "https://store.steampowered.com/app/105000",
+      "mobygames": "https://www.mobygames.com/game/48747"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q296101",
+    "title": "APB: All Points Bulletin",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 67.0,
+    "confidence": "low",
+    "critic_score": 67.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "shared_steam_id"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q296101",
+      "wikipedia": "https://en.wikipedia.org/wiki/APB%3A_All_Points_Bulletin",
+      "igdb": "https://www.igdb.com/games/apb-all-points-bulletin",
+      "steam": "https://store.steampowered.com/app/113400",
+      "mobygames": "https://www.mobygames.com/game/47561"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1078035",
+    "title": "Ace Combat: Joint Assault",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1078035",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Combat%3A_Joint_Assault",
+      "igdb": "https://www.igdb.com/games/ace-combat-joint-assault",
+      "mobygames": "https://www.mobygames.com/game/68256"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18915147",
+    "title": "AirAttack",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18915147",
+      "wikipedia": "https://en.wikipedia.org/wiki/AirAttack",
+      "igdb": "https://www.igdb.com/games/airattack",
+      "mobygames": "https://www.mobygames.com/game/54851"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4700160",
+    "title": "Akai Katana",
+    "year": 2010,
+    "source_year": 2010,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4700160",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akai_Katana",
+      "igdb": "https://www.igdb.com/games/akai-katana-shin",
+      "mobygames": "https://www.mobygames.com/game/57379"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

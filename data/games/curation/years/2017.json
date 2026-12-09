@@ -1,0 +1,2311 @@
+[
+  {
+    "id": "Q17185964",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 96.0,
+    "confidence": "medium",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17185964",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+      "igdb": "https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild",
+      "mobygames": "https://www.mobygames.com/game/84595"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Legend of Zelda Breath of the Wild.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_Breath_of_the_Wild.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "THE LEGEND OF ZELDA BREATE OF THE WILD.webp",
+        "source_page": "https://commons.wikimedia.org/wiki/File:THE_LEGEND_OF_ZELDA_BREATE_OF_THE_WILD.webp",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q28234671",
+    "title": "Super Mario Odyssey",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 97.0,
+    "confidence": "medium",
+    "critic_score": 97.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28234671",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+      "igdb": "https://www.igdb.com/games/super-mario-odyssey"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q20155528",
+    "title": "Horizon Zero Dawn",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20155528",
+      "wikipedia": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn",
+      "igdb": "https://www.igdb.com/games/horizon-zero-dawn",
+      "mobygames": "https://www.mobygames.com/game/84338"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Horizon Zero Dawn.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Horizon_Zero_Dawn.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q21078985",
+    "title": "NieR: Automata",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 88.37,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 155896,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q21078985",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nier%3A_Automata",
+      "igdb": "https://www.igdb.com/games/nier-automata",
+      "steam": "https://store.steampowered.com/app/524220"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q18149495",
+    "title": "Cuphead",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.25,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 225498,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18149495",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cuphead",
+      "igdb": "https://www.igdb.com/games/cuphead",
+      "steam": "https://store.steampowered.com/app/268910",
+      "mobygames": "https://www.mobygames.com/game/96620"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Cuphead promo logo ddwtd.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Cuphead_promo_logo_ddwtd.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q24577667",
+    "title": "Resident Evil 7: Biohazard",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 90.02,
+    "confidence": "high",
+    "critic_score": 86.5,
+    "steam_reviews": 130684,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24577667",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_7%3A_Biohazard",
+      "steam": "https://store.steampowered.com/app/418370",
+      "mobygames": "https://www.mobygames.com/game/83343"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Resident Evil VII.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Resident_Evil_VII.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q349375",
+    "title": "Fortnite",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": 6,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 84.5,
+    "confidence": "medium",
+    "critic_score": 84.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q349375",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fortnite",
+      "igdb": "https://www.igdb.com/games/fortnite",
+      "mobygames": "https://www.mobygames.com/game/92979"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "FortniteLogo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FortniteLogo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q29300592",
+    "title": "Hollow Knight",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 92.16,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 571563,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q29300592",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hollow_Knight",
+      "igdb": "https://www.igdb.com/games/hollow-knight",
+      "steam": "https://store.steampowered.com/app/367520",
+      "mobygames": "https://www.mobygames.com/game/84194"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Hollow Knight text-only logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hollow_Knight_text-only_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q134965651",
+    "title": "planetarian HD",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.7,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3520,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q134965651",
+      "igdb": "https://www.igdb.com/games/planetarian-hd",
+      "steam": "https://store.steampowered.com/app/623080",
+      "mobygames": "https://www.mobygames.com/game/195623"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q30899159",
+    "title": "Touhou Tenkuushou ~ Hidden Star in Four Seasons",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.27,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4548,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30899159",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hidden_Star_in_Four_Seasons",
+      "igdb": "https://www.igdb.com/games/touhou-tenkuushou-hidden-star-in-four-seasons",
+      "steam": "https://store.steampowered.com/app/745880",
+      "mobygames": "https://www.mobygames.com/game/98322"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q106645175",
+    "title": "Vertical Take Off and Landing VR",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.02,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 22055,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q106645175",
+      "igdb": "https://www.igdb.com/games/vtol-vr",
+      "steam": "https://store.steampowered.com/app/667970",
+      "mobygames": "https://www.mobygames.com/game/209079"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q65051087",
+    "title": "Aokana - Extra 1",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.02,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1744,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q65051087",
+      "igdb": "https://www.igdb.com/games/aokana-four-rhythms-across-the-blue-extra1",
+      "steam": "https://store.steampowered.com/app/1340130",
+      "mobygames": "https://www.mobygames.com/game/152839"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q120751031",
+    "title": "Higurashi When They Cry Hou - Ch. 5 Meakashi",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.38,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1241,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q120751031",
+      "igdb": "https://www.igdb.com/games/higurashi-when-they-cry-hou-ch-dot-5-meakashi",
+      "steam": "https://store.steampowered.com/app/577480",
+      "mobygames": "https://www.mobygames.com/game/102615"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q42408008",
+    "title": "Opus Magnum",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.22,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7421,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q42408008",
+      "wikipedia": "https://en.wikipedia.org/wiki/Opus_Magnum",
+      "igdb": "https://www.igdb.com/games/opus-magnum",
+      "steam": "https://store.steampowered.com/app/558990",
+      "mobygames": "https://www.mobygames.com/game/97502"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124070512",
+    "title": "Pinkman",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.83,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 705,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124070512",
+      "igdb": "https://www.igdb.com/games/pinkman",
+      "steam": "https://store.steampowered.com/app/516480"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122234887",
+    "title": "Star of Providence",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.81,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3392,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122234887",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_of_Providence",
+      "igdb": "https://www.igdb.com/games/star-of-providence",
+      "steam": "https://store.steampowered.com/app/603960"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q31672330",
+    "title": "Kindergarten",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.77,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 10714,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q31672330",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kindergarten_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/kindergarten",
+      "steam": "https://store.steampowered.com/app/589590"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55263966",
+    "title": "Ravenfield",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.7,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 80891,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55263966",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ravenfield_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/ravenfield",
+      "steam": "https://store.steampowered.com/app/636480",
+      "mobygames": "https://www.mobygames.com/game/100517"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20899735",
+    "title": "Divinity: Original Sin 2",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 94.0,
+    "confidence": "medium",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "shared_steam_id"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20899735",
+      "wikipedia": "https://en.wikipedia.org/wiki/Divinity%3A_Original_Sin_II",
+      "igdb": "https://www.igdb.com/games/divinity-original-sin-ii",
+      "steam": "https://store.steampowered.com/app/435150"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28451186",
+    "title": "What Remains of Edith Finch",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.33,
+    "confidence": "high",
+    "critic_score": 88.5,
+    "steam_reviews": 53601,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28451186",
+      "wikipedia": "https://en.wikipedia.org/wiki/What_Remains_of_Edith_Finch",
+      "igdb": "https://www.igdb.com/games/what-remains-of-edith-finch",
+      "steam": "https://store.steampowered.com/app/501300",
+      "mobygames": "https://www.mobygames.com/game/87459"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q60182648",
+    "title": "SCP: Secret Laboratory",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 91.01,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 237279,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q60182648",
+      "wikipedia": "https://en.wikipedia.org/wiki/SCP%3A_Secret_Laboratory",
+      "igdb": "https://www.igdb.com/games/scp-secret-laboratory",
+      "steam": "https://store.steampowered.com/app/700330"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SCP Secret Laboratory NTF (Nine-Tailed Fox).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SCP_Secret_Laboratory_NTF_(Nine-Tailed_Fox).png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "SCP Secret Laboratory logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SCP_Secret_Laboratory_logo.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28321447",
+    "title": "Mario Kart 8 Deluxe",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28321447",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe",
+      "igdb": "https://www.igdb.com/games/mario-kart-8-deluxe"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "MarioKart8DeluxeLogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MarioKart8DeluxeLogo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q30639210",
+    "title": "Dead Cells",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 91.0,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 185650,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30639210",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dead_Cells",
+      "igdb": "https://www.igdb.com/games/dead-cells",
+      "steam": "https://store.steampowered.com/app/588650"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dead Cells logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dead_Cells_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q92203837",
+    "title": "Divinity: Original Sin 2 - Definitive Edition",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "shared_steam_id"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q92203837",
+      "igdb": "https://www.igdb.com/games/divinity-original-sin-ii-definitive-edition",
+      "steam": "https://store.steampowered.com/app/435150",
+      "mobygames": "https://www.mobygames.com/game/95966"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28183610",
+    "title": "Paradigm",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.92,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 1659,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28183610",
+      "wikipedia": "https://en.wikipedia.org/wiki/Paradigm_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/paradigm",
+      "steam": "https://store.steampowered.com/app/600370"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q42266827",
+    "title": "Doki Doki Literature Club!",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.8,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": 233946,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q42266827",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club%21",
+      "igdb": "https://www.igdb.com/games/doki-doki-literature-club",
+      "steam": "https://store.steampowered.com/app/698780"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "DDLC logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:DDLC_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20736242",
+    "title": "Dragon Quest XI",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.75,
+    "confidence": "medium",
+    "critic_score": 90.75,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20736242",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Quest_XI",
+      "steam": "https://store.steampowered.com/app/742120",
+      "mobygames": "https://www.mobygames.com/game/98424"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q104153637",
+    "title": "Rez Infinite",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.7,
+    "confidence": "high",
+    "critic_score": 88.5,
+    "steam_reviews": 1285,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q104153637",
+      "igdb": "https://www.igdb.com/games/rez-infinite",
+      "steam": "https://store.steampowered.com/app/636450",
+      "mobygames": "https://www.mobygames.com/game/81134"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q33256940",
+    "title": "Lone Echo",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.5,
+    "confidence": "medium",
+    "critic_score": 89.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q33256940",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lone_Echo",
+      "igdb": "https://www.igdb.com/games/lone-echo"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q30138024",
+    "title": "Assassin's Creed Origins",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.96,
+    "confidence": "high",
+    "critic_score": 86.0,
+    "steam_reviews": 130607,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30138024",
+      "wikipedia": "https://en.wikipedia.org/wiki/Assassin%27s_Creed_Origins",
+      "igdb": "https://www.igdb.com/games/assassins-creed-origins",
+      "steam": "https://store.steampowered.com/app/582160",
+      "mobygames": "https://www.mobygames.com/game/97558"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Textlogo Assassin’s Creed Origins.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Textlogo_Assassin%E2%80%99s_Creed_Origins.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22344828",
+    "title": "Slime Rancher",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.8,
+    "confidence": "high",
+    "critic_score": 76.0,
+    "steam_reviews": 159458,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22344828",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slime_Rancher",
+      "igdb": "https://www.igdb.com/games/slime-rancher",
+      "steam": "https://store.steampowered.com/app/433340"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Slime Rancher logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Slime_Rancher_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7023416",
+    "title": "Nioh",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 84.32,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 39393,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7023416",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nioh",
+      "igdb": "https://www.igdb.com/games/nioh",
+      "steam": "https://store.steampowered.com/app/485510",
+      "mobygames": "https://www.mobygames.com/game/83462"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q29045915",
+    "title": "Destiny 2",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.9,
+    "confidence": "high",
+    "critic_score": 84.0,
+    "steam_reviews": 665287,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q29045915",
+      "wikipedia": "https://en.wikipedia.org/wiki/Destiny_2",
+      "igdb": "https://www.igdb.com/games/destiny-2",
+      "steam": "https://store.steampowered.com/app/1085660",
+      "mobygames": "https://www.mobygames.com/game/95462"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Destiny 2 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Destiny_2_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18085691",
+    "title": "The Long Dark",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.73,
+    "confidence": "high",
+    "critic_score": 77.0,
+    "steam_reviews": 126139,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18085691",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Long_Dark",
+      "igdb": "https://www.igdb.com/games/the-long-dark",
+      "steam": "https://store.steampowered.com/app/305620",
+      "mobygames": "https://www.mobygames.com/game/82832"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Long Dark logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Long_Dark_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55381963",
+    "title": "Aaero",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 79.38,
+    "confidence": "high",
+    "critic_score": 77.5,
+    "steam_reviews": 1065,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55381963",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aaero",
+      "steam": "https://store.steampowered.com/app/499890",
+      "mobygames": "https://www.mobygames.com/game/86771"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124062716",
+    "title": "A Rose in the Twilight",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 78.61,
+    "confidence": "high",
+    "critic_score": 74.5,
+    "steam_reviews": 525,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124062716",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Rose_in_the_Twilight",
+      "igdb": "https://www.igdb.com/games/a-rose-in-the-twilight",
+      "steam": "https://store.steampowered.com/app/548840",
+      "mobygames": "https://www.mobygames.com/game/86748"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q29964519",
+    "title": "The Hunter: Call of the Wild",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.44,
+    "confidence": "high",
+    "critic_score": 68.0,
+    "steam_reviews": 206486,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q29964519",
+      "igdb": "https://www.igdb.com/games/thehunter-call-of-the-wild",
+      "steam": "https://store.steampowered.com/app/518790"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "TheHunter Call of the Wild-Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:TheHunter_Call_of_the_Wild-Logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q39648333",
+    "title": "A Normal Lost Phone",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 76.0,
+    "confidence": "low",
+    "critic_score": 76.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q39648333",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Normal_Lost_Phone",
+      "igdb": "https://www.igdb.com/games/a-normal-lost-phone",
+      "steam": "https://store.steampowered.com/app/523210",
+      "mobygames": "https://www.mobygames.com/game/83138"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q99776022",
+    "title": "Aer: Memories of Old",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 75.31,
+    "confidence": "high",
+    "critic_score": 68.5,
+    "steam_reviews": 7765,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q99776022",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aer%3A_Memories_of_Old",
+      "igdb": "https://www.igdb.com/games/aer-memories-of-old",
+      "steam": "https://store.steampowered.com/app/331870",
+      "mobygames": "https://www.mobygames.com/game/97503"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20671114",
+    "title": "For Honor",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 74.25,
+    "confidence": "high",
+    "critic_score": 78.0,
+    "steam_reviews": 167013,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20671114",
+      "wikipedia": "https://en.wikipedia.org/wiki/For_Honor",
+      "igdb": "https://www.igdb.com/games/for-honor",
+      "steam": "https://store.steampowered.com/app/304390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "13934 for-honor-prev.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:13934_for-honor-prev.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q86992888",
+    "title": "Afghanistan '11",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 74.07,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 408,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q86992888",
+      "wikipedia": "https://en.wikipedia.org/wiki/Afghanistan_%2711",
+      "igdb": "https://www.igdb.com/games/afghanistan-11",
+      "steam": "https://store.steampowered.com/app/580710",
+      "mobygames": "https://www.mobygames.com/game/85939"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28937399",
+    "title": "PUBG: Battlegrounds",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 71.91,
+    "confidence": "high",
+    "critic_score": 79.5,
+    "steam_reviews": 2739888,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28937399",
+      "wikipedia": "https://en.wikipedia.org/wiki/PUBG%3A_Battlegrounds",
+      "igdb": "https://www.igdb.com/games/pubg-battlegrounds",
+      "steam": "https://store.steampowered.com/app/578080",
+      "mobygames": "https://www.mobygames.com/game/87379"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "PUBGCorpABHC.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:PUBGCorpABHC.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20031747",
+    "title": "Ark: Survival Evolved",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 71.14,
+    "confidence": "high",
+    "critic_score": 63.0,
+    "steam_reviews": 782590,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20031747",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ark%3A_Survival_Evolved",
+      "igdb": "https://www.igdb.com/games/ark-survival-evolved",
+      "steam": "https://store.steampowered.com/app/346110",
+      "mobygames": "https://www.mobygames.com/game/82671"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28841925",
+    "title": "2Dark",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 66.95,
+    "confidence": "high",
+    "critic_score": 59.5,
+    "steam_reviews": 885,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28841925",
+      "wikipedia": "https://en.wikipedia.org/wiki/2Dark",
+      "igdb": "https://www.igdb.com/games/2dark",
+      "steam": "https://store.steampowered.com/app/435100",
+      "mobygames": "https://www.mobygames.com/game/85178"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q24806987",
+    "title": "Agents of Mayhem",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 63.5,
+    "confidence": "high",
+    "critic_score": 67.0,
+    "steam_reviews": 4910,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24806987",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agents_of_Mayhem",
+      "igdb": "https://www.igdb.com/games/agents-of-mayhem",
+      "steam": "https://store.steampowered.com/app/304530",
+      "mobygames": "https://www.mobygames.com/game/94483"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Comic Con Germany Stuttgart 2017 by-RaBoe 211.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Comic_Con_Germany_Stuttgart_2017_by-RaBoe_211.jpg",
+        "license_code": "cc-by-sa-3.0-de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Agents of Mayhem Fleur De Lis.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Agents_of_Mayhem_Fleur_De_Lis.svg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q29564205",
+    "title": "100ft Robot Golf",
+    "year": 2017,
+    "source_year": 2017,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 63.46,
+    "confidence": "medium",
+    "critic_score": 59.5,
+    "steam_reviews": 199,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q29564205",
+      "wikipedia": "https://en.wikipedia.org/wiki/100ft_Robot_Golf",
+      "igdb": "https://www.igdb.com/games/100ft-robot-golf",
+      "steam": "https://store.steampowered.com/app/368000",
+      "mobygames": "https://www.mobygames.com/game/82743"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

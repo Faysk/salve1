@@ -1,0 +1,2364 @@
+[
+  {
+    "id": "Q323862",
+    "title": "The Elder Scrolls V: Skyrim",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 93.0,
+    "confidence": "medium",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q323862",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+      "igdb": "https://www.igdb.com/games/the-elder-scrolls-v-skyrim",
+      "steam": "https://store.steampowered.com/app/72850",
+      "mobygames": "https://www.mobygames.com/game/53545"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q49740",
+    "title": "Minecraft",
+    "year": 2011,
+    "source_year": 2009,
+    "release_override": {
+      "source_year": 2009,
+      "game_year": 2011,
+      "title": "Minecraft",
+      "reason": "First public version 2009, full release 2011; use full release for early-access/alpha cases.",
+      "evidence": [
+        "https://www.minecraft.net/en-us/about-minecraft?mobile=2",
+        "https://www.minecraft.net/en-us/15th-anniversary"
+      ],
+      "reviewed_at": "2026-12-09"
+    },
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 86.0,
+    "confidence": "medium",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1391641",
+        "name": "Ouya"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q143298",
+        "name": "Kindle Fire HD"
+      },
+      {
+        "id": "Q15089879",
+        "name": "Fire OS"
+      },
+      {
+        "id": "Q16980",
+        "name": "ARM architecture"
+      },
+      {
+        "id": "Q17679679",
+        "name": "New Nintendo 3DS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q193321",
+        "name": "Java virtual machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q20965967",
+        "name": "tvOS"
+      },
+      {
+        "id": "Q270285",
+        "name": "Apple TV"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q79531",
+        "name": "ChromeOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q49740",
+      "wikipedia": "https://en.wikipedia.org/wiki/Minecraft",
+      "igdb": "https://www.igdb.com/games/minecraft-java-edition",
+      "mobygames": "https://www.mobygames.com/game/48604"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Minecraft - Block breaking (Full frame).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Minecraft_-_Block_breaking_(Full_frame).png",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Minecraft Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Minecraft_Logo.png",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1166232",
+    "title": "Dark Souls",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 87.0,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1166232",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dark_Souls_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/dark-souls",
+      "steam": "https://store.steampowered.com/app/211420"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dark Souls logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dark_Souls_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q279446",
+    "title": "Portal 2",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 97.08,
+    "confidence": "high",
+    "critic_score": 96.0,
+    "steam_reviews": 470637,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q279446",
+      "wikipedia": "https://en.wikipedia.org/wiki/Portal_2",
+      "igdb": "https://www.igdb.com/games/portal-2",
+      "steam": "https://store.steampowered.com/app/620",
+      "mobygames": "https://www.mobygames.com/game/51233"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Portal 2 pax prime 2010.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Portal_2_pax_prime_2010.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Portal 2 Official Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Portal_2_Official_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q288811",
+    "title": "Batman: Arkham City",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 95.47,
+    "confidence": "high",
+    "critic_score": 95.0,
+    "steam_reviews": 79812,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q288811",
+      "wikipedia": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_City",
+      "igdb": "https://www.igdb.com/games/batman-arkham-city",
+      "mobygames": "https://www.mobygames.com/game/55403"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Batman - Arkham City logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Batman_-_Arkham_City_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q791454",
+    "title": "Battlefield 3",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 79.83,
+    "confidence": "high",
+    "critic_score": 85.01,
+    "steam_reviews": 20020,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q791454",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battlefield_3",
+      "igdb": "https://www.igdb.com/games/battlefield-3",
+      "steam": "https://store.steampowered.com/app/1238820",
+      "mobygames": "https://www.mobygames.com/game/53433"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Battlefield 3 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Battlefield_3_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1711379",
+    "title": "To the Moon",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.11,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 87174,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1711379",
+      "wikipedia": "https://en.wikipedia.org/wiki/To_the_Moon_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/to-the-moon",
+      "steam": "https://store.steampowered.com/app/206440",
+      "mobygames": "https://www.mobygames.com/game/53654"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "To the Moon Textlogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:To_the_Moon_Textlogo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q810662",
+    "title": "Bastion",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.98,
+    "confidence": "high",
+    "critic_score": 89.81,
+    "steam_reviews": 38237,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q777",
+        "name": "Google Chrome"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q810662",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bastion_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/bastion",
+      "steam": "https://store.steampowered.com/app/107100",
+      "mobygames": "https://www.mobygames.com/game/53411"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1041427",
+    "title": "The Binding of Isaac",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.24,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 63049,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1041427",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-binding-of-isaac",
+      "steam": "https://store.steampowered.com/app/113200"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Binding of isaac logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Binding_of_isaac_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q917272",
+    "title": "The Witcher 2: Assassins of Kings",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.23,
+    "confidence": "high",
+    "critic_score": 90.5,
+    "steam_reviews": 91241,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q917272",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Witcher_2%3A_Assassins_of_Kings",
+      "igdb": "https://www.igdb.com/games/the-witcher-2-assassins-of-kings",
+      "steam": "https://store.steampowered.com/app/20920"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Witcher 2; Assassins of Kings Enhanced Edition logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Witcher_2;_Assassins_of_Kings_Enhanced_Edition_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22908027",
+    "title": "Putt-Putt Saves the Zoo",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.13,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 833,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22908027",
+      "wikipedia": "https://en.wikipedia.org/wiki/Putt-Putt_Saves_the_Zoo",
+      "igdb": "https://www.igdb.com/games/putt-putt-saves-the-zoo",
+      "steam": "https://store.steampowered.com/app/294660",
+      "mobygames": "https://www.mobygames.com/game/1225"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16267574",
+    "title": "Escape Goat",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.3,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 703,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16267574",
+      "wikipedia": "https://en.wikipedia.org/wiki/Escape_Goat",
+      "igdb": "https://www.igdb.com/games/escape-goat",
+      "steam": "https://store.steampowered.com/app/251370",
+      "mobygames": "https://www.mobygames.com/game/57687"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22138548",
+    "title": "Blackwell Deception",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.25,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 654,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22138548",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Blackwell_Deception",
+      "igdb": "https://www.igdb.com/games/the-blackwell-deception",
+      "steam": "https://store.steampowered.com/app/80360",
+      "mobygames": "https://www.mobygames.com/game/53340"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7730332",
+    "title": "The Dishwasher: Vampire Smile",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.14,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1915,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7730332",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Dishwasher%3A_Vampire_Smile",
+      "igdb": "https://www.igdb.com/games/the-dishwasher-vampire-smile",
+      "steam": "https://store.steampowered.com/app/268990",
+      "mobygames": "https://www.mobygames.com/game/65398"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124075601",
+    "title": "Waves",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.85,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1573,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124075601",
+      "igdb": "https://www.igdb.com/games/waves",
+      "steam": "https://store.steampowered.com/app/107600",
+      "mobygames": "https://www.mobygames.com/game/81481"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28127143",
+    "title": "Steins;Gate: My Darling's Embrace",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.77,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1987,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28127143",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steins%3BGate%3A_My_Darling%27s_Embrace",
+      "igdb": "https://www.igdb.com/games/steins-gate-my-darlings-embrace",
+      "steam": "https://store.steampowered.com/app/970560"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2892925",
+    "title": "Beat Hazard",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.6,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7455,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2892925",
+      "wikipedia": "https://en.wikipedia.org/wiki/Beat_Hazard",
+      "igdb": "https://www.igdb.com/games/beat-hazard",
+      "steam": "https://store.steampowered.com/app/49600",
+      "mobygames": "https://www.mobygames.com/game/46217"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1880634",
+    "title": "Metal Gear Solid HD Collection",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q27076301",
+        "name": "Shield Portable"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1880634",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection",
+      "igdb": "https://www.igdb.com/games/metal-gear-solid-hd-collection"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Metal Gear Solid HD Collection Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Metal_Gear_Solid_HD_Collection_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17138",
+    "title": "Uncharted 3: Drake's Deception",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17138",
+      "wikipedia": "https://en.wikipedia.org/wiki/Uncharted_3%3A_Drake%27s_Deception",
+      "igdb": "https://www.igdb.com/games/uncharted-3-drake-s-deception",
+      "mobygames": "https://www.mobygames.com/game/53611"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q861205",
+    "title": "The Legend of Zelda: Skyward Sword",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q861205",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Skyward_Sword",
+      "igdb": "https://www.igdb.com/games/the-legend-of-zelda-skyward-sword",
+      "mobygames": "https://www.mobygames.com/game/53708"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Legend of Zelda Skyward Sword.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_Skyward_Sword.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q137924",
+    "title": "FIFA 12",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q137924",
+      "wikipedia": "https://en.wikipedia.org/wiki/FIFA_12",
+      "igdb": "https://www.igdb.com/games/fifa-soccer-12",
+      "mobygames": "https://www.mobygames.com/game/53735"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "FIFA 12 logo official (SGDB 2926).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FIFA_12_logo_official_(SGDB_2926).png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q31560",
+    "title": "Forza Motorsport 4",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q31560",
+      "wikipedia": "https://en.wikipedia.org/wiki/Forza_Motorsport_4",
+      "igdb": "https://www.igdb.com/games/forza-motorsport-4",
+      "mobygames": "https://www.mobygames.com/game/54080"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "E3 2011 - Forza Motorsport 4 (Xbox) (5822123385).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Forza_Motorsport_4_(Xbox)_(5822123385).jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Forza Motorsport logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Forza_Motorsport_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q754403",
+    "title": "Total War: Shogun 2",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q754403",
+      "wikipedia": "https://en.wikipedia.org/wiki/Total_War%3A_Shogun_2",
+      "igdb": "https://www.igdb.com/games/total-war-shogun-2",
+      "steam": "https://store.steampowered.com/app/34330",
+      "mobygames": "https://www.mobygames.com/game/52057"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7044574",
+    "title": "No More Room in Hell",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.86,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 77070,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7044574",
+      "wikipedia": "https://en.wikipedia.org/wiki/No_More_Room_in_Hell",
+      "igdb": "https://www.igdb.com/games/no-more-room-in-hell",
+      "steam": "https://store.steampowered.com/app/224260",
+      "mobygames": "https://www.mobygames.com/game/130176"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1988886",
+    "title": "LittleBigPlanet 2",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1988886",
+      "wikipedia": "https://en.wikipedia.org/wiki/LittleBigPlanet_2",
+      "igdb": "https://www.igdb.com/games/littlebigplanet-2",
+      "mobygames": "https://www.mobygames.com/game/52419"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q642107",
+    "title": "Deus Ex: Human Revolution",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q642107",
+      "wikipedia": "https://en.wikipedia.org/wiki/Deus_Ex%3A_Human_Revolution",
+      "igdb": "https://www.igdb.com/games/deus-ex-human-revolution",
+      "steam": "https://store.steampowered.com/app/28050"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Deus Ex human revolution logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Deus_Ex_human_revolution_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1050833",
+    "title": "Gears of War 3",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1050833",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gears_of_War_3",
+      "igdb": "https://www.igdb.com/games/gears-of-war-3",
+      "mobygames": "https://www.mobygames.com/game/52918"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Gow3-logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gow3-logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q332697",
+    "title": "Terraria",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.55,
+    "confidence": "high",
+    "critic_score": 81.0,
+    "steam_reviews": 1572962,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q114712511",
+        "name": "Gameband"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q332697",
+      "wikipedia": "https://en.wikipedia.org/wiki/Terraria",
+      "igdb": "https://www.igdb.com/games/terraria",
+      "steam": "https://store.steampowered.com/app/105600",
+      "mobygames": "https://www.mobygames.com/game/51623"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q737308",
+    "title": "Star Wars: The Old Republic",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.84,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 76334,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q737308",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_The_Old_Republic",
+      "igdb": "https://www.igdb.com/games/star-wars-the-old-republic",
+      "steam": "https://store.steampowered.com/app/1286830",
+      "mobygames": "https://www.mobygames.com/game/54477"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "SW-TOR-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SW-TOR-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1801455",
+    "title": "Saints Row: The Third",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.53,
+    "confidence": "high",
+    "critic_score": 80.5,
+    "steam_reviews": 69953,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1801455",
+      "wikipedia": "https://en.wikipedia.org/wiki/Saints_Row%3A_The_Third",
+      "igdb": "https://www.igdb.com/games/saints-row-the-third",
+      "steam": "https://store.steampowered.com/app/55230",
+      "mobygames": "https://www.mobygames.com/game/53573"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "E3 2011 - free parking and car washes courtesy of Saints Row The Third (5822102021).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:E3_2011_-_free_parking_and_car_washes_courtesy_of_Saints_Row_The_Third_(5822102021).jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1129094",
+    "title": "L.A. Noire",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.37,
+    "confidence": "high",
+    "critic_score": 86.75,
+    "steam_reviews": 37373,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1129094",
+      "wikipedia": "https://en.wikipedia.org/wiki/L.A._Noire",
+      "igdb": "https://www.igdb.com/games/l-a-noire",
+      "steam": "https://store.steampowered.com/app/110800",
+      "mobygames": "https://www.mobygames.com/game/51693"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "L.A. Noire logo 2.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:L.A._Noire_logo_2.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q392678",
+    "title": "Red Orchestra 2: Heroes of Stalingrad",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.83,
+    "confidence": "high",
+    "critic_score": 78.0,
+    "steam_reviews": 38157,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q392678",
+      "wikipedia": "https://en.wikipedia.org/wiki/Red_Orchestra_2%3A_Heroes_of_Stalingrad",
+      "igdb": "https://www.igdb.com/games/red-orchestra-2-heroes-of-stalingrad",
+      "steam": "https://store.steampowered.com/app/35450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2558030",
+    "title": "Warhammer 40,000: Space Marine",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.78,
+    "confidence": "high",
+    "critic_score": 78.5,
+    "steam_reviews": 33761,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2558030",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warhammer_40%2C000%3A_Space_Marine",
+      "igdb": "https://www.igdb.com/games/warhammer-40-000-space-marine",
+      "steam": "https://store.steampowered.com/app/55150"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2700288",
+    "title": "Realm of the Mad God",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 82.83,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 47948,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2700288",
+      "wikipedia": "https://en.wikipedia.org/wiki/Realm_of_the_Mad_God",
+      "igdb": "https://www.igdb.com/games/realm-of-the-mad-god",
+      "steam": "https://store.steampowered.com/app/200210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q618266",
+    "title": "Payday: The Heist",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.52,
+    "confidence": "medium",
+    "critic_score": 72.0,
+    "steam_reviews": 41076,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q618266",
+      "wikipedia": "https://en.wikipedia.org/wiki/Payday%3A_The_Heist",
+      "igdb": "https://www.igdb.com/games/payday-the-heist",
+      "steam": "https://store.steampowered.com/app/24240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "E3 2011 - Payday- the Heist (Sony Online Entertainment) (5822673068).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Payday-_the_Heist_(Sony_Online_Entertainment)_(5822673068).jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Payday The Heist-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Payday_The_Heist-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q34920",
+    "title": "Age of Empires Online",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 80.0,
+    "confidence": "low",
+    "critic_score": 80.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q34920",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Empires_Online",
+      "igdb": "https://www.igdb.com/games/age-of-empires-online",
+      "steam": "https://store.steampowered.com/app/105430",
+      "mobygames": "https://www.mobygames.com/game/53246"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1867913",
+    "title": "Air Conflicts: Secret Wars",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 70.54,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 479,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1867913",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Conflicts%3A_Secret_Wars",
+      "igdb": "https://www.igdb.com/games/air-conflicts-secret-wars",
+      "steam": "https://store.steampowered.com/app/95900",
+      "mobygames": "https://www.mobygames.com/game/59179"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1107526",
+    "title": "Aiyoku no Eustia",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1107526",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aiyoku_no_Eustia",
+      "igdb": "https://www.igdb.com/games/aiyoku-no-eustia-angels-blessing--1",
+      "mobygames": "https://www.mobygames.com/game/248057"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11189133",
+    "title": "Akiba's Trip",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11189133",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akiba%27s_Trip",
+      "igdb": "https://www.igdb.com/games/akibas-trip"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1626606",
+    "title": "7554",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1626606",
+      "wikipedia": "https://en.wikipedia.org/wiki/7554",
+      "igdb": "https://www.igdb.com/games/7554-glorious-memories-revived",
+      "mobygames": "https://www.mobygames.com/game/61136"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1998765",
+    "title": "Ace Attorney Investigations 2: Prosecutor's Gambit",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1998765",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Attorney_Investigations_2%3A_Prosecutor%27s_Gambit",
+      "igdb": "https://www.igdb.com/games/gyakuten-kenji-2",
+      "mobygames": "https://www.mobygames.com/game/71265"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4650032",
+    "title": "ABBA: You Can Dance",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4650032",
+      "wikipedia": "https://en.wikipedia.org/wiki/ABBA%3A_You_Can_Dance",
+      "igdb": "https://www.igdb.com/games/abba-you-can-dance",
+      "mobygames": "https://www.mobygames.com/game/90565"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4701032",
+    "title": "Akimi Village",
+    "year": 2011,
+    "source_year": 2011,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4701032",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akimi_Village",
+      "igdb": "https://www.igdb.com/games/akimi-village",
+      "mobygames": "https://www.mobygames.com/game/138308"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "Q216995",
+    "title": "Super Mario 64",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q216995",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_64",
+      "igdb": "https://www.igdb.com/games/super-mario-64",
+      "mobygames": "https://www.mobygames.com/game/3533"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Super Mario 64 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_64_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1248594",
+    "title": "Resident Evil",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality",
+      "retro_reference"
+    ],
+    "quality_score": 84.88,
+    "confidence": "medium",
+    "critic_score": 81.0,
+    "steam_reviews": 1885,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1248594",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_%281996_video_game%29",
+      "igdb": "https://www.igdb.com/games/resident-evil-directors-cut",
+      "steam": "https://store.steampowered.com/app/4249100",
+      "mobygames": "https://www.mobygames.com/game/1195"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Resident Evil logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Resident_Evil_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q317620",
+    "title": "Tomb Raider",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality",
+      "retro_reference"
+    ],
+    "quality_score": 86.64,
+    "confidence": "medium",
+    "critic_score": 87.5,
+    "steam_reviews": 4660,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q29758",
+        "name": "Pocket PC"
+      },
+      {
+        "id": "Q336434",
+        "name": "N-Gage"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q317620",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tomb_Raider_%281996_video_game%29",
+      "steam": "https://store.steampowered.com/app/224960"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q217423",
+    "title": "Quake",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.44,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 16598,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q217423",
+      "wikipedia": "https://en.wikipedia.org/wiki/Quake_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/quake",
+      "steam": "https://store.steampowered.com/app/2310",
+      "mobygames": "https://www.mobygames.com/game/374"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Quake cover.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Quake_cover.png",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q719176",
+    "title": "Crash Bandicoot",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q719176",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crash_Bandicoot_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/crash-bandicoot",
+      "mobygames": "https://www.mobygames.com/game/4721"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q220960",
+    "title": "Diablo",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": 6,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q220960",
+      "wikipedia": "https://en.wikipedia.org/wiki/Diablo_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/diablo",
+      "mobygames": "https://www.mobygames.com/game/339"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q14942984",
+    "title": "Metal Slug",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality",
+      "retro_reference"
+    ],
+    "quality_score": 82.35,
+    "confidence": "medium",
+    "critic_score": 78.0,
+    "steam_reviews": 5337,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q14942984",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Slug_%281996_video_game%29",
+      "igdb": "https://www.igdb.com/games/metal-slug",
+      "steam": "https://store.steampowered.com/app/366250",
+      "mobygames": "https://www.mobygames.com/game/5005"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Musée Mécanique 222.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_222.JPG",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1141140",
+    "title": "Little Big Adventure",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 90.05,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": 462,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1141140",
+      "wikipedia": "https://en.wikipedia.org/wiki/Little_Big_Adventure",
+      "igdb": "https://www.igdb.com/games/twinsens-little-big-adventure-classic",
+      "steam": "https://store.steampowered.com/app/397330"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "LBA1 - Gameplay 3D iso (2).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:LBA1_-_Gameplay_3D_iso_(2).png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Little Big Adventure1 logo preview 1994.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Little_Big_Adventure1_logo_preview_1994.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1062106",
+    "title": "Tekken 3",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 99.0,
+    "confidence": "low",
+    "critic_score": 99.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1062106",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tekken_3",
+      "igdb": "https://www.igdb.com/games/tekken-3"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Musée Mécanique 204.JPG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_204.JPG",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7125284",
+    "title": "Pajama Sam: No Need to Hide When It's Dark Outside",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.96,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1363,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7125284",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pajama_Sam%3A_No_Need_to_Hide_When_It%27s_Dark_Outside",
+      "igdb": "https://www.igdb.com/games/pajama-sam-in-no-need-to-hide-when-it-s-dark-outside",
+      "steam": "https://store.steampowered.com/app/283960"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2493744",
+    "title": "Master of Orion II: Battle at Antares",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.12,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1783,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2493744",
+      "wikipedia": "https://en.wikipedia.org/wiki/Master_of_Orion_II%3A_Battle_at_Antares",
+      "igdb": "https://www.igdb.com/games/master-of-orion-ii-battle-at-antares",
+      "steam": "https://store.steampowered.com/app/410980",
+      "mobygames": "https://www.mobygames.com/game/182"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1635085",
+    "title": "Lords of the Realm II",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 95.78,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1734,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1635085",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lords_of_the_Realm_II",
+      "igdb": "https://www.igdb.com/games/lords-of-the-realm-ii",
+      "steam": "https://store.steampowered.com/app/397350",
+      "mobygames": "https://www.mobygames.com/game/998"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q549466",
+    "title": "Harvester",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.9,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1761,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q549466",
+      "wikipedia": "https://en.wikipedia.org/wiki/Harvester_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/harvester",
+      "steam": "https://store.steampowered.com/app/287020",
+      "mobygames": "https://www.mobygames.com/game/324"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1346381",
+    "title": "Death Rally",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.79,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 881,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1346381",
+      "wikipedia": "https://en.wikipedia.org/wiki/Death_Rally",
+      "igdb": "https://www.igdb.com/games/death-rally",
+      "steam": "https://store.steampowered.com/app/358270"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1114989",
+    "title": "Hi-Octane",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1114989",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hi-Octane",
+      "igdb": "https://www.igdb.com/games/hi-octane"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q739312",
+    "title": "Creature Shock",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1023103",
+        "name": "Philips CD-i"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q739312",
+      "wikipedia": "https://en.wikipedia.org/wiki/Creature_Shock",
+      "igdb": "https://www.igdb.com/games/creature-shock"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1855957",
+    "title": "Nights into Dreams",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1855957",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nights_into_Dreams",
+      "igdb": "https://www.igdb.com/games/nights-into-dreams-dot-dot-dot--1",
+      "steam": "https://store.steampowered.com/app/219950",
+      "mobygames": "https://www.mobygames.com/game/7437"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q739450",
+    "title": "The Elder Scrolls II: Daggerfall",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 85.89,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3708,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q739450",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_II%3A_Daggerfall",
+      "igdb": "https://www.igdb.com/games/the-elder-scrolls-ii-daggerfall",
+      "steam": "https://store.steampowered.com/app/1812390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1313980",
+    "title": "Ultimate Mortal Kombat 3",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 82.0,
+    "confidence": "low",
+    "critic_score": 82.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1313980",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3",
+      "igdb": "https://www.igdb.com/games/ultimate-mortal-kombat-3",
+      "mobygames": "https://www.mobygames.com/game/6593"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "UltimateMortalKombat3ScreenshotGamescom.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:UltimateMortalKombat3ScreenshotGamescom.png",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "UltimateMortalKombat3Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:UltimateMortalKombat3Logo.png",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7450594",
+    "title": "Sengoku Blade",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 76.0,
+    "confidence": "low",
+    "critic_score": 76.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7450594",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tengai",
+      "steam": "https://store.steampowered.com/app/1279370",
+      "mobygames": "https://www.mobygames.com/game/105913"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1995487",
+    "title": "The Settlers II",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 73.0,
+    "confidence": "low",
+    "critic_score": 73.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1995487",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Settlers_II",
+      "igdb": "https://www.igdb.com/games/the-settlers-ii-veni-vidi-vici"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Settlers II logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Settlers_II_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3176640",
+    "title": "Puzzle Bobble 2",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 73.0,
+    "confidence": "low",
+    "critic_score": 73.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3176640",
+      "wikipedia": "https://en.wikipedia.org/wiki/Puzzle_Bobble_2"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q7301354",
+    "title": "Realms of the Haunting",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.32,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 538,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7301354",
+      "wikipedia": "https://en.wikipedia.org/wiki/Realms_of_the_Haunting",
+      "igdb": "https://www.igdb.com/games/realms-of-the-haunting",
+      "steam": "https://store.steampowered.com/app/292390",
+      "mobygames": "https://www.mobygames.com/game/1418"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q136597",
+    "title": "Z",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.29,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1494,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q136597",
+      "wikipedia": "https://en.wikipedia.org/wiki/Z_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/z",
+      "steam": "https://store.steampowered.com/app/275530",
+      "mobygames": "https://www.mobygames.com/game/346"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55263",
+    "title": "Star Wars: Shadows of the Empire",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 74.2,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 883,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55263",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_Shadows_of_the_Empire_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/star-wars-shadows-of-the-empire",
+      "steam": "https://store.steampowered.com/app/560170",
+      "mobygames": "https://www.mobygames.com/game/3105"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Star Wars Shadows of the Empire.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Star_Wars_Shadows_of_the_Empire.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q56273812",
+    "title": "Havoc",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 65.5,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1270,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q56273812",
+      "wikipedia": "https://en.wikipedia.org/wiki/Havoc_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/havoc--1",
+      "steam": "https://store.steampowered.com/app/2149290"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1147147",
+    "title": "Cyberia",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 64.0,
+    "confidence": "low",
+    "critic_score": 64.0,
+    "steam_reviews": 44,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q531896",
+        "name": "FM Towns"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1147147",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cyberia_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/cyberia",
+      "steam": "https://store.steampowered.com/app/624080",
+      "mobygames": "https://www.mobygames.com/game/810"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3905147",
+    "title": "Pinball Fantasies Deluxe",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 62.0,
+    "confidence": "low",
+    "critic_score": 62.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [
+      "no_english_title",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3905147",
+      "mobygames": "https://www.mobygames.com/game/22305"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1340462",
+    "title": "PaRappa the Rapper",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 60.0,
+    "confidence": "medium",
+    "critic_score": 60.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1340462",
+      "wikipedia": "https://en.wikipedia.org/wiki/PaRappa_the_Rapper",
+      "igdb": "https://www.igdb.com/games/parappa-the-rapper"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2019386",
+    "title": "2Xtreme",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2019386",
+      "wikipedia": "https://en.wikipedia.org/wiki/2Xtreme",
+      "igdb": "https://www.igdb.com/games/2xtreme",
+      "mobygames": "https://www.mobygames.com/game/38160"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2300281",
+    "title": "Abuse",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q41357",
+        "name": "Acorn Archimedes"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2300281",
+      "wikipedia": "https://en.wikipedia.org/wiki/Abuse_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/abuse",
+      "mobygames": "https://www.mobygames.com/game/389"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Abuse - launch grenade on flyer.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Abuse_-_launch_grenade_on_flyer.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "Abuse - shooting flyers.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Abuse_-_shooting_flyers.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2816477",
+    "title": "3D Baseball",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2816477",
+      "wikipedia": "https://en.wikipedia.org/wiki/3D_Baseball",
+      "igdb": "https://www.igdb.com/games/3d-baseball",
+      "mobygames": "https://www.mobygames.com/game/38220"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2818866",
+    "title": "A-10 Cuba!",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2818866",
+      "wikipedia": "https://en.wikipedia.org/wiki/A-10_Cuba%21",
+      "igdb": "https://www.igdb.com/games/a-10-cuba",
+      "mobygames": "https://www.mobygames.com/game/2300"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2822938",
+    "title": "Ace Ventura: The CD-Rom Game",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2822938",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Ventura%3A_The_CD-Rom_Game",
+      "igdb": "https://www.igdb.com/games/ace-ventura",
+      "mobygames": "https://www.mobygames.com/game/4757"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2824396",
+    "title": "Adidas Power Soccer",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2824396",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adidas_Power_Soccer",
+      "igdb": "https://www.igdb.com/games/adidas-power-soccer",
+      "mobygames": "https://www.mobygames.com/game/20524"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2826522",
+    "title": "Age of Sail",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2826522",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Sail_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/age-of-sail",
+      "mobygames": "https://www.mobygames.com/game/5338"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q389215",
+    "title": "Afterlife",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q389215",
+      "wikipedia": "https://en.wikipedia.org/wiki/Afterlife_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/afterlife",
+      "steam": "https://store.steampowered.com/app/557240",
+      "mobygames": "https://www.mobygames.com/game/202"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

@@ -1,0 +1,417 @@
+[
+  {
+    "year": 1977,
+    "nomination": "Zork",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": []
+  },
+  {
+    "year": 1979,
+    "nomination": "Adventure",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": [
+      [
+        1980,
+        "Q379915",
+        "Adventure"
+      ],
+      [
+        1982,
+        "Q4686477",
+        "Adventure"
+      ]
+    ]
+  },
+  {
+    "year": 1980,
+    "nomination": "Centipede",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": [
+      [
+        1981,
+        "Q1053648",
+        "Centipede"
+      ],
+      [
+        1998,
+        "Q5060162",
+        "Centipede"
+      ]
+    ]
+  },
+  {
+    "year": 1980,
+    "nomination": "Defender",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": [
+      [
+        1981,
+        "Q1182593",
+        "Defender"
+      ],
+      [
+        2002,
+        "Q21039876",
+        "Defender"
+      ],
+      [
+        2002,
+        "Q55848714",
+        "Defender"
+      ]
+    ]
+  },
+  {
+    "year": 1981,
+    "nomination": "Wizardry",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": [
+      [
+        1985,
+        "Q8028760",
+        "Wizardry"
+      ]
+    ]
+  },
+  {
+    "year": 1983,
+    "nomination": "Dragon's Lair",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": [
+      [
+        1986,
+        "Q114602393",
+        "Dragon's Lair"
+      ],
+      [
+        1990,
+        "Q5305059",
+        "Dragon's Lair"
+      ],
+      [
+        1992,
+        "Q114603017",
+        "Dragon's Lair"
+      ],
+      [
+        2001,
+        "Q117886626",
+        "Dragon's Lair"
+      ]
+    ]
+  },
+  {
+    "year": 1984,
+    "nomination": "Tetris",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": [
+      [
+        1985,
+        "Q71910",
+        "Tetris"
+      ],
+      [
+        1988,
+        "Q131386411",
+        "Tetris"
+      ],
+      [
+        1988,
+        "Q4050885",
+        "Tetris"
+      ],
+      [
+        1988,
+        "Q67387683",
+        "Tetris"
+      ],
+      [
+        1988,
+        "Q67387713",
+        "Tetris"
+      ],
+      [
+        1989,
+        "Q124453185",
+        "Tetris"
+      ],
+      [
+        1989,
+        "Q3519191",
+        "Tetris"
+      ],
+      [
+        1992,
+        "Q121599287",
+        "Tetris"
+      ],
+      [
+        2006,
+        "Q7706791",
+        "Tetris"
+      ],
+      [
+        2009,
+        "Q88654473",
+        "Tetris"
+      ],
+      [
+        2020,
+        "Q124559060",
+        "Tetris"
+      ]
+    ]
+  },
+  {
+    "year": 1988,
+    "nomination": "Ninja Gaiden",
+    "reason": "ambiguous",
+    "same_year_ids": [
+      "Q1114224",
+      "Q2658381"
+    ],
+    "exact_title_other_years": [
+      [
+        1988,
+        "Q1114224",
+        "Ninja Gaiden"
+      ],
+      [
+        1988,
+        "Q2658381",
+        "Ninja Gaiden"
+      ],
+      [
+        1990,
+        "Q56279028",
+        "Ninja Gaiden"
+      ],
+      [
+        1991,
+        "Q3877121",
+        "Ninja Gaiden"
+      ],
+      [
+        1992,
+        "Q9299613",
+        "Ninja Gaiden"
+      ],
+      [
+        2004,
+        "Q976995",
+        "Ninja Gaiden"
+      ]
+    ]
+  },
+  {
+    "year": 1991,
+    "nomination": "Sonic the Hedgehog",
+    "reason": "ambiguous",
+    "same_year_ids": [
+      "Q37115",
+      "Q37123"
+    ],
+    "exact_title_other_years": [
+      [
+        1991,
+        "Q37115",
+        "Sonic the Hedgehog"
+      ],
+      [
+        1991,
+        "Q37123",
+        "Sonic the Hedgehog"
+      ],
+      [
+        2006,
+        "Q1068669",
+        "Sonic the Hedgehog"
+      ],
+      [
+        2008,
+        "Q136499940",
+        "Sonic the Hedgehog"
+      ]
+    ]
+  },
+  {
+    "year": 1991,
+    "nomination": "Another World",
+    "reason": "ambiguous",
+    "same_year_ids": [
+      "Q257469",
+      "Q55652777"
+    ],
+    "exact_title_other_years": [
+      [
+        1991,
+        "Q257469",
+        "Another World"
+      ],
+      [
+        1991,
+        "Q55652777",
+        "Another World"
+      ]
+    ]
+  },
+  {
+    "year": 1992,
+    "nomination": "Sonic the Hedgehog 2",
+    "reason": "ambiguous",
+    "same_year_ids": [
+      "Q35407",
+      "Q35627"
+    ],
+    "exact_title_other_years": [
+      [
+        1992,
+        "Q35407",
+        "Sonic the Hedgehog 2"
+      ],
+      [
+        1992,
+        "Q35627",
+        "Sonic the Hedgehog 2"
+      ]
+    ]
+  },
+  {
+    "year": 1995,
+    "nomination": "EarthBound",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": []
+  },
+  {
+    "year": 1996,
+    "nomination": "Pokémon Red and Blue",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": []
+  },
+  {
+    "year": 1997,
+    "nomination": "Grand Theft Auto",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": [
+      [
+        1998,
+        "Q94501",
+        "Grand Theft Auto"
+      ]
+    ]
+  },
+  {
+    "year": 2000,
+    "nomination": "Counter-Strike",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": [
+      [
+        1999,
+        "Q163628",
+        "Counter-Strike"
+      ]
+    ]
+  },
+  {
+    "year": 2000,
+    "nomination": "Perfect Dark",
+    "reason": "ambiguous",
+    "same_year_ids": [
+      "Q1408723",
+      "Q3375307"
+    ],
+    "exact_title_other_years": [
+      [
+        2000,
+        "Q1408723",
+        "Perfect Dark"
+      ],
+      [
+        2000,
+        "Q3375307",
+        "Perfect Dark"
+      ],
+      [
+        2010,
+        "Q7167962",
+        "Perfect Dark"
+      ]
+    ]
+  },
+  {
+    "year": 2003,
+    "nomination": "Prince of Persia: The Sands of Time",
+    "reason": "ambiguous",
+    "same_year_ids": [
+      "Q715292",
+      "Q99309488"
+    ],
+    "exact_title_other_years": [
+      [
+        2003,
+        "Q715292",
+        "Prince of Persia: The Sands of Time"
+      ],
+      [
+        2003,
+        "Q99309488",
+        "Prince of Persia: The Sands of Time"
+      ]
+    ]
+  },
+  {
+    "year": 2006,
+    "nomination": "The Elder Scrolls IV: Oblivion",
+    "reason": "ambiguous",
+    "same_year_ids": [
+      "Q3520715",
+      "Q49607"
+    ],
+    "exact_title_other_years": [
+      [
+        2006,
+        "Q49607",
+        "The Elder Scrolls IV: Oblivion"
+      ]
+    ]
+  },
+  {
+    "year": 2007,
+    "nomination": "Call of Duty 4: Modern Warfare",
+    "reason": "ambiguous",
+    "same_year_ids": [
+      "Q3284396",
+      "Q76255"
+    ],
+    "exact_title_other_years": [
+      [
+        2007,
+        "Q3284396",
+        "Call of Duty 4: Modern Warfare"
+      ],
+      [
+        2007,
+        "Q76255",
+        "Call of Duty 4: Modern Warfare"
+      ]
+    ]
+  },
+  {
+    "year": 2022,
+    "nomination": "Vampire Survivors",
+    "reason": "not_found_in_year",
+    "same_year_ids": [],
+    "exact_title_other_years": []
+  }
+]

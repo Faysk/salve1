@@ -1,0 +1,2029 @@
+[
+  {
+    "id": "Q17146",
+    "title": "Uncharted 2: Among Thieves",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 96.0,
+    "confidence": "medium",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17146",
+      "wikipedia": "https://en.wikipedia.org/wiki/Uncharted_2%3A_Among_Thieves",
+      "igdb": "https://www.igdb.com/games/uncharted-2-among-thieves",
+      "mobygames": "https://www.mobygames.com/game/42918"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q746228",
+    "title": "Batman: Arkham Asylum",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.38,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 89883,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q746228",
+      "wikipedia": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_Asylum",
+      "igdb": "https://www.igdb.com/games/batman-arkham-asylum",
+      "steam": "https://store.steampowered.com/app/35140"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Batman - Arkham Asylum logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Batman_-_Arkham_Asylum_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q211735",
+    "title": "Assassin's Creed II",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 86.82,
+    "confidence": "high",
+    "critic_score": 85.0,
+    "steam_reviews": 62670,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q211735",
+      "wikipedia": "https://en.wikipedia.org/wiki/Assassin%27s_Creed_II",
+      "igdb": "https://www.igdb.com/games/assassin-s-creed-ii",
+      "steam": "https://store.steampowered.com/app/33230",
+      "mobygames": "https://www.mobygames.com/game/43958"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Assassin's Creed II by Reindertot.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Assassin%27s_Creed_II_by_Reindertot.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Assassins Creed II game logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Assassins_Creed_II_game_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q486351",
+    "title": "Call of Duty: Modern Warfare 2",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 86.85,
+    "confidence": "high",
+    "critic_score": 82.5,
+    "steam_reviews": 61569,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q486351",
+      "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Modern_Warfare_2",
+      "igdb": "https://www.igdb.com/games/call-of-duty-modern-warfare-2",
+      "steam": "https://store.steampowered.com/app/10180"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Modern Warfare 2 Logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Modern_Warfare_2_Logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q472909",
+    "title": "Left 4 Dead 2",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 97.52,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1073022,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q472909",
+      "wikipedia": "https://en.wikipedia.org/wiki/Left_4_Dead_2",
+      "igdb": "https://www.igdb.com/games/left-4-dead-2",
+      "steam": "https://store.steampowered.com/app/550",
+      "mobygames": "https://www.mobygames.com/game/43901"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1153708",
+    "title": "Demon's Souls",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 90.5,
+    "confidence": "medium",
+    "critic_score": 90.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1153708",
+      "wikipedia": "https://en.wikipedia.org/wiki/Demon%27s_Souls",
+      "igdb": "https://www.igdb.com/games/demon-s-souls",
+      "mobygames": "https://www.mobygames.com/game/43104"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Demon's Souls logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Demon%27s_Souls_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q379128",
+    "title": "Plants vs. Zombies",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.87,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 158055,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q879989",
+        "name": "BlackBerry 10"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q379128",
+      "wikipedia": "https://en.wikipedia.org/wiki/Plants_vs._Zombies_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/plants-vs-zombies",
+      "steam": "https://store.steampowered.com/app/3590",
+      "mobygames": "https://www.mobygames.com/game/40621"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Plants vs. Zombies cover art.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Plants_vs._Zombies_cover_art.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Plants vs. Zombies logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Plants_vs._Zombies_logo.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q839088",
+    "title": "Empire: Total War",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.43,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": 38526,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q839088",
+      "wikipedia": "https://en.wikipedia.org/wiki/Empire%3A_Total_War",
+      "igdb": "https://www.igdb.com/games/empire-total-war",
+      "steam": "https://store.steampowered.com/app/10500",
+      "mobygames": "https://www.mobygames.com/game/39623"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q791569",
+    "title": "Bayonetta",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.77,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 33227,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q791569",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bayonetta_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/bayonetta",
+      "steam": "https://store.steampowered.com/app/460790"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q735926",
+    "title": "Dragon Age: Origins",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 88.85,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 31937,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q735926",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Age%3A_Origins",
+      "igdb": "https://www.igdb.com/games/dragon-age-origins",
+      "steam": "https://store.steampowered.com/app/47810",
+      "mobygames": "https://www.mobygames.com/game/43297"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dragon Age Początek logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dragon_Age_Pocz%C4%85tek_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q185482",
+    "title": "The Sims 3",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 87.85,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 34522,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q2447314",
+        "name": "N-Gage"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q880016",
+        "name": "BlackBerry OS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q185482",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Sims_3",
+      "steam": "https://store.steampowered.com/app/47890",
+      "mobygames": "https://www.mobygames.com/game/41069"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Sims 3 logo (flat and black version).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Sims_3_logo_(flat_and_black_version).png",
+        "license_code": "cc0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5978382",
+    "title": "I Made a Game with Zombies in It!",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.39,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1860,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5978382",
+      "wikipedia": "https://en.wikipedia.org/wiki/I_Maed_a_Gam3_w1th_Z0mb1es_1n_It%21%21%211",
+      "igdb": "https://www.igdb.com/games/i-maed-a-gam3-w1th-z0mb1es-1n-it-1",
+      "steam": "https://store.steampowered.com/app/1800730",
+      "mobygames": "https://www.mobygames.com/game/42623"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "I MAED A GAM3 W1TH Z0MB1ES 1N IT!!!1.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:I_MAED_A_GAM3_W1TH_Z0MB1ES_1N_IT!!!1.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q29830463",
+    "title": "Incredibox",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.61,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5997,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q29830463",
+      "wikipedia": "https://en.wikipedia.org/wiki/Incredibox",
+      "steam": "https://store.steampowered.com/app/1545450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22138547",
+    "title": "Blackwell Convergence",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.59,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 660,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22138547",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Blackwell_Convergence",
+      "igdb": "https://www.igdb.com/games/the-blackwell-convergence",
+      "steam": "https://store.steampowered.com/app/80350"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1315687",
+    "title": "Tag: The Power of Paint",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.44,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1032,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1315687",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tag%3A_The_Power_of_Paint",
+      "igdb": "https://www.igdb.com/games/tag-the-power-of-paint",
+      "steam": "https://store.steampowered.com/app/1808400",
+      "mobygames": "https://www.mobygames.com/game/38896"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q979472",
+    "title": "The Secret of Monkey Island: Special Edition",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.22,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 6277,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q979472",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island%3A_Special_Edition",
+      "igdb": "https://www.igdb.com/games/the-secret-of-monkey-island-special-edition",
+      "steam": "https://store.steampowered.com/app/32360",
+      "mobygames": "https://www.mobygames.com/game/41611"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q94871",
+    "title": "Grand Theft Auto: Chinatown Wars",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 95.0,
+    "confidence": "low",
+    "critic_score": 95.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q94871",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_Chinatown_Wars",
+      "igdb": "https://www.igdb.com/games/grand-theft-auto-chinatown-wars",
+      "mobygames": "https://www.mobygames.com/game/39788"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Grand Theft Auto, NY Chinatown.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto,_NY_Chinatown.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Grand Theft Auto Chinatown Wars logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_Chinatown_Wars_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q8075215",
+    "title": "Zuma's Revenge!",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.54,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3645,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q184372",
+        "name": "Zeebo"
+      },
+      {
+        "id": "Q193828",
+        "name": "Java Platform, Micro Edition"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q637178",
+        "name": "Nintendo DSi"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q8075215",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zuma%27s_Revenge%21",
+      "igdb": "https://www.igdb.com/games/zumas-revenge",
+      "steam": "https://store.steampowered.com/app/3620",
+      "mobygames": "https://www.mobygames.com/game/42509"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q282548",
+    "title": "LittleBigPlanet",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q282548",
+      "wikipedia": "https://en.wikipedia.org/wiki/LittleBigPlanet_%282009_video_game%29",
+      "igdb": "https://www.igdb.com/games/littlebigplanet--1",
+      "mobygames": "https://www.mobygames.com/game/44222"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23303508",
+    "title": "Downfall",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 93.78,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1715,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23303508",
+      "wikipedia": "https://en.wikipedia.org/wiki/Downfall_%282009_video_game%29",
+      "igdb": "https://www.igdb.com/games/downfall",
+      "steam": "https://store.steampowered.com/app/364390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q60562880",
+    "title": "Serious Sam HD: The First Encounter",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 92.96,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9176,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q60562880",
+      "igdb": "https://www.igdb.com/games/serious-sam-hd-the-first-encounter",
+      "steam": "https://store.steampowered.com/app/41000",
+      "mobygames": "https://www.mobygames.com/game/44439"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q856950",
+    "title": "Machinarium",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.15,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 21997,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q856950",
+      "wikipedia": "https://en.wikipedia.org/wiki/Machinarium",
+      "igdb": "https://www.igdb.com/games/machinarium",
+      "steam": "https://store.steampowered.com/app/40700",
+      "mobygames": "https://www.mobygames.com/game/43013"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3481264",
+    "title": "Shakes and Fidget",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 92.02,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 36981,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3481264",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shakes_%26_Fidget",
+      "igdb": "https://www.igdb.com/games/shakes-and-fidget",
+      "steam": "https://store.steampowered.com/app/438040",
+      "mobygames": "https://www.mobygames.com/game/106286"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q117859",
+    "title": "Trine",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.62,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 15985,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q117859",
+      "wikipedia": "https://en.wikipedia.org/wiki/Trine_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/trine",
+      "steam": "https://store.steampowered.com/app/35700",
+      "mobygames": "https://www.mobygames.com/game/41466"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Trine - Wizard Lift.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Trine_-_Wizard_Lift.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1346174",
+    "title": "InFamous",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1346174",
+      "wikipedia": "https://en.wikipedia.org/wiki/Infamous_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/infamous"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1742176",
+    "title": "King's Bounty: Armored Princess",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.33,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 1453,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1742176",
+      "wikipedia": "https://en.wikipedia.org/wiki/King%27s_Bounty%3A_Armored_Princess",
+      "igdb": "https://www.igdb.com/games/king-s-bounty-armored-princess",
+      "steam": "https://store.steampowered.com/app/3170",
+      "mobygames": "https://www.mobygames.com/game/44353"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1754133",
+    "title": "Silent Hill: Shattered Memories",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1754133",
+      "wikipedia": "https://en.wikipedia.org/wiki/Silent_Hill%3A_Shattered_Memories",
+      "igdb": "https://www.igdb.com/games/silent-hill-shattered-memories",
+      "mobygames": "https://www.mobygames.com/game/44053"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2312963",
+    "title": "Ratchet & Clank Future: A Crack in Time",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2312963",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Future%3A_A_Crack_in_Time",
+      "igdb": "https://www.igdb.com/games/ratchet-clank-future-a-crack-in-time",
+      "mobygames": "https://www.mobygames.com/game/43158"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q601050",
+    "title": "Resident Evil 5",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.77,
+    "confidence": "high",
+    "critic_score": 85.0,
+    "steam_reviews": 70246,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q601050",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_5",
+      "igdb": "https://www.igdb.com/games/resident-evil-5",
+      "steam": "https://store.steampowered.com/app/21690"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1186770",
+    "title": "AaaaaAAaaaAAAaaAAAAaAAAAA!!! – A Reckless Disregard for Gravity",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 83.51,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 756,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1186770",
+      "wikipedia": "https://en.wikipedia.org/wiki/AaAaAA%21%21%21_%E2%80%93_A_Reckless_Disregard_for_Gravity",
+      "igdb": "https://www.igdb.com/games/aaaaaaaaaaaaaaaaaaaaaaaaa-a-reckless-disregard-for-gravity",
+      "steam": "https://store.steampowered.com/app/15520",
+      "mobygames": "https://www.mobygames.com/game/44003"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q130887",
+    "title": "Killing Floor",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.35,
+    "confidence": "medium",
+    "critic_score": 70.5,
+    "steam_reviews": 69122,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q130887",
+      "wikipedia": "https://en.wikipedia.org/wiki/Killing_Floor_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/killing-floor",
+      "steam": "https://store.steampowered.com/app/1250",
+      "mobygames": "https://www.mobygames.com/game/43237"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Killing Floor Biohazard1.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Killing_Floor_Biohazard1.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q482494",
+    "title": "Steins;Gate",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.23,
+    "confidence": "medium",
+    "critic_score": 69.0,
+    "steam_reviews": 27597,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q482494",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steins%3BGate",
+      "igdb": "https://www.igdb.com/games/steins-gate",
+      "steam": "https://store.steampowered.com/app/412830",
+      "mobygames": "https://www.mobygames.com/game/86393"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Steins;Gate.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Steins;Gate.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2068279",
+    "title": "RailWorks",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 71.82,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 29708,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2068279",
+      "wikipedia": "https://en.wikipedia.org/wiki/Train_Simulator_Classic",
+      "mobygames": "https://www.mobygames.com/game/54017"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4655600",
+    "title": "A Boy and His Blob",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 69.66,
+    "confidence": "medium",
+    "critic_score": 70.0,
+    "steam_reviews": 570,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4655600",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Boy_and_His_Blob",
+      "igdb": "https://www.igdb.com/games/a-boy-and-his-blob--1",
+      "steam": "https://store.steampowered.com/app/281200",
+      "mobygames": "https://www.mobygames.com/game/44061"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4354413",
+    "title": "The Hunter",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 58.47,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 44848,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4354413",
+      "wikipedia": "https://en.wikipedia.org/wiki/TheHunter_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/thehunter-classic",
+      "steam": "https://store.steampowered.com/app/253710",
+      "mobygames": "https://www.mobygames.com/game/39795"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q229436",
+    "title": "3D Dot Game Heroes",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q229436",
+      "wikipedia": "https://en.wikipedia.org/wiki/3D_Dot_Game_Heroes",
+      "igdb": "https://www.igdb.com/games/3d-dot-game-heroes",
+      "mobygames": "https://www.mobygames.com/game/47052"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2559001",
+    "title": "50 Cent: Blood on the Sand",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2559001",
+      "wikipedia": "https://en.wikipedia.org/wiki/50_Cent%3A_Blood_on_the_Sand",
+      "igdb": "https://www.igdb.com/games/50-cent-blood-on-the-sand",
+      "mobygames": "https://www.mobygames.com/game/40480"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2734032",
+    "title": "Ace Attorney Investigations: Miles Edgeworth",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2734032",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Attorney_Investigations%3A_Miles_Edgeworth",
+      "igdb": "https://www.igdb.com/games/ace-attorney-investigations-miles-edgeworth",
+      "mobygames": "https://www.mobygames.com/game/45325"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3282588",
+    "title": "Again",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3282588",
+      "wikipedia": "https://en.wikipedia.org/wiki/Again_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/again--2",
+      "mobygames": "https://www.mobygames.com/game/52151"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4636575",
+    "title": "3 on 3 NHL Arcade",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4636575",
+      "wikipedia": "https://en.wikipedia.org/wiki/3_on_3_NHL_Arcade",
+      "igdb": "https://www.igdb.com/games/3-on-3-nhl-arcade",
+      "mobygames": "https://www.mobygames.com/game/46225"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4678586",
+    "title": "Adam's Venture",
+    "year": 2009,
+    "source_year": 2009,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4678586",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adam%27s_Venture",
+      "igdb": "https://www.igdb.com/games/adams-venture-episode-1-the-search-for-the-lost-garden",
+      "mobygames": "https://www.mobygames.com/game/43061"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

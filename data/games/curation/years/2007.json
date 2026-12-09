@@ -1,0 +1,1991 @@
+[
+  {
+    "id": "Q57270",
+    "title": "BioShock",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 92.17,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 32302,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q57270",
+      "wikipedia": "https://en.wikipedia.org/wiki/BioShock",
+      "igdb": "https://www.igdb.com/games/bioshock",
+      "steam": "https://store.steampowered.com/app/7670",
+      "mobygames": "https://www.mobygames.com/game/29886"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "BioShock-Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:BioShock-Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q170489",
+    "title": "Super Mario Galaxy",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q170489",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_Galaxy",
+      "igdb": "https://www.igdb.com/games/super-mario-galaxy",
+      "mobygames": "https://www.mobygames.com/game/31282"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Mario galaxy2.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mario_galaxy2.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q274897",
+    "title": "Portal",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 98.53,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 201908,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q274897",
+      "wikipedia": "https://en.wikipedia.org/wiki/Portal_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/portal",
+      "steam": "https://store.steampowered.com/app/400"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Portal Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Portal_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q275960",
+    "title": "Mass Effect",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 93.57,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 16615,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q275960",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mass_Effect_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/mass-effect",
+      "steam": "https://store.steampowered.com/app/17460"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Mass Effect logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mass_Effect_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q200864",
+    "title": "Assassin's Creed",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 76.9,
+    "confidence": "high",
+    "critic_score": 74.5,
+    "steam_reviews": 25624,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q200864",
+      "wikipedia": "https://en.wikipedia.org/wiki/Assassin%27s_Creed_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/assassin-s-creed",
+      "steam": "https://store.steampowered.com/app/15100",
+      "mobygames": "https://www.mobygames.com/game/31218"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Assassin's Creed logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Assassin%27s_Creed_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q237484",
+    "title": "Crysis",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": 6,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 86.0,
+    "confidence": "medium",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q237484",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crysis_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/crysis",
+      "steam": "https://store.steampowered.com/app/17300",
+      "mobygames": "https://www.mobygames.com/game/31042"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Crysis Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Crysis_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2550114",
+    "title": "Peggle",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 97.53,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 15026,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2550114",
+      "wikipedia": "https://en.wikipedia.org/wiki/Peggle",
+      "steam": "https://store.steampowered.com/app/3480"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18754056",
+    "title": "3030 Deathwar",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality",
+      "wiki_attention"
+    ],
+    "quality_score": 93.36,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1170,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18754056",
+      "wikipedia": "https://en.wikipedia.org/wiki/3030_Deathwar",
+      "igdb": "https://www.igdb.com/games/3030-deathwar-redux",
+      "steam": "https://store.steampowered.com/app/464360",
+      "mobygames": "https://www.mobygames.com/game/69903"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q382108",
+    "title": "Team Fortress 2",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.53,
+    "confidence": "medium",
+    "critic_score": 91.8,
+    "steam_reviews": 1265439,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q382108",
+      "wikipedia": "https://en.wikipedia.org/wiki/Team_Fortress_2",
+      "igdb": "https://www.igdb.com/games/team-fortress-2",
+      "steam": "https://store.steampowered.com/app/440",
+      "mobygames": "https://www.mobygames.com/game/30655"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Team-Fortress-2-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Team-Fortress-2-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q76255",
+    "title": "Call of Duty 4: Modern Warfare",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.87,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 27547,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q76255",
+      "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty_4%3A_Modern_Warfare",
+      "igdb": "https://www.igdb.com/games/call-of-duty-4-modern-warfare",
+      "steam": "https://store.steampowered.com/app/7940",
+      "mobygames": "https://www.mobygames.com/game/31074"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Call of Duty 4 Modern Warfare Logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Call_of_Duty_4_Modern_Warfare_Logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q633046",
+    "title": "Command & Conquer 3: Tiberium Wars",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 88.05,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": 9483,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q633046",
+      "wikipedia": "https://en.wikipedia.org/wiki/Command_%26_Conquer_3%3A_Tiberium_Wars",
+      "igdb": "https://www.igdb.com/games/command-conquer-3-tiberium-wars",
+      "steam": "https://store.steampowered.com/app/24790",
+      "mobygames": "https://www.mobygames.com/game/27484"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1045759",
+    "title": "Touhou Fuujinroku ~ Mountain of Faith",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.03,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1709,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1045759",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mountain_of_Faith",
+      "igdb": "https://www.igdb.com/games/touhou-fuujinroku-mountain-of-faith",
+      "steam": "https://store.steampowered.com/app/1100140"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q683502",
+    "title": "Little Busters!",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.39,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1284,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q683502",
+      "wikipedia": "https://en.wikipedia.org/wiki/Little_Busters%21",
+      "igdb": "https://www.igdb.com/games/little-busters",
+      "steam": "https://store.steampowered.com/app/635940",
+      "mobygames": "https://www.mobygames.com/game/52368"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Little Busters logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Little_Busters_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2252689",
+    "title": "God of War II",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2252689",
+      "wikipedia": "https://en.wikipedia.org/wiki/God_of_War_II",
+      "igdb": "https://www.igdb.com/games/god-of-war-ii",
+      "mobygames": "https://www.mobygames.com/game/27089"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124074167",
+    "title": "Sprout",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.62,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1783,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124074167",
+      "igdb": "https://www.igdb.com/games/sprout",
+      "steam": "https://store.steampowered.com/app/758530"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55355207",
+    "title": "Peggle Extreme",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.63,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2961,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55355207",
+      "igdb": "https://www.igdb.com/games/peggle-extreme",
+      "steam": "https://store.steampowered.com/app/3483",
+      "mobygames": "https://www.mobygames.com/game/30711"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2905613",
+    "title": "Blackwell Unbound",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 93.63,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 796,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2905613",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blackwell_Unbound",
+      "igdb": "https://www.igdb.com/games/blackwell-unbound",
+      "steam": "https://store.steampowered.com/app/80340",
+      "mobygames": "https://www.mobygames.com/game/30161"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1440394",
+    "title": "Thrillville: Off the Rails",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 92.62,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 942,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1440394",
+      "wikipedia": "https://en.wikipedia.org/wiki/Thrillville%3A_Off_the_Rails",
+      "igdb": "https://www.igdb.com/games/thrillville-off-the-rails",
+      "steam": "https://store.steampowered.com/app/6080"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q287637",
+    "title": "The Witcher",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q287637",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Witcher_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-witcher",
+      "mobygames": "https://www.mobygames.com/game/30752"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Wiedzmin logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Wiedzmin_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1452784",
+    "title": "TrackMania Nations Forever",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.21,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 24521,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1452784",
+      "igdb": "https://www.igdb.com/games/trackmania-nations-forever",
+      "steam": "https://store.steampowered.com/app/11020"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q17150",
+    "title": "Uncharted: Drake's Fortune",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q17150",
+      "wikipedia": "https://en.wikipedia.org/wiki/Uncharted%3A_Drake%27s_Fortune",
+      "igdb": "https://www.igdb.com/games/uncharted-drake-s-fortune",
+      "mobygames": "https://www.mobygames.com/game/31220"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q664538",
+    "title": "World in Conflict",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q664538",
+      "wikipedia": "https://en.wikipedia.org/wiki/World_in_Conflict",
+      "igdb": "https://www.igdb.com/games/world-in-conflict",
+      "steam": "https://store.steampowered.com/app/21760"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q215861",
+    "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q215861",
+      "wikipedia": "https://en.wikipedia.org/wiki/S.T.A.L.K.E.R.%3A_Shadow_of_Chernobyl",
+      "igdb": "https://www.igdb.com/games/s-t-a-l-k-e-r-shadow-of-chernobyl",
+      "steam": "https://store.steampowered.com/app/4500",
+      "mobygames": "https://www.mobygames.com/game/27172"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Stalkershot 2.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Stalkershot_2.jpg",
+        "license_code": null,
+        "license_url": "http://www.gnu.org/copyleft/fdl.html",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2322873",
+    "title": "Ratchet & Clank Future: Tools of Destruction",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2322873",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Future%3A_Tools_of_Destruction",
+      "igdb": "https://www.igdb.com/games/ratchet-clank-future-tools-of-destruction",
+      "mobygames": "https://www.mobygames.com/game/30817"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q728983",
+    "title": "Supreme Commander",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.25,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 3182,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q728983",
+      "wikipedia": "https://en.wikipedia.org/wiki/Supreme_Commander_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/supreme-commander",
+      "steam": "https://store.steampowered.com/app/9350",
+      "mobygames": "https://www.mobygames.com/game/26709"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1051980",
+    "title": "Unreal Tournament 3",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1051980",
+      "wikipedia": "https://en.wikipedia.org/wiki/Unreal_Tournament_3",
+      "igdb": "https://www.igdb.com/games/unreal-tournament-iii",
+      "steam": "https://store.steampowered.com/app/13210",
+      "mobygames": "https://www.mobygames.com/game/31411"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55214",
+    "title": "Lego Star Wars: The Complete Saga",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.88,
+    "confidence": "high",
+    "critic_score": 82.0,
+    "steam_reviews": 25642,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55214",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lego_Star_Wars%3A_The_Complete_Saga",
+      "igdb": "https://www.igdb.com/games/lego-star-wars-the-complete-saga",
+      "steam": "https://store.steampowered.com/app/32440",
+      "mobygames": "https://www.mobygames.com/game/31058"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1047938",
+    "title": "Guitar Hero III: Legends of Rock",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.0,
+    "confidence": "low",
+    "critic_score": 87.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1047938",
+      "wikipedia": "https://en.wikipedia.org/wiki/Guitar_Hero_III%3A_Legends_of_Rock",
+      "igdb": "https://www.igdb.com/games/guitar-hero-iii-legends-of-rock",
+      "mobygames": "https://www.mobygames.com/game/30809"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Guitar Hero III Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Guitar_Hero_III_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2026368",
+    "title": "Fantasy Wars",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.02,
+    "confidence": "low",
+    "critic_score": 87.0,
+    "steam_reviews": 323,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2026368",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fantasy_Wars",
+      "igdb": "https://www.igdb.com/games/fantasy-wars",
+      "steam": "https://store.steampowered.com/app/63900"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2670585",
+    "title": "Zombie Panic! Source",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.8,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7869,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2670585",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zombie_Panic%21_Source",
+      "igdb": "https://www.igdb.com/games/zombie-panic-source",
+      "steam": "https://store.steampowered.com/app/17500",
+      "mobygames": "https://www.mobygames.com/game/130182"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Zombie Panic! Source Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Zombie_Panic!_Source_Logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q636012",
+    "title": "Europa Universalis III",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 84.4,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 2150,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q636012",
+      "wikipedia": "https://en.wikipedia.org/wiki/Europa_Universalis_III",
+      "igdb": "https://www.igdb.com/games/europa-universalis-iii",
+      "steam": "https://store.steampowered.com/app/25800",
+      "mobygames": "https://www.mobygames.com/game/26204"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Europa Universalis 3.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Europa_Universalis_3.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q580667",
+    "title": "Tomb Raider: Anniversary",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 82.99,
+    "confidence": "medium",
+    "critic_score": 84.0,
+    "steam_reviews": 7470,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q580667",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tomb_Raider%3A_Anniversary",
+      "igdb": "https://www.igdb.com/games/tomb-raider-anniversary",
+      "steam": "https://store.steampowered.com/app/8000",
+      "mobygames": "https://www.mobygames.com/game/28337"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Tombraideranniversary-logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tombraideranniversary-logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1427314",
+    "title": "FlatOut: Ultimate Carnage",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.58,
+    "confidence": "medium",
+    "critic_score": 76.0,
+    "steam_reviews": 7807,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1427314",
+      "wikipedia": "https://en.wikipedia.org/wiki/FlatOut%3A_Ultimate_Carnage",
+      "igdb": "https://www.igdb.com/games/flatout-ultimate-carnage",
+      "steam": "https://store.steampowered.com/app/12360"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q623479",
+    "title": "The Lord of the Rings Online",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.49,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 23583,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q623479",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Online",
+      "igdb": "https://www.igdb.com/games/the-lord-of-the-rings-online",
+      "steam": "https://store.steampowered.com/app/212500",
+      "mobygames": "https://www.mobygames.com/game/27762"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q11749207",
+    "title": "7 Wonders of the Ancient World",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 75.29,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 235,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q11749207",
+      "wikipedia": "https://en.wikipedia.org/wiki/7_Wonders_of_the_Ancient_World_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/7-wonders-of-the-ancient-world-93a9164c-906f-4727-948a-14dade2fbfa2",
+      "steam": "https://store.steampowered.com/app/275810",
+      "mobygames": "https://www.mobygames.com/game/32004"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q486189",
+    "title": "Elsword",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 72.92,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9739,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q486189",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elsword",
+      "igdb": "https://www.igdb.com/games/elsword",
+      "steam": "https://store.steampowered.com/app/237310",
+      "mobygames": "https://www.mobygames.com/game/84449"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1167453",
+    "title": "Agatha Christie: Evil Under the Sun",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 54.0,
+    "confidence": "low",
+    "critic_score": 54.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1167453",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie%3A_Evil_Under_the_Sun",
+      "igdb": "https://www.igdb.com/games/agatha-christie-evil-under-the-sun",
+      "steam": "https://store.steampowered.com/app/39610",
+      "mobygames": "https://www.mobygames.com/game/31107"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1205695",
+    "title": "Akaneiro ni Somaru Saka",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1205695",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akaneiro_ni_Somaru_Saka",
+      "igdb": "https://www.igdb.com/games/akane-iro-ni-somaru-saka-parallels"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2274510",
+    "title": "300: March to Glory",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2274510",
+      "wikipedia": "https://en.wikipedia.org/wiki/300%3A_March_to_Glory",
+      "igdb": "https://www.igdb.com/games/300-march-to-glory",
+      "mobygames": "https://www.mobygames.com/game/26853"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4652621",
+    "title": "AMF Bowling Pinbusters!",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4652621",
+      "wikipedia": "https://en.wikipedia.org/wiki/AMF_Bowling_Pinbusters%21",
+      "igdb": "https://www.igdb.com/games/amf-bowling-pinbusters",
+      "mobygames": "https://www.mobygames.com/game/44361"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4700371",
+    "title": "Akatsuki Blitzkampf",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4700371",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akatsuki_Blitzkampf",
+      "igdb": "https://www.igdb.com/games/akatsuki-blitzkampf"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Akatsuki Blitzkampf logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Akatsuki_Blitzkampf_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q481741",
+    "title": "Ace Combat 6: Fires of Liberation",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q481741",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Combat_6%3A_Fires_of_Liberation",
+      "igdb": "https://www.igdb.com/games/ace-combat-6-fires-of-liberation",
+      "mobygames": "https://www.mobygames.com/game/33637"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Ace Combat 6 - Ace Edge.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ace_Combat_6_-_Ace_Edge.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Ace Combat 6 Fires of Liberation logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ace_Combat_6_Fires_of_Liberation_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

@@ -1,0 +1,2251 @@
+[
+  {
+    "id": "Q27438121",
+    "title": "Red Dead Redemption 2",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 94.09,
+    "confidence": "high",
+    "critic_score": 95.0,
+    "steam_reviews": 967590,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q27438121",
+      "wikipedia": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+      "igdb": "https://www.igdb.com/games/red-dead-redemption-2",
+      "steam": "https://store.steampowered.com/app/1174180",
+      "mobygames": "https://www.mobygames.com/game/115902"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Red Dead Redemption 2 Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Red_Dead_Redemption_2_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q18345138",
+    "title": "God of War",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 94.76,
+    "confidence": "high",
+    "critic_score": 94.0,
+    "steam_reviews": 188590,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18345138",
+      "wikipedia": "https://en.wikipedia.org/wiki/God_of_War_%282018_video_game%29",
+      "igdb": "https://www.igdb.com/games/god-of-war--1",
+      "steam": "https://store.steampowered.com/app/1593500"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q25340029",
+    "title": "Spider-Man",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q25340029",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marvel%27s_Spider-Man_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/marvels-spider-man",
+      "mobygames": "https://www.mobygames.com/game/113066"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Spider-Man video game series logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Spider-Man_video_game_series_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q28451532",
+    "title": "Celeste",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 93.84,
+    "confidence": "high",
+    "critic_score": 91.5,
+    "steam_reviews": 151194,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28451532",
+      "wikipedia": "https://en.wikipedia.org/wiki/Celeste_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/celeste",
+      "steam": "https://store.steampowered.com/app/504230"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Celeste box art full.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Celeste_box_art_full.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Celeste video game logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Celeste_video_game_logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q30252256",
+    "title": "Monster Hunter: World",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.53,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 521900,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30252256",
+      "wikipedia": "https://en.wikipedia.org/wiki/Monster_Hunter%3A_World",
+      "igdb": "https://www.igdb.com/games/monster-hunter-world",
+      "steam": "https://store.steampowered.com/app/582010"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q54893555",
+    "title": "Forza Horizon 4",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q54893555",
+      "wikipedia": "https://en.wikipedia.org/wiki/Forza_Horizon_4",
+      "igdb": "https://www.igdb.com/games/forza-horizon-4",
+      "steam": "https://store.steampowered.com/app/1293830"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Forza Horizon 4 McLaren Senna.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Forza_Horizon_4_McLaren_Senna.jpg",
+        "license_code": "cc-by-sa-2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q54093632",
+    "title": "Super Smash Bros. Ultimate",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": 6,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q54093632",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Ultimate",
+      "igdb": "https://www.igdb.com/games/super-smash-bros-ultimate",
+      "mobygames": "https://www.mobygames.com/game/110476"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Tokyo-Game-Show-2023-Day3-2023-09-23 283.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2023-Day3-2023-09-23_283.jpg",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Super Smash Bros. Japan Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Smash_Bros._Japan_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q21246348",
+    "title": "Detroit: Become Human",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": 7,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 86.56,
+    "confidence": "high",
+    "critic_score": 80.0,
+    "steam_reviews": 274850,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q21246348",
+      "wikipedia": "https://en.wikipedia.org/wiki/Detroit%3A_Become_Human",
+      "igdb": "https://www.igdb.com/games/detroit-become-human--1",
+      "steam": "https://store.steampowered.com/app/1222140",
+      "mobygames": "https://www.mobygames.com/game/105139"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Detroit-become-human-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Detroit-become-human-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q122826184",
+    "title": "The Void Rains Upon Her Heart",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.74,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2036,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122826184",
+      "igdb": "https://www.igdb.com/games/the-void-rains-upon-her-heart",
+      "steam": "https://store.steampowered.com/app/790060",
+      "mobygames": "https://www.mobygames.com/game/139610"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28002085",
+    "title": "Summer Pockets",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.5,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4994,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28002085",
+      "wikipedia": "https://en.wikipedia.org/wiki/Summer_Pockets",
+      "igdb": "https://www.igdb.com/games/summer-pockets",
+      "steam": "https://store.steampowered.com/app/897220",
+      "mobygames": "https://www.mobygames.com/game/142097"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112132374",
+    "title": "Epic Battle Fantasy 5",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.47,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 6187,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112132374",
+      "igdb": "https://www.igdb.com/games/epic-battle-fantasy-5",
+      "steam": "https://store.steampowered.com/app/432350"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q54958940",
+    "title": "The Room: Old Sins",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.43,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 18496,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q54958940",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Room%3A_Old_Sins",
+      "igdb": "https://www.igdb.com/games/the-room-4-old-sins",
+      "steam": "https://store.steampowered.com/app/1361320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q63224918",
+    "title": "Flowers -Le volume sur ete-",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.36,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1322,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q63224918",
+      "igdb": "https://www.igdb.com/games/flowers-le-volume-sur-ete",
+      "steam": "https://store.steampowered.com/app/858940",
+      "mobygames": "https://www.mobygames.com/game/88135"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q58045522",
+    "title": "Deltarune",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.03,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 145828,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q58045522",
+      "wikipedia": "https://en.wikipedia.org/wiki/Deltarune",
+      "steam": "https://store.steampowered.com/app/1671210",
+      "mobygames": "https://www.mobygames.com/game/116150"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Deltarune vector logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Deltarune_vector_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q120751035",
+    "title": "Higurashi When They Cry Hou - Ch.6 Tsumihoroboshi",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.96,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1059,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q120751035",
+      "igdb": "https://www.igdb.com/games/higurashi-when-they-cry-hou-ch-dot-6-tsumihoroboshi",
+      "steam": "https://store.steampowered.com/app/668350",
+      "mobygames": "https://www.mobygames.com/game/119353"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124066577",
+    "title": "Hello Charlotte EP3: Childhood's End",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.88,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3525,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124066577",
+      "igdb": "https://www.igdb.com/games/hello-charlotte-ep-dot-3-childhoods-end",
+      "steam": "https://store.steampowered.com/app/760890",
+      "mobygames": "https://www.mobygames.com/game/109240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55381983",
+    "title": "Totally Accurate Battle Simulator",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.84,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 156239,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55381983",
+      "wikipedia": "https://en.wikipedia.org/wiki/Totally_Accurate_Battle_Simulator",
+      "igdb": "https://www.igdb.com/games/totally-accurate-battle-simulator",
+      "steam": "https://store.steampowered.com/app/508440",
+      "mobygames": "https://www.mobygames.com/game/138718"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q47524651",
+    "title": "Riddle Joker",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.71,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7089,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q47524651",
+      "igdb": "https://www.igdb.com/games/riddle-joker",
+      "steam": "https://store.steampowered.com/app/1277930",
+      "mobygames": "https://www.mobygames.com/game/155822"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q65555252",
+    "title": "Bloons TD 6",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 97.18,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 402593,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q65555252",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bloons_TD_6",
+      "igdb": "https://www.igdb.com/games/bloons-td-6",
+      "steam": "https://store.steampowered.com/app/960090",
+      "mobygames": "https://www.mobygames.com/game/110756"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Bloons TD 6 logo.webp",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bloons_TD_6_logo.webp",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55084497",
+    "title": "Raft",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 92.95,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 381902,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55084497",
+      "wikipedia": "https://en.wikipedia.org/wiki/Raft_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/raft",
+      "steam": "https://store.steampowered.com/app/648800",
+      "mobygames": "https://www.mobygames.com/game/88991"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Raft logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Raft_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q130755528",
+    "title": "Mark of the Ninja: Remastered",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.39,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 6980,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q130755528",
+      "igdb": "https://www.igdb.com/games/mark-of-the-ninja-remastered",
+      "steam": "https://store.steampowered.com/app/860950",
+      "mobygames": "https://www.mobygames.com/game/114880"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q30599476",
+    "title": "Dusk",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.17,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 25630,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30599476",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dusk_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/dusk",
+      "steam": "https://store.steampowered.com/app/519860",
+      "mobygames": "https://www.mobygames.com/game/101077"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q48987695",
+    "title": "Return of the Obra Dinn",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.05,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 35799,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q48987695",
+      "wikipedia": "https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn",
+      "igdb": "https://www.igdb.com/games/return-of-the-obra-dinn",
+      "steam": "https://store.steampowered.com/app/653530",
+      "mobygames": "https://www.mobygames.com/game/115348"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q32038652",
+    "title": "Just Shapes & Beats",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.83,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 26319,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q32038652",
+      "wikipedia": "https://en.wikipedia.org/wiki/Just_Shapes_%26_Beats",
+      "igdb": "https://www.igdb.com/games/just-shapes-and-beats",
+      "steam": "https://store.steampowered.com/app/531510",
+      "mobygames": "https://www.mobygames.com/game/106051"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Just Shapes and Beats logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Just_Shapes_and_Beats_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105624201",
+    "title": "Synth Riders",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.38,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 1688,
+    "platforms": [
+      {
+        "id": "Q119105052",
+        "name": "visionOS"
+      },
+      {
+        "id": "Q124650763",
+        "name": "Meta Horizon OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105624201",
+      "wikipedia": "https://en.wikipedia.org/wiki/Synth_Riders",
+      "igdb": "https://www.igdb.com/games/synth-riders",
+      "steam": "https://store.steampowered.com/app/885000"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55381938",
+    "title": "Tetris Effect",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "shared_steam_id"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55381938",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tetris_Effect",
+      "igdb": "https://www.igdb.com/games/tetris-effect",
+      "steam": "https://store.steampowered.com/app/1003590",
+      "mobygames": "https://www.mobygames.com/game/115729"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q57450502",
+    "title": "Astro Bot Rescue Mission",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q57450502",
+      "wikipedia": "https://en.wikipedia.org/wiki/Astro_Bot_Rescue_Mission",
+      "igdb": "https://www.igdb.com/games/astro-bot-rescue-mission",
+      "mobygames": "https://www.mobygames.com/game/115141"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Astro Bot Rescue Mission logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Astro_Bot_Rescue_Mission_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q47474153",
+    "title": "Shadow of the Colossus",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q47474153",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus_%282018_video_game%29",
+      "mobygames": "https://www.mobygames.com/game/102905"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16267841",
+    "title": "The Forest",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.41,
+    "confidence": "medium",
+    "critic_score": 82.0,
+    "steam_reviews": 688762,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16267841",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Forest_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-forest",
+      "steam": "https://store.steampowered.com/app/242760"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Forest game.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Forest_game.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q96417649",
+    "title": "Among Us",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.32,
+    "confidence": "medium",
+    "critic_score": 82.5,
+    "steam_reviews": 756239,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q65458682",
+        "name": "Nintendo Switch Lite"
+      },
+      {
+        "id": "Q861508",
+        "name": "Chromebook"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "edition_relation_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96417649",
+      "wikipedia": "https://en.wikipedia.org/wiki/Among_Us",
+      "igdb": "https://www.igdb.com/games/among-us",
+      "steam": "https://store.steampowered.com/app/945360"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Among Us Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Among_Us_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q54617566",
+    "title": "Assassin's Creed Odyssey",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.88,
+    "confidence": "high",
+    "critic_score": 84.0,
+    "steam_reviews": 191076,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q54617566",
+      "wikipedia": "https://en.wikipedia.org/wiki/Assassin%27s_Creed_Odyssey",
+      "igdb": "https://www.igdb.com/games/assassins-creed-odyssey",
+      "steam": "https://store.steampowered.com/app/812140"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Assassins Creed Odyssey logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Assassins_Creed_Odyssey_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q30229306",
+    "title": "A Way Out",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 82.57,
+    "confidence": "high",
+    "critic_score": 79.0,
+    "steam_reviews": 104520,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30229306",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Way_Out",
+      "igdb": "https://www.igdb.com/games/a-way-out",
+      "steam": "https://store.steampowered.com/app/1222700",
+      "mobygames": "https://www.mobygames.com/game/105937"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q30015130",
+    "title": "Far Cry 5",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.64,
+    "confidence": "high",
+    "critic_score": 82.0,
+    "steam_reviews": 192163,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q30015130",
+      "wikipedia": "https://en.wikipedia.org/wiki/Far_Cry_5",
+      "igdb": "https://www.igdb.com/games/far-cry-5",
+      "steam": "https://store.steampowered.com/app/552520"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Far Cry 5 weiß.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Far_Cry_5_wei%C3%9F.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q56120553",
+    "title": "7 Billion Humans",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 80.51,
+    "confidence": "medium",
+    "critic_score": 72.0,
+    "steam_reviews": 2155,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q56120553",
+      "wikipedia": "https://en.wikipedia.org/wiki/7_Billion_Humans",
+      "igdb": "https://www.igdb.com/games/7-billion-humans",
+      "steam": "https://store.steampowered.com/app/792100",
+      "mobygames": "https://www.mobygames.com/game/112844"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q58874101",
+    "title": "11-11 Memories Retold",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 80.0,
+    "confidence": "high",
+    "critic_score": 76.0,
+    "steam_reviews": 2114,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q58874101",
+      "wikipedia": "https://en.wikipedia.org/wiki/11-11%3A_Memories_Retold",
+      "igdb": "https://www.igdb.com/games/11-11-memories-retold",
+      "steam": "https://store.steampowered.com/app/735580",
+      "mobygames": "https://www.mobygames.com/game/114698"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15408545",
+    "title": "Kingdom Come: Deliverance",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.78,
+    "confidence": "high",
+    "critic_score": 75.0,
+    "steam_reviews": 188603,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15408545",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_Come%3A_Deliverance",
+      "igdb": "https://www.igdb.com/games/kingdom-come-deliverance",
+      "steam": "https://store.steampowered.com/app/379430"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Kingdom Come Deliverance schwarz.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Kingdom_Come_Deliverance_schwarz.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q21029108",
+    "title": "Lost Ark",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 77.33,
+    "confidence": "high",
+    "critic_score": 82.0,
+    "steam_reviews": 203173,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q21029108",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lost_Ark_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/lost-ark",
+      "steam": "https://store.steampowered.com/app/1599340",
+      "mobygames": "https://www.mobygames.com/game/179553"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Lost Ark logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lost_Ark_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15304961",
+    "title": "Rust",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 77.25,
+    "confidence": "high",
+    "critic_score": 71.0,
+    "steam_reviews": 1422978,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15304961",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rust_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/rust",
+      "steam": "https://store.steampowered.com/app/252490",
+      "mobygames": "https://www.mobygames.com/game/63157"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Rust vector logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rust_vector_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20113718",
+    "title": "Sea of Thieves",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.52,
+    "confidence": "high",
+    "critic_score": 68.5,
+    "steam_reviews": 375521,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20113718",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+      "igdb": "https://www.igdb.com/games/sea-of-thieves",
+      "steam": "https://store.steampowered.com/app/1172620",
+      "mobygames": "https://www.mobygames.com/game/106024"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q21043786",
+    "title": "Battlefield V",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 75.62,
+    "confidence": "high",
+    "critic_score": 79.0,
+    "steam_reviews": 272511,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q21043786",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battlefield_V",
+      "igdb": "https://www.igdb.com/games/battlefield-v",
+      "steam": "https://store.steampowered.com/app/1238810",
+      "mobygames": "https://www.mobygames.com/game/117430"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Battlefield v official logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Battlefield_v_official_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q45797813",
+    "title": "Adventure Time: Pirates of the Enchiridion",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 72.1,
+    "confidence": "high",
+    "critic_score": 60.0,
+    "steam_reviews": 1261,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q45797813",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_Time%3A_Pirates_of_the_Enchiridion",
+      "igdb": "https://www.igdb.com/games/adventure-time-pirates-of-the-enchiridion",
+      "steam": "https://store.steampowered.com/app/728240",
+      "mobygames": "https://www.mobygames.com/game/110555"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23013631",
+    "title": "Z1 Battle Royale",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 64.36,
+    "confidence": "medium",
+    "critic_score": 70.0,
+    "steam_reviews": 202253,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23013631",
+      "wikipedia": "https://en.wikipedia.org/wiki/Z1_Battle_Royale",
+      "igdb": "https://www.igdb.com/games/z1-battle-royale",
+      "steam": "https://store.steampowered.com/app/433850"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110159831",
+    "title": "Achtung! Cthulhu Tactics",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 61.05,
+    "confidence": "medium",
+    "critic_score": 57.0,
+    "steam_reviews": 266,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110159831",
+      "wikipedia": "https://en.wikipedia.org/wiki/Achtung%21_Cthulhu_Tactics",
+      "igdb": "https://www.igdb.com/games/achtung-cthulhu-tactics",
+      "steam": "https://store.steampowered.com/app/874460",
+      "mobygames": "https://www.mobygames.com/game/114647"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28230734",
+    "title": "Agony",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 42.72,
+    "confidence": "high",
+    "critic_score": 40.0,
+    "steam_reviews": 2989,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28230734",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agony_%282018_video_game%29",
+      "igdb": "https://www.igdb.com/games/agony--1",
+      "steam": "https://store.steampowered.com/app/487720",
+      "mobygames": "https://www.mobygames.com/game/109509"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105069772",
+    "title": "AFK Arena",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105069772",
+      "wikipedia": "https://en.wikipedia.org/wiki/AFK_Arena",
+      "igdb": "https://www.igdb.com/games/afk-arena",
+      "mobygames": "https://www.mobygames.com/game/127629"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55641882",
+    "title": "Standoff",
+    "year": 2018,
+    "source_year": 2018,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55641882",
+      "wikipedia": "https://en.wikipedia.org/wiki/Active_Shooter",
+      "steam": "https://store.steampowered.com/app/866890",
+      "mobygames": "https://www.mobygames.com/game/245289"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

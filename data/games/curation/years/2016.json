@@ -1,0 +1,2304 @@
+[
+  {
+    "id": "Q18515944",
+    "title": "Overwatch",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18515944",
+      "wikipedia": "https://en.wikipedia.org/wiki/Overwatch_%282016_video_game%29",
+      "igdb": "https://www.igdb.com/games/overwatch",
+      "mobygames": "https://www.mobygames.com/game/79170"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Overwatch text logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Overwatch_text_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q513867",
+    "title": "Doom",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 89.36,
+    "confidence": "high",
+    "critic_score": 85.25,
+    "steam_reviews": 223240,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q513867",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doom_%282016_video_game%29",
+      "steam": "https://store.steampowered.com/app/379720"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Doom 2016 cover.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Doom_2016_cover.png",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Doom – Game’s logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Doom_%E2%80%93_Game%E2%80%99s_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q16681843",
+    "title": "Uncharted 4: A Thief's End",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 93.0,
+    "confidence": "medium",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16681843",
+      "wikipedia": "https://en.wikipedia.org/wiki/Uncharted_4%3A_A_Thief%27s_End",
+      "igdb": "https://www.igdb.com/games/uncharted-4-a-thief-s-end"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Uncharted 4 (20138734128).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Uncharted_4_(20138734128).jpg",
+        "license_code": "cc-by-sa-2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q20112508",
+    "title": "Dark Souls III",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.73,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 444843,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20112508",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dark_Souls_III",
+      "igdb": "https://www.igdb.com/games/dark-souls-iii",
+      "steam": "https://store.steampowered.com/app/374320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dark Souls III.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dark_Souls_III.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q23013817",
+    "title": "Stardew Valley",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 93.99,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 1056227,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1391641",
+        "name": "Ouya"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q143298",
+        "name": "Kindle Fire HD"
+      },
+      {
+        "id": "Q15089879",
+        "name": "Fire OS"
+      },
+      {
+        "id": "Q16980",
+        "name": "ARM architecture"
+      },
+      {
+        "id": "Q17679679",
+        "name": "New Nintendo 3DS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q193321",
+        "name": "Java virtual machine"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q20965967",
+        "name": "tvOS"
+      },
+      {
+        "id": "Q270285",
+        "name": "Apple TV"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q4885200",
+        "name": "Windows Phone"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q79531",
+        "name": "ChromeOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23013817",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stardew_Valley",
+      "steam": "https://store.steampowered.com/app/413150"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q24044813",
+    "title": "Titanfall 2",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.47,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 291031,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24044813",
+      "wikipedia": "https://en.wikipedia.org/wiki/Titanfall_2",
+      "igdb": "https://www.igdb.com/games/titanfall-2",
+      "steam": "https://store.steampowered.com/app/1237970",
+      "mobygames": "https://www.mobygames.com/game/81350"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Titanfall 2 – Game logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Titanfall_2_%E2%80%93_Game_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q24031560",
+    "title": "Battlefield 1",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 86.8,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 232224,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24031560",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battlefield_1",
+      "igdb": "https://www.igdb.com/games/battlefield-1",
+      "steam": "https://store.steampowered.com/app/1238840"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Battlefield 1 (2016).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Battlefield_1_(2016).png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q24050047",
+    "title": "Civilization VI",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 86.69,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 382370,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24050047",
+      "wikipedia": "https://en.wikipedia.org/wiki/Civilization_VI",
+      "igdb": "https://www.igdb.com/games/sid-meiers-civilization-vi",
+      "steam": "https://store.steampowered.com/app/289070",
+      "mobygames": "https://www.mobygames.com/game/81903"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Civilization VI.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Civilization_VI.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q92016389",
+    "title": "her tears were my light",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.77,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 873,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q92016389",
+      "igdb": "https://www.igdb.com/games/her-tears-were-my-light",
+      "steam": "https://store.steampowered.com/app/2112520",
+      "mobygames": "https://www.mobygames.com/game/118722"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q24870257",
+    "title": "Senren Banka",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.43,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 37686,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24870257",
+      "wikipedia": "https://en.wikipedia.org/wiki/Senren_Banka",
+      "igdb": "https://www.igdb.com/games/senren-banka",
+      "steam": "https://store.steampowered.com/app/1144400"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q115194436",
+    "title": "Blue Revolver",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.77,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 921,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q115194436",
+      "igdb": "https://www.igdb.com/games/blue-revolver",
+      "steam": "https://store.steampowered.com/app/439490"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23306647",
+    "title": "Iron Snout",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.66,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 17482,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23306647",
+      "igdb": "https://www.igdb.com/games/iron-snout",
+      "steam": "https://store.steampowered.com/app/424280",
+      "mobygames": "https://www.mobygames.com/game/99083"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q63871873",
+    "title": "Sally Face",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.31,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 30793,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q63871873",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sally_Face",
+      "igdb": "https://www.igdb.com/games/sally-face",
+      "steam": "https://store.steampowered.com/app/541570",
+      "mobygames": "https://www.mobygames.com/game/113715"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q120751025",
+    "title": "Higurashi When They Cry Hou - Ch.3 Tatarigoroshi",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 97.18,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1436,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q120751025",
+      "igdb": "https://www.igdb.com/games/higurashi-when-they-cry-hou-ch-dot-3-tatarigoroshi",
+      "steam": "https://store.steampowered.com/app/472870",
+      "mobygames": "https://www.mobygames.com/game/102612"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124066576",
+    "title": "Hello Charlotte EP2: Requiem Aeternam Deo",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.97,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2486,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124066576",
+      "igdb": "https://www.igdb.com/games/hello-charlotte-ep-dot-2-requiem-aeternam-deo",
+      "steam": "https://store.steampowered.com/app/557630",
+      "mobygames": "https://www.mobygames.com/game/109239"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23774367",
+    "title": "Hot Dogs, Horseshoes & Hand Grenades",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.9,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 24038,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23774367",
+      "igdb": "https://www.igdb.com/games/hot-dogs-horseshoes-and-hand-grenades",
+      "steam": "https://store.steampowered.com/app/450540",
+      "mobygames": "https://www.mobygames.com/game/98935"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q66536925",
+    "title": "NEKOPARA Vol. 2",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.86,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 12909,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q66536925",
+      "igdb": "https://www.igdb.com/games/nekopara-vol-2",
+      "steam": "https://store.steampowered.com/app/420110",
+      "mobygames": "https://www.mobygames.com/game/86285"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q120751029",
+    "title": "Higurashi When They Cry Hou - Ch.4 Himatsubushi",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.81,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1014,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q120751029",
+      "igdb": "https://www.igdb.com/games/higurashi-when-they-cry-hou-ch-dot-4-himatsubushi",
+      "steam": "https://store.steampowered.com/app/526490",
+      "mobygames": "https://www.mobygames.com/game/102613"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15225985",
+    "title": "Persona 5",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 94.0,
+    "confidence": "medium",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15225985",
+      "wikipedia": "https://en.wikipedia.org/wiki/Persona_5",
+      "igdb": "https://www.igdb.com/games/persona-5"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Persona 5 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Persona_5_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22019785",
+    "title": "INSIDE",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.69,
+    "confidence": "high",
+    "critic_score": 91.5,
+    "steam_reviews": 76437,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22019785",
+      "wikipedia": "https://en.wikipedia.org/wiki/Inside_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/inside",
+      "steam": "https://store.steampowered.com/app/304430",
+      "mobygames": "https://www.mobygames.com/game/79643"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Inside video game logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Inside_video_game_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q28452082",
+    "title": "Accounting",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 92.54,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2541,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q28452082",
+      "wikipedia": "https://en.wikipedia.org/wiki/Accounting_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/accounting",
+      "steam": "https://store.steampowered.com/app/518580",
+      "mobygames": "https://www.mobygames.com/game/81423"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23886905",
+    "title": "Stephen's Sausage Roll",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.4,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 2037,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23886905",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stephen%27s_Sausage_Roll",
+      "igdb": "https://www.igdb.com/games/stephens-sausage-roll",
+      "steam": "https://store.steampowered.com/app/353540"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Stephen's Sausage Roll screenshot 5.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Stephen%27s_Sausage_Roll_screenshot_5.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Stephen's Sausage Roll header.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Stephen%27s_Sausage_Roll_header.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q60197903",
+    "title": "Melody's Escape",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.14,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 4799,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q60197903",
+      "igdb": "https://www.igdb.com/games/melodys-escape",
+      "steam": "https://store.steampowered.com/app/270210",
+      "mobygames": "https://www.mobygames.com/game/80240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q24646839",
+    "title": "Forza Horizon 3",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q21600523",
+        "name": "Universal Windows Platform"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24646839",
+      "wikipedia": "https://en.wikipedia.org/wiki/Forza_Horizon_3",
+      "igdb": "https://www.igdb.com/games/forza-horizon-3"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16972008",
+    "title": "Factorio",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.81,
+    "confidence": "medium",
+    "critic_score": 83.0,
+    "steam_reviews": 238319,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16972008",
+      "wikipedia": "https://en.wikipedia.org/wiki/Factorio",
+      "igdb": "https://www.igdb.com/games/factorio",
+      "steam": "https://store.steampowered.com/app/427520",
+      "mobygames": "https://www.mobygames.com/game/84918"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23838183",
+    "title": "NBA 2K17",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23838183",
+      "wikipedia": "https://en.wikipedia.org/wiki/NBA_2K17",
+      "igdb": "https://www.igdb.com/games/nba-2k17",
+      "steam": "https://store.steampowered.com/app/385760",
+      "mobygames": "https://www.mobygames.com/game/85861"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1711359",
+    "title": "The Witness",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.14,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 21800,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1711359",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Witness_%282016_video_game%29",
+      "igdb": "https://www.igdb.com/games/the-witness",
+      "steam": "https://store.steampowered.com/app/210970"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Witness logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Witness_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18385733",
+    "title": "Owlboy",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.16,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 6205,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18385733",
+      "wikipedia": "https://en.wikipedia.org/wiki/Owlboy",
+      "igdb": "https://www.igdb.com/games/owlboy",
+      "steam": "https://store.steampowered.com/app/115800",
+      "mobygames": "https://www.mobygames.com/game/81173"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16970796",
+    "title": "American Truck Simulator",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.56,
+    "confidence": "high",
+    "critic_score": 78.0,
+    "steam_reviews": 199929,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16970796",
+      "wikipedia": "https://en.wikipedia.org/wiki/American_Truck_Simulator",
+      "igdb": "https://www.igdb.com/games/american-truck-simulator",
+      "steam": "https://store.steampowered.com/app/270880",
+      "mobygames": "https://www.mobygames.com/game/76958"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15712701",
+    "title": "Hearts of Iron IV",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.53,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 368984,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15712701",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hearts_of_Iron_IV",
+      "igdb": "https://www.igdb.com/games/hearts-of-iron-iv",
+      "steam": "https://store.steampowered.com/app/394360",
+      "mobygames": "https://www.mobygames.com/game/84168"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Hoi4-logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hoi4-logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q27870279",
+    "title": "Paladins: Champions of the Realm",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.05,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 345129,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q27870279",
+      "wikipedia": "https://en.wikipedia.org/wiki/Paladins_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/paladins",
+      "steam": "https://store.steampowered.com/app/444090",
+      "mobygames": "https://www.mobygames.com/game/87890"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20899382",
+    "title": "Abzû",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 84.56,
+    "confidence": "high",
+    "critic_score": 79.0,
+    "steam_reviews": 27786,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20899382",
+      "wikipedia": "https://en.wikipedia.org/wiki/Abz%C3%BB",
+      "igdb": "https://www.igdb.com/games/abzu",
+      "steam": "https://store.steampowered.com/app/384190",
+      "mobygames": "https://www.mobygames.com/game/80224"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Abzu logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Abzu_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20829312",
+    "title": "Stellaris",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.92,
+    "confidence": "high",
+    "critic_score": 79.5,
+    "steam_reviews": 198423,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20829312",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stellaris_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/stellaris",
+      "steam": "https://store.steampowered.com/app/281990"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Stellaris logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Stellaris_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q31602948",
+    "title": "The Elder Scrolls V: Skyrim Special Edition",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.59,
+    "confidence": "high",
+    "critic_score": 74.5,
+    "steam_reviews": 386243,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q31602948",
+      "igdb": "https://www.igdb.com/games/the-elder-scrolls-v-skyrim-special-edition",
+      "steam": "https://store.steampowered.com/app/489830"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q43541160",
+    "title": "Human: Fall Flat",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.35,
+    "confidence": "high",
+    "critic_score": 72.5,
+    "steam_reviews": 229271,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q43541160",
+      "wikipedia": "https://en.wikipedia.org/wiki/Human%3A_Fall_Flat",
+      "igdb": "https://www.igdb.com/games/human-fall-flat",
+      "steam": "https://store.steampowered.com/app/477160",
+      "mobygames": "https://www.mobygames.com/game/84885"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q24863799",
+    "title": "7'scarlet",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 77.46,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 891,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24863799",
+      "wikipedia": "https://en.wikipedia.org/wiki/7%27scarlet",
+      "igdb": "https://www.igdb.com/games/7-scarlet",
+      "steam": "https://store.steampowered.com/app/839450",
+      "mobygames": "https://www.mobygames.com/game/109338"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15297043",
+    "title": "No Man's Sky",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 76.84,
+    "confidence": "high",
+    "critic_score": 71.0,
+    "steam_reviews": 432203,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15297043",
+      "wikipedia": "https://en.wikipedia.org/wiki/No_Man%27s_Sky",
+      "igdb": "https://www.igdb.com/games/no-man-s-sky",
+      "steam": "https://store.steampowered.com/app/275850",
+      "mobygames": "https://www.mobygames.com/game/80257"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "No Man’s Sky – Text logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:No_Man%E2%80%99s_Sky_%E2%80%93_Text_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23976492",
+    "title": "1979 Revolution: Black Friday",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 74.8,
+    "confidence": "high",
+    "critic_score": 73.5,
+    "steam_reviews": 1090,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23976492",
+      "wikipedia": "https://en.wikipedia.org/wiki/1979_Revolution%3A_Black_Friday",
+      "igdb": "https://www.igdb.com/games/1979-revolution-black-friday",
+      "steam": "https://store.steampowered.com/app/388320",
+      "mobygames": "https://www.mobygames.com/game/78276"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "1979 Revolution screenshot 11.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:1979_Revolution_screenshot_11.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "1979 Revolution screenshot 13.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:1979_Revolution_screenshot_13.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "1979 Revolution screenshot 05.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:1979_Revolution_screenshot_05.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "1979 Revolution game logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:1979_Revolution_game_logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q24514682",
+    "title": "Dead by Daylight",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 74.54,
+    "confidence": "high",
+    "critic_score": 72.0,
+    "steam_reviews": 931926,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q24514682",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dead_by_Daylight",
+      "igdb": "https://www.igdb.com/games/dead-by-daylight",
+      "steam": "https://store.steampowered.com/app/381210",
+      "mobygames": "https://www.mobygames.com/game/80324"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dead by Daylight Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dead_by_Daylight_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22683400",
+    "title": "Agatha Christie: The ABC Murders",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 73.26,
+    "confidence": "high",
+    "critic_score": 68.0,
+    "steam_reviews": 3100,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22683400",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie%3A_The_ABC_Murders_%282016_video_game%29",
+      "igdb": "https://www.igdb.com/games/agatha-christie-the-abc-murders--1",
+      "steam": "https://store.steampowered.com/app/374900",
+      "mobygames": "https://www.mobygames.com/game/79679"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q36690866",
+    "title": "99Vidas",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 71.79,
+    "confidence": "high",
+    "critic_score": 67.0,
+    "steam_reviews": 655,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q36690866",
+      "wikipedia": "https://en.wikipedia.org/wiki/99Vidas",
+      "igdb": "https://www.igdb.com/games/99vidas",
+      "steam": "https://store.steampowered.com/app/557040",
+      "mobygames": "https://www.mobygames.com/game/87490"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22674069",
+    "title": "Adventures of Mana",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 66.0,
+    "confidence": "low",
+    "critic_score": 66.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22674069",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventures_of_Mana",
+      "igdb": "https://www.igdb.com/games/adventures-of-mana",
+      "mobygames": "https://www.mobygames.com/game/82865"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q27915103",
+    "title": "Akiba's Beat",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 57.5,
+    "confidence": "medium",
+    "critic_score": 57.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q27915103",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akiba%27s_Beat",
+      "igdb": "https://www.igdb.com/games/akibas-beat",
+      "mobygames": "https://www.mobygames.com/game/88709"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

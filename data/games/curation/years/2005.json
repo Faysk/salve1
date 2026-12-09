@@ -1,0 +1,1891 @@
+[
+  {
+    "id": "Q275950",
+    "title": "Resident Evil 4",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.55,
+    "confidence": "medium",
+    "critic_score": 89.75,
+    "steam_reviews": 100314,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q184372",
+        "name": "Zeebo"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q275950",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_4",
+      "igdb": "https://www.igdb.com/games/resident-evil-4",
+      "steam": "https://store.steampowered.com/app/254700",
+      "mobygames": "https://www.mobygames.com/game/16373"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Resident Evil 4 - Quick time event.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Resident_Evil_4_-_Quick_time_event.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q817369",
+    "title": "God of War",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 95.5,
+    "confidence": "low",
+    "critic_score": 95.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q817369",
+      "wikipedia": "https://en.wikipedia.org/wiki/God_of_War_%282005_video_game%29",
+      "igdb": "https://www.igdb.com/games/god-of-war",
+      "mobygames": "https://www.mobygames.com/game/17344"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "God of War Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:God_of_War_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q846051",
+    "title": "Shadow of the Colossus",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 91.0,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q846051",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
+      "mobygames": "https://www.mobygames.com/game/19875"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Shadow of the Colossus logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Shadow_of_the_Colossus_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q220365",
+    "title": "Need for Speed: Most Wanted",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 86.0,
+    "confidence": "medium",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q220365",
+      "wikipedia": "https://en.wikipedia.org/wiki/Need_for_Speed%3A_Most_Wanted_%282005_video_game%29",
+      "igdb": "https://www.igdb.com/games/need-for-speed-most-wanted",
+      "mobygames": "https://www.mobygames.com/game/20125"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Need for speed.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Need_for_speed.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q116578",
+    "title": "Guitar Hero",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116578",
+      "wikipedia": "https://en.wikipedia.org/wiki/Guitar_Hero_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/guitar-hero",
+      "mobygames": "https://www.mobygames.com/game/19812"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Guitar hero logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Guitar_hero_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q206653",
+    "title": "Battlefield 2",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 86.95,
+    "confidence": "medium",
+    "critic_score": 86.95,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q206653",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battlefield_2",
+      "igdb": "https://www.igdb.com/games/battlefield-2",
+      "mobygames": "https://www.mobygames.com/game/18194"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Battlefield 2 logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Battlefield_2_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1277009",
+    "title": "Psychonauts",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.85,
+    "confidence": "medium",
+    "critic_score": 88.14,
+    "steam_reviews": 19439,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1277009",
+      "wikipedia": "https://en.wikipedia.org/wiki/Psychonauts",
+      "igdb": "https://www.igdb.com/games/psychonauts",
+      "steam": "https://store.steampowered.com/app/3830",
+      "mobygames": "https://www.mobygames.com/game/17451"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Psychonauts logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Psychonauts_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q306348",
+    "title": "Narcissu",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 95.84,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5527,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q306348",
+      "wikipedia": "https://en.wikipedia.org/wiki/Narcissu",
+      "igdb": "https://www.igdb.com/games/narcissu-1st-and-2nd",
+      "steam": "https://store.steampowered.com/app/264380",
+      "mobygames": "https://www.mobygames.com/game/19295"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Narcissu Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Narcissu_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q226865",
+    "title": "Fate",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 95.22,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4496,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q226865",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fate_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/fate",
+      "steam": "https://store.steampowered.com/app/246840",
+      "mobygames": "https://www.mobygames.com/game/22176"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6366036",
+    "title": "Kao the Kangaroo Round 2",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 93.03,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7974,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6366036",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kao_the_Kangaroo%3A_Round_2",
+      "igdb": "https://www.igdb.com/games/kao-the-kangaroo-round-2",
+      "steam": "https://store.steampowered.com/app/1048540",
+      "mobygames": "https://www.mobygames.com/game/16023"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1045397",
+    "title": "Day of Defeat: Source",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.77,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 23769,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1045397",
+      "wikipedia": "https://en.wikipedia.org/wiki/Day_of_Defeat%3A_Source",
+      "igdb": "https://www.igdb.com/games/day-of-defeat-source",
+      "steam": "https://store.steampowered.com/app/300",
+      "mobygames": "https://www.mobygames.com/game/20104"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2599945",
+    "title": "Fable: The Lost Chapters",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.25,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 8360,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182933",
+        "name": "x86"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2599945",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fable%3A_The_Lost_Chapters",
+      "igdb": "https://www.igdb.com/games/fable-the-lost-chapters",
+      "steam": "https://store.steampowered.com/app/204030",
+      "mobygames": "https://www.mobygames.com/game/19218"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q533304",
+    "title": "Tom Clancy's Splinter Cell: Chaos Theory",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.95,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 5884,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q336434",
+        "name": "N-Gage"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q533304",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_Splinter_Cell%3A_Chaos_Theory",
+      "igdb": "https://www.igdb.com/games/tom-clancy-s-splinter-cell-chaos-theory",
+      "steam": "https://store.steampowered.com/app/13570"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q817163",
+    "title": "F.E.A.R.",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.66,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": 19748,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q817163",
+      "wikipedia": "https://en.wikipedia.org/wiki/F.E.A.R._%28video_game%29",
+      "igdb": "https://www.igdb.com/games/f-e-a-r",
+      "steam": "https://store.steampowered.com/app/21090",
+      "mobygames": "https://www.mobygames.com/game/19787"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "F.E.A.R. logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:F.E.A.R._logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5118429",
+    "title": "Chuzzle",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.0,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1630,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5118429",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chuzzle",
+      "steam": "https://store.steampowered.com/app/3310",
+      "mobygames": "https://www.mobygames.com/game/17906"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q8017341",
+    "title": "Ys: The Oath in Felghana",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 93.59,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2150,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q8017341",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ys%3A_The_Oath_in_Felghana",
+      "igdb": "https://www.igdb.com/games/ys-the-oath-in-felghana",
+      "steam": "https://store.steampowered.com/app/207320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1052488",
+    "title": "Tekken 5",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1052488",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tekken_5",
+      "igdb": "https://www.igdb.com/games/tekken-5",
+      "mobygames": "https://www.mobygames.com/game/17104"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q310422",
+    "title": "RFactor",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 91.38,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 897,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q310422",
+      "wikipedia": "https://en.wikipedia.org/wiki/RFactor",
+      "igdb": "https://www.igdb.com/games/rfactor",
+      "steam": "https://store.steampowered.com/app/339790",
+      "mobygames": "https://www.mobygames.com/game/39380"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q922110",
+    "title": "Tomoyo After: It's a Wonderful Life",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 90.58,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 776,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q922110",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tomoyo_After%3A_It%27s_a_Wonderful_Life",
+      "igdb": "https://www.igdb.com/games/tomoyo-after-its-a-wonderful-life",
+      "steam": "https://store.steampowered.com/app/462990",
+      "mobygames": "https://www.mobygames.com/game/52366"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1327449",
+    "title": "Fahrenheit",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1327449",
+      "wikipedia": "https://en.wikipedia.org/wiki/Indigo_Prophecy",
+      "igdb": "https://www.igdb.com/games/indigo-prophecy",
+      "steam": "https://store.steampowered.com/app/9740",
+      "mobygames": "https://www.mobygames.com/game/19212"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2377",
+    "title": "Civilization IV",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.7,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 3712,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2377",
+      "wikipedia": "https://en.wikipedia.org/wiki/Civilization_IV",
+      "igdb": "https://www.igdb.com/games/sid-meier-s-civilization-iv",
+      "steam": "https://store.steampowered.com/app/3900",
+      "mobygames": "https://www.mobygames.com/game/19710"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2647594",
+    "title": "Final Fantasy VII",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.32,
+    "confidence": "low",
+    "critic_score": 89.32,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2647594",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_%28NES_video_game%29",
+      "igdb": "https://www.igdb.com/games/final-fantasy-vii--1",
+      "mobygames": "https://www.mobygames.com/game/50351"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q835522",
+    "title": "GT Legends",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.31,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": 347,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q835522",
+      "wikipedia": "https://en.wikipedia.org/wiki/GT_Legends",
+      "igdb": "https://www.igdb.com/games/gt-legends",
+      "steam": "https://store.steampowered.com/app/44690",
+      "mobygames": "https://www.mobygames.com/game/21281"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3483842",
+    "title": "Silent Hunter III",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.2,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 2641,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3483842",
+      "wikipedia": "https://en.wikipedia.org/wiki/Silent_Hunter_III",
+      "igdb": "https://www.igdb.com/games/silent-hunter-iii",
+      "steam": "https://store.steampowered.com/app/15210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2918410",
+    "title": "Guild Wars",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.12,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 3775,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2918410",
+      "wikipedia": "https://en.wikipedia.org/wiki/Guild_Wars_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/guild-wars"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1991104",
+    "title": "Pro Evolution Soccer 5",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1991104",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pro_Evolution_Soccer_5"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q210298",
+    "title": "Call of Duty 2",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.52,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 11809,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q210298",
+      "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty_2",
+      "igdb": "https://www.igdb.com/games/call-of-duty-2",
+      "steam": "https://store.steampowered.com/app/2630",
+      "mobygames": "https://www.mobygames.com/game/20150"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q862542",
+    "title": "Star Wars: Republic Commando",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.74,
+    "confidence": "high",
+    "critic_score": 72.5,
+    "steam_reviews": 17270,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q862542",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_Republic_Commando",
+      "igdb": "https://www.igdb.com/games/star-wars-republic-commando",
+      "steam": "https://store.steampowered.com/app/6000",
+      "mobygames": "https://www.mobygames.com/game/17003"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1087397",
+    "title": "Serious Sam II",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.57,
+    "confidence": "medium",
+    "critic_score": 76.0,
+    "steam_reviews": 14430,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1087397",
+      "wikipedia": "https://en.wikipedia.org/wiki/Serious_Sam_II",
+      "igdb": "https://www.igdb.com/games/serious-sam-ii",
+      "steam": "https://store.steampowered.com/app/204340",
+      "mobygames": "https://www.mobygames.com/game/19973"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q54865",
+    "title": "Star Wars: Battlefront II",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.83,
+    "confidence": "medium",
+    "critic_score": 70.0,
+    "steam_reviews": 54392,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q54865",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_Battlefront_II_%282005_video_game%29",
+      "igdb": "https://www.igdb.com/games/star-wars-battlefront-ii",
+      "steam": "https://store.steampowered.com/app/6060",
+      "mobygames": "https://www.mobygames.com/game/21218"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Logo Star Wars Battlefront II.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logo_Star_Wars_Battlefront_II.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q34869",
+    "title": "Age of Empires III",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 73.0,
+    "confidence": "low",
+    "critic_score": 73.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q21207",
+        "name": "Windows Mobile"
+      },
+      {
+        "id": "Q336434",
+        "name": "N-Gage"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q34869",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Empires_III",
+      "igdb": "https://www.igdb.com/games/age-of-empires-iii",
+      "steam": "https://store.steampowered.com/app/105450",
+      "mobygames": "https://www.mobygames.com/game/20272"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Age of Empires III logo.gif",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Age_of_Empires_III_logo.gif",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2533543",
+    "title": "Agatha Christie: And Then There Were None",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 71.0,
+    "confidence": "low",
+    "critic_score": 71.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2533543",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie%3A_And_Then_There_Were_None",
+      "igdb": "https://www.igdb.com/games/agatha-christie-and-then-there-were-none",
+      "steam": "https://store.steampowered.com/app/39600",
+      "mobygames": "https://www.mobygames.com/game/19864"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2708028",
+    "title": "Sniper Elite",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 69.89,
+    "confidence": "medium",
+    "critic_score": 66.0,
+    "steam_reviews": 4258,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2708028",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sniper_Elite_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/sniper-elite",
+      "steam": "https://store.steampowered.com/app/3700"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q379807",
+    "title": "Advent Rising",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 69.8,
+    "confidence": "medium",
+    "critic_score": 65.0,
+    "steam_reviews": 593,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q751046",
+        "name": "IBM PC compatible"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q379807",
+      "wikipedia": "https://en.wikipedia.org/wiki/Advent_Rising",
+      "igdb": "https://www.igdb.com/games/advent-rising",
+      "steam": "https://store.steampowered.com/app/3800",
+      "mobygames": "https://www.mobygames.com/game/18822"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q484233",
+    "title": "Dungeon Fighter Online",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 60.26,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5738,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q484233",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dungeon_Fighter_Online",
+      "igdb": "https://www.igdb.com/games/dungeon-fighter-online",
+      "steam": "https://store.steampowered.com/app/495910"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1709153",
+    "title": "7 Sins",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 40.0,
+    "confidence": "low",
+    "critic_score": 40.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1709153",
+      "wikipedia": "https://en.wikipedia.org/wiki/7_Sins_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/7-sins",
+      "mobygames": "https://www.mobygames.com/game/19221"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2308021",
+    "title": "50 Cent: Bulletproof",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2308021",
+      "wikipedia": "https://en.wikipedia.org/wiki/50_Cent%3A_Bulletproof",
+      "igdb": "https://www.igdb.com/games/50-cent-bulletproof",
+      "mobygames": "https://www.mobygames.com/game/20457"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2340376",
+    "title": "Advance Wars: Dual Strike",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2340376",
+      "wikipedia": "https://en.wikipedia.org/wiki/Advance_Wars%3A_Dual_Strike",
+      "igdb": "https://www.igdb.com/games/advance-wars-dual-strike",
+      "mobygames": "https://www.mobygames.com/game/19271"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4545875",
+    "title": "10,000 Bullets",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4545875",
+      "wikipedia": "https://en.wikipedia.org/wiki/10%2C000_Bullets",
+      "igdb": "https://www.igdb.com/games/10000-bullets",
+      "mobygames": "https://www.mobygames.com/game/61899"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4672963",
+    "title": "Ace Combat Advance",
+    "year": 2005,
+    "source_year": 2005,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4672963",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Combat_Advance",
+      "igdb": "https://www.igdb.com/games/ace-combat-advance",
+      "mobygames": "https://www.mobygames.com/game/30757"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

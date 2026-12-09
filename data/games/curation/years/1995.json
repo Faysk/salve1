@@ -1,0 +1,1981 @@
+[
+  {
+    "id": "Q761815",
+    "title": "Chrono Trigger",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 88.15,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 13756,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q761815",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+      "igdb": "https://www.igdb.com/games/chrono-trigger",
+      "steam": "https://store.steampowered.com/app/613830"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Chrono Trigger Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Chrono_Trigger_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q13219473",
+    "title": "Rayman",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q1898891",
+        "name": "DSiWare"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q13219473",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rayman_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/rayman"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Rayman Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rayman_Logo.png",
+        "license_code": "cc0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q868523",
+    "title": "Command & Conquer",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 83.69,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": 477,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q868523",
+      "wikipedia": "https://en.wikipedia.org/wiki/Command_%26_Conquer_%281995_video_game%29",
+      "igdb": "https://www.igdb.com/games/command-conquer",
+      "steam": "https://store.steampowered.com/app/2229830",
+      "mobygames": "https://www.mobygames.com/game/338"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "C&C-TD.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:C%26C-TD.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q286205",
+    "title": "Wipeout",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q762020",
+        "name": "Xperia Play"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q286205",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wipeout_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/wipeout",
+      "mobygames": "https://www.mobygames.com/game/4205"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1045765",
+    "title": "Super Mario World 2: Yoshi's Island",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q30827691",
+        "name": "Super NES Classic Edition"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1045765",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yoshi%27s_Island",
+      "igdb": "https://www.igdb.com/games/super-mario-world-2-yoshi-s-island",
+      "mobygames": "https://www.mobygames.com/game/6602"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q278771",
+    "title": "Worms",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality",
+      "retro_reference"
+    ],
+    "quality_score": 88.96,
+    "confidence": "medium",
+    "critic_score": 93.0,
+    "steam_reviews": 717,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q650601",
+        "name": "Atari Jaguar"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q278771",
+      "wikipedia": "https://en.wikipedia.org/wiki/Worms_%281995_video_game%29",
+      "igdb": "https://www.igdb.com/games/worms",
+      "steam": "https://store.steampowered.com/app/70640"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4356382",
+    "title": "Ultima Underworld II: Labyrinth of Worlds",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4356382",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ultima_Underworld_II%3A_Labyrinth_of_Worlds",
+      "igdb": "https://www.igdb.com/games/ultima-underworld-ii-labyrinth-of-worlds",
+      "steam": "https://store.steampowered.com/app/3067590",
+      "mobygames": "https://www.mobygames.com/game/691"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Ultima-Underworld-2-logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ultima-Underworld-2-logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q589359",
+    "title": "Tekken 2",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q442891",
+        "name": "Namco System 11"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q589359",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tekken_2"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Tekken 2 logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tekken_2_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1411498",
+    "title": "The Dig",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.53,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1291,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1411498",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Dig_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-dig",
+      "steam": "https://store.steampowered.com/app/6040",
+      "mobygames": "https://www.mobygames.com/game/354"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q864309",
+    "title": "BioForge",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 91.0,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q864309",
+      "wikipedia": "https://en.wikipedia.org/wiki/BioForge",
+      "igdb": "https://www.igdb.com/games/bioforge",
+      "mobygames": "https://www.mobygames.com/game/561"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1543280",
+    "title": "Theme Park",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1047516",
+        "name": "Sega CD/Mega CD"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q471094",
+        "name": "Amiga 1200"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q695161",
+        "name": "Amiga CD32"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1543280",
+      "wikipedia": "https://en.wikipedia.org/wiki/Theme_Park_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/theme-park"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Themepark.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Themepark.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5322953",
+    "title": "EF2000",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5322953",
+      "wikipedia": "https://en.wikipedia.org/wiki/EF2000_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/super-ef2000",
+      "mobygames": "https://www.mobygames.com/game/4478"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q282941",
+    "title": "Fade to Black",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 89.0,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q282941",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fade_to_Black_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/fade-to-black",
+      "mobygames": "https://www.mobygames.com/game/3015"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1079765",
+    "title": "Caesar II",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1079765",
+      "wikipedia": "https://en.wikipedia.org/wiki/Caesar_II",
+      "igdb": "https://www.igdb.com/games/caesar-ii",
+      "mobygames": "https://www.mobygames.com/game/1588"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q950846",
+    "title": "Crusader: No Remorse",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q950846",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crusader%3A_No_Remorse",
+      "igdb": "https://www.igdb.com/games/crusader-no-remorse",
+      "steam": "https://store.steampowered.com/app/3066890"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3147102",
+    "title": "I Have No Mouth, and I Must Scream",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 84.08,
+    "confidence": "medium",
+    "critic_score": 81.0,
+    "steam_reviews": 4136,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3147102",
+      "wikipedia": "https://en.wikipedia.org/wiki/I_Have_No_Mouth%2C_and_I_Must_Scream_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/i-have-no-mouth-and-i-must-scream",
+      "steam": "https://store.steampowered.com/app/245390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2466882",
+    "title": "Alone in the Dark 3",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 83.87,
+    "confidence": "low",
+    "critic_score": 91.0,
+    "steam_reviews": 144,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2466882",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_3",
+      "igdb": "https://www.igdb.com/games/alone-in-the-dark-3",
+      "steam": "https://store.steampowered.com/app/548900",
+      "mobygames": "https://www.mobygames.com/game/908"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q966207",
+    "title": "X-COM: Terror from the Deep",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 83.52,
+    "confidence": "medium",
+    "critic_score": 79.0,
+    "steam_reviews": 950,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q966207",
+      "wikipedia": "https://en.wikipedia.org/wiki/X-COM%3A_Terror_from_the_Deep",
+      "igdb": "https://www.igdb.com/games/x-com-terror-from-the-deep",
+      "steam": "https://store.steampowered.com/app/7650",
+      "mobygames": "https://www.mobygames.com/game/543"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q385812",
+    "title": "Prisoner of Ice",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 82.15,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": 149,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q385812",
+      "wikipedia": "https://en.wikipedia.org/wiki/Prisoner_of_Ice",
+      "igdb": "https://www.igdb.com/games/prisoner-of-ice",
+      "steam": "https://store.steampowered.com/app/359620",
+      "mobygames": "https://www.mobygames.com/game/376"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q588963",
+    "title": "Phantasmagoria",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 78.33,
+    "confidence": "medium",
+    "critic_score": 73.0,
+    "steam_reviews": 550,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q588963",
+      "wikipedia": "https://en.wikipedia.org/wiki/Phantasmagoria_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/phantasmagoria",
+      "steam": "https://store.steampowered.com/app/501990",
+      "mobygames": "https://www.mobygames.com/game/1164"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Sierra-Phantasmagoria.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sierra-Phantasmagoria.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Phantasmagoria 1 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Phantasmagoria_1_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4048413",
+    "title": "Romancing SaGa 3",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 76.61,
+    "confidence": "high",
+    "critic_score": 75.0,
+    "steam_reviews": 552,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4048413",
+      "wikipedia": "https://en.wikipedia.org/wiki/Romancing_SaGa_3",
+      "steam": "https://store.steampowered.com/app/952540",
+      "mobygames": "https://www.mobygames.com/game/9339"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15912394",
+    "title": "Xuan-Yuan Sword: Dance of the Maple Leaves",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 93.42,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 345,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15912394",
+      "igdb": "https://www.igdb.com/games/xuan-yuan-sword-dance-of-the-maple-leaves",
+      "steam": "https://store.steampowered.com/app/1508750"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2641836",
+    "title": "Marathon 2: Durandal",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.91,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 431,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q15015195",
+        "name": "Apple Pippin"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2641836",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marathon_2%3A_Durandal",
+      "igdb": "https://www.igdb.com/games/marathon-2-durandal",
+      "steam": "https://store.steampowered.com/app/2398490",
+      "mobygames": "https://www.mobygames.com/game/906"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2525826",
+    "title": "The Beast Within: A Gabriel Knight Mystery",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.88,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 320,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2525826",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Beast_Within%3A_A_Gabriel_Knight_Mystery",
+      "igdb": "https://www.igdb.com/games/the-beast-within-a-gabriel-knight-mystery",
+      "steam": "https://store.steampowered.com/app/496760",
+      "mobygames": "https://www.mobygames.com/game/118"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1636069",
+    "title": "Wing Commander III: Heart of the Tiger",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.0,
+    "confidence": "low",
+    "critic_score": 87.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1636069",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wing_Commander_III%3A_Heart_of_the_Tiger",
+      "igdb": "https://www.igdb.com/games/wing-commander-iii-heart-of-the-tiger",
+      "steam": "https://store.steampowered.com/app/2008740",
+      "mobygames": "https://www.mobygames.com/game/826"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1200546",
+    "title": "Descent",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.08,
+    "confidence": "low",
+    "critic_score": 80.0,
+    "steam_reviews": 480,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1200546",
+      "wikipedia": "https://en.wikipedia.org/wiki/Descent_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/descent",
+      "steam": "https://store.steampowered.com/app/273570",
+      "mobygames": "https://www.mobygames.com/game/692"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Descent-logo1.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Descent-logo1.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1970781",
+    "title": "Jagged Alliance",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1970781",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jagged_Alliance_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/jagged-alliance",
+      "mobygames": "https://www.mobygames.com/game/1038"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3276872",
+    "title": "Magic Carpet 2",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3276872",
+      "wikipedia": "https://en.wikipedia.org/wiki/Magic_Carpet_2",
+      "igdb": "https://www.igdb.com/games/magic-carpet-2-the-netherworlds",
+      "mobygames": "https://www.mobygames.com/game/790"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1921686",
+    "title": "Meridian 59",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.58,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 396,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1921686",
+      "wikipedia": "https://en.wikipedia.org/wiki/Meridian_59",
+      "igdb": "https://www.igdb.com/games/meridian-59",
+      "steam": "https://store.steampowered.com/app/893390",
+      "mobygames": "https://www.mobygames.com/game/3977"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2823774",
+    "title": "Actua Soccer",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 82.0,
+    "confidence": "low",
+    "critic_score": 82.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2823774",
+      "wikipedia": "https://en.wikipedia.org/wiki/Actua_Soccer",
+      "igdb": "https://www.igdb.com/games/actua-soccer-club-edition",
+      "mobygames": "https://www.mobygames.com/game/1190"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4049623",
+    "title": "Slipstream 5000",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 74.86,
+    "confidence": "low",
+    "critic_score": 74.0,
+    "steam_reviews": 416,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4049623",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slipstream_5000",
+      "igdb": "https://www.igdb.com/games/slipstream-5000",
+      "steam": "https://store.steampowered.com/app/306350",
+      "mobygames": "https://www.mobygames.com/game/642"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2811822",
+    "title": "1944: Across the Rhine",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 69.0,
+    "confidence": "low",
+    "critic_score": 69.0,
+    "steam_reviews": 35,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2811822",
+      "wikipedia": "https://en.wikipedia.org/wiki/Across_the_Rhine",
+      "igdb": "https://www.igdb.com/games/across-the-rhine",
+      "steam": "https://store.steampowered.com/app/329620",
+      "mobygames": "https://www.mobygames.com/game/700"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2515712",
+    "title": "The 11th Hour",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 43.39,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 275,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2515712",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_11th_Hour_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-11th-hour",
+      "steam": "https://store.steampowered.com/app/255940",
+      "mobygames": "https://www.mobygames.com/game/567"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q139486822",
+    "title": "APBA presents: Baseball for Windows",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q139486822",
+      "wikipedia": "https://en.wikipedia.org/wiki/APBA_presents%3A_Baseball_for_Windows",
+      "mobygames": "https://www.mobygames.com/game/69504"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q22019758",
+    "title": "Al Unser Jr. Arcade Racing",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q22019758",
+      "wikipedia": "https://en.wikipedia.org/wiki/Al_Unser_Jr._Arcade_Racing",
+      "igdb": "https://www.igdb.com/games/al-unser-jr-arcade-racing",
+      "mobygames": "https://www.mobygames.com/game/2330"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2741882",
+    "title": "Addams Family Values",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2741882",
+      "wikipedia": "https://en.wikipedia.org/wiki/Addams_Family_Values_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/addams-family-values--1",
+      "mobygames": "https://www.mobygames.com/game/8934"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2813388",
+    "title": "19XX: The War Against Destiny",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2813388",
+      "wikipedia": "https://en.wikipedia.org/wiki/19XX%3A_The_War_Against_Destiny",
+      "igdb": "https://www.igdb.com/games/19xx-the-war-against-destiny",
+      "mobygames": "https://www.mobygames.com/game/63622"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q341091",
+    "title": "Achtung, die Kurve!",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q341091",
+      "wikipedia": "https://en.wikipedia.org/wiki/Achtung%2C_die_Kurve%21",
+      "igdb": "https://www.igdb.com/games/achtung-die-kurve",
+      "mobygames": "https://www.mobygames.com/game/41739"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4655811",
+    "title": "A Change in the Weather",
+    "year": 1995,
+    "source_year": 1995,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q135811",
+        "name": "Z-machine"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4655811",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Change_in_the_Weather",
+      "igdb": "https://www.igdb.com/games/a-change-in-the-weather",
+      "mobygames": "https://www.mobygames.com/game/152511"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

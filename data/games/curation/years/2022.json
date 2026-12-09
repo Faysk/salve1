@@ -1,0 +1,2046 @@
+[
+  {
+    "id": "Q64826862",
+    "title": "Elden Ring",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 94.25,
+    "confidence": "high",
+    "critic_score": 95.0,
+    "steam_reviews": 1173370,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q64826862",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elden_Ring",
+      "igdb": "https://www.igdb.com/games/elden-ring",
+      "steam": "https://store.steampowered.com/app/1245620",
+      "mobygames": "https://www.mobygames.com/game/174989"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Elden Ring logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Elden_Ring_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q99397916",
+    "title": "God of War Ragnarök",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 89.6,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 52318,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q99397916",
+      "wikipedia": "https://en.wikipedia.org/wiki/God_of_War_Ragnar%C3%B6k",
+      "igdb": "https://www.igdb.com/games/god-of-war-ragnarok",
+      "steam": "https://store.steampowered.com/app/2322010",
+      "mobygames": "https://www.mobygames.com/game/195074"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q96216443",
+    "title": "Horizon Forbidden West",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 87.96,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 31423,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96216443",
+      "wikipedia": "https://en.wikipedia.org/wiki/Horizon_Forbidden_West",
+      "igdb": "https://www.igdb.com/games/horizon-forbidden-west",
+      "steam": "https://store.steampowered.com/app/2420110",
+      "mobygames": "https://www.mobygames.com/game/178917"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Horizon Forbidden West logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Horizon_Forbidden_West_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q96247255",
+    "title": "Stray",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 88.68,
+    "confidence": "high",
+    "critic_score": 83.0,
+    "steam_reviews": 181421,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96247255",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stray_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/stray",
+      "steam": "https://store.steampowered.com/app/1332010"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Stray text-only logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Stray_text-only_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q108273566",
+    "title": "Cult of the Lamb",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 88.78,
+    "confidence": "high",
+    "critic_score": 84.0,
+    "steam_reviews": 133545,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q108273566",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cult_of_the_Lamb",
+      "igdb": "https://www.igdb.com/games/cult-of-the-lamb",
+      "steam": "https://store.steampowered.com/app/1313140"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "The Lamb costume from Cult of the Lamb at the WASD Gaming Expo, London - April 2024.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Lamb_costume_from_Cult_of_the_Lamb_at_the_WASD_Gaming_Expo,_London_-_April_2024.jpg",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q114995908",
+    "title": "Dave the Diver",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.38,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 167537,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q114995908",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dave_the_Diver",
+      "igdb": "https://www.igdb.com/games/dave-the-diver",
+      "steam": "https://store.steampowered.com/app/1868140"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122823906",
+    "title": "Seal World",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.22,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1255,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122823906",
+      "igdb": "https://www.igdb.com/games/seal-world",
+      "steam": "https://store.steampowered.com/app/1684410"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q117713313",
+    "title": "A Castle Full of Cats",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.06,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4564,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q117713313",
+      "igdb": "https://www.igdb.com/games/a-castle-full-of-cats",
+      "steam": "https://store.steampowered.com/app/2070550"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113098636",
+    "title": "HoloCure - Save the Fans!",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.97,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 41022,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113098636",
+      "wikipedia": "https://en.wikipedia.org/wiki/HoloCure_%E2%80%93_Save_the_Fans%21",
+      "igdb": "https://www.igdb.com/games/holocure-save-the-fans--1",
+      "steam": "https://store.steampowered.com/app/2420510",
+      "mobygames": "https://www.mobygames.com/game/187552"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122386746",
+    "title": "Dialtown: Phone Dating Sim",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.86,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2262,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122386746",
+      "igdb": "https://www.igdb.com/games/dialtown-phone-dating-sim",
+      "steam": "https://store.steampowered.com/app/1035990"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122384101",
+    "title": "The Upturned",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.73,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2736,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122384101",
+      "igdb": "https://www.igdb.com/games/the-upturned",
+      "steam": "https://store.steampowered.com/app/1717770",
+      "mobygames": "https://www.mobygames.com/game/192503"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122379631",
+    "title": "Aokana - Four Rhythms Across the Blue - EXTRA2",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.7,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2134,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122379631",
+      "igdb": "https://www.igdb.com/games/aokana-four-rhythms-across-the-blue-extra2",
+      "steam": "https://store.steampowered.com/app/2206340"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113458554",
+    "title": "A Building Full of Cats",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.66,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4546,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113458554",
+      "igdb": "https://www.igdb.com/games/a-building-full-of-cats",
+      "steam": "https://store.steampowered.com/app/1969080",
+      "mobygames": "https://www.mobygames.com/game/194394"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122169722",
+    "title": "Super Lesbian Animal RPG",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.6,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1976,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122169722",
+      "igdb": "https://www.igdb.com/games/super-lesbian-animal-rpg",
+      "steam": "https://store.steampowered.com/app/2124380",
+      "mobygames": "https://www.mobygames.com/game/196633"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116474289",
+    "title": "OneShot: World Machine Edition",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.44,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 5933,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116474289",
+      "igdb": "https://www.igdb.com/games/oneshot-world-machine-edition",
+      "steam": "https://store.steampowered.com/app/2915460"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q117713306",
+    "title": "Sudocats",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.19,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1857,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q117713306",
+      "igdb": "https://www.igdb.com/games/sudocats",
+      "steam": "https://store.steampowered.com/app/1725640",
+      "mobygames": "https://www.mobygames.com/game/194396"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q115184785",
+    "title": "A Taste of the Past",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 97.51,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1785,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q115184785",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Taste_of_the_Past",
+      "igdb": "https://www.igdb.com/games/a-taste-of-the-past",
+      "steam": "https://store.steampowered.com/app/1706930",
+      "mobygames": "https://www.mobygames.com/game/163488"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105552404",
+    "title": "Neon White",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.53,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 21110,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105552404",
+      "wikipedia": "https://en.wikipedia.org/wiki/Neon_White",
+      "igdb": "https://www.igdb.com/games/neon-white",
+      "steam": "https://store.steampowered.com/app/1533420"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113639269",
+    "title": "Freshly Frosted",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.2,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": 381,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113639269",
+      "igdb": "https://www.igdb.com/games/freshly-frosted",
+      "steam": "https://store.steampowered.com/app/1070790",
+      "mobygames": "https://www.mobygames.com/game/185823"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111513644",
+    "title": "The Stanley Parable: Ultra Deluxe",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.62,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 36415,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111513644",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Stanley_Parable%3A_Ultra_Deluxe",
+      "igdb": "https://www.igdb.com/games/the-stanley-parable-ultra-deluxe",
+      "steam": "https://store.steampowered.com/app/1703340"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Stanley Parable Ultra Deluxe - Release Date Press Kit - Transparent Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Stanley_Parable_Ultra_Deluxe_-_Release_Date_Press_Kit_-_Transparent_Logo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q114074941",
+    "title": "HYPER DEMON",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.01,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": 3406,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q114074941",
+      "igdb": "https://www.igdb.com/games/hyper-demon",
+      "steam": "https://store.steampowered.com/app/1743850",
+      "mobygames": "https://www.mobygames.com/game/191827"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135019092",
+    "title": "Rocketeer",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135019092",
+      "igdb": "https://www.igdb.com/games/rocketeer",
+      "steam": "https://store.steampowered.com/app/2087300"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111450410",
+    "title": "Norco",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.63,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 3323,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111450410",
+      "wikipedia": "https://en.wikipedia.org/wiki/Norco_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/norco",
+      "steam": "https://store.steampowered.com/app/1221250"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122824355",
+    "title": "Escape the Backrooms",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.55,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 172677,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122824355",
+      "wikipedia": "https://en.wikipedia.org/wiki/Escape_the_Backrooms",
+      "igdb": "https://www.igdb.com/games/escape-the-backrooms",
+      "steam": "https://store.steampowered.com/app/1943950"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110875814",
+    "title": "Xenoblade Chronicles 3",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110875814",
+      "wikipedia": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3",
+      "igdb": "https://www.igdb.com/games/xenoblade-chronicles-3",
+      "mobygames": "https://www.mobygames.com/game/188601"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q126697345",
+    "title": "Timemelters",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.78,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": 199,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q126697345",
+      "igdb": "https://www.igdb.com/games/timemelters",
+      "steam": "https://store.steampowered.com/app/1096140",
+      "mobygames": "https://www.mobygames.com/game/193336"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112190822",
+    "title": "Chained Echoes",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.88,
+    "confidence": "high",
+    "critic_score": 87.5,
+    "steam_reviews": 8313,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112190822",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chained_Echoes",
+      "igdb": "https://www.igdb.com/games/chained-echoes",
+      "steam": "https://store.steampowered.com/app/1229240",
+      "mobygames": "https://www.mobygames.com/game/195765"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111371070",
+    "title": "The Planet Crafter",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.22,
+    "confidence": "high",
+    "critic_score": 78.0,
+    "steam_reviews": 76203,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111371070",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Planet_Crafter",
+      "igdb": "https://www.igdb.com/games/planet-crafter",
+      "steam": "https://store.steampowered.com/app/1284190",
+      "mobygames": "https://www.mobygames.com/game/182136"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112055534",
+    "title": "V Rising",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.78,
+    "confidence": "high",
+    "critic_score": 82.0,
+    "steam_reviews": 138575,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112055534",
+      "wikipedia": "https://en.wikipedia.org/wiki/V_Rising",
+      "igdb": "https://www.igdb.com/games/v-rising",
+      "steam": "https://store.steampowered.com/app/1604030"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113377532",
+    "title": "The Last of Us Part I",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.12,
+    "confidence": "high",
+    "critic_score": 83.5,
+    "steam_reviews": 114627,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113377532",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_I",
+      "igdb": "https://www.igdb.com/games/the-last-of-us-part-i",
+      "steam": "https://store.steampowered.com/app/1888930"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Last of Us Part I logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Last_of_Us_Part_I_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q114770253",
+    "title": "Brotato",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 83.88,
+    "confidence": "medium",
+    "critic_score": 76.0,
+    "steam_reviews": 124911,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q114770253",
+      "wikipedia": "https://en.wikipedia.org/wiki/Brotato",
+      "igdb": "https://www.igdb.com/games/brotato",
+      "steam": "https://store.steampowered.com/app/1942280"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112274919",
+    "title": "20 Minutes Till Dawn",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 82.25,
+    "confidence": "medium",
+    "critic_score": 77.0,
+    "steam_reviews": 29219,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112274919",
+      "wikipedia": "https://en.wikipedia.org/wiki/20_Minutes_Till_Dawn",
+      "igdb": "https://www.igdb.com/games/20-minutes-till-dawn",
+      "steam": "https://store.steampowered.com/app/1966900",
+      "mobygames": "https://www.mobygames.com/game/186079"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q122825096",
+    "title": "Land of the Vikings",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 82.14,
+    "confidence": "medium",
+    "critic_score": 88.0,
+    "steam_reviews": 2277,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q122825096",
+      "igdb": "https://www.igdb.com/games/land-of-the-vikings",
+      "steam": "https://store.steampowered.com/app/1981570"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112075374",
+    "title": "Marvel Snap",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 81.66,
+    "confidence": "high",
+    "critic_score": 87.5,
+    "steam_reviews": 35615,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q64350339",
+        "name": "iPadOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112075374",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marvel_Snap",
+      "igdb": "https://www.igdb.com/games/marvel-snap",
+      "steam": "https://store.steampowered.com/app/1997040"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q105427208",
+    "title": "Total War: Warhammer III",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.66,
+    "confidence": "high",
+    "critic_score": 86.0,
+    "steam_reviews": 153665,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q105427208",
+      "wikipedia": "https://en.wikipedia.org/wiki/Total_War%3A_Warhammer_III",
+      "igdb": "https://www.igdb.com/games/total-war-warhammer-iii",
+      "steam": "https://store.steampowered.com/app/1142710"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Total War Warhammer III logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Total_War_Warhammer_III_logo.png",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111458005",
+    "title": "A Memoir Blue",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 78.34,
+    "confidence": "high",
+    "critic_score": 74.0,
+    "steam_reviews": 541,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111458005",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Memoir_Blue",
+      "igdb": "https://www.igdb.com/games/a-memoir-blue",
+      "steam": "https://store.steampowered.com/app/1497450",
+      "mobygames": "https://www.mobygames.com/game/182749"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55004330",
+    "title": "Dying Light 2 Stay Human",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.29,
+    "confidence": "high",
+    "critic_score": 78.0,
+    "steam_reviews": 223379,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55004330",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dying_Light_2",
+      "igdb": "https://www.igdb.com/games/dying-light-2-stay-human",
+      "steam": "https://store.steampowered.com/app/534380"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Dying Light 2 Stay Human.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dying_Light_2_Stay_Human.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q110619297",
+    "title": "Yu-Gi-Oh! Master Duel",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 75.19,
+    "confidence": "medium",
+    "critic_score": 78.0,
+    "steam_reviews": 103980,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110619297",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yu-Gi-Oh%21_Master_Duel",
+      "igdb": "https://www.igdb.com/games/yu-gi-oh-master-duel",
+      "steam": "https://store.steampowered.com/app/1449850"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q97704226",
+    "title": "Warhammer 40,000: Darktide",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 73.77,
+    "confidence": "high",
+    "critic_score": 75.0,
+    "steam_reviews": 142519,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q97704226",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warhammer_40%2C000%3A_Darktide",
+      "igdb": "https://www.igdb.com/games/warhammer-40000-darktide",
+      "steam": "https://store.steampowered.com/app/1361210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123170517",
+    "title": "Achilles: Legends Untold",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 72.35,
+    "confidence": "high",
+    "critic_score": 69.0,
+    "steam_reviews": 2792,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123170517",
+      "wikipedia": "https://en.wikipedia.org/wiki/Achilles%3A_Legends_Untold",
+      "igdb": "https://www.igdb.com/games/achilles-legends-untold",
+      "steam": "https://store.steampowered.com/app/1314000",
+      "mobygames": "https://www.mobygames.com/game/185427"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q111533616",
+    "title": "Stalzone",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 72.22,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 115258,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q111533616",
+      "igdb": "https://www.igdb.com/games/stalzone",
+      "steam": "https://store.steampowered.com/app/1818450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SClogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SClogo.png",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q113560727",
+    "title": "Ace Angler: Fishing Spirits",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 65.0,
+    "confidence": "low",
+    "critic_score": 65.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113560727",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Angler%3A_Fishing_Spirits",
+      "igdb": "https://www.igdb.com/games/ace-angler-fishing-spirits"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q73163646",
+    "title": "Overwatch",
+    "year": 2022,
+    "source_year": 2022,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 58.63,
+    "confidence": "high",
+    "critic_score": 76.0,
+    "steam_reviews": 434612,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q73163646",
+      "wikipedia": "https://en.wikipedia.org/wiki/Overwatch_%282023_video_game%29",
+      "igdb": "https://www.igdb.com/games/overwatch--1",
+      "steam": "https://store.steampowered.com/app/2357570",
+      "mobygames": "https://www.mobygames.com/game/192943"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Overwatch 2 - Junker Queen gameplay.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Overwatch_2_-_Junker_Queen_gameplay.jpg",
+        "license_code": "cc-by-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Overwatch 2 full logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Overwatch_2_full_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

@@ -1,0 +1,2032 @@
+[
+  {
+    "id": "Q753164",
+    "title": "Silent Hill",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q753164",
+      "wikipedia": "https://en.wikipedia.org/wiki/Silent_Hill_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/silent-hill"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Silent Hill 1999 ntsc logo.PNG",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Silent_Hill_1999_ntsc_logo.PNG",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q34852",
+    "title": "Age of Empires II: The Age of Kings",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "wiki_attention",
+      "retro_reference"
+    ],
+    "quality_score": 91.81,
+    "confidence": "low",
+    "critic_score": 91.81,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q34852",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Empires_II",
+      "igdb": "https://www.igdb.com/games/age-of-empires-ii-the-age-of-kings",
+      "mobygames": "https://www.mobygames.com/game/368"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Age of Empires 2 Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Age_of_Empires_2_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q627877",
+    "title": "Unreal Tournament",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q627877",
+      "wikipedia": "https://en.wikipedia.org/wiki/Unreal_Tournament",
+      "igdb": "https://www.igdb.com/games/unreal-tournament",
+      "steam": "https://store.steampowered.com/app/13240",
+      "mobygames": "https://www.mobygames.com/game/587"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Unreal Tournament PS2.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Unreal_Tournament_PS2.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2264782",
+    "title": "Tony Hawk's Pro Skater",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q336434",
+        "name": "N-Gage"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2264782",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater",
+      "igdb": "https://www.igdb.com/games/tony-hawk-s-pro-skater",
+      "mobygames": "https://www.mobygames.com/game/3567"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Tony Hawk's Pro Skater - logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tony_Hawk%27s_Pro_Skater_-_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1371495",
+    "title": "System Shock 2",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1371495",
+      "wikipedia": "https://en.wikipedia.org/wiki/System_Shock_2",
+      "igdb": "https://www.igdb.com/games/system-shock-2",
+      "steam": "https://store.steampowered.com/app/238210",
+      "mobygames": "https://www.mobygames.com/game/590"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "System Shock 2 Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:System_Shock_2_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q870981",
+    "title": "Super Smash Bros.",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q870981",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Smash_Bros._%28video_game%29",
+      "igdb": "https://www.igdb.com/games/super-smash-bros",
+      "mobygames": "https://www.mobygames.com/game/3546"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Nintendo 64 (26017220053).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Nintendo_64_(26017220053).jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q245006",
+    "title": "Final Fantasy VIII",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 82.64,
+    "confidence": "medium",
+    "critic_score": 79.0,
+    "steam_reviews": 9536,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q245006",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+      "igdb": "https://www.igdb.com/games/final-fantasy-viii",
+      "steam": "https://store.steampowered.com/app/39150",
+      "mobygames": "https://www.mobygames.com/game/1149"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Final Fantasy VIII wordmark.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VIII_wordmark.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q739784",
+    "title": "Resident Evil 3: Nemesis",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "retro_reference"
+    ],
+    "quality_score": 81.07,
+    "confidence": "medium",
+    "critic_score": 75.0,
+    "steam_reviews": 3003,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q739784",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis",
+      "igdb": "https://www.igdb.com/games/resident-evil-3-nemesis",
+      "steam": "https://store.steampowered.com/app/4249120"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "RE3Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:RE3Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q163628",
+    "title": "Counter-Strike",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 97.4,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 263647,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q163628",
+      "wikipedia": "https://en.wikipedia.org/wiki/Counter-Strike_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/counter-strike",
+      "steam": "https://store.steampowered.com/app/10",
+      "mobygames": "https://www.mobygames.com/game/165613"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Counter-Strike.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Counter-Strike.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1142527",
+    "title": "Tekken Tag Tournament",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 96.0,
+    "confidence": "low",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1142527",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tekken_Tag_Tournament",
+      "igdb": "https://www.igdb.com/games/tekken-tag-tournament",
+      "mobygames": "https://www.mobygames.com/game/3542"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q726545",
+    "title": "Quake III Arena",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 95.66,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4130,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q483318",
+        "name": "Symbian"
+      },
+      {
+        "id": "Q62563",
+        "name": "BeOS"
+      },
+      {
+        "id": "Q751046",
+        "name": "IBM PC compatible"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q726545",
+      "wikipedia": "https://en.wikipedia.org/wiki/Quake_III_Arena",
+      "igdb": "https://www.igdb.com/games/quake-iii-arena",
+      "steam": "https://store.steampowered.com/app/2200"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q953922",
+    "title": "Worms Armageddon",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 94.29,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 11020,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q953922",
+      "wikipedia": "https://en.wikipedia.org/wiki/Worms_Armageddon",
+      "igdb": "https://www.igdb.com/games/worms-armageddon",
+      "steam": "https://store.steampowered.com/app/217200",
+      "mobygames": "https://www.mobygames.com/game/633"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5800778",
+    "title": "RollerCoaster Tycoon",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 94.22,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 8388,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5800778",
+      "wikipedia": "https://en.wikipedia.org/wiki/RollerCoaster_Tycoon_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/rollercoaster-tycoon",
+      "steam": "https://store.steampowered.com/app/285310"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "RollerCoaster Tycoon logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:RollerCoaster_Tycoon_logo.svg",
+        "license_code": "cc0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2668802",
+    "title": "Sven Co-op",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 93.53,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 32642,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2668802",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sven_Co-op",
+      "igdb": "https://www.igdb.com/games/sven-co-op",
+      "steam": "https://store.steampowered.com/app/225840"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2451909",
+    "title": "Super Mario Bros. Deluxe",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 92.0,
+    "confidence": "low",
+    "critic_score": 92.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2451909",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Mario_Bros._Deluxe",
+      "igdb": "https://www.igdb.com/games/super-mario-bros-deluxe",
+      "mobygames": "https://www.mobygames.com/game/4378"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Super Mario Bros. Deluxe logo.webp",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros._Deluxe_logo.webp",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q717202",
+    "title": "Pharaoh",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.52,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2598,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q717202",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pharaoh_%28video_game%29",
+      "steam": "https://store.steampowered.com/app/564530"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3279171",
+    "title": "SNK vs. Capcom: The Match of the Millennium",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 84.12,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 207,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q1977455",
+        "name": "Neo Geo Pocket Color"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3279171",
+      "wikipedia": "https://en.wikipedia.org/wiki/SNK_vs._Capcom%3A_The_Match_of_the_Millennium",
+      "igdb": "https://www.igdb.com/games/snk-vs-capcom-the-match-of-the-millennium",
+      "steam": "https://store.steampowered.com/app/1575670",
+      "mobygames": "https://www.mobygames.com/game/18302"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2283875",
+    "title": "Heavy Gear II",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 81.0,
+    "confidence": "low",
+    "critic_score": 81.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2283875",
+      "wikipedia": "https://en.wikipedia.org/wiki/Heavy_Gear_II",
+      "igdb": "https://www.igdb.com/games/heavy-gear-ii",
+      "mobygames": "https://www.mobygames.com/game/1042"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1705294",
+    "title": "Pokémon Snap",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 78.0,
+    "confidence": "low",
+    "critic_score": 78.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1705294",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Snap",
+      "igdb": "https://www.igdb.com/games/pokemon-snap"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2041923",
+    "title": "Outcast",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 76.0,
+    "confidence": "low",
+    "critic_score": 76.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2041923",
+      "wikipedia": "https://en.wikipedia.org/wiki/Outcast_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/outcast",
+      "mobygames": "https://www.mobygames.com/game/358"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2274988",
+    "title": "Croc 2",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 75.0,
+    "confidence": "low",
+    "critic_score": 75.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2274988",
+      "wikipedia": "https://en.wikipedia.org/wiki/Croc_2",
+      "igdb": "https://www.igdb.com/games/croc-2",
+      "mobygames": "https://www.mobygames.com/game/2885"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2333604",
+    "title": "V-Rally 2",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 75.0,
+    "confidence": "low",
+    "critic_score": 75.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2333604",
+      "wikipedia": "https://en.wikipedia.org/wiki/V-Rally_2",
+      "igdb": "https://www.igdb.com/games/need-for-speed-v-rally-2--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1343613",
+    "title": "Garou: Mark of the Wolves",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.74,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1064,
+    "platforms": [
+      {
+        "id": "Q1054350",
+        "name": "Neo Geo"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1343613",
+      "wikipedia": "https://en.wikipedia.org/wiki/Garou%3A_Mark_of_the_Wolves",
+      "igdb": "https://www.igdb.com/games/garou-mark-of-the-wolves",
+      "steam": "https://store.steampowered.com/app/366240",
+      "mobygames": "https://www.mobygames.com/game/5467"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q743803",
+    "title": "Silver",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 92.48,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 924,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q743803",
+      "wikipedia": "https://en.wikipedia.org/wiki/Silver_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/silver",
+      "steam": "https://store.steampowered.com/app/606680",
+      "mobygames": "https://www.mobygames.com/game/1175"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1077080",
+    "title": "Dungeon Keeper 2",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 91.62,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1328,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1077080",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dungeon_Keeper_2",
+      "igdb": "https://www.igdb.com/games/dungeon-keeper-2",
+      "steam": "https://store.steampowered.com/app/2616460",
+      "mobygames": "https://www.mobygames.com/game/533"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1065861",
+    "title": "Re-Volt",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 90.03,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1534,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1065861",
+      "wikipedia": "https://en.wikipedia.org/wiki/Re-Volt",
+      "igdb": "https://www.igdb.com/games/re-volt",
+      "steam": "https://store.steampowered.com/app/287310"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q918194",
+    "title": "The Longest Journey",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.58,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2196,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q918194",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Longest_Journey_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/the-longest-journey",
+      "steam": "https://store.steampowered.com/app/6310"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "The Longest Journey-Arcadia-Map.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Longest_Journey-Arcadia-Map.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1072820",
+    "title": "Metal Slug X",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.68,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4030,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1072820",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Slug_X",
+      "igdb": "https://www.igdb.com/games/metal-slug-x",
+      "steam": "https://store.steampowered.com/app/312610",
+      "mobygames": "https://www.mobygames.com/game/4048"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1799621",
+    "title": "Team Fortress Classic",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.17,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 9321,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1799621",
+      "wikipedia": "https://en.wikipedia.org/wiki/Team_Fortress_Classic",
+      "igdb": "https://www.igdb.com/games/team-fortress-classic",
+      "steam": "https://store.steampowered.com/app/20",
+      "mobygames": "https://www.mobygames.com/game/1793"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1770108",
+    "title": "Aliens Versus Predator",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 87.02,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2847,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1770108",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aliens_Versus_Predator_%281999_video_game%29",
+      "igdb": "https://www.igdb.com/games/aliens-versus-predator-classic-2000",
+      "steam": "https://store.steampowered.com/app/3730",
+      "mobygames": "https://www.mobygames.com/game/1127"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q898171",
+    "title": "Gorky 17",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.77,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2195,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q898171",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gorky_17",
+      "igdb": "https://www.igdb.com/games/gorky-17",
+      "steam": "https://store.steampowered.com/app/253920",
+      "mobygames": "https://www.mobygames.com/game/2185"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1134845",
+    "title": "EverQuest",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 78.98,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2715,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1134845",
+      "wikipedia": "https://en.wikipedia.org/wiki/EverQuest",
+      "igdb": "https://www.igdb.com/games/everquest",
+      "steam": "https://store.steampowered.com/app/205710"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q137791545",
+    "title": "Milano's Odd Job Collection",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 78.1,
+    "confidence": "low",
+    "critic_score": 71.0,
+    "steam_reviews": 60,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q137791545",
+      "steam": "https://store.steampowered.com/app/3582980"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q392321",
+    "title": "Age of Wonders",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 77.64,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1058,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q392321",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Wonders",
+      "igdb": "https://www.igdb.com/games/age-of-wonders",
+      "steam": "https://store.steampowered.com/app/61500",
+      "mobygames": "https://www.mobygames.com/game/634"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55217",
+    "title": "Star Wars Episode I: Racer",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 75.24,
+    "confidence": "high",
+    "critic_score": 68.0,
+    "steam_reviews": 2418,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55217",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I%3A_Racer",
+      "igdb": "https://www.igdb.com/games/star-wars-episode-i-racer",
+      "steam": "https://store.steampowered.com/app/808910",
+      "mobygames": "https://www.mobygames.com/game/276"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1139272",
+    "title": "Crazy Taxi",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 69.0,
+    "confidence": "low",
+    "critic_score": 69.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1139272",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crazy_Taxi_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/crazy-taxi",
+      "steam": "https://store.steampowered.com/app/71230"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6412236",
+    "title": "King of Fighters R-2",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 69.0,
+    "confidence": "low",
+    "critic_score": 69.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q939881",
+        "name": "Neo Geo Pocket"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6412236",
+      "wikipedia": "https://en.wikipedia.org/wiki/King_of_Fighters_R-2",
+      "igdb": "https://www.igdb.com/games/king-of-fighters-r-2",
+      "mobygames": "https://www.mobygames.com/game/20139"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2699066",
+    "title": "40 Winks",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 62.5,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 60,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2699066",
+      "wikipedia": "https://en.wikipedia.org/wiki/40_Winks_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/40-winks",
+      "steam": "https://store.steampowered.com/app/778080",
+      "mobygames": "https://www.mobygames.com/game/10240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2444091",
+    "title": "Akuji the Heartless",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2444091",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akuji_the_Heartless",
+      "igdb": "https://www.igdb.com/games/akuji-the-heartless",
+      "mobygames": "https://www.mobygames.com/game/3892"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2818204",
+    "title": "70's Robot Anime Geppy-X",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2818204",
+      "wikipedia": "https://en.wikipedia.org/wiki/70%27s_Robot_Anime_Geppy-X",
+      "igdb": "https://www.igdb.com/games/70-s-robot-anime-geppy-x",
+      "mobygames": "https://www.mobygames.com/game/107792"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2821704",
+    "title": "Abomination: The Nemesis Project",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2821704",
+      "wikipedia": "https://en.wikipedia.org/wiki/Abomination%3A_The_Nemesis_Project",
+      "igdb": "https://www.igdb.com/games/abomination",
+      "mobygames": "https://www.mobygames.com/game/638"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2825591",
+    "title": "AeroWings",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2825591",
+      "wikipedia": "https://en.wikipedia.org/wiki/AeroWings",
+      "igdb": "https://www.igdb.com/games/aerowings",
+      "mobygames": "https://www.mobygames.com/game/10505"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4636305",
+    "title": "3D Ultra Lionel Traintown",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4636305",
+      "wikipedia": "https://en.wikipedia.org/wiki/3D_Ultra_Lionel_Traintown",
+      "mobygames": "https://www.mobygames.com/game/192264"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

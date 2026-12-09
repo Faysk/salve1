@@ -1,0 +1,1980 @@
+[
+  {
+    "id": "Q149106",
+    "title": "Grand Theft Auto III",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q149106",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_III",
+      "igdb": "https://www.igdb.com/games/grand-theft-auto-iii",
+      "steam": "https://store.steampowered.com/app/12100",
+      "mobygames": "https://www.mobygames.com/game/5189"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Grand Theft Auto III logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_III_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q276217",
+    "title": "Halo: Combat Evolved",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 82.0,
+    "confidence": "low",
+    "critic_score": 82.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q276217",
+      "wikipedia": "https://en.wikipedia.org/wiki/Halo%3A_Combat_Evolved",
+      "igdb": "https://www.igdb.com/games/halo-combat-evolved"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Halo Combat Evolved.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Halo_Combat_Evolved.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q907226",
+    "title": "Metal Gear Solid 2: Sons of Liberty",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q907226",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_2%3A_Sons_of_Liberty",
+      "igdb": "https://www.igdb.com/games/metal-gear-solid-2-sons-of-liberty"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Metal Gear Solid 2 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Metal_Gear_Solid_2_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1175156",
+    "title": "Max Payne",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 83.47,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 16065,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1175156",
+      "wikipedia": "https://en.wikipedia.org/wiki/Max_Payne_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/max-payne",
+      "steam": "https://store.steampowered.com/app/12140",
+      "mobygames": "https://www.mobygames.com/game/4529"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Max Payne Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Max_Payne_Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q752835",
+    "title": "Silent Hill 2",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q752835",
+      "wikipedia": "https://en.wikipedia.org/wiki/Silent_Hill_2",
+      "igdb": "https://www.igdb.com/games/silent-hill-2",
+      "mobygames": "https://www.mobygames.com/game/5870"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "SILENT HILL 2 LOGO (Alt.).svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SILENT_HILL_2_LOGO_(Alt.).svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1052131",
+    "title": "Super Smash Bros. Melee",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1052131",
+      "wikipedia": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee",
+      "igdb": "https://www.igdb.com/games/super-smash-bros-melee",
+      "mobygames": "https://www.mobygames.com/game/5575"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Super Smash Bros. Melee in a Gamecube.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Super_Smash_Bros._Melee_in_a_Gamecube.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q2387",
+    "title": "Commandos 2: Men of Courage",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 88.29,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 2845,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2387",
+      "wikipedia": "https://en.wikipedia.org/wiki/Commandos_2%3A_Men_of_Courage",
+      "igdb": "https://www.igdb.com/games/commandos-2-men-of-courage",
+      "steam": "https://store.steampowered.com/app/6830",
+      "mobygames": "https://www.mobygames.com/game/5181"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Commandos 2 Men of Courage logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Commandos_2_Men_of_Courage_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1187558",
+    "title": "Insaniquarium",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.74,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 6909,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1187558",
+      "wikipedia": "https://en.wikipedia.org/wiki/Insaniquarium",
+      "igdb": "https://www.igdb.com/games/insaniquarium-deluxe--1",
+      "steam": "https://store.steampowered.com/app/3320",
+      "mobygames": "https://www.mobygames.com/game/14779"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1658068",
+    "title": "Ikaruga",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_quality"
+    ],
+    "quality_score": 90.64,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 2388,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1658068",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ikaruga",
+      "igdb": "https://www.igdb.com/games/ikaruga",
+      "steam": "https://store.steampowered.com/app/253750",
+      "mobygames": "https://www.mobygames.com/game/7738"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2374",
+    "title": "Civilization III",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 89.37,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 7895,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2374",
+      "wikipedia": "https://en.wikipedia.org/wiki/Civilization_III",
+      "igdb": "https://www.igdb.com/games/sid-meier-s-civilization-iii",
+      "steam": "https://store.steampowered.com/app/3910",
+      "mobygames": "https://www.mobygames.com/game/5289"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1070984",
+    "title": "Sonic Adventure 2",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 89.24,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 28964,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1070984",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sonic_Adventure_2",
+      "igdb": "https://www.igdb.com/games/sonic-adventure-2",
+      "steam": "https://store.steampowered.com/app/213610",
+      "mobygames": "https://www.mobygames.com/game/4455"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q811001",
+    "title": "Battle Realms",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 86.53,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 4540,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q811001",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battle_Realms",
+      "steam": "https://store.steampowered.com/app/1025600",
+      "mobygames": "https://www.mobygames.com/game/5326"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1703254",
+    "title": "Uplink",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 90.41,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2440,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1703254",
+      "wikipedia": "https://en.wikipedia.org/wiki/Uplink_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/uplink",
+      "steam": "https://store.steampowered.com/app/1510"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Uplink-logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Uplink-logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1257652",
+    "title": "IL-2 Sturmovik",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1257652",
+      "wikipedia": "https://en.wikipedia.org/wiki/IL-2_Sturmovik_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/il-2-sturmovik",
+      "mobygames": "https://www.mobygames.com/game/5410"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "2001 IL-2 Sturmovik logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:2001_IL-2_Sturmovik_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q6578140",
+    "title": "Microsoft Flight Simulator 2002",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q6578140",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_Flight_Simulator_2002",
+      "igdb": "https://www.igdb.com/games/microsoft-flight-simulator-2002"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q880022",
+    "title": "Black & White",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 90.0,
+    "confidence": "low",
+    "critic_score": 90.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q880022",
+      "wikipedia": "https://en.wikipedia.org/wiki/Black_%26_White_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/black-white",
+      "mobygames": "https://www.mobygames.com/game/3598"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Black and White mono logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Black_and_White_mono_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2214542",
+    "title": "Hard Truck 2: King of the Road",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 89.87,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 928,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2214542",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hard_Truck_2%3A_King_of_the_Road",
+      "igdb": "https://www.igdb.com/games/hard-truck-2-king-of-the-road",
+      "steam": "https://store.steampowered.com/app/4487840",
+      "mobygames": "https://www.mobygames.com/game/19269"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2026848",
+    "title": "Wizardry 8",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 89.21,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1240,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2026848",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wizardry_8",
+      "igdb": "https://www.igdb.com/games/wizardry-8",
+      "steam": "https://store.steampowered.com/app/245450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3736493",
+    "title": "State of War",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 89.18,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 701,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3736493",
+      "wikipedia": "https://en.wikipedia.org/wiki/State_of_War_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/state-of-war",
+      "steam": "https://store.steampowered.com/app/748040",
+      "mobygames": "https://www.mobygames.com/game/28260"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q350820",
+    "title": "Diggles: The Myth of Fenris",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 88.89,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 655,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q350820",
+      "wikipedia": "https://en.wikipedia.org/wiki/Diggles%3A_The_Myth_of_Fenris",
+      "igdb": "https://www.igdb.com/games/diggles-the-myth-of-fenris",
+      "steam": "https://store.steampowered.com/app/1478650",
+      "mobygames": "https://www.mobygames.com/game/5104"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q15116822",
+    "title": "Tom Clancy's Ghost Recon",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.5,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 1727,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q15116822",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_Ghost_Recon_%282001_video_game%29",
+      "steam": "https://store.steampowered.com/app/15300",
+      "mobygames": "https://www.mobygames.com/game/5557"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q20420",
+    "title": "Empire Earth",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.07,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": 275,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q20420",
+      "wikipedia": "https://en.wikipedia.org/wiki/Empire_Earth_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/empire-earth-gold-edition",
+      "steam": "https://store.steampowered.com/app/254760",
+      "mobygames": "https://www.mobygames.com/game/5374"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q846549",
+    "title": "Stronghold",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 86.17,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 10526,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q846549",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stronghold_%282001_video_game%29",
+      "igdb": "https://www.igdb.com/games/stronghold",
+      "steam": "https://store.steampowered.com/app/40950",
+      "mobygames": "https://www.mobygames.com/game/5212"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1067092",
+    "title": "Runaway: A Road Adventure",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.85,
+    "confidence": "medium",
+    "critic_score": 92.0,
+    "steam_reviews": 797,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1067092",
+      "wikipedia": "https://en.wikipedia.org/wiki/Runaway%3A_A_Road_Adventure",
+      "igdb": "https://www.igdb.com/games/runaway-a-road-adventure",
+      "steam": "https://store.steampowered.com/app/7210"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Runaway 1 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Runaway_1_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q748317",
+    "title": "Return to Castle Wolfenstein",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.14,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 9397,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q748317",
+      "wikipedia": "https://en.wikipedia.org/wiki/Return_to_Castle_Wolfenstein",
+      "igdb": "https://www.igdb.com/games/return-to-castle-wolfenstein",
+      "steam": "https://store.steampowered.com/app/9010"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "RtCW-wordmark.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:RtCW-wordmark.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2420183",
+    "title": "FIFA Football 2002",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2420183",
+      "wikipedia": "https://en.wikipedia.org/wiki/FIFA_Football_2002",
+      "igdb": "https://www.igdb.com/games/fifa-soccer-2002",
+      "mobygames": "https://www.mobygames.com/game/5278"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3866294",
+    "title": "Moto Racer 3",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3866294",
+      "wikipedia": "https://en.wikipedia.org/wiki/Moto_Racer_3"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q486410",
+    "title": "Anarchy Online",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 83.31,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": 292,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q486410",
+      "wikipedia": "https://en.wikipedia.org/wiki/Anarchy_Online",
+      "igdb": "https://www.igdb.com/games/anarchy-online",
+      "steam": "https://store.steampowered.com/app/396280"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Anarchy Online Land Control Area.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Anarchy_Online_Land_Control_Area.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q187732",
+    "title": "RuneScape",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 81.67,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 27756,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q1713118",
+        "name": "Java platform"
+      },
+      {
+        "id": "Q193321",
+        "name": "Java virtual machine"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q187732",
+      "wikipedia": "https://en.wikipedia.org/wiki/RuneScape",
+      "igdb": "https://www.igdb.com/games/runescape",
+      "steam": "https://store.steampowered.com/app/1343400",
+      "mobygames": "https://www.mobygames.com/game/9192"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q948180",
+    "title": "Serious Sam: The First Encounter",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.22,
+    "confidence": "medium",
+    "critic_score": 70.0,
+    "steam_reviews": 3533,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q948180",
+      "wikipedia": "https://en.wikipedia.org/wiki/Serious_Sam%3A_The_First_Encounter",
+      "igdb": "https://www.igdb.com/games/serious-sam-the-first-encounter",
+      "steam": "https://store.steampowered.com/app/41050"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q953953",
+    "title": "Operation Flashpoint: Cold War Crisis",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.13,
+    "confidence": "medium",
+    "critic_score": 80.0,
+    "steam_reviews": 6482,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q953953",
+      "wikipedia": "https://en.wikipedia.org/wiki/Operation_Flashpoint%3A_Cold_War_Crisis",
+      "mobygames": "https://www.mobygames.com/game/3559"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2135987",
+    "title": "Red Faction",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.38,
+    "confidence": "medium",
+    "critic_score": 75.0,
+    "steam_reviews": 3020,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q336434",
+        "name": "N-Gage"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2135987",
+      "wikipedia": "https://en.wikipedia.org/wiki/Red_Faction_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/red-faction",
+      "steam": "https://store.steampowered.com/app/20530",
+      "mobygames": "https://www.mobygames.com/game/4194"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Red faction 1 logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Red_faction_1_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q767456",
+    "title": "Gothic",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 74.2,
+    "confidence": "medium",
+    "critic_score": 62.0,
+    "steam_reviews": 18474,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q767456",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gothic_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/gothic",
+      "steam": "https://store.steampowered.com/app/65540"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q995874",
+    "title": "Fallout Tactics: Brotherhood of Steel",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 73.53,
+    "confidence": "medium",
+    "critic_score": 70.0,
+    "steam_reviews": 2968,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q995874",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fallout_Tactics%3A_Brotherhood_of_Steel",
+      "igdb": "https://www.igdb.com/games/fallout-tactics-brotherhood-of-steel",
+      "steam": "https://store.steampowered.com/app/38420",
+      "mobygames": "https://www.mobygames.com/game/3552"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Fallout Tactics Brotherhood of Steel logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Fallout_Tactics_Brotherhood_of_Steel_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4157593",
+    "title": "Etherlords",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 68.92,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": 239,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4157593",
+      "igdb": "https://www.igdb.com/games/etherlords",
+      "steam": "https://store.steampowered.com/app/270770",
+      "mobygames": "https://www.mobygames.com/game/5546"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4691907",
+    "title": "Age of Sail II",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 60.0,
+    "confidence": "low",
+    "critic_score": 60.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4691907",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Sail_II",
+      "igdb": "https://www.igdb.com/games/age-of-sail-ii",
+      "mobygames": "https://www.mobygames.com/game/3251"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2571698",
+    "title": "World War II Online",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 51.11,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3811,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2571698",
+      "wikipedia": "https://en.wikipedia.org/wiki/World_War_II_Online",
+      "igdb": "https://www.igdb.com/games/wwii-online",
+      "steam": "https://store.steampowered.com/app/251950",
+      "mobygames": "https://www.mobygames.com/game/4297"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1118490",
+    "title": "Aidyn Chronicles: The First Mage",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1118490",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aidyn_Chronicles%3A_The_First_Mage",
+      "igdb": "https://www.igdb.com/games/aidyn-chronicles-the-first-mage",
+      "mobygames": "https://www.mobygames.com/game/8444"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q16150667",
+    "title": "Alcatraz: Prison Escape",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q16150667",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alcatraz%3A_Prison_Escape",
+      "igdb": "https://www.igdb.com/games/alcatraz-prison-escape",
+      "mobygames": "https://www.mobygames.com/game/5685"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2818679",
+    "title": "911 Fire Rescue",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2818679",
+      "wikipedia": "https://en.wikipedia.org/wiki/911_Fire_Rescue",
+      "igdb": "https://www.igdb.com/games/911-fire-rescue",
+      "mobygames": "https://www.mobygames.com/game/25948"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2828173",
+    "title": "AirBlade",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2828173",
+      "wikipedia": "https://en.wikipedia.org/wiki/AirBlade",
+      "igdb": "https://www.igdb.com/games/airblade",
+      "mobygames": "https://www.mobygames.com/game/40807"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "AirBlade logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:AirBlade_logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3020592",
+    "title": "AirForce Delta Storm",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3020592",
+      "wikipedia": "https://en.wikipedia.org/wiki/AirForce_Delta_Storm",
+      "igdb": "https://www.igdb.com/games/airforce-delta-storm",
+      "mobygames": "https://www.mobygames.com/game/25249"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4677120",
+    "title": "Action Man: Search for Base X",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4677120",
+      "wikipedia": "https://en.wikipedia.org/wiki/Action_Man%3A_Search_for_Base_X",
+      "igdb": "https://www.igdb.com/games/action-man-search-for-base-x",
+      "mobygames": "https://www.mobygames.com/game/39033"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4698162",
+    "title": "Air Ranger: Rescue Helicopter",
+    "year": 2001,
+    "source_year": 2001,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4698162",
+      "wikipedia": "https://en.wikipedia.org/wiki/Air_Ranger%3A_Rescue_Helicopter",
+      "igdb": "https://www.igdb.com/games/air-ranger-rescue-helicopter",
+      "mobygames": "https://www.mobygames.com/game/72699"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

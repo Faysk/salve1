@@ -1,0 +1,1971 @@
+[
+  {
+    "id": "Q636219",
+    "title": "Gears of War",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q636219",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gears_of_War_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/gears-of-war"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q735613",
+    "title": "The Legend of Zelda: Twilight Princess",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q19605735",
+        "name": "Nvidia Shield TV"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q735613",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Twilight_Princess",
+      "mobygames": "https://www.mobygames.com/game/25103"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "The Legend of Zelda Twilight Princess.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_Twilight_Princess.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q822849",
+    "title": "Bully",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 84.41,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 43014,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q17623231",
+        "name": "Shield Tablet"
+      },
+      {
+        "id": "Q19605735",
+        "name": "Nvidia Shield TV"
+      },
+      {
+        "id": "Q27076301",
+        "name": "Shield Portable"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q822849",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bully_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/bully",
+      "steam": "https://store.steampowered.com/app/12200",
+      "mobygames": "https://www.mobygames.com/game/25437"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Bully-Logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bully-Logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Canis Canem Edit logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Canis_Canem_Edit_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q327594",
+    "title": "Final Fantasy XII",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q327594",
+      "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_XII",
+      "igdb": "https://www.igdb.com/games/final-fantasy-xii",
+      "mobygames": "https://www.mobygames.com/game/21692"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Final Fantasy XII wordmark.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_XII_wordmark.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q71936",
+    "title": "Wii Sports",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q71936",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wii_Sports",
+      "igdb": "https://www.igdb.com/games/wii-sports",
+      "mobygames": "https://www.mobygames.com/game/25099"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Duo playing Wii Sports.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Duo_playing_Wii_Sports.jpg",
+        "license_code": "cc-by-sa-2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Wii Sports logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Wii_Sports_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q49607",
+    "title": "The Elder Scrolls IV: Oblivion",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 92.59,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": 53391,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q17517",
+        "name": "mobile phone"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q49607",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_IV%3A_Oblivion",
+      "igdb": "https://www.igdb.com/games/the-elder-scrolls-iv-oblivion",
+      "steam": "https://store.steampowered.com/app/22330",
+      "mobygames": "https://www.mobygames.com/game/21735"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Oblivionlogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Oblivionlogo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q500851",
+    "title": "Company of Heroes",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 91.65,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 19062,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_steam_apps"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q500851",
+      "wikipedia": "https://en.wikipedia.org/wiki/Company_of_Heroes_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/company-of-heroes"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q629626",
+    "title": "Medieval II: Total War",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 89.84,
+    "confidence": "medium",
+    "critic_score": 86.0,
+    "steam_reviews": 36942,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q629626",
+      "wikipedia": "https://en.wikipedia.org/wiki/Medieval_II%3A_Total_War",
+      "igdb": "https://www.igdb.com/games/medieval-ii-total-war",
+      "steam": "https://store.steampowered.com/app/4700"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Medieval 2 Total War-Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Medieval_2_Total_War-Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q837923",
+    "title": "Garry's Mod",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 96.89,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1278882,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q837923",
+      "wikipedia": "https://en.wikipedia.org/wiki/Garry%27s_Mod",
+      "igdb": "https://www.igdb.com/games/garry-s-mod",
+      "steam": "https://store.steampowered.com/app/4000",
+      "mobygames": "https://www.mobygames.com/game/36258"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Garry's Mod logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Garry%27s_Mod_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q239889",
+    "title": "Hitman: Blood Money",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 89.21,
+    "confidence": "medium",
+    "critic_score": 86.0,
+    "steam_reviews": 16299,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q239889",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hitman%3A_Blood_Money",
+      "igdb": "https://www.igdb.com/games/hitman-blood-money",
+      "steam": "https://store.steampowered.com/app/6860",
+      "mobygames": "https://www.mobygames.com/game/22576"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1995146",
+    "title": "Microsoft Flight Simulator X",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 86.25,
+    "confidence": "medium",
+    "critic_score": 86.0,
+    "steam_reviews": 26651,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1995146",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_Flight_Simulator_X",
+      "igdb": "https://www.igdb.com/games/microsoft-flight-simulator-x",
+      "steam": "https://store.steampowered.com/app/314160"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Flight-simulator-x-logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Flight-simulator-x-logo.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q665785",
+    "title": "Tomb Raider: Legend",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 86.02,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 6205,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q665785",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tomb_Raider%3A_Legend",
+      "igdb": "https://www.igdb.com/games/tomb-raider-legend",
+      "steam": "https://store.steampowered.com/app/7000",
+      "mobygames": "https://www.mobygames.com/game/21999"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q5441239",
+    "title": "Feeding Frenzy 2",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 96.83,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2816,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q5441239",
+      "wikipedia": "https://en.wikipedia.org/wiki/Feeding_Frenzy_2",
+      "igdb": "https://www.igdb.com/games/feeding-frenzy-2-shipwreck-showdown",
+      "steam": "https://store.steampowered.com/app/3390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q3868778",
+    "title": "Muv-Luv Alternative",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 95.74,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3849,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3868778",
+      "igdb": "https://www.igdb.com/games/muv-luv-alternative",
+      "steam": "https://store.steampowered.com/app/802890"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55593400",
+    "title": "Sengoku Rance",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 94.83,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 947,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55593400",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sengoku_Rance",
+      "igdb": "https://www.igdb.com/games/sengoku-rance",
+      "steam": "https://store.steampowered.com/app/3867170",
+      "mobygames": "https://www.mobygames.com/game/47615"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2459400",
+    "title": "Jeanne d'Arc",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2459400",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jeanne_d%27Arc_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/jeanne-darc",
+      "mobygames": "https://www.mobygames.com/game/36099"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124065386",
+    "title": "EMERGENCY 4 Deluxe",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 93.13,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2092,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124065386",
+      "steam": "https://store.steampowered.com/app/757210",
+      "mobygames": "https://www.mobygames.com/game/107593"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1002698",
+    "title": "Romance of the Three Kingdoms XI",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 92.32,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 4170,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1002698",
+      "wikipedia": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_XI",
+      "igdb": "https://www.igdb.com/games/romance-of-the-three-kingdoms-xi",
+      "steam": "https://store.steampowered.com/app/628070",
+      "mobygames": "https://www.mobygames.com/game/39918"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q613298",
+    "title": "Cars",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 90.76,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2944,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q613298",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cars_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/cars",
+      "steam": "https://store.steampowered.com/app/331160"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1355158",
+    "title": "FlatOut 2",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.75,
+    "confidence": "medium",
+    "critic_score": 84.0,
+    "steam_reviews": 22522,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1355158",
+      "wikipedia": "https://en.wikipedia.org/wiki/FlatOut_2",
+      "igdb": "https://www.igdb.com/games/flatout-2",
+      "steam": "https://store.steampowered.com/app/2990"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2636258",
+    "title": "Toribash",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 88.29,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 16851,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2636258",
+      "wikipedia": "https://en.wikipedia.org/wiki/Toribash",
+      "igdb": "https://www.igdb.com/games/toribash",
+      "steam": "https://store.steampowered.com/app/248570"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2450773",
+    "title": "Top Spin 2",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.0,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2450773",
+      "wikipedia": "https://en.wikipedia.org/wiki/Top_Spin_2",
+      "igdb": "https://www.igdb.com/games/top-spin-2",
+      "mobygames": "https://www.mobygames.com/game/22184"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q629577",
+    "title": "Neverwinter Nights 2",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q43627",
+        "name": "Mac operating system"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q629577",
+      "wikipedia": "https://en.wikipedia.org/wiki/Neverwinter_Nights_2",
+      "steam": "https://store.steampowered.com/app/2760",
+      "mobygames": "https://www.mobygames.com/game/24735"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q913218",
+    "title": "Viva Piñata",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 86.0,
+    "confidence": "low",
+    "critic_score": 86.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q913218",
+      "wikipedia": "https://en.wikipedia.org/wiki/Viva_Pi%C3%B1ata_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/viva-pinata",
+      "mobygames": "https://www.mobygames.com/game/25261"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Viva World's Largest Pinata.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Viva_World%27s_Largest_Pinata.jpg",
+        "license_code": "cc-by-sa-2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q909788",
+    "title": "Dreamfall: The Longest Journey",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.87,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": 1244,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q909788",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dreamfall%3A_The_Longest_Journey",
+      "steam": "https://store.steampowered.com/app/6300",
+      "mobygames": "https://www.mobygames.com/game/22143"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1145336",
+    "title": "Dead Rising",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 85.08,
+    "confidence": "medium",
+    "critic_score": 83.0,
+    "steam_reviews": 7320,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q16338",
+        "name": "personal computer"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1145336",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dead_Rising_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/dead-rising",
+      "steam": "https://store.steampowered.com/app/427190"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "E3 2006 Dead Rising booth.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:E3_2006_Dead_Rising_booth.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q18951",
+    "title": "Half-Life 2: Episode One",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q18951",
+      "wikipedia": "https://en.wikipedia.org/wiki/Half-Life_2%3A_Episode_One",
+      "igdb": "https://www.igdb.com/games/half-life-2-episode-one",
+      "steam": "https://store.steampowered.com/app/380",
+      "mobygames": "https://www.mobygames.com/game/22688"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Half-Life Episode 1 Logo inverted.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Half-Life_Episode_1_Logo_inverted.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q250989",
+    "title": "TOCA Race Driver 3",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 85.0,
+    "confidence": "low",
+    "critic_score": 85.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q75687",
+        "name": "Mac"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q250989",
+      "wikipedia": "https://en.wikipedia.org/wiki/TOCA_Race_Driver_3",
+      "igdb": "https://www.igdb.com/games/toca-race-driver-3",
+      "mobygames": "https://www.mobygames.com/game/23413"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q588328",
+    "title": "Dark Messiah of Might and Magic",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.92,
+    "confidence": "medium",
+    "critic_score": 81.0,
+    "steam_reviews": 11882,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q588328",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dark_Messiah_of_Might_and_Magic",
+      "igdb": "https://www.igdb.com/games/dark-messiah-of-might-and-magic",
+      "steam": "https://store.steampowered.com/app/2100",
+      "mobygames": "https://www.mobygames.com/game/24996"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q55315",
+    "title": "Star Wars: Empire at War",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 84.69,
+    "confidence": "medium",
+    "critic_score": 76.0,
+    "steam_reviews": 43534,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q55315",
+      "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_Empire_at_War",
+      "igdb": "https://www.igdb.com/games/star-wars-empire-at-war",
+      "steam": "https://store.steampowered.com/app/32470",
+      "mobygames": "https://www.mobygames.com/game/21299"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "EmpireAtWarLogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:EmpireAtWarLogo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1837199",
+    "title": "Galactic Civilizations II: Dread Lords",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 82.92,
+    "confidence": "medium",
+    "critic_score": 87.0,
+    "steam_reviews": 1717,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1837199",
+      "wikipedia": "https://en.wikipedia.org/wiki/Galactic_Civilizations_II%3A_Dread_Lords",
+      "igdb": "https://www.igdb.com/games/galactic-civilizations-ii-dread-lords",
+      "steam": "https://store.steampowered.com/app/202200",
+      "mobygames": "https://www.mobygames.com/game/22179"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q738909",
+    "title": "Gothic 3",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 77.01,
+    "confidence": "medium",
+    "critic_score": 74.0,
+    "steam_reviews": 12562,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q738909",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gothic_3",
+      "igdb": "https://www.igdb.com/games/gothic-3",
+      "steam": "https://store.steampowered.com/app/39500",
+      "mobygames": "https://www.mobygames.com/game/24456"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1196795",
+    "title": "Dungeons & Dragons Online",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 75.92,
+    "confidence": "medium",
+    "critic_score": 79.0,
+    "steam_reviews": 8044,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1196795",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_Online",
+      "igdb": "https://www.igdb.com/games/dungeons-and-dragons-online",
+      "steam": "https://store.steampowered.com/app/206480"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2352386",
+    "title": "Agatha Christie: Murder on the Orient Express",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 61.0,
+    "confidence": "low",
+    "critic_score": 61.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2352386",
+      "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie%3A_Murder_on_the_Orient_Express",
+      "igdb": "https://www.igdb.com/games/agatha-christie-murder-on-the-orient-express",
+      "steam": "https://store.steampowered.com/app/39620",
+      "mobygames": "https://www.mobygames.com/game/25472"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1138744",
+    "title": "2006 FIFA World Cup",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 57.0,
+    "confidence": "low",
+    "critic_score": 57.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1138744",
+      "wikipedia": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_%28video_game%29",
+      "mobygames": "https://www.mobygames.com/game/22292"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1074108",
+    "title": "25 to Life",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 51.0,
+    "confidence": "low",
+    "critic_score": 51.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1074108",
+      "wikipedia": "https://en.wikipedia.org/wiki/25_to_Life",
+      "igdb": "https://www.igdb.com/games/25-to-life",
+      "mobygames": "https://www.mobygames.com/game/22727"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1188554",
+    "title": "Age of Empires: The Age of Kings",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1188554",
+      "wikipedia": "https://en.wikipedia.org/wiki/Age_of_Empires%3A_The_Age_of_Kings",
+      "igdb": "https://www.igdb.com/games/age-of-empires-the-age-of-kings",
+      "mobygames": "https://www.mobygames.com/game/21473"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q217241",
+    "title": "24: The Game",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q217241",
+      "wikipedia": "https://en.wikipedia.org/wiki/24%3A_The_Game",
+      "igdb": "https://www.igdb.com/games/24-the-game",
+      "mobygames": "https://www.mobygames.com/game/22084"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2629197",
+    "title": "Ace Combat Zero: The Belkan War",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2629197",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Combat_Zero%3A_The_Belkan_War",
+      "igdb": "https://www.igdb.com/games/ace-combat-zero-the-belkan-war",
+      "steam": "https://store.steampowered.com/app/5370600",
+      "mobygames": "https://www.mobygames.com/game/27651"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Ace Combat Zero- The Belkan War logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ace_Combat_Zero-_The_Belkan_War_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q339957",
+    "title": "Ace Combat X: Skies of Deception",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q339957",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Combat_X%3A_Skies_of_Deception",
+      "igdb": "https://www.igdb.com/games/ace-combat-x-skies-of-deception",
+      "mobygames": "https://www.mobygames.com/game/29881"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Ace Combat X Skies of Deception logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ace_Combat_X_Skies_of_Deception_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q4654952",
+    "title": "ATV Offroad Fury 4",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q4654952",
+      "wikipedia": "https://en.wikipedia.org/wiki/ATV_Offroad_Fury_4",
+      "igdb": "https://www.igdb.com/games/atv-offroad-fury-4",
+      "mobygames": "https://www.mobygames.com/game/41685"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

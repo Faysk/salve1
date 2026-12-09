@@ -1,0 +1,1725 @@
+[
+  {
+    "id": "Q124983920",
+    "title": "Resident Evil Requiem",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 92.18,
+    "confidence": "high",
+    "critic_score": 89.5,
+    "steam_reviews": 208098,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124983920",
+      "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_Requiem",
+      "igdb": "https://www.igdb.com/games/resident-evil-requiem",
+      "steam": "https://store.steampowered.com/app/3764200"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Resident Evil Requiem gameplay.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Resident_Evil_Requiem_gameplay.jpg",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Resident Evil Requiem logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Resident_Evil_Requiem_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q123698935",
+    "title": "Big Walk",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.56,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 62863,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123698935",
+      "wikipedia": "https://en.wikipedia.org/wiki/Big_Walk",
+      "igdb": "https://www.igdb.com/games/big-walk",
+      "steam": "https://store.steampowered.com/app/1478500"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q118645482",
+    "title": "Phantom Blade Zero",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 91.25,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 265979,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q118645482",
+      "wikipedia": "https://en.wikipedia.org/wiki/Phantom_Blade_Zero",
+      "igdb": "https://www.igdb.com/games/phantom-blade-zero",
+      "steam": "https://store.steampowered.com/app/4115450"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q116030507",
+    "title": "Mewgenics",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.3,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 72721,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q116030507",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mewgenics",
+      "igdb": "https://www.igdb.com/games/mewgenics",
+      "steam": "https://store.steampowered.com/app/686060"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Mewgenics logo black with shadow.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mewgenics_logo_black_with_shadow.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q136148940",
+    "title": "Forza Horizon 6",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 87.14,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 117995,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "multiple_release_years",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q136148940",
+      "wikipedia": "https://en.wikipedia.org/wiki/Forza_Horizon_6",
+      "igdb": "https://www.igdb.com/games/forza-horizon-6",
+      "steam": "https://store.steampowered.com/app/2483190"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Forza Horizon 6 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Forza_Horizon_6_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135058236",
+    "title": "Creature Kitchen",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.56,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 12129,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135058236",
+      "igdb": "https://www.igdb.com/games/creature-kitchen",
+      "steam": "https://store.steampowered.com/app/3097300",
+      "mobygames": "https://www.mobygames.com/game/255149"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142313037",
+    "title": "20 More, Somehow Even Smaller, Mazes",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.53,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2947,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142313037",
+      "igdb": "https://www.igdb.com/games/20-more-somehow-even-smaller-mazes",
+      "steam": "https://store.steampowered.com/app/4428890"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142220176",
+    "title": "Milki Delivery",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.41,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1344,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142220176",
+      "steam": "https://store.steampowered.com/app/4259360",
+      "mobygames": "https://www.mobygames.com/game/273400"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135023021",
+    "title": "The Mermaid Mask",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.19,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 3201,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [
+      "imprecise_date",
+      "current_year_release_unconfirmed"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135023021",
+      "igdb": "https://www.igdb.com/games/the-mermaid-mask--1",
+      "steam": "https://store.steampowered.com/app/1696770"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142313134",
+    "title": "Mesmalie",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.04,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1546,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142313134",
+      "igdb": "https://www.igdb.com/games/mesmalie",
+      "steam": "https://store.steampowered.com/app/3534790"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135045711",
+    "title": "Endacopia",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 99.03,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 10744,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135045711",
+      "wikipedia": "https://en.wikipedia.org/wiki/Endacopia",
+      "igdb": "https://www.igdb.com/games/endacopia",
+      "steam": "https://store.steampowered.com/app/2684630"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135077436",
+    "title": "Funi Raccoon Game",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.9,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2260,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135077436",
+      "wikipedia": "https://en.wikipedia.org/wiki/Funi_Raccoon_Game",
+      "igdb": "https://www.igdb.com/games/funi-raccoon-game--1",
+      "steam": "https://store.steampowered.com/app/3599690"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142313152",
+    "title": "Selkie's Salvage&Co.",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.79,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1721,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142313152",
+      "igdb": "https://www.igdb.com/games/selkies-salvage-and-co",
+      "steam": "https://store.steampowered.com/app/4984870"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q140135016",
+    "title": "Pronoun Palace",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.67,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1554,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q140135016",
+      "igdb": "https://www.igdb.com/games/pronoun-palace",
+      "steam": "https://store.steampowered.com/app/3618850"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142313302",
+    "title": "Our Brief Eternity",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_quality"
+    ],
+    "quality_score": 98.59,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1045,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142313302",
+      "igdb": "https://www.igdb.com/games/our-brief-eternity",
+      "steam": "https://store.steampowered.com/app/4169820"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q23648408",
+    "title": "Grand Theft Auto VI",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 98.0,
+    "confidence": "medium",
+    "critic_score": 98.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23648408",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+      "igdb": "https://www.igdb.com/games/grand-theft-auto-vi",
+      "mobygames": "https://www.mobygames.com/game/244405"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Grand Theft Auto VI logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_VI_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q141185921",
+    "title": "How to Fish",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 96.04,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 116529,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q141185921",
+      "igdb": "https://www.igdb.com/games/how-to-fish",
+      "steam": "https://store.steampowered.com/app/4001890"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q140140365",
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 96.0,
+    "confidence": "medium",
+    "critic_score": 96.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q140140365",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time_%282026_video_game%29",
+      "igdb": "https://www.igdb.com/games/the-legend-of-zelda-ocarina-of-time--1"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135024282",
+    "title": "Mythmatch",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 93.82,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": 142,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135024282",
+      "igdb": "https://www.igdb.com/games/mythmatch",
+      "steam": "https://store.steampowered.com/app/1778050"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135019414",
+    "title": "Lost and Found Co.",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 92.8,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 3740,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135019414",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lost_and_Found_Co.",
+      "igdb": "https://www.igdb.com/games/lost-and-found-co",
+      "steam": "https://store.steampowered.com/app/2101390",
+      "mobygames": "https://www.mobygames.com/game/256476"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q135030872",
+    "title": "Hermit and Pig",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.95,
+    "confidence": "low",
+    "critic_score": 89.0,
+    "steam_reviews": 201,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q135030872",
+      "igdb": "https://www.igdb.com/games/hermit-and-pig",
+      "steam": "https://store.steampowered.com/app/2408350"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q124464991",
+    "title": "Subnautica 2",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 91.59,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 146659,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q124464991",
+      "wikipedia": "https://en.wikipedia.org/wiki/Subnautica_2",
+      "igdb": "https://www.igdb.com/games/subnautica-2",
+      "steam": "https://store.steampowered.com/app/1962700",
+      "mobygames": "https://www.mobygames.com/game/256234"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Subnautica 2 Logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Subnautica_2_Logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q138298789",
+    "title": "Schrödinger's Call",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 91.49,
+    "confidence": "high",
+    "critic_score": 90.0,
+    "steam_reviews": 1414,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q138298789",
+      "wikipedia": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_Call",
+      "igdb": "https://www.igdb.com/games/schrodingers-call",
+      "steam": "https://store.steampowered.com/app/2090390"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q96240015",
+    "title": "Pragmata",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 90.24,
+    "confidence": "high",
+    "critic_score": 86.0,
+    "steam_reviews": 58519,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96240015",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pragmata",
+      "igdb": "https://www.igdb.com/games/pragmata",
+      "steam": "https://store.steampowered.com/app/3357650",
+      "mobygames": "https://www.mobygames.com/game/251832"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Pragmata cover.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pragmata_cover.jpg",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q140221884",
+    "title": "Meccha Chameleon",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 89.81,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 119234,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q140221884",
+      "wikipedia": "https://en.wikipedia.org/wiki/Meccha_Chameleon",
+      "igdb": "https://www.igdb.com/games/meccha-chameleon--1",
+      "steam": "https://store.steampowered.com/app/4704690"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q112228333",
+    "title": "Mina the Hollower",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.79,
+    "confidence": "high",
+    "critic_score": 91.0,
+    "steam_reviews": 8964,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112228333",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mina_the_Hollower",
+      "igdb": "https://www.igdb.com/games/mina-the-hollower",
+      "steam": "https://store.steampowered.com/app/1875580",
+      "mobygames": "https://www.mobygames.com/game/261399"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Mina the Hollower logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mina_the_Hollower_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q136231263",
+    "title": "Fire Emblem: Fortune's Weave",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q136231263",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fire_Emblem%3A_Fortune%27s_Weave",
+      "igdb": "https://www.igdb.com/games/fire-emblem-fortunes-weave"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Fire Emblem Fortune's Weave.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Fire_Emblem_Fortune%27s_Weave.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q136231470",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 89.0,
+    "confidence": "medium",
+    "critic_score": 89.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q136231470",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia",
+      "igdb": "https://www.igdb.com/games/pokemon-pokopia",
+      "mobygames": "https://www.mobygames.com/game/256226"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q137363885",
+    "title": "Ace Combat 8: Wings of Theve",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 88.28,
+    "confidence": "high",
+    "critic_score": 88.0,
+    "steam_reviews": 34367,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q137363885",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ace_Combat_8%3A_Wings_of_Theve",
+      "igdb": "https://www.igdb.com/games/ace-combat-8-wings-of-theve",
+      "steam": "https://store.steampowered.com/app/2288340"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Ace Combat 8 Wings of Theve logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ace_Combat_8_Wings_of_Theve_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q130723151",
+    "title": "AI2U - With You Til The End",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 87.35,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 2668,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q130723151",
+      "wikipedia": "https://en.wikipedia.org/wiki/AI2U%3A_With_You_%27Til_The_End",
+      "igdb": "https://www.igdb.com/games/ai2u-with-you-til-the-end",
+      "steam": "https://store.steampowered.com/app/2880730"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q85979990",
+    "title": "Crimson Desert",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 80.62,
+    "confidence": "high",
+    "critic_score": 78.0,
+    "steam_reviews": 196593,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q85979990",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crimson_Desert",
+      "igdb": "https://www.igdb.com/games/crimson-desert-enhanced--1",
+      "steam": "https://store.steampowered.com/app/3321460"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q118645622",
+    "title": "Marathon",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.23,
+    "confidence": "high",
+    "critic_score": 81.0,
+    "steam_reviews": 65332,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "no_english_title",
+      "imprecise_date",
+      "current_year_release_unconfirmed"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q118645622",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marathon_%282026_video_game%29",
+      "igdb": "https://www.igdb.com/games/marathon--2",
+      "steam": "https://store.steampowered.com/app/3065800"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Marathon logo (2025) - black color version.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Marathon_logo_(2025)_-_black_color_version.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q141136747",
+    "title": "A Storied Life: Tabitha",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 76.92,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 84,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q141136747",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Storied_Life%3A_Tabitha",
+      "steam": "https://store.steampowered.com/app/3749330",
+      "mobygames": "https://www.mobygames.com/game/259273"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q138023828",
+    "title": "Wardogs",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 70.56,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 222585,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "no_english_title"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q138023828",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wardogs",
+      "igdb": "https://www.igdb.com/games/wardogs",
+      "steam": "https://store.steampowered.com/app/1867240"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q133265961",
+    "title": "Aerial_Knight's Dropshot",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 69.0,
+    "confidence": "low",
+    "critic_score": 69.0,
+    "steam_reviews": 35,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q133265961",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aerial_Knight%27s_DropShot",
+      "igdb": "https://www.igdb.com/games/aerial-knights-dropshot",
+      "steam": "https://store.steampowered.com/app/3465190"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q125419457",
+    "title": "Slay the Spire 2",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 65.91,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 241966,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q125419457",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slay_the_Spire_II",
+      "igdb": "https://www.igdb.com/games/slay-the-spire-ii",
+      "steam": "https://store.steampowered.com/app/2868840"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q131697928",
+    "title": "1666: Amsterdam",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": 65.38,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1121,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q131697928",
+      "wikipedia": "https://en.wikipedia.org/wiki/1666%3A_Amsterdam",
+      "igdb": "https://www.igdb.com/games/1666-amsterdam",
+      "steam": "https://store.steampowered.com/app/3949550"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142311960",
+    "title": "TBH: Task Bar Hero",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 61.83,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 62877,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142311960",
+      "igdb": "https://www.igdb.com/games/tbh-task-bar-hero",
+      "steam": "https://store.steampowered.com/app/3678970"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q142311959",
+    "title": "Rob Run",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 49.98,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 168623,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q142311959",
+      "igdb": "https://www.igdb.com/games/rob-run",
+      "steam": "https://store.steampowered.com/app/4262460"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q127018470",
+    "title": ".45 Parabellum Bloodhound",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      }
+    ],
+    "flags": [
+      "imprecise_date",
+      "current_year_release_unconfirmed"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q127018470",
+      "wikipedia": "https://en.wikipedia.org/wiki/.45_Parabellum_Bloodhound",
+      "igdb": "https://www.igdb.com/games/dot-45-parabellum-bloodhound",
+      "steam": "https://store.steampowered.com/app/3014650",
+      "mobygames": "https://www.mobygames.com/game/244666"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q137999375",
+    "title": "A-Train9 Evolution",
+    "year": 2026,
+    "source_year": 2026,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "wiki_attention"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q122761124",
+        "name": "Nintendo Switch 2"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q137999375",
+      "wikipedia": "https://en.wikipedia.org/wiki/A-Train_9_Evolution"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  }
+]

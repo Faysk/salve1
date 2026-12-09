@@ -1,0 +1,56 @@
+1972|Pong
+1973|Space Race|Gotcha
+1974|Tank|Gran Trak 10|Maze War
+1975|Gun Fight|dnd
+1976|Breakout|Death Race|Night Driver|Colossal Cave Adventure
+1977|Combat|Space Wars|Zork|Air-Sea Battle
+1978|Space Invaders|Adventureland|Super Breakout|Atari Football
+1979|Asteroids|Galaxian|Lunar Lander|Adventure|Head On
+1980|Pac-Man|Missile Command|Centipede|Battlezone|Defender
+1981|Donkey Kong|Frogger|Galaga|Tempest|Wizardry|Ultima
+1982|Pitfall!|Q*bert|Dig Dug|Joust|Ms. Pac-Man|Tron
+1983|Mario Bros.|Dragon's Lair|Bomberman|Spy Hunter|Track & Field
+1984|Tetris|Elite|King's Quest|Excitebike|Duck Hunt|Karateka
+1985|Super Mario Bros.|Ghosts 'n Goblins|Gauntlet|Gradius|Commando|Ice Climber
+1986|The Legend of Zelda|Metroid|Castlevania|Out Run|Bubble Bobble|Dragon Quest
+1987|Mega Man|Final Fantasy|Contra|Street Fighter|Double Dragon|Metal Gear
+1988|Super Mario Bros. 3|Mega Man 2|Altered Beast|Ninja Gaiden
+1989|Prince of Persia|SimCity|Final Fight|Golden Axe|Super Mario Land|DuckTales
+1990|Super Mario World|F-Zero|The Secret of Monkey Island|Mega Man 3|Fire Emblem: Shadow Dragon and the Blade of Light
+1991|Sonic the Hedgehog|Street Fighter II|The Legend of Zelda: A Link to the Past|Another World|Lemmings|Civilization
+1992|Mortal Kombat|Sonic the Hedgehog 2|Wolfenstein 3D|Super Mario Kart|Dune II
+1993|Doom|Myst|Star Fox|The Legend of Zelda: Link's Awakening|Mortal Kombat II
+1994|Donkey Kong Country|Super Metroid|Final Fantasy VI|Tekken|Doom II|Warcraft: Orcs & Humans
+1995|Chrono Trigger|Rayman|Command & Conquer|EarthBound|Wipeout|Yoshi's Island
+1996|Super Mario 64|Resident Evil|Tomb Raider|Quake|Pokémon Red and Blue|Crash Bandicoot|Diablo
+1997|Final Fantasy VII|GoldenEye 007|Castlevania: Symphony of the Night|Grand Theft Auto|Age of Empires
+1998|Half-Life|The Legend of Zelda: Ocarina of Time|Metal Gear Solid|StarCraft|Resident Evil 2|Banjo-Kazooie|Grim Fandango
+1999|Silent Hill|Age of Empires II: The Age of Kings|Unreal Tournament|Tony Hawk's Pro Skater|System Shock 2|Super Smash Bros.
+2000|The Sims|Diablo II|Counter-Strike|Deus Ex|Final Fantasy IX|Perfect Dark
+2001|Grand Theft Auto III|Halo: Combat Evolved|Metal Gear Solid 2: Sons of Liberty|Max Payne|Silent Hill 2|Super Smash Bros. Melee
+2002|Grand Theft Auto: Vice City|The Elder Scrolls III: Morrowind|Warcraft III: Reign of Chaos|Metroid Prime|Kingdom Hearts|Mafia
+2003|Need for Speed: Underground|Call of Duty|Prince of Persia: The Sands of Time|Star Wars: Knights of the Old Republic|Max Payne 2: The Fall of Max Payne
+2004|Grand Theft Auto: San Andreas|Half-Life 2|World of Warcraft|Halo 2|Need for Speed: Underground 2|Metal Gear Solid 3: Snake Eater|Doom 3|Far Cry|The Sims 2|Burnout 3: Takedown
+2005|Resident Evil 4|God of War|Shadow of the Colossus|Need for Speed: Most Wanted|Guitar Hero|Battlefield 2
+2006|The Elder Scrolls IV: Oblivion|Gears of War|The Legend of Zelda: Twilight Princess|Bully|Final Fantasy XII|Wii Sports
+2007|BioShock|Call of Duty 4: Modern Warfare|Super Mario Galaxy|Portal|Mass Effect|Assassin's Creed|Crysis
+2008|Grand Theft Auto IV|Fallout 3|Left 4 Dead|Dead Space|Metal Gear Solid 4: Guns of the Patriots|Gears of War 2
+2009|Uncharted 2: Among Thieves|Batman: Arkham Asylum|Assassin's Creed II|Call of Duty: Modern Warfare 2|Left 4 Dead 2|Demon's Souls
+2010|Red Dead Redemption|Mass Effect 2|God of War III|Super Mario Galaxy 2|StarCraft II: Wings of Liberty|Fallout: New Vegas
+2011|The Elder Scrolls V: Skyrim|Minecraft|Dark Souls|Portal 2|Batman: Arkham City|Battlefield 3
+2012|Dishonored|Far Cry 3|Mass Effect 3|Journey|Borderlands 2|XCOM: Enemy Unknown
+2013|Grand Theft Auto V|The Last of Us|BioShock Infinite|Tomb Raider|Assassin's Creed IV: Black Flag|Dota 2
+2014|Dragon Age: Inquisition|Middle-earth: Shadow of Mordor|Mario Kart 8|Dark Souls II|Destiny|Alien: Isolation
+2015|The Witcher 3: Wild Hunt|Bloodborne|Metal Gear Solid V: The Phantom Pain|Fallout 4|Undertale|Rocket League
+2016|Overwatch|Doom|Uncharted 4: A Thief's End|Dark Souls III|Stardew Valley|Titanfall 2
+2017|The Legend of Zelda: Breath of the Wild|Super Mario Odyssey|Horizon Zero Dawn|NieR: Automata|Cuphead|Resident Evil 7: Biohazard|Fortnite
+2018|Red Dead Redemption 2|God of War|Marvel's Spider-Man|Celeste|Monster Hunter: World|Forza Horizon 4|Super Smash Bros. Ultimate|Detroit: Become Human
+2019|Sekiro: Shadows Die Twice|Death Stranding|Control|Disco Elysium|Resident Evil 2|Apex Legends
+2020|The Last of Us Part II|Ghost of Tsushima|Cyberpunk 2077|Hades|Animal Crossing: New Horizons|Doom Eternal
+2021|It Takes Two|Forza Horizon 5|Resident Evil Village|Psychonauts 2|Metroid Dread|Halo Infinite
+2022|Elden Ring|God of War Ragnarök|Horizon Forbidden West|Stray|Vampire Survivors|Cult of the Lamb
+2023|Baldur's Gate 3|The Legend of Zelda: Tears of the Kingdom|Alan Wake 2|Resident Evil 4|Super Mario Bros. Wonder|Starfield
+2024|Astro Bot|Balatro|Black Myth: Wukong|Final Fantasy VII Rebirth|Helldivers 2|Metaphor: ReFantazio
+2025|Clair Obscur: Expedition 33|Kingdom Come: Deliverance II|Death Stranding 2: On the Beach|Monster Hunter Wilds|Hollow Knight: Silksong
+2026|
+
