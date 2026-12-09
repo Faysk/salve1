@@ -98,3 +98,7 @@ Solicitação do proprietário (08/12/2026).
 ## v0.35 - Auditoria
 - 3888 IDs consultados, 4185 entradas adicionais com status (61,25%), 2648 restantes. 192 correcoes/avisos acumulados.
 - Nove ajustes de titulo/credito, regressao aprovada.
+
+## v0.36 - Primeira auditoria de metadados completa
+- 6487 IDs consultados; 6833 entradas adicionais com status: 6676 titulos compativeis, 121 sem gravacao, 36 em revisao. Nenhuma sem status.
+- Sorteio exclui pendencias de midia automaticamente, sem remover escolhas existentes. Status obrigatorio no carregamento e manifesto. Continuar revisao humana, validacao real e curadoria documental.

@@ -7,7 +7,7 @@ patch=json.loads((root/'public/media-overrides.json').read_text(encoding='utf-8'
 evidence=json.loads((root/'public/pool-evidence.json').read_text(encoding='utf-8'))
 assert sum(len(v['matches']) for v in evidence.values())==3730
 status=json.loads((root/'public/pool-media-status.json').read_text(encoding='utf-8'))
-assert sum(map(len,status.values()))>=1667
+assert sum(map(len,status.values()))==sum(map(len,pool.values()))
 assert sum(p.get('video','') is None for rows in patch.values() for p in rows.values())==sum(s=='no_recording' for y in status.values() for s in y.values())
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
@@ -23,9 +23,9 @@ with sync_playwright() as p:
         page.route('https://**/*',lambda route:route.abort())
         page.goto(url);page.wait_for_selector('.track')
         page.wait_for_function('Object.keys(poolEvidence).length===77 && Object.keys(poolMediaStatus).length===77')
-        r=page.evaluate("""()=>{let n=0;for(const y of years){for(let i=0;i<20;i++){const rows=sampleRound(y,true);if(rows.length!==10||new Set(rows.map(r=>r[2])).size!==10)throw Error('round '+y);if(rows.slice(5).some(r=>r[4]?.video===null))throw Error('unavailable '+y);n++}}return n}""")
+        r=page.evaluate("""()=>{let n=0;for(const y of years){for(let i=0;i<20;i++){const rows=sampleRound(y,true);if(rows.length!==10||new Set(rows.map(r=>r[2])).size!==10)throw Error('round '+y);if(rows.slice(5).some(r=>!eligibleRotation(y,r)))throw Error('unavailable '+y);n++}}return n}""")
         assert r==1540
-        policy=page.evaluate("""()=>{const y=1950;roundBags.delete(y);roundYear=null;const rows=sampleRound(y,true);const preferred=rows[7][2];const eligible=data[y].slice(5).filter(r=>r[4]?.video!==null);const seen=new Set(rows.slice(5).map(r=>r[2]));for(let i=0;i<100;i++)for(const r of sampleRound(y,true).slice(5))seen.add(r[2]);return {preferred:poolMediaStatus[y][preferred]==='title_match'&&Object.hasOwn(poolEvidence[y].matches,preferred),covered:eligible.every(r=>seen.has(r[2]))}}""")
+        policy=page.evaluate("""()=>{const y=1950;roundBags.delete(y);roundYear=null;const rows=sampleRound(y,true);const preferred=rows[7][2];const eligible=data[y].slice(5).filter(r=>eligibleRotation(y,r));const seen=new Set(rows.slice(5).map(r=>r[2]));for(let i=0;i<100;i++)for(const r of sampleRound(y,true).slice(5))seen.add(r[2]);return {preferred:poolMediaStatus[y][preferred]==='title_match'&&Object.hasOwn(poolEvidence[y].matches,preferred),covered:eligible.every(r=>seen.has(r[2]))}}""")
         assert policy=={'preferred':True,'covered':True},policy
         for y in range(1950,2027):
             page.evaluate("y=>move(years.indexOf(y))",y)
@@ -88,6 +88,16 @@ with sync_playwright() as p:
         page.evaluate("sampleRound(1962,true,'EmL0tp7_zE8');render()")
         assert page.locator('.track[data-vid="EmL0tp7_zE8"] .play').is_disabled()
         assert page.evaluate("data[1971].find(r=>r[2]==='b5EZudzb45U')[0]")=='A Festa do Santo Reis'
+        assert page.evaluate("Object.keys(poolMediaStatus[1966]).length===data[1966].length-coreCatalog[1966].length")
+        page.locator('#yearSelect').select_option('1955')
+        review_id=next(id for id,s in status['1955'].items() if s=='review')
+        page.evaluate("(id)=>{sampleRound(1955,true,id);render()}",review_id)
+        assert page.locator('.track[data-vid="'+review_id+'"]').count()==1
+        page.locator('.track[data-vid="'+review_id+'"] .choose').click()
+        page.locator('#prev').click()
+        assert page.locator('.track[data-vid="'+review_id+'"] .choose').get_attribute('aria-pressed')=='true'
+        page.locator('#shuffleTracks').click()
+        assert page.locator('.track[data-vid="'+review_id+'"]').count()==1
         assert not errors,errors
         print('PASS',w,'1540 random rounds; 77 evidence lists; placeholder exclusion, explicit selection, persistence, HTML; corrected recording and credits',flush=True)
         page.close()
