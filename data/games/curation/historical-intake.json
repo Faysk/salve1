@@ -1,0 +1,55 @@
+[
+  {
+    "title": "Zork",
+    "year": 1977,
+    "external_source": "MobyGames",
+    "external_id": "30162",
+    "identity_lead": "Q55452760",
+    "evidence": [
+      "https://www.mobygames.com/game/30162/zork/releases/",
+      "https://www.wikidata.org/wiki/Q55452760"
+    ],
+    "status": "intake_review",
+    "note": "Original mainframe game; not Zork I commercial adaptation or trilogy."
+  },
+  {
+    "title": "Dragon's Lair",
+    "year": 1983,
+    "external_source": "MobyGames",
+    "external_id": "1503",
+    "identity_lead": "Q1255182",
+    "evidence": [
+      "https://www.mobygames.com/game/1503/dragons-lair/releases/",
+      "https://www.wikidata.org/wiki/Q1255182"
+    ],
+    "status": "intake_review",
+    "note": "1983 arcade game. Wikidata currently combines topics; do not merge separate ports or film identities."
+  },
+  {
+    "title": "EarthBound",
+    "year": 1994,
+    "external_source": "MobyGames",
+    "external_id": "6676",
+    "identity_lead": null,
+    "evidence": [
+      "https://www.mobygames.com/game/6676/earthbound/",
+      "https://en.wikipedia.org/wiki/EarthBound"
+    ],
+    "status": "intake_review",
+    "note": "Original Japanese Mother 2 release, later 1995 North American localization. Exact original MobyGames ID absent from annual inventory."
+  },
+  {
+    "title": "Tetris",
+    "year": 1984,
+    "external_source": "The Tetris Company",
+    "external_id": null,
+    "identity_lead": "Q71910",
+    "evidence": [
+      "https://tetris.com/news/the-history-of-tetris",
+      "https://tetris.com/corporate-bios",
+      "https://tetris.com/products/video-game/tetris-forever"
+    ],
+    "status": "date_policy_review",
+    "note": "Official first playable 1984 version; recorded source year 1985. Decide historic playable debut vs commercial publication, distinguish later distinct implementations."
+  }
+]

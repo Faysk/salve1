@@ -9,6 +9,8 @@ def validate():
     games_index=public/"games"/"catalog-index.json"
     if games_index.exists():
         assert not json.loads(games_index.read_text(encoding="utf-8-sig")).get("prototype"),"Games prototype must not be deployed"
+        from verify_games_release import verify
+        verify(games_index.parent,root/"data/games/curation/production-approvals.json")
     cat=json.loads((public/'catalog.json').read_text(encoding='utf-8'))
     ev=json.loads((public/'evidence.json').read_text(encoding='utf-8'))
     identity=json.loads((root/'docs/catalog-identity.json').read_text(encoding='utf-8'))

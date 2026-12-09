@@ -1,5 +1,5 @@
 """Compile game preview or approved production pool. Never promote pending rows."""
-import argparse,json,re
+import argparse,json,re,hashlib
 from pathlib import Path
 from urllib.parse import urlparse
 ROOT=Path("data/games/curation")
@@ -38,7 +38,7 @@ def compile_year(year,source,approved=None,preview_media=None):
   rows.append({"id":q,"title":r.get("display_title",r["title"]),"tier":tier,"reference":reference,"cover":cover})
  return rows
 def main():
- p=argparse.ArgumentParser();p.add_argument("--out",type=Path,default=Path("public/games"));p.add_argument("--approval",type=Path);p.add_argument("--version",default="v2-review");a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument("--out",type=Path,default=Path("public/games"));p.add_argument("--approval",type=Path);p.add_argument("--version",default="v5-review");p.add_argument("--short-years",type=Path);a=p.parse_args()
  if not re.fullmatch(r"v[0-9]+(?:-[a-z0-9]+)*",a.version):raise ValueError("version")
  approved=None
  if a.approval:
@@ -52,11 +52,19 @@ def main():
   emitted={r["id"] for rows in pools.values() for r in rows}
   if emitted!=set(approved):raise ValueError("unknown approval IDs")
   if any(not rows for rows in pools.values()):raise ValueError("missing approved years")
+  if "review" in a.version or "prototype" in a.version:raise ValueError("production version must not be a preview")
  target=a.out/"catalog"/a.version;target.mkdir(parents=True,exist_ok=True)
  index={"version":a.version,"prototype":approved is None,"years":[y for y in YEARS if pools[y]],"counts":{str(y):len(pools[y]) for y in YEARS}}
+ if approved is not None:
+  index["approval_sha256"]=hashlib.sha256(a.approval.read_bytes()).hexdigest()
+  index["short_years"]=json.loads(a.short_years.read_text(encoding="utf-8-sig")) if a.short_years else {}
+  index["rankingEnabled"]=False
  for y,rows in pools.items():
   (target/f"{y}.json").write_text(json.dumps(rows,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
  (a.out/"catalog-index.json").write_text(json.dumps(index,indent=2)+"\n",encoding="utf-8")
+ if approved is not None:
+  from verify_games_release import verify
+  verify(a.out,a.approval)
  print(json.dumps({"prototype":index["prototype"],"years":len(index["years"]),"rows":sum(index["counts"].values())}))
 if __name__=="__main__":main()
 

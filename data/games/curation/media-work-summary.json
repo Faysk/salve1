@@ -1,0 +1,370 @@
+{
+  "total": 2052,
+  "lanes": {
+    "approved": 5,
+    "igdb": 1326,
+    "manual": 104,
+    "commons_image": 152,
+    "commons_logo": 418,
+    "commons_cover": 10,
+    "steam": 37
+  },
+  "priority": {
+    "P0": 297,
+    "P1": 346,
+    "P2": 1409
+  },
+  "years": {
+    "1972": {
+      "approved": 1,
+      "igdb": 8,
+      "manual": 2
+    },
+    "1973": {
+      "igdb": 2,
+      "commons_image": 6,
+      "manual": 1
+    },
+    "1974": {
+      "igdb": 6,
+      "commons_image": 1,
+      "manual": 4
+    },
+    "1975": {
+      "commons_image": 3,
+      "commons_logo": 1,
+      "manual": 4,
+      "igdb": 12
+    },
+    "1976": {
+      "commons_image": 5,
+      "igdb": 12,
+      "manual": 6,
+      "commons_logo": 1
+    },
+    "1977": {
+      "commons_cover": 1,
+      "igdb": 18,
+      "manual": 5,
+      "commons_image": 1,
+      "commons_logo": 2
+    },
+    "1978": {
+      "commons_image": 1,
+      "igdb": 39,
+      "manual": 13
+    },
+    "1979": {
+      "commons_image": 9,
+      "igdb": 57,
+      "commons_logo": 2,
+      "manual": 24
+    },
+    "1980": {
+      "commons_image": 6,
+      "igdb": 13,
+      "commons_logo": 1
+    },
+    "1981": {
+      "commons_image": 7,
+      "commons_logo": 1,
+      "igdb": 12
+    },
+    "1982": {
+      "commons_logo": 3,
+      "commons_image": 6,
+      "igdb": 15,
+      "manual": 3
+    },
+    "1983": {
+      "commons_image": 3,
+      "manual": 1,
+      "igdb": 19
+    },
+    "1984": {
+      "commons_logo": 4,
+      "commons_image": 5,
+      "igdb": 18,
+      "manual": 1
+    },
+    "1985": {
+      "commons_image": 7,
+      "igdb": 13,
+      "manual": 2,
+      "steam": 1,
+      "commons_logo": 2
+    },
+    "1986": {
+      "commons_image": 3,
+      "commons_logo": 2,
+      "manual": 3,
+      "igdb": 20
+    },
+    "1987": {
+      "commons_logo": 4,
+      "igdb": 27,
+      "commons_image": 1,
+      "manual": 2,
+      "steam": 1
+    },
+    "1988": {
+      "commons_logo": 4,
+      "igdb": 25,
+      "manual": 2
+    },
+    "1989": {
+      "commons_logo": 4,
+      "commons_image": 4,
+      "igdb": 26,
+      "manual": 2,
+      "steam": 1
+    },
+    "1990": {
+      "commons_logo": 6,
+      "igdb": 24,
+      "commons_image": 2,
+      "manual": 1
+    },
+    "1991": {
+      "commons_logo": 7,
+      "commons_image": 1,
+      "igdb": 22,
+      "manual": 2
+    },
+    "1992": {
+      "commons_image": 2,
+      "commons_logo": 7,
+      "igdb": 32,
+      "manual": 1,
+      "steam": 1
+    },
+    "1993": {
+      "commons_cover": 1,
+      "commons_logo": 5,
+      "igdb": 28,
+      "commons_image": 3,
+      "manual": 3,
+      "steam": 1
+    },
+    "1994": {
+      "commons_logo": 7,
+      "commons_image": 2,
+      "igdb": 28,
+      "steam": 2,
+      "manual": 1
+    },
+    "1995": {
+      "commons_logo": 7,
+      "igdb": 29,
+      "commons_image": 1,
+      "steam": 1,
+      "manual": 1
+    },
+    "1996": {
+      "commons_logo": 4,
+      "steam": 2,
+      "commons_cover": 1,
+      "igdb": 24,
+      "commons_image": 5,
+      "manual": 2
+    },
+    "1997": {
+      "commons_logo": 7,
+      "igdb": 26,
+      "steam": 2,
+      "manual": 1
+    },
+    "1998": {
+      "commons_logo": 14,
+      "commons_image": 2,
+      "igdb": 24
+    },
+    "1999": {
+      "commons_logo": 8,
+      "commons_image": 3,
+      "igdb": 29,
+      "steam": 2,
+      "manual": 1
+    },
+    "2000": {
+      "igdb": 28,
+      "commons_logo": 8,
+      "manual": 1,
+      "steam": 1
+    },
+    "2001": {
+      "commons_logo": 14,
+      "commons_image": 2,
+      "igdb": 24,
+      "steam": 2,
+      "manual": 2
+    },
+    "2002": {
+      "commons_logo": 11,
+      "igdb": 23,
+      "commons_image": 2,
+      "steam": 1
+    },
+    "2003": {
+      "commons_logo": 8,
+      "igdb": 21,
+      "steam": 3,
+      "commons_image": 3,
+      "manual": 4
+    },
+    "2004": {
+      "commons_logo": 12,
+      "igdb": 22,
+      "commons_image": 3
+    },
+    "2005": {
+      "commons_image": 1,
+      "commons_logo": 10,
+      "igdb": 27,
+      "steam": 1,
+      "manual": 1
+    },
+    "2006": {
+      "commons_logo": 11,
+      "igdb": 23,
+      "commons_image": 3,
+      "steam": 3,
+      "manual": 1
+    },
+    "2007": {
+      "commons_logo": 15,
+      "steam": 1,
+      "igdb": 24,
+      "commons_image": 2
+    },
+    "2008": {
+      "commons_logo": 9,
+      "commons_cover": 1,
+      "igdb": 26,
+      "commons_image": 3,
+      "approved": 1
+    },
+    "2009": {
+      "igdb": 27,
+      "commons_logo": 7,
+      "commons_image": 4,
+      "commons_cover": 1,
+      "steam": 1,
+      "manual": 1
+    },
+    "2010": {
+      "commons_logo": 14,
+      "igdb": 27,
+      "commons_cover": 1,
+      "commons_image": 1
+    },
+    "2011": {
+      "igdb": 25,
+      "commons_image": 5,
+      "commons_logo": 13
+    },
+    "2012": {
+      "commons_logo": 11,
+      "igdb": 25,
+      "steam": 1,
+      "commons_image": 3,
+      "approved": 1,
+      "manual": 1
+    },
+    "2013": {
+      "igdb": 19,
+      "commons_logo": 24,
+      "commons_image": 1
+    },
+    "2014": {
+      "commons_logo": 16,
+      "igdb": 30,
+      "commons_image": 3,
+      "manual": 1
+    },
+    "2015": {
+      "commons_cover": 1,
+      "commons_logo": 13,
+      "igdb": 24,
+      "approved": 1,
+      "commons_image": 3,
+      "steam": 1,
+      "manual": 1
+    },
+    "2016": {
+      "commons_logo": 13,
+      "commons_cover": 1,
+      "commons_image": 3,
+      "steam": 1,
+      "igdb": 25
+    },
+    "2017": {
+      "commons_logo": 15,
+      "igdb": 26,
+      "commons_image": 3,
+      "steam": 2
+    },
+    "2018": {
+      "commons_logo": 16,
+      "igdb": 25,
+      "approved": 1,
+      "commons_image": 2,
+      "manual": 1,
+      "steam": 1
+    },
+    "2019": {
+      "igdb": 29,
+      "commons_logo": 12,
+      "commons_image": 3
+    },
+    "2020": {
+      "commons_cover": 1,
+      "commons_logo": 13,
+      "igdb": 24,
+      "steam": 2,
+      "commons_image": 1
+    },
+    "2021": {
+      "igdb": 35,
+      "commons_logo": 8,
+      "commons_image": 2
+    },
+    "2022": {
+      "commons_logo": 7,
+      "igdb": 32,
+      "commons_image": 4
+    },
+    "2023": {
+      "commons_logo": 10,
+      "commons_image": 4,
+      "igdb": 30,
+      "manual": 1
+    },
+    "2024": {
+      "commons_logo": 9,
+      "igdb": 36,
+      "commons_image": 1
+    },
+    "2025": {
+      "igdb": 33,
+      "commons_logo": 8
+    },
+    "2026": {
+      "commons_image": 1,
+      "igdb": 28,
+      "commons_logo": 8,
+      "steam": 2,
+      "commons_cover": 1,
+      "manual": 1
+    }
+  },
+  "years_with_approved_media": 5,
+  "approved_ids": [
+    "Q20031743",
+    "Q216293",
+    "Q2581523",
+    "Q28451532",
+    "Q608746"
+  ],
+  "note": "Discovery lanes are mutually exclusive, not permission. Only separately reviewed-preview-media records are approved for prototype display."
+}
