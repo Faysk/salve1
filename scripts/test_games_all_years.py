@@ -43,8 +43,8 @@ with sync_playwright() as p:
   assert not errors,errors
   print(f"PASS {width}x{height}: all 55 years, round size, no embeds, credits, backup merge/rejection, no overflow")
   page.close()
- page=browser.new_page();page.route("**/games/catalog/v2-review/1972.json",lambda r:r.abort())
- page.goto(url);page.get_by_text("Não foi possível carregar os jogos.").wait_for();page.unroute("**/games/catalog/v2-review/1972.json")
+ page=browser.new_page();page.route("**/games/catalog/*/1972.json",lambda r:r.abort())
+ page.goto(url);page.get_by_text("Não foi possível carregar os jogos.").wait_for();page.unroute("**/games/catalog/*/1972.json")
  page.route("https://thumb.wikimedia.org/**",lambda r:r.abort());page.locator("#retry").click()
  page.get_by_role("button",name="Salvar Pong — 1972").wait_for()
  assert page.get_by_role("button",name="Salvar Pong — 1972").locator(".fallback").is_visible()

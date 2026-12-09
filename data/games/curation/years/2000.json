@@ -98,6 +98,75 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "Q163628",
+    "title": "Counter-Strike",
+    "year": 2000,
+    "source_year": 1999,
+    "release_override": {
+      "source_year": 1999,
+      "game_year": 2000,
+      "title": "Counter-Strike",
+      "reason": "Use standalone commercial release rather than 1999 mod.",
+      "evidence": [
+        "https://store.steampowered.com/app/10"
+      ],
+      "reviewed_at": "2026-12-09"
+    },
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 97.4,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 263647,
+    "platforms": [
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q163628",
+      "wikipedia": "https://en.wikipedia.org/wiki/Counter-Strike_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/counter-strike",
+      "steam": "https://store.steampowered.com/app/10",
+      "mobygames": "https://www.mobygames.com/game/165613"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Counter-Strike.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Counter-Strike.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q644793",
     "title": "Deus Ex",
     "year": 2000,
@@ -228,6 +297,54 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "Q1408723",
+    "title": "Perfect Dark",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": 5,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1408723",
+      "wikipedia": "https://en.wikipedia.org/wiki/Perfect_Dark",
+      "igdb": "https://www.igdb.com/games/perfect-dark"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Perfect Dark logo black.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Perfect_Dark_logo_black.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q405497",
     "title": "Air",
     "year": 2000,
@@ -235,7 +352,6 @@
     "release_override": null,
     "nomination_order": null,
     "reasons": [
-      "steam_reach",
       "steam_quality",
       "wiki_attention"
     ],
@@ -519,48 +635,6 @@
     "proposed_tier": "rotation_review"
   },
   {
-    "id": "Q2110246",
-    "title": "Sacrifice",
-    "year": 2000,
-    "source_year": 2000,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic",
-      "steam_quality"
-    ],
-    "quality_score": 87.46,
-    "confidence": "medium",
-    "critic_score": 85.0,
-    "steam_reviews": 714,
-    "platforms": [
-      {
-        "id": "Q13522376",
-        "name": "Classic Mac OS"
-      },
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      },
-      {
-        "id": "Q14116",
-        "name": "macOS"
-      }
-    ],
-    "flags": [],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q2110246",
-      "wikipedia": "https://en.wikipedia.org/wiki/Sacrifice_%28video_game%29",
-      "igdb": "https://www.igdb.com/games/sacrifice",
-      "steam": "https://store.steampowered.com/app/38440"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
     "id": "Q756856",
     "title": "Hitman: Codename 47",
     "year": 2000,
@@ -729,6 +803,47 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Tzar%3A_The_Burden_of_the_Crown",
       "igdb": "https://www.igdb.com/games/tzar-the-burden-of-the-crown",
       "steam": "https://store.steampowered.com/app/825730"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2110246",
+    "title": "Sacrifice",
+    "year": 2000,
+    "source_year": 2000,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "critic"
+    ],
+    "quality_score": 87.46,
+    "confidence": "medium",
+    "critic_score": 85.0,
+    "steam_reviews": 714,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2110246",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sacrifice_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/sacrifice",
+      "steam": "https://store.steampowered.com/app/38440"
     },
     "reference_status": "unverified",
     "cover_status": "pending",

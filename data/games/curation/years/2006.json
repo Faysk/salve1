@@ -1,5 +1,66 @@
 [
   {
+    "id": "Q49607",
+    "title": "The Elder Scrolls IV: Oblivion",
+    "year": 2006,
+    "source_year": 2006,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 92.59,
+    "confidence": "medium",
+    "critic_score": 91.0,
+    "steam_reviews": 53391,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q17517",
+        "name": "mobile phone"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      }
+    ],
+    "flags": [
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q49607",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_IV%3A_Oblivion",
+      "igdb": "https://www.igdb.com/games/the-elder-scrolls-iv-oblivion",
+      "steam": "https://store.steampowered.com/app/22330",
+      "mobygames": "https://www.mobygames.com/game/21735"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Oblivionlogo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Oblivionlogo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q636219",
     "title": "Gears of War",
     "year": 2006,
@@ -303,66 +364,6 @@
     ],
     "editorial_status": "pending",
     "proposed_tier": "fixed_review"
-  },
-  {
-    "id": "Q49607",
-    "title": "The Elder Scrolls IV: Oblivion",
-    "year": 2006,
-    "source_year": 2006,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic",
-      "steam_reach",
-      "steam_quality"
-    ],
-    "quality_score": 92.59,
-    "confidence": "medium",
-    "critic_score": 91.0,
-    "steam_reviews": 53391,
-    "platforms": [
-      {
-        "id": "Q10683",
-        "name": "PlayStation 3"
-      },
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      },
-      {
-        "id": "Q17517",
-        "name": "mobile phone"
-      },
-      {
-        "id": "Q48263",
-        "name": "Xbox 360"
-      }
-    ],
-    "flags": [
-      "multiple_release_years"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q49607",
-      "wikipedia": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_IV%3A_Oblivion",
-      "igdb": "https://www.igdb.com/games/the-elder-scrolls-iv-oblivion",
-      "steam": "https://store.steampowered.com/app/22330",
-      "mobygames": "https://www.mobygames.com/game/21735"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "logo",
-        "filename": "Oblivionlogo.png",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Oblivionlogo.png",
-        "license_code": "pd",
-        "license_url": null,
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
   },
   {
     "id": "Q500851",

@@ -20,6 +20,7 @@ def main():
  original_counts={y:len(rows) for y,rows in raw.items()}
  source_ratings={y:{r["id"]:r for r in read(BASE/"ratings"/f"{y}.csv")} for y in raw}
  overrides=json.loads((out/"release-overrides.json").read_text(encoding="utf-8-sig"))
+ identity_choices=json.loads((out/"nomination-identities.json").read_text(encoding="utf-8"))
  for q,v in overrides.items():
   old,new=v["source_year"],v["game_year"];matches=[r for r in raw[old] if r["id"]==q]
   if len(matches)!=1 or not v["evidence"]:raise ValueError("override "+q)
@@ -43,6 +44,7 @@ def main():
   for r in rows:
    g=details.get(r["id"],{})
    aliases=[r["title"],r["title_pt"],g.get("labels",{}).get("en",""),g.get("labels",{}).get("mul","")]+g.get("aliases",{}).get("en",[])
+   if r["id"] in overrides:aliases.append(overrides[r["id"]]["title"])
    for t in aliases:
     if t:names[norm(t)].add(r["id"])
   selected={};nom_order={}
@@ -52,6 +54,10 @@ def main():
    if reason not in selected[q]:selected[q].append(reason)
   for i,t in enumerate(nominations.get(y,[])):
    candidates=names[norm(t)]
+   choice=identity_choices.get(f"{y}:{t}")
+   if choice:
+    if choice["id"] not in candidates:raise ValueError("nomination identity "+t)
+    candidates={choice["id"]}
    if len(candidates)==1:
     q=next(iter(candidates));add(q,"editorial_nomination");nom_order[q]=i;stats["matched_nominations"]+=1
    else:
@@ -92,8 +98,14 @@ def main():
      entry={"kind":kind,"filename":filename,"source_page":info.get("page") or "https://commons.wikimedia.org/wiki/File:"+quote(filename.replace(" ","_"),safe=""),"license_code":info.get("licence_code"),"license_url":info.get("licence_url"),"reuse_hint":info.get("reuse"),"status":"needs_identity_and_license_review"}
      assets.append(entry);media.append({"id":q,"year":y,"title":r["title"],**entry})
    flags=rr["flags"].split(";") if rr["flags"] else []
-   result.append({"id":q,"title":r["title"],"year":y,"source_year":int(r["year"]),"release_override":overrides.get(q),"nomination_order":nom_order.get(q),"reasons":reasons,"quality_score":float(rr["quality_score"]) if rr["quality_score"] else None,"confidence":rr["confidence"],"critic_score":float(rr["critic_score"]) if rr["critic_score"] else None,"steam_reviews":int(rr["steam_total"]) if rr["steam_total"] else None,"platforms":json.loads(r["platforms"]),"flags":flags,"references":refs,"reference_status":"unverified","cover_status":"pending","media_candidates":assets,"editorial_status":"pending","proposed_tier":"fixed_review" if "editorial_nomination" in reasons else "rotation_review"})
+   result.append({"id":q,"title":overrides.get(q,{}).get("title",r["title"]),"year":y,"source_year":int(r["year"]),"release_override":overrides.get(q),"nomination_order":nom_order.get(q),"reasons":reasons,"quality_score":float(rr["quality_score"]) if rr["quality_score"] else None,"confidence":rr["confidence"],"critic_score":float(rr["critic_score"]) if rr["critic_score"] else None,"steam_reviews":int(rr["steam_total"]) if rr["steam_total"] else None,"platforms":json.loads(r["platforms"]),"flags":flags,"references":refs,"reference_status":"unverified","cover_status":"pending","media_candidates":assets,"editorial_status":"pending","proposed_tier":"fixed_review" if "editorial_nomination" in reasons else "rotation_review"})
    assert q not in seen;seen.add(q);stats["candidates"]+=1;stats["with_igdb_reference"]+=int("igdb" in refs);stats["with_commons_candidate"]+=int(bool(assets));stats["with_score"]+=int(bool(rr["quality_score"]));stats.update("lane_"+v for v in reasons)
+  titles=Counter(norm(r["title"]) for r in result)
+  for r in result:
+   if titles[norm(r["title"])]>1:
+    platform_names=[x["name"] for x in r["platforms"]]
+    preferred=next((x for x in ("Sega Genesis/Mega Drive","Sega Master System","Nintendo 64","Nintendo Entertainment System","Game Boy Color","Game Boy Advance","Nintendo DS","arcade video game machine") if x in platform_names),None)
+    r["display_title"]=r["title"]+" ("+(preferred or ", ".join(platform_names[:2]) or r["id"])+")"
   result.sort(key=lambda r:(r["nomination_order"] is None,r["nomination_order"] or 0,-len(r["reasons"]),-(r["quality_score"] or 0),r["id"]))
   write(target/f"{y}.json",result)
   annual[y]={"inventory":len(rows),"original_inventory":original_counts[y],"candidates":len(result),"nominated":len(nom_order),"scored":sum(r["quality_score"] is not None for r in result),"commons_candidates":sum(bool(r["media_candidates"]) for r in result)}

@@ -222,6 +222,57 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "Q2658381",
+    "title": "Ninja Gaiden",
+    "year": 1988,
+    "source_year": 1988,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 82.0,
+    "confidence": "low",
+    "critic_score": 82.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1057377",
+        "name": "TurboGrafx-16"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q193321",
+        "name": "Java virtual machine"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2658381",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ninja_Gaiden_%28NES_video_game%29",
+      "igdb": "https://www.igdb.com/games/ninja-gaiden--5"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q88582",
     "title": "Heroes of the Lance",
     "year": 1988,

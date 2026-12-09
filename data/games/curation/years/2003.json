@@ -118,6 +118,73 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "Q715292",
+    "title": "Prince of Persia: The Sands of Time",
+    "year": 2003,
+    "source_year": 2003,
+    "release_override": null,
+    "nomination_order": 2,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 88.26,
+    "confidence": "medium",
+    "critic_score": 90.0,
+    "steam_reviews": 5407,
+    "platforms": [
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q17517",
+        "name": "mobile phone"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q715292",
+      "wikipedia": "https://en.wikipedia.org/wiki/Prince_of_Persia%3A_The_Sands_of_Time",
+      "igdb": "https://www.igdb.com/games/prince-of-persia-the-sands-of-time",
+      "steam": "https://store.steampowered.com/app/13600",
+      "mobygames": "https://www.mobygames.com/game/11185"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Sands of Time PC 2003.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sands_of_Time_PC_2003.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q725902",
     "title": "Star Wars: Knights of the Old Republic",
     "year": 2003,

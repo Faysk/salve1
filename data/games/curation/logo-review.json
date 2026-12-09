@@ -1,0 +1,57 @@
+[
+  {
+    "id": "Q11168",
+    "title": "Super Mario Bros.",
+    "kind": "logo",
+    "source": "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros._Logo.svg",
+    "observed_license": "Commons PD-textlogo",
+    "status": "trademark_and_display_review_pending",
+    "display_allowed": false,
+    "share_allowed": false,
+    "note": "Simple logo only, not a game cover; verify source and trademark use before enabling."
+  },
+  {
+    "id": "Q83265",
+    "title": "Grand Theft Auto: San Andreas",
+    "kind": "logo",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_San_Andreas_logo.svg",
+    "observed_license": "Commons PD-textlogo",
+    "status": "trademark_and_display_review_pending",
+    "display_allowed": false,
+    "share_allowed": false,
+    "note": "Simple logo only, not a game cover; verify source and trademark use before enabling."
+  },
+  {
+    "id": "Q193581",
+    "title": "Half-Life 2",
+    "kind": "logo",
+    "source": "https://commons.wikimedia.org/wiki/File:Half-Life_2_text_logo.svg",
+    "observed_license": "Commons PD-textlogo",
+    "status": "trademark_and_display_review_pending",
+    "display_allowed": false,
+    "share_allowed": false,
+    "note": "Simple logo only, not a game cover; verify source and trademark use before enabling."
+  },
+  {
+    "id": "Q27438121",
+    "title": "Red Dead Redemption 2",
+    "kind": "logo",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Dead_Redemption_2_Logo.png",
+    "observed_license": "Commons PD-textlogo",
+    "status": "trademark_and_display_review_pending",
+    "display_allowed": false,
+    "share_allowed": false,
+    "note": "Simple logo only, not a game cover; verify source and trademark use before enabling."
+  },
+  {
+    "id": "Q64826862",
+    "title": "Elden Ring",
+    "kind": "logo",
+    "source": "https://commons.wikimedia.org/wiki/File:Elden_Ring_logo_black.svg",
+    "observed_license": "Commons PD-textlogo",
+    "status": "trademark_and_display_review_pending",
+    "display_allowed": false,
+    "share_allowed": false,
+    "note": "Simple logo only, not a game cover; verify source and trademark use before enabling."
+  }
+]

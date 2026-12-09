@@ -241,6 +241,97 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "Q110726215",
+    "title": "Vampire Survivors",
+    "year": 2022,
+    "source_year": 2021,
+    "release_override": {
+      "source_year": 2021,
+      "game_year": 2022,
+      "title": "Vampire Survivors",
+      "reason": "Steam app 1794680 identifies base game; v1.0 release 2022-10-20. Source label contains later update subtitle.",
+      "evidence": [
+        "https://store.steampowered.com/app/1794680/Vampire_Survivors/?cc=us&l=english"
+      ],
+      "reviewed_at": "2026-12-09"
+    },
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination",
+      "steam_reach"
+    ],
+    "quality_score": 91.52,
+    "confidence": "high",
+    "critic_score": 87.0,
+    "steam_reviews": 269036,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "release_type_review",
+      "early_access_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q110726215",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vampire_Survivors",
+      "igdb": "https://www.igdb.com/games/vampire-survivors",
+      "steam": "https://store.steampowered.com/app/1794680",
+      "mobygames": "https://www.mobygames.com/game/178788"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Garlic-filled skeleton at Vampire Survivors booth at the WASD Gaming Expo, London - March 2023.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Garlic-filled_skeleton_at_Vampire_Survivors_booth_at_the_WASD_Gaming_Expo,_London_-_March_2023.jpg",
+        "license_code": "cc-by-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Vampire Survivors logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Vampire_Survivors_logo.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q108273566",
     "title": "Cult of the Lamb",
     "year": 2022,
@@ -1247,50 +1338,6 @@
       "igdb": "https://www.igdb.com/games/chained-echoes",
       "steam": "https://store.steampowered.com/app/1229240",
       "mobygames": "https://www.mobygames.com/game/195765"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q111371070",
-    "title": "The Planet Crafter",
-    "year": 2022,
-    "source_year": 2022,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "steam_reach"
-    ],
-    "quality_score": 85.22,
-    "confidence": "high",
-    "critic_score": 78.0,
-    "steam_reviews": 76203,
-    "platforms": [
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      },
-      {
-        "id": "Q63184502",
-        "name": "PlayStation 5"
-      },
-      {
-        "id": "Q98973368",
-        "name": "Xbox Series X and Series S"
-      }
-    ],
-    "flags": [
-      "multiple_release_years"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q111371070",
-      "wikipedia": "https://en.wikipedia.org/wiki/The_Planet_Crafter",
-      "igdb": "https://www.igdb.com/games/planet-crafter",
-      "steam": "https://store.steampowered.com/app/1284190",
-      "mobygames": "https://www.mobygames.com/game/182136"
     },
     "reference_status": "unverified",
     "cover_status": "pending",

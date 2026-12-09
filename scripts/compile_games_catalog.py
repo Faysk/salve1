@@ -35,7 +35,7 @@ def compile_year(year,source,approved=None,preview_media=None):
    cover["credit"]=asset["credit"];cover["source_page"]=asset["source_page"];cover["license"]=asset["license"];cover["license_url"]=asset["license_url"];cover["rights_evidence"]=asset["rights_evidence"];cover["share_allowed"]=asset.get("share_allowed") is True
   fixed+=tier=="fixed"
   if fixed>5:raise ValueError("too many fixed")
-  rows.append({"id":q,"title":r["title"],"tier":tier,"reference":reference,"cover":cover})
+  rows.append({"id":q,"title":r.get("display_title",r["title"]),"tier":tier,"reference":reference,"cover":cover})
  return rows
 def main():
  p=argparse.ArgumentParser();p.add_argument("--out",type=Path,default=Path("public/games"));p.add_argument("--approval",type=Path);p.add_argument("--version",default="v2-review");a=p.parse_args()

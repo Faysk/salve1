@@ -1012,87 +1012,6 @@
     "proposed_tier": "rotation_review"
   },
   {
-    "id": "Q110726215",
-    "title": "Vampire Survivors — First Survivaton",
-    "year": 2021,
-    "source_year": 2021,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "steam_reach"
-    ],
-    "quality_score": 91.52,
-    "confidence": "high",
-    "critic_score": 87.0,
-    "steam_reviews": 269036,
-    "platforms": [
-      {
-        "id": "Q13361286",
-        "name": "Xbox One"
-      },
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      },
-      {
-        "id": "Q14116",
-        "name": "macOS"
-      },
-      {
-        "id": "Q5014725",
-        "name": "PlayStation 4"
-      },
-      {
-        "id": "Q63184502",
-        "name": "PlayStation 5"
-      },
-      {
-        "id": "Q6368",
-        "name": "web browser"
-      },
-      {
-        "id": "Q98973368",
-        "name": "Xbox Series X and Series S"
-      }
-    ],
-    "flags": [
-      "release_type_review",
-      "early_access_review",
-      "multiple_release_years"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q110726215",
-      "wikipedia": "https://en.wikipedia.org/wiki/Vampire_Survivors",
-      "igdb": "https://www.igdb.com/games/vampire-survivors",
-      "steam": "https://store.steampowered.com/app/1794680",
-      "mobygames": "https://www.mobygames.com/game/178788"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "image",
-        "filename": "Garlic-filled skeleton at Vampire Survivors booth at the WASD Gaming Expo, London - March 2023.jpg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Garlic-filled_skeleton_at_Vampire_Survivors_booth_at_the_WASD_Gaming_Expo,_London_-_March_2023.jpg",
-        "license_code": "cc-by-4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "reuse_hint": "attribution",
-        "status": "needs_identity_and_license_review"
-      },
-      {
-        "kind": "logo",
-        "filename": "Vampire Survivors logo.png",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Vampire_Survivors_logo.png",
-        "license_code": "pd",
-        "license_url": null,
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
     "id": "Q109522186",
     "title": "Crab Game",
     "year": 2021,
@@ -1753,6 +1672,70 @@
         "kind": "logo",
         "filename": "Ready or Not logo.svg",
         "source_page": "https://commons.wikimedia.org/wiki/File:Ready_or_Not_logo.svg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q96482598",
+    "title": "FIFA 22",
+    "year": 2021,
+    "source_year": 2021,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach"
+    ],
+    "quality_score": 79.04,
+    "confidence": "high",
+    "critic_score": 78.0,
+    "steam_reviews": 119722,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q96482598",
+      "wikipedia": "https://en.wikipedia.org/wiki/FIFA_22",
+      "igdb": "https://www.igdb.com/games/fifa-22",
+      "steam": "https://store.steampowered.com/app/1506830",
+      "mobygames": "https://www.mobygames.com/game/172806"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "FIFA 22 logo.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FIFA_22_logo.svg",
         "license_code": "pd",
         "license_url": null,
         "reuse_hint": "public-domain",

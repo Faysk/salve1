@@ -76,6 +76,72 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "Q76255",
+    "title": "Call of Duty 4: Modern Warfare",
+    "year": 2007,
+    "source_year": 2007,
+    "release_override": null,
+    "nomination_order": 1,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "steam_reach"
+    ],
+    "quality_score": 90.87,
+    "confidence": "high",
+    "critic_score": 89.0,
+    "steam_reviews": 27547,
+    "platforms": [
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q76255",
+      "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty_4%3A_Modern_Warfare",
+      "igdb": "https://www.igdb.com/games/call-of-duty-4-modern-warfare",
+      "steam": "https://store.steampowered.com/app/7940",
+      "mobygames": "https://www.mobygames.com/game/31074"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Call of Duty 4 Modern Warfare Logo.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Call_of_Duty_4_Modern_Warfare_Logo.jpg",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q170489",
     "title": "Super Mario Galaxy",
     "year": 2007,
@@ -514,71 +580,6 @@
         "kind": "logo",
         "filename": "Team-Fortress-2-logo.png",
         "source_page": "https://commons.wikimedia.org/wiki/File:Team-Fortress-2-logo.png",
-        "license_code": "pd",
-        "license_url": null,
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q76255",
-    "title": "Call of Duty 4: Modern Warfare",
-    "year": 2007,
-    "source_year": 2007,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic",
-      "steam_reach"
-    ],
-    "quality_score": 90.87,
-    "confidence": "high",
-    "critic_score": 89.0,
-    "steam_reviews": 27547,
-    "platforms": [
-      {
-        "id": "Q10683",
-        "name": "PlayStation 3"
-      },
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      },
-      {
-        "id": "Q14116",
-        "name": "macOS"
-      },
-      {
-        "id": "Q48263",
-        "name": "Xbox 360"
-      },
-      {
-        "id": "Q8079",
-        "name": "Wii"
-      }
-    ],
-    "flags": [
-      "edition_relation_review",
-      "multiple_release_years",
-      "same_year_title_collision"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q76255",
-      "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty_4%3A_Modern_Warfare",
-      "igdb": "https://www.igdb.com/games/call-of-duty-4-modern-warfare",
-      "steam": "https://store.steampowered.com/app/7940",
-      "mobygames": "https://www.mobygames.com/game/31074"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "logo",
-        "filename": "Call of Duty 4 Modern Warfare Logo.jpg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Call_of_Duty_4_Modern_Warfare_Logo.jpg",
         "license_code": "pd",
         "license_url": null,
         "reuse_hint": "public-domain",

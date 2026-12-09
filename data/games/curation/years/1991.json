@@ -1,5 +1,157 @@
 [
   {
+    "id": "Q37123",
+    "title": "Sonic the Hedgehog",
+    "year": 1991,
+    "source_year": 1991,
+    "release_override": null,
+    "nomination_order": 0,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": 83.5,
+    "confidence": "low",
+    "critic_score": 83.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q16203668",
+        "name": "Amazon Fire TV"
+      },
+      {
+        "id": "Q170323",
+        "name": "Nintendo DS"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q171819",
+        "name": "BlackBerry"
+      },
+      {
+        "id": "Q17517",
+        "name": "mobile phone"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q193828",
+        "name": "Java Platform, Micro Edition"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q200912",
+        "name": "Sega Saturn"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q270285",
+        "name": "Apple TV"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q8079",
+        "name": "Wii"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q37123",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_%281991_video_game%29",
+      "igdb": "https://www.igdb.com/games/sonic-the-hedgehog",
+      "steam": "https://store.steampowered.com/app/71113",
+      "mobygames": "https://www.mobygames.com/game/6579"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Sonic the Hedgehog 1991 logo.webp",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sonic_the_Hedgehog_1991_logo.webp",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review",
+    "display_title": "Sonic the Hedgehog (Sega Genesis/Mega Drive)"
+  },
+  {
     "id": "Q1133204",
     "title": "Street Fighter II",
     "year": 1991,
@@ -184,6 +336,124 @@
         "kind": "logo",
         "filename": "The Legend of Zelda A Link to the Past.png",
         "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_A_Link_to_the_Past.png",
+        "license_code": "pd",
+        "license_url": null,
+        "reuse_hint": "public-domain",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q257469",
+    "title": "Another World",
+    "year": 1991,
+    "source_year": 1991,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic",
+      "retro_reference"
+    ],
+    "quality_score": 94.0,
+    "confidence": "low",
+    "critic_score": 94.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1047516",
+        "name": "Sega CD/Mega CD"
+      },
+      {
+        "id": "Q10676",
+        "name": "Sega Genesis/Mega Drive"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q21207",
+        "name": "Windows Mobile"
+      },
+      {
+        "id": "Q229429",
+        "name": "3DO"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q483318",
+        "name": "Symbian"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      },
+      {
+        "id": "Q650601",
+        "name": "Atari Jaguar"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date",
+      "same_year_title_collision"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q257469",
+      "wikipedia": "https://en.wikipedia.org/wiki/Another_World_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/out-of-this-world",
+      "mobygames": "https://www.mobygames.com/game/564"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Another World vector.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Another_World_vector.png",
         "license_code": "pd",
         "license_url": null,
         "reuse_hint": "public-domain",
@@ -501,7 +771,8 @@
       }
     ],
     "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
+    "proposed_tier": "rotation_review",
+    "display_title": "Sonic the Hedgehog (Sega Master System)"
   },
   {
     "id": "Q1949616",
@@ -883,123 +1154,6 @@
     "reference_status": "unverified",
     "cover_status": "pending",
     "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q257469",
-    "title": "Another World",
-    "year": 1991,
-    "source_year": 1991,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic",
-      "retro_reference"
-    ],
-    "quality_score": 94.0,
-    "confidence": "low",
-    "critic_score": 94.0,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q100047",
-        "name": "Commodore Amiga"
-      },
-      {
-        "id": "Q1047516",
-        "name": "Sega CD/Mega CD"
-      },
-      {
-        "id": "Q10676",
-        "name": "Sega Genesis/Mega Drive"
-      },
-      {
-        "id": "Q1282269",
-        "name": "Apple IIGS"
-      },
-      {
-        "id": "Q13522376",
-        "name": "Classic Mac OS"
-      },
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      },
-      {
-        "id": "Q14116",
-        "name": "macOS"
-      },
-      {
-        "id": "Q170434",
-        "name": "DOS"
-      },
-      {
-        "id": "Q183259",
-        "name": "Super Nintendo Entertainment System"
-      },
-      {
-        "id": "Q19610114",
-        "name": "Nintendo Switch"
-      },
-      {
-        "id": "Q21207",
-        "name": "Windows Mobile"
-      },
-      {
-        "id": "Q229429",
-        "name": "3DO"
-      },
-      {
-        "id": "Q388",
-        "name": "Linux"
-      },
-      {
-        "id": "Q483318",
-        "name": "Symbian"
-      },
-      {
-        "id": "Q48493",
-        "name": "iOS"
-      },
-      {
-        "id": "Q627302",
-        "name": "Atari ST"
-      },
-      {
-        "id": "Q650601",
-        "name": "Atari Jaguar"
-      },
-      {
-        "id": "Q94",
-        "name": "Android"
-      }
-    ],
-    "flags": [
-      "edition_relation_review",
-      "multiple_release_years",
-      "imprecise_date",
-      "same_year_title_collision"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q257469",
-      "wikipedia": "https://en.wikipedia.org/wiki/Another_World_%28video_game%29",
-      "igdb": "https://www.igdb.com/games/out-of-this-world",
-      "mobygames": "https://www.mobygames.com/game/564"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "logo",
-        "filename": "Another World vector.png",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Another_World_vector.png",
-        "license_code": "pd",
-        "license_url": null,
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
     "editorial_status": "pending",
     "proposed_tier": "rotation_review"
   },

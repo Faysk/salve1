@@ -29,5 +29,25 @@
       "https://forums.larian.com/ubbthreads.php?Number=874803&ubb=showflat"
     ],
     "reviewed_at": "2026-12-09"
+  },
+  "Q163628": {
+    "source_year": 1999,
+    "game_year": 2000,
+    "title": "Counter-Strike",
+    "reason": "Use standalone commercial release rather than 1999 mod.",
+    "evidence": [
+      "https://store.steampowered.com/app/10"
+    ],
+    "reviewed_at": "2026-12-09"
+  },
+  "Q110726215": {
+    "source_year": 2021,
+    "game_year": 2022,
+    "title": "Vampire Survivors",
+    "reason": "Steam app 1794680 identifies base game; v1.0 release 2022-10-20. Source label contains later update subtitle.",
+    "evidence": [
+      "https://store.steampowered.com/app/1794680/Vampire_Survivors/?cc=us&l=english"
+    ],
+    "reviewed_at": "2026-12-09"
   }
 }

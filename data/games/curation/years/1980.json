@@ -265,7 +265,7 @@
     "year": 1980,
     "source_year": 1980,
     "release_override": null,
-    "nomination_order": 3,
+    "nomination_order": 2,
     "reasons": [
       "editorial_nomination",
       "retro_reference",
@@ -324,6 +324,63 @@
         "license_code": "cc-by-sa-3.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
         "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q379915",
+    "title": "Adventure",
+    "year": 1980,
+    "source_year": 1980,
+    "release_override": null,
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "wiki_attention",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q379915",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_%281980_video_game%29",
+      "igdb": "https://www.igdb.com/games/adventure",
+      "mobygames": "https://www.mobygames.com/game/11162"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Atari Adventure Easter Egg on Atari (Jakks Pacific) Port.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Easter_Egg_on_Atari_(Jakks_Pacific)_Port.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "image",
+        "filename": "Atari Adventure Protagonist - Correct Sword.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Protagonist_-_Correct_Sword.png",
+        "license_code": "cc0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "reuse_hint": "public-domain",
         "status": "needs_identity_and_license_review"
       }
     ],
@@ -449,62 +506,6 @@
     "reference_status": "unverified",
     "cover_status": "pending",
     "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q379915",
-    "title": "Adventure",
-    "year": 1980,
-    "source_year": 1980,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "wiki_attention",
-      "retro_reference",
-      "coverage_research"
-    ],
-    "quality_score": null,
-    "confidence": "none",
-    "critic_score": null,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q206261",
-        "name": "Atari 2600"
-      }
-    ],
-    "flags": [
-      "imprecise_date"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q379915",
-      "wikipedia": "https://en.wikipedia.org/wiki/Adventure_%281980_video_game%29",
-      "igdb": "https://www.igdb.com/games/adventure",
-      "mobygames": "https://www.mobygames.com/game/11162"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "image",
-        "filename": "Atari Adventure Easter Egg on Atari (Jakks Pacific) Port.jpg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Easter_Egg_on_Atari_(Jakks_Pacific)_Port.jpg",
-        "license_code": "cc-by-sa-4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "reuse_hint": "share-alike",
-        "status": "needs_identity_and_license_review"
-      },
-      {
-        "kind": "image",
-        "filename": "Atari Adventure Protagonist - Correct Sword.png",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Protagonist_-_Correct_Sword.png",
-        "license_code": "cc0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
     "editorial_status": "pending",
     "proposed_tier": "rotation_review"
   },

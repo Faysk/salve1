@@ -449,65 +449,6 @@
     "proposed_tier": "rotation_review"
   },
   {
-    "id": "Q163628",
-    "title": "Counter-Strike",
-    "year": 1999,
-    "source_year": 1999,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "steam_reach",
-      "steam_quality"
-    ],
-    "quality_score": 97.4,
-    "confidence": "medium",
-    "critic_score": null,
-    "steam_reviews": 263647,
-    "platforms": [
-      {
-        "id": "Q132020",
-        "name": "Xbox"
-      },
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      },
-      {
-        "id": "Q14116",
-        "name": "macOS"
-      },
-      {
-        "id": "Q388",
-        "name": "Linux"
-      }
-    ],
-    "flags": [
-      "multiple_release_years"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q163628",
-      "wikipedia": "https://en.wikipedia.org/wiki/Counter-Strike_%28video_game%29",
-      "igdb": "https://www.igdb.com/games/counter-strike",
-      "steam": "https://store.steampowered.com/app/10",
-      "mobygames": "https://www.mobygames.com/game/165613"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "logo",
-        "filename": "Counter-Strike.svg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Counter-Strike.svg",
-        "license_code": "pd",
-        "license_url": null,
-        "reuse_hint": "public-domain",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
     "id": "Q1142527",
     "title": "Tekken Tag Tournament",
     "year": 1999,
@@ -868,6 +809,60 @@
       "wikidata": "https://www.wikidata.org/wiki/Q717202",
       "wikipedia": "https://en.wikipedia.org/wiki/Pharaoh_%28video_game%29",
       "steam": "https://store.steampowered.com/app/564530"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q1065861",
+    "title": "Re-Volt",
+    "year": 1999,
+    "source_year": 1999,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "steam_quality"
+    ],
+    "quality_score": 90.03,
+    "confidence": "medium",
+    "critic_score": null,
+    "steam_reviews": 1534,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q184198",
+        "name": "Dreamcast"
+      },
+      {
+        "id": "Q184839",
+        "name": "Nintendo 64"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1065861",
+      "wikipedia": "https://en.wikipedia.org/wiki/Re-Volt",
+      "igdb": "https://www.igdb.com/games/re-volt",
+      "steam": "https://store.steampowered.com/app/287310"
     },
     "reference_status": "unverified",
     "cover_status": "pending",
@@ -1259,8 +1254,8 @@
     "proposed_tier": "rotation_review"
   },
   {
-    "id": "Q1065861",
-    "title": "Re-Volt",
+    "id": "Q372412",
+    "title": "Sid Meier's Alpha Centauri",
     "year": 1999,
     "source_year": 1999,
     "release_override": null,
@@ -1268,42 +1263,37 @@
     "reasons": [
       "steam_quality"
     ],
-    "quality_score": 90.03,
+    "quality_score": 89.77,
     "confidence": "medium",
     "critic_score": null,
-    "steam_reviews": 1534,
+    "steam_reviews": 625,
     "platforms": [
       {
-        "id": "Q10677",
-        "name": "PlayStation"
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
       },
       {
         "id": "Q1406",
         "name": "Microsoft Windows"
       },
       {
-        "id": "Q184198",
-        "name": "Dreamcast"
+        "id": "Q14116",
+        "name": "macOS"
       },
       {
-        "id": "Q184839",
-        "name": "Nintendo 64"
-      },
-      {
-        "id": "Q48493",
-        "name": "iOS"
-      },
-      {
-        "id": "Q94",
-        "name": "Android"
+        "id": "Q388",
+        "name": "Linux"
       }
     ],
-    "flags": [],
+    "flags": [
+      "multiple_release_years"
+    ],
     "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q1065861",
-      "wikipedia": "https://en.wikipedia.org/wiki/Re-Volt",
-      "igdb": "https://www.igdb.com/games/re-volt",
-      "steam": "https://store.steampowered.com/app/287310"
+      "wikidata": "https://www.wikidata.org/wiki/Q372412",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sid_Meier%27s_Alpha_Centauri",
+      "igdb": "https://www.igdb.com/games/sid-meier-s-alpha-centauri",
+      "steam": "https://store.steampowered.com/app/2204130",
+      "mobygames": "https://www.mobygames.com/game/4"
     },
     "reference_status": "unverified",
     "cover_status": "pending",

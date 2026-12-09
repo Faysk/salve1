@@ -5,9 +5,9 @@
 1976|Breakout|Death Race|Night Driver|Colossal Cave Adventure
 1977|Combat|Space Wars|Zork|Air-Sea Battle
 1978|Space Invaders|Adventureland|Super Breakout|Atari Football
-1979|Asteroids|Galaxian|Lunar Lander|Adventure|Head On
-1980|Pac-Man|Missile Command|Centipede|Battlezone|Defender
-1981|Donkey Kong|Frogger|Galaga|Tempest|Wizardry|Ultima
+1979|Asteroids|Galaxian|Lunar Lander|Head On
+1980|Pac-Man|Missile Command|Battlezone|Adventure
+1981|Donkey Kong|Frogger|Galaga|Tempest|Wizardry|Ultima|Centipede|Defender
 1982|Pitfall!|Q*bert|Dig Dug|Joust|Ms. Pac-Man|Tron
 1983|Mario Bros.|Dragon's Lair|Bomberman|Spy Hunter|Track & Field
 1984|Tetris|Elite|King's Quest|Excitebike|Duck Hunt|Karateka
@@ -20,8 +20,8 @@
 1991|Sonic the Hedgehog|Street Fighter II|The Legend of Zelda: A Link to the Past|Another World|Lemmings|Civilization
 1992|Mortal Kombat|Sonic the Hedgehog 2|Wolfenstein 3D|Super Mario Kart|Dune II
 1993|Doom|Myst|Star Fox|The Legend of Zelda: Link's Awakening|Mortal Kombat II
-1994|Donkey Kong Country|Super Metroid|Final Fantasy VI|Tekken|Doom II|Warcraft: Orcs & Humans
-1995|Chrono Trigger|Rayman|Command & Conquer|EarthBound|Wipeout|Yoshi's Island
+1994|Donkey Kong Country|Super Metroid|Final Fantasy VI|Tekken|Doom II|Warcraft: Orcs & Humans|EarthBound
+1995|Chrono Trigger|Rayman|Command & Conquer|Wipeout|Yoshi's Island
 1996|Super Mario 64|Resident Evil|Tomb Raider|Quake|Pokémon Red and Blue|Crash Bandicoot|Diablo
 1997|Final Fantasy VII|GoldenEye 007|Castlevania: Symphony of the Night|Grand Theft Auto|Age of Empires
 1998|Half-Life|The Legend of Zelda: Ocarina of Time|Metal Gear Solid|StarCraft|Resident Evil 2|Banjo-Kazooie|Grim Fandango
@@ -52,5 +52,4 @@
 2023|Baldur's Gate 3|The Legend of Zelda: Tears of the Kingdom|Alan Wake 2|Resident Evil 4|Super Mario Bros. Wonder|Starfield
 2024|Astro Bot|Balatro|Black Myth: Wukong|Final Fantasy VII Rebirth|Helldivers 2|Metaphor: ReFantazio
 2025|Clair Obscur: Expedition 33|Kingdom Come: Deliverance II|Death Stranding 2: On the Beach|Monster Hunter Wilds|Hollow Knight: Silksong
-2026|
-
+2026

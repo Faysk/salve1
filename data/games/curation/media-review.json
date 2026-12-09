@@ -540,18 +540,6 @@
     "status": "needs_identity_and_license_review"
   },
   {
-    "id": "Q2140407",
-    "year": 1980,
-    "title": "Rogue",
-    "kind": "image",
-    "filename": "Rogue Screen Shot CAR.PNG",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Rogue_Screen_Shot_CAR.PNG",
-    "license_code": "pd",
-    "license_url": null,
-    "reuse_hint": "public-domain",
-    "status": "needs_identity_and_license_review"
-  },
-  {
     "id": "Q379915",
     "year": 1980,
     "title": "Adventure",
@@ -572,6 +560,18 @@
     "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Protagonist_-_Correct_Sword.png",
     "license_code": "cc0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q2140407",
+    "year": 1980,
+    "title": "Rogue",
+    "kind": "image",
+    "filename": "Rogue Screen Shot CAR.PNG",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Rogue_Screen_Shot_CAR.PNG",
+    "license_code": "pd",
+    "license_url": null,
     "reuse_hint": "public-domain",
     "status": "needs_identity_and_license_review"
   },
@@ -672,15 +672,15 @@
     "status": "needs_identity_and_license_review"
   },
   {
-    "id": "Q1953575",
+    "id": "Q1053648",
     "year": 1981,
-    "title": "Qix",
+    "title": "Centipede",
     "kind": "image",
-    "filename": "Qix Arcade.jpg",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Qix_Arcade.jpg",
-    "license_code": "cc-by-sa-3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "reuse_hint": "share-alike",
+    "filename": "Centipede Cabaret Arcade Game.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Centipede_Cabaret_Arcade_Game.jpg",
+    "license_code": "cc-by-2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "reuse_hint": "attribution",
     "status": "needs_identity_and_license_review"
   },
   {
@@ -692,6 +692,18 @@
     "source_page": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
     "license_code": "cc-by-sa-4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q1953575",
+    "year": 1981,
+    "title": "Qix",
+    "kind": "image",
+    "filename": "Qix Arcade.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Qix_Arcade.jpg",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "reuse_hint": "share-alike",
     "status": "needs_identity_and_license_review"
   },
@@ -1548,6 +1560,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q37123",
+    "year": 1991,
+    "title": "Sonic the Hedgehog",
+    "kind": "logo",
+    "filename": "Sonic the Hedgehog 1991 logo.webp",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sonic_the_Hedgehog_1991_logo.webp",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q1133204",
     "year": 1991,
     "title": "Street Fighter II",
@@ -1566,6 +1590,18 @@
     "kind": "logo",
     "filename": "The Legend of Zelda A Link to the Past.png",
     "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_A_Link_to_the_Past.png",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q257469",
+    "year": 1991,
+    "title": "Another World",
+    "kind": "logo",
+    "filename": "Another World vector.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Another_World_vector.png",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
@@ -1608,18 +1644,6 @@
     "status": "needs_identity_and_license_review"
   },
   {
-    "id": "Q257469",
-    "year": 1991,
-    "title": "Another World",
-    "kind": "logo",
-    "filename": "Another World vector.png",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Another_World_vector.png",
-    "license_code": "pd",
-    "license_url": null,
-    "reuse_hint": "public-domain",
-    "status": "needs_identity_and_license_review"
-  },
-  {
     "id": "Q20712563",
     "year": 1991,
     "title": "Road Rash",
@@ -1653,6 +1677,30 @@
     "license_code": "cc-by-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "reuse_hint": "attribution",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q35627",
+    "year": 1992,
+    "title": "Sonic the Hedgehog 2",
+    "kind": "logo",
+    "filename": "Sonic the Hedgehog 2 logo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sonic_the_Hedgehog_2_logo.png",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q35627",
+    "year": 1992,
+    "title": "Sonic the Hedgehog 2",
+    "kind": "logo",
+    "filename": "Sonic 2 logo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sonic_2_logo.png",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
     "status": "needs_identity_and_license_review"
   },
   {
@@ -2676,18 +2724,6 @@
     "status": "needs_identity_and_license_review"
   },
   {
-    "id": "Q163628",
-    "year": 1999,
-    "title": "Counter-Strike",
-    "kind": "logo",
-    "filename": "Counter-Strike.svg",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Counter-Strike.svg",
-    "license_code": "pd",
-    "license_url": null,
-    "reuse_hint": "public-domain",
-    "status": "needs_identity_and_license_review"
-  },
-  {
     "id": "Q5800778",
     "year": 1999,
     "title": "RollerCoaster Tycoon",
@@ -2712,12 +2748,36 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q163628",
+    "year": 2000,
+    "title": "Counter-Strike",
+    "kind": "logo",
+    "filename": "Counter-Strike.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Counter-Strike.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q474573",
     "year": 2000,
     "title": "Final Fantasy IX",
     "kind": "logo",
     "filename": "Final Fantasy IX wordmark.png",
     "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_IX_wordmark.png",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q1408723",
+    "year": 2000,
+    "title": "Perfect Dark",
+    "kind": "logo",
+    "filename": "Perfect Dark logo black.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Perfect_Dark_logo_black.svg",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
@@ -3174,6 +3234,18 @@
     "kind": "logo",
     "filename": "NFSU.svg",
     "source_page": "https://commons.wikimedia.org/wiki/File:NFSU.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q715292",
+    "year": 2003,
+    "title": "Prince of Persia: The Sands of Time",
+    "kind": "logo",
+    "filename": "Sands of Time PC 2003.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sands_of_Time_PC_2003.jpg",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
@@ -3660,6 +3732,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q49607",
+    "year": 2006,
+    "title": "The Elder Scrolls IV: Oblivion",
+    "kind": "logo",
+    "filename": "Oblivionlogo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Oblivionlogo.png",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q735613",
     "year": 2006,
     "title": "The Legend of Zelda: Twilight Princess",
@@ -3726,18 +3810,6 @@
     "kind": "logo",
     "filename": "Wii Sports logo.svg",
     "source_page": "https://commons.wikimedia.org/wiki/File:Wii_Sports_logo.svg",
-    "license_code": "pd",
-    "license_url": null,
-    "reuse_hint": "public-domain",
-    "status": "needs_identity_and_license_review"
-  },
-  {
-    "id": "Q49607",
-    "year": 2006,
-    "title": "The Elder Scrolls IV: Oblivion",
-    "kind": "logo",
-    "filename": "Oblivionlogo.png",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Oblivionlogo.png",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
@@ -3864,6 +3936,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q76255",
+    "year": 2007,
+    "title": "Call of Duty 4: Modern Warfare",
+    "kind": "logo",
+    "filename": "Call of Duty 4 Modern Warfare Logo.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Call_of_Duty_4_Modern_Warfare_Logo.jpg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q170489",
     "year": 2007,
     "title": "Super Mario Galaxy",
@@ -3942,18 +4026,6 @@
     "kind": "logo",
     "filename": "Wiedzmin logo.png",
     "source_page": "https://commons.wikimedia.org/wiki/File:Wiedzmin_logo.png",
-    "license_code": "pd",
-    "license_url": null,
-    "reuse_hint": "public-domain",
-    "status": "needs_identity_and_license_review"
-  },
-  {
-    "id": "Q76255",
-    "year": 2007,
-    "title": "Call of Duty 4: Modern Warfare",
-    "kind": "logo",
-    "filename": "Call of Duty 4 Modern Warfare Logo.jpg",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Call_of_Duty_4_Modern_Warfare_Logo.jpg",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
@@ -7236,30 +7308,6 @@
     "status": "needs_identity_and_license_review"
   },
   {
-    "id": "Q110726215",
-    "year": 2021,
-    "title": "Vampire Survivors — First Survivaton",
-    "kind": "image",
-    "filename": "Garlic-filled skeleton at Vampire Survivors booth at the WASD Gaming Expo, London - March 2023.jpg",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Garlic-filled_skeleton_at_Vampire_Survivors_booth_at_the_WASD_Gaming_Expo,_London_-_March_2023.jpg",
-    "license_code": "cc-by-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "reuse_hint": "attribution",
-    "status": "needs_identity_and_license_review"
-  },
-  {
-    "id": "Q110726215",
-    "year": 2021,
-    "title": "Vampire Survivors — First Survivaton",
-    "kind": "logo",
-    "filename": "Vampire Survivors logo.png",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Vampire_Survivors_logo.png",
-    "license_code": "pd",
-    "license_url": null,
-    "reuse_hint": "public-domain",
-    "status": "needs_identity_and_license_review"
-  },
-  {
     "id": "Q109522186",
     "year": 2021,
     "title": "Crab Game",
@@ -7278,6 +7326,18 @@
     "kind": "logo",
     "filename": "Poppy Playtime Logo.png",
     "source_page": "https://commons.wikimedia.org/wiki/File:Poppy_Playtime_Logo.png",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q96482598",
+    "year": 2021,
+    "title": "FIFA 22",
+    "kind": "logo",
+    "filename": "FIFA 22 logo.svg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:FIFA_22_logo.svg",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
@@ -7338,6 +7398,30 @@
     "kind": "logo",
     "filename": "Stray text-only logo black.svg",
     "source_page": "https://commons.wikimedia.org/wiki/File:Stray_text-only_logo_black.svg",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q110726215",
+    "year": 2022,
+    "title": "Vampire Survivors — First Survivaton",
+    "kind": "image",
+    "filename": "Garlic-filled skeleton at Vampire Survivors booth at the WASD Gaming Expo, London - March 2023.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Garlic-filled_skeleton_at_Vampire_Survivors_booth_at_the_WASD_Gaming_Expo,_London_-_March_2023.jpg",
+    "license_code": "cc-by-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "reuse_hint": "attribution",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q110726215",
+    "year": 2022,
+    "title": "Vampire Survivors — First Survivaton",
+    "kind": "logo",
+    "filename": "Vampire Survivors logo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Vampire_Survivors_logo.png",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",

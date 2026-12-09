@@ -275,8 +275,7 @@
     "reasons": [
       "editorial_nomination",
       "steam_reach",
-      "steam_quality",
-      "coverage_research"
+      "steam_quality"
     ],
     "quality_score": 90.29,
     "confidence": "medium",
@@ -467,6 +466,231 @@
     "reference_status": "unverified",
     "cover_status": "pending",
     "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1053648",
+    "title": "Centipede",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": 6,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q10683",
+        "name": "PlayStation 3"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14918005",
+        "name": "PlayStation TV"
+      },
+      {
+        "id": "Q170325",
+        "name": "PlayStation Portable"
+      },
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      },
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q203992",
+        "name": "Game Boy Color"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q749976",
+        "name": "BBC Micro"
+      },
+      {
+        "id": "Q753600",
+        "name": "Atari 7800"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1053648",
+      "wikipedia": "https://en.wikipedia.org/wiki/Centipede_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/centipede"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Centipede Cabaret Arcade Game.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Centipede_Cabaret_Arcade_Game.jpg",
+        "license_code": "cc-by-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "reuse_hint": "attribution",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
+    "id": "Q1182593",
+    "title": "Defender",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": 7,
+    "reasons": [
+      "editorial_nomination",
+      "retro_reference",
+      "coverage_research"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1046862",
+        "name": "ColecoVision"
+      },
+      {
+        "id": "Q1061441",
+        "name": "Intellivision"
+      },
+      {
+        "id": "Q10680",
+        "name": "PlayStation 2"
+      },
+      {
+        "id": "Q132020",
+        "name": "Xbox"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1419081",
+        "name": "PC booter"
+      },
+      {
+        "id": "Q1797918",
+        "name": "handheld electronic game"
+      },
+      {
+        "id": "Q182172",
+        "name": "Nintendo GameCube"
+      },
+      {
+        "id": "Q188642",
+        "name": "Game Boy Advance"
+      },
+      {
+        "id": "Q192851",
+        "name": "arcade video game machine"
+      },
+      {
+        "id": "Q206261",
+        "name": "Atari 2600"
+      },
+      {
+        "id": "Q249075",
+        "name": "Atari 8-bit family"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q379965",
+        "name": "Entex Adventure Vision"
+      },
+      {
+        "id": "Q454390",
+        "name": "Texas Instruments TI-99/4A"
+      },
+      {
+        "id": "Q48263",
+        "name": "Xbox 360"
+      },
+      {
+        "id": "Q6368",
+        "name": "web browser"
+      },
+      {
+        "id": "Q743222",
+        "name": "Atari 5200"
+      },
+      {
+        "id": "Q918232",
+        "name": "Commodore VIC-20"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1182593",
+      "wikipedia": "https://en.wikipedia.org/wiki/Defender_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/defender",
+      "mobygames": "https://www.mobygames.com/game/140"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Williams Defender Arcade Video Game.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
     "editorial_status": "pending",
     "proposed_tier": "fixed_review"
   },
@@ -681,129 +905,6 @@
     "proposed_tier": "rotation_review"
   },
   {
-    "id": "Q1182593",
-    "title": "Defender",
-    "year": 1981,
-    "source_year": 1981,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "retro_reference",
-      "coverage_research"
-    ],
-    "quality_score": null,
-    "confidence": "none",
-    "critic_score": null,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q1046862",
-        "name": "ColecoVision"
-      },
-      {
-        "id": "Q1061441",
-        "name": "Intellivision"
-      },
-      {
-        "id": "Q10680",
-        "name": "PlayStation 2"
-      },
-      {
-        "id": "Q132020",
-        "name": "Xbox"
-      },
-      {
-        "id": "Q13522376",
-        "name": "Classic Mac OS"
-      },
-      {
-        "id": "Q1419081",
-        "name": "PC booter"
-      },
-      {
-        "id": "Q1797918",
-        "name": "handheld electronic game"
-      },
-      {
-        "id": "Q182172",
-        "name": "Nintendo GameCube"
-      },
-      {
-        "id": "Q188642",
-        "name": "Game Boy Advance"
-      },
-      {
-        "id": "Q192851",
-        "name": "arcade video game machine"
-      },
-      {
-        "id": "Q206261",
-        "name": "Atari 2600"
-      },
-      {
-        "id": "Q249075",
-        "name": "Atari 8-bit family"
-      },
-      {
-        "id": "Q3017175",
-        "name": "Apple II"
-      },
-      {
-        "id": "Q379965",
-        "name": "Entex Adventure Vision"
-      },
-      {
-        "id": "Q454390",
-        "name": "Texas Instruments TI-99/4A"
-      },
-      {
-        "id": "Q48263",
-        "name": "Xbox 360"
-      },
-      {
-        "id": "Q6368",
-        "name": "web browser"
-      },
-      {
-        "id": "Q743222",
-        "name": "Atari 5200"
-      },
-      {
-        "id": "Q918232",
-        "name": "Commodore VIC-20"
-      },
-      {
-        "id": "Q99775",
-        "name": "Commodore 64"
-      }
-    ],
-    "flags": [
-      "multiple_release_years",
-      "imprecise_date"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q1182593",
-      "wikipedia": "https://en.wikipedia.org/wiki/Defender_%28video_game%29",
-      "igdb": "https://www.igdb.com/games/defender",
-      "mobygames": "https://www.mobygames.com/game/140"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [
-      {
-        "kind": "image",
-        "filename": "Williams Defender Arcade Video Game.jpg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
-        "license_code": "cc-by-sa-4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "reuse_hint": "share-alike",
-        "status": "needs_identity_and_license_review"
-      }
-    ],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
     "id": "Q3627661",
     "title": "Astrosmash",
     "year": 1981,
@@ -944,41 +1045,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Zork_II",
       "igdb": "https://www.igdb.com/games/zork-ii-the-wizard-of-frobozz",
       "mobygames": "https://www.mobygames.com/game/52"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q1051875",
-    "title": "Caverns of Mars",
-    "year": 1981,
-    "source_year": 1981,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "coverage_research"
-    ],
-    "quality_score": null,
-    "confidence": "none",
-    "critic_score": null,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q249075",
-        "name": "Atari 8-bit family"
-      }
-    ],
-    "flags": [
-      "imprecise_date"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q1051875",
-      "wikipedia": "https://en.wikipedia.org/wiki/Caverns_of_Mars",
-      "igdb": "https://www.igdb.com/games/caverns-of-mars",
-      "mobygames": "https://www.mobygames.com/game/29482"
     },
     "reference_status": "unverified",
     "cover_status": "pending",

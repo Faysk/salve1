@@ -1,0 +1,42 @@
+{
+  "1988:Ninja Gaiden": {
+    "id": "Q2658381",
+    "reason": "NES title, separate arcade game Q1114224",
+    "evidence": "https://www.wikidata.org/wiki/Q2658381"
+  },
+  "1991:Sonic the Hedgehog": {
+    "id": "Q37123",
+    "reason": "Mega Drive/Genesis title, separate 8-bit title Q37115",
+    "evidence": "https://www.wikidata.org/wiki/Q37123"
+  },
+  "1991:Another World": {
+    "id": "Q257469",
+    "reason": "Original Amiga title, separate C64 identity Q55652777",
+    "evidence": "https://www.wikidata.org/wiki/Q257469"
+  },
+  "1992:Sonic the Hedgehog 2": {
+    "id": "Q35627",
+    "reason": "Mega Drive/Genesis title, separate 8-bit title Q35407",
+    "evidence": "https://www.wikidata.org/wiki/Q35627"
+  },
+  "2000:Perfect Dark": {
+    "id": "Q1408723",
+    "reason": "Nintendo 64 title, separate Game Boy Color title Q3375307",
+    "evidence": "https://www.wikidata.org/wiki/Q1408723"
+  },
+  "2003:Prince of Persia: The Sands of Time": {
+    "id": "Q715292",
+    "reason": "Console/PC title, separate GBA title Q99309488",
+    "evidence": "https://www.wikidata.org/wiki/Q715292"
+  },
+  "2006:The Elder Scrolls IV: Oblivion": {
+    "id": "Q49607",
+    "reason": "PC/Xbox 360 title, separate mobile title Q3520715",
+    "evidence": "https://www.wikidata.org/wiki/Q49607"
+  },
+  "2007:Call of Duty 4: Modern Warfare": {
+    "id": "Q76255",
+    "reason": "PC/console title, separate DS title Q3284396",
+    "evidence": "https://www.wikidata.org/wiki/Q76255"
+  }
+}
