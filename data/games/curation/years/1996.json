@@ -304,6 +304,41 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "Q25536523",
+    "title": "Pokémon Red",
+    "year": 1996,
+    "source_year": 1996,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q186437",
+        "name": "Game Boy"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q25536523",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red",
+      "igdb": "https://www.igdb.com/games/pokemon-red-version",
+      "mobygames": "https://www.mobygames.com/game/5129"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q719176",
     "title": "Crash Bandicoot",
     "year": 1996,

@@ -163,6 +163,64 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "Q94501",
+    "title": "Grand Theft Auto",
+    "year": 1997,
+    "source_year": 1998,
+    "release_override": {
+      "source_year": 1998,
+      "game_year": 1997,
+      "title": "Grand Theft Auto",
+      "reason": "Original DOS/Windows release documented in 1997 by exact MobyGames ID 417 and Scottish Games Industry; source catalog lists 1998.",
+      "evidence": [
+        "https://www.mobygames.com/game/417/grand-theft-auto/releases/",
+        "https://gamesindustry.scot/games/grand-theft-auto/"
+      ],
+      "reviewed_at": "2026-12-09"
+    },
+    "nomination_order": 3,
+    "reasons": [
+      "editorial_nomination",
+      "critic"
+    ],
+    "quality_score": 72.0,
+    "confidence": "low",
+    "critic_score": 72.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q10677",
+        "name": "PlayStation"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q47604",
+        "name": "MS-DOS"
+      }
+    ],
+    "flags": [
+      "edition_relation_review"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q94501",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/grand-theft-auto",
+      "mobygames": "https://www.mobygames.com/game/417"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q220767",
     "title": "Age of Empires",
     "year": 1997,
@@ -1423,43 +1481,6 @@
       "igdb": "https://www.igdb.com/games/shock-troopers",
       "steam": "https://store.steampowered.com/app/366270",
       "mobygames": "https://www.mobygames.com/game/16881"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q21825342",
-    "title": "Princess Maker: Faery Tales Come True",
-    "year": 1997,
-    "source_year": 1997,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic"
-    ],
-    "quality_score": 64.0,
-    "confidence": "low",
-    "critic_score": 64.0,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      }
-    ],
-    "flags": [
-      "edition_relation_review",
-      "multiple_release_years"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q21825342",
-      "wikipedia": "https://en.wikipedia.org/wiki/Princess_Maker%3A_Faery_Tales_Come_True",
-      "igdb": "https://www.igdb.com/games/princess-maker-3-fairy-tales-come-true",
-      "steam": "https://store.steampowered.com/app/650110",
-      "mobygames": "https://www.mobygames.com/game/11643"
     },
     "reference_status": "unverified",
     "cover_status": "pending",

@@ -412,6 +412,76 @@
     "proposed_tier": "fixed_review"
   },
   {
+    "id": "Q1886140",
+    "title": "Wizardry: Proving Grounds of the Mad Overlord",
+    "year": 1981,
+    "source_year": 1981,
+    "release_override": null,
+    "nomination_order": 4,
+    "reasons": [
+      "editorial_nomination"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q172742",
+        "name": "Nintendo Entertainment System"
+      },
+      {
+        "id": "Q183259",
+        "name": "Super Nintendo Entertainment System"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q853547",
+        "name": "MSX"
+      },
+      {
+        "id": "Q99775",
+        "name": "Commodore 64"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years",
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1886140",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wizardry%3A_Proving_Grounds_of_the_Mad_Overlord",
+      "igdb": "https://www.igdb.com/games/wizardry-proving-grounds-of-the-mad-overlord"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Wizardy1.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Wizardy1.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "fixed_review"
+  },
+  {
     "id": "Q2457824",
     "title": "Ultima I: The First Age of Darkness",
     "year": 1981,
@@ -1240,41 +1310,6 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Threshold_%281981_video_game%29",
       "igdb": "https://www.igdb.com/games/threshold",
       "mobygames": "https://www.mobygames.com/game/15744"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
-    "id": "Q7843344",
-    "title": "Triple Action",
-    "year": 1981,
-    "source_year": 1981,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "coverage_research"
-    ],
-    "quality_score": null,
-    "confidence": "none",
-    "critic_score": null,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q1061441",
-        "name": "Intellivision"
-      }
-    ],
-    "flags": [
-      "imprecise_date"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q7843344",
-      "wikipedia": "https://en.wikipedia.org/wiki/Triple_Action",
-      "igdb": "https://www.igdb.com/games/triple-action",
-      "mobygames": "https://www.mobygames.com/game/12331"
     },
     "reference_status": "unverified",
     "cover_status": "pending",

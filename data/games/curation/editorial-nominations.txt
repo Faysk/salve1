@@ -7,7 +7,7 @@
 1978|Space Invaders|Adventureland|Super Breakout|Atari Football
 1979|Asteroids|Galaxian|Lunar Lander|Head On
 1980|Pac-Man|Missile Command|Battlezone|Adventure
-1981|Donkey Kong|Frogger|Galaga|Tempest|Wizardry|Ultima|Centipede|Defender
+1981|Donkey Kong|Frogger|Galaga|Tempest|Wizardry: Proving Grounds of the Mad Overlord|Ultima|Centipede|Defender
 1982|Pitfall!|Q*bert|Dig Dug|Joust|Ms. Pac-Man|Tron
 1983|Mario Bros.|Dragon's Lair|Bomberman|Spy Hunter|Track & Field
 1984|Tetris|Elite|King's Quest|Excitebike|Duck Hunt|Karateka
@@ -22,7 +22,7 @@
 1993|Doom|Myst|Star Fox|The Legend of Zelda: Link's Awakening|Mortal Kombat II
 1994|Donkey Kong Country|Super Metroid|Final Fantasy VI|Tekken|Doom II|Warcraft: Orcs & Humans|EarthBound
 1995|Chrono Trigger|Rayman|Command & Conquer|Wipeout|Yoshi's Island
-1996|Super Mario 64|Resident Evil|Tomb Raider|Quake|Pokémon Red and Blue|Crash Bandicoot|Diablo
+1996|Super Mario 64|Resident Evil|Tomb Raider|Quake|Pokémon Red|Crash Bandicoot|Diablo
 1997|Final Fantasy VII|GoldenEye 007|Castlevania: Symphony of the Night|Grand Theft Auto|Age of Empires
 1998|Half-Life|The Legend of Zelda: Ocarina of Time|Metal Gear Solid|StarCraft|Resident Evil 2|Banjo-Kazooie|Grim Fandango
 1999|Silent Hill|Age of Empires II: The Age of Kings|Unreal Tournament|Tony Hawk's Pro Skater|System Shock 2|Super Smash Bros.

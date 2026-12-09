@@ -7,19 +7,6 @@
     "exact_title_other_years": []
   },
   {
-    "year": 1981,
-    "nomination": "Wizardry",
-    "reason": "not_found_in_year",
-    "same_year_ids": [],
-    "exact_title_other_years": [
-      [
-        1985,
-        "Q8028760",
-        "Wizardry"
-      ]
-    ]
-  },
-  {
     "year": 1983,
     "nomination": "Dragon's Lair",
     "reason": "not_found_in_year",
@@ -116,25 +103,5 @@
     "reason": "not_found_in_year",
     "same_year_ids": [],
     "exact_title_other_years": []
-  },
-  {
-    "year": 1996,
-    "nomination": "Pokémon Red and Blue",
-    "reason": "not_found_in_year",
-    "same_year_ids": [],
-    "exact_title_other_years": []
-  },
-  {
-    "year": 1997,
-    "nomination": "Grand Theft Auto",
-    "reason": "not_found_in_year",
-    "same_year_ids": [],
-    "exact_title_other_years": [
-      [
-        1998,
-        "Q94501",
-        "Grand Theft Auto"
-      ]
-    ]
   }
 ]

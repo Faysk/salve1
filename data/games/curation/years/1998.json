@@ -1042,54 +1042,6 @@
     "proposed_tier": "rotation_review"
   },
   {
-    "id": "Q94501",
-    "title": "Grand Theft Auto",
-    "year": 1998,
-    "source_year": 1998,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "critic",
-      "retro_reference"
-    ],
-    "quality_score": 72.0,
-    "confidence": "low",
-    "critic_score": 72.0,
-    "steam_reviews": null,
-    "platforms": [
-      {
-        "id": "Q10677",
-        "name": "PlayStation"
-      },
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      },
-      {
-        "id": "Q170434",
-        "name": "DOS"
-      },
-      {
-        "id": "Q47604",
-        "name": "MS-DOS"
-      }
-    ],
-    "flags": [
-      "edition_relation_review"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q94501",
-      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_%28video_game%29",
-      "igdb": "https://www.igdb.com/games/grand-theft-auto",
-      "mobygames": "https://www.mobygames.com/game/417"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review"
-  },
-  {
     "id": "Q2579674",
     "title": "The Settlers III",
     "year": 1998,
@@ -1572,6 +1524,52 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Tomb_Raider_III",
       "igdb": "https://www.igdb.com/games/tomb-raider-iii-adventures-of-lara-croft",
       "steam": "https://store.steampowered.com/app/225320"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review"
+  },
+  {
+    "id": "Q2097031",
+    "title": "Shogo: Mobile Armor Division",
+    "year": 1998,
+    "source_year": 1998,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "retro_reference"
+    ],
+    "quality_score": 80.08,
+    "confidence": "low",
+    "critic_score": null,
+    "steam_reviews": 241,
+    "platforms": [
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2097031",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shogo%3A_Mobile_Armor_Division",
+      "igdb": "https://www.igdb.com/games/shogo-mobile-armor-division",
+      "steam": "https://store.steampowered.com/app/610860",
+      "mobygames": "https://www.mobygames.com/game/1141"
     },
     "reference_status": "unverified",
     "cover_status": "pending",

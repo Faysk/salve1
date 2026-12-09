@@ -14,5 +14,21 @@
     "display_allowed": true,
     "share_allowed": false,
     "note": "Historical arcade cabinet photo, not original box art. Unmodified thumbnail; no endorsement. Share-alike adaptations not enabled."
+  },
+  "Q2581523": {
+    "status": "approved",
+    "kind": "cover",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Fez_%28video_game%29_cover_art.png/250px-Fez_%28video_game%29_cover_art.png",
+    "width": 250,
+    "height": 333,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fez_(video_game)_cover_art.png",
+    "rights_evidence": "https://commons.wikimedia.org/wiki/File:Fez_(video_game)_cover_art.png#Licensing",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Bryan Lee O'Malley / Polytron Corporation, via Wikimedia Commons",
+    "reviewed_at": "2026-12-09",
+    "display_allowed": true,
+    "share_allowed": false,
+    "note": "Copyright holder permission confirmed by Wikimedia VRT ticket 2014012010015651. Display unmodified thumbnail for identification only, no implication of endorsement. Sharing remains disabled."
   }
 }

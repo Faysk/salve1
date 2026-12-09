@@ -49,5 +49,16 @@
       "https://store.steampowered.com/app/1794680/Vampire_Survivors/?cc=us&l=english"
     ],
     "reviewed_at": "2026-12-09"
+  },
+  "Q94501": {
+    "source_year": 1998,
+    "game_year": 1997,
+    "title": "Grand Theft Auto",
+    "reason": "Original DOS/Windows release documented in 1997 by exact MobyGames ID 417 and Scottish Games Industry; source catalog lists 1998.",
+    "evidence": [
+      "https://www.mobygames.com/game/417/grand-theft-auto/releases/",
+      "https://gamesindustry.scot/games/grand-theft-auto/"
+    ],
+    "reviewed_at": "2026-12-09"
   }
 }

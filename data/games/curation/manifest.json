@@ -3,22 +3,22 @@
   "source_commit": "2722c64937e61714c37da550c0456ced1722e12b",
   "commons_as_of": "2026-12-06",
   "stats": {
-    "matched_nominations": 294,
-    "candidates": 2051,
-    "with_igdb_reference": 1888,
-    "with_commons_candidate": 584,
+    "matched_nominations": 297,
+    "candidates": 2052,
+    "with_igdb_reference": 1889,
+    "with_commons_candidate": 585,
     "with_score": 1534,
-    "lane_editorial_nomination": 294,
+    "lane_editorial_nomination": 297,
     "lane_early_year_inventory": 247,
     "lane_retro_reference": 240,
-    "lane_coverage_research": 31,
+    "lane_coverage_research": 30,
     "lane_wiki_attention": 336,
-    "lane_critic": 675,
+    "lane_critic": 674,
     "lane_steam_reach": 570,
     "lane_steam_quality": 339
   },
-  "unresolved_nominations": 7,
-  "release_overrides": 5,
+  "unresolved_nominations": 4,
+  "release_overrides": 6,
   "years": {
     "1972": {
       "inventory": 11,
@@ -96,9 +96,9 @@
       "inventory": 195,
       "original_inventory": 195,
       "candidates": 20,
-      "nominated": 7,
+      "nominated": 8,
       "scored": 6,
-      "commons_candidates": 7
+      "commons_candidates": 8
     },
     "1982": {
       "inventory": 395,
@@ -215,21 +215,21 @@
     "1996": {
       "inventory": 1020,
       "original_inventory": 1020,
-      "candidates": 37,
-      "nominated": 6,
+      "candidates": 38,
+      "nominated": 7,
       "scored": 26,
       "commons_candidates": 10
     },
     "1997": {
-      "inventory": 941,
+      "inventory": 942,
       "original_inventory": 941,
       "candidates": 36,
-      "nominated": 4,
+      "nominated": 5,
       "scored": 28,
       "commons_candidates": 7
     },
     "1998": {
-      "inventory": 855,
+      "inventory": 854,
       "original_inventory": 855,
       "candidates": 40,
       "nominated": 7,
