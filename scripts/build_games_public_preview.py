@@ -59,5 +59,5 @@ def build(out):
 if __name__=="__main__":
  p=argparse.ArgumentParser();p.add_argument("--out",required=True,type=Path);p.add_argument("--public-preview",action="store_true");a=p.parse_args()
  if not a.public_preview:raise SystemExit("Explicit --public-preview required. Final release gate unchanged.")
- build(a.out)
+ raise SystemExit("Standalone deployment packaging retired: use scripts/build_multicategory.py on the integrated portal branch. Import build() only from the combined builder.")
 
