@@ -1522,6 +1522,71 @@
     "cultural_evidence": []
   },
   {
+    "id": "Q1812427",
+    "title": "Legend of Grimrock",
+    "year": 2012,
+    "source_year": 2012,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": 87.7,
+    "confidence": "medium",
+    "critic_score": 84.0,
+    "steam_reviews": 6791,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q388",
+        "name": "Linux"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1812427",
+      "wikipedia": "https://en.wikipedia.org/wiki/Legend_of_Grimrock",
+      "igdb": "https://www.igdb.com/games/legend-of-grimrock",
+      "steam": "https://store.steampowered.com/app/207170"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Legend of Grimrock DVD cover.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Legend_of_Grimrock_DVD_cover.jpg",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Legend of grimrock logo 2500px transparent.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Legend_of_grimrock_logo_2500px_transparent.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
     "id": "Q3389836",
     "title": "Hotline Miami",
     "year": 2012,

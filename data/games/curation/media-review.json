@@ -5376,6 +5376,30 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q1812427",
+    "year": 2012,
+    "title": "Legend of Grimrock",
+    "kind": "image",
+    "filename": "Legend of Grimrock DVD cover.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Legend_of_Grimrock_DVD_cover.jpg",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q1812427",
+    "year": 2012,
+    "title": "Legend of Grimrock",
+    "kind": "logo",
+    "filename": "Legend of grimrock logo 2500px transparent.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Legend_of_grimrock_logo_2500px_transparent.png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q1986744",
     "year": 2013,
     "title": "The Last of Us",
@@ -5757,6 +5781,42 @@
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q3320085",
+    "year": 2013,
+    "title": "Monaco: What's Yours Is Mine",
+    "kind": "image",
+    "filename": "Monaco What's Yours Is Mine poster.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Monaco_What%27s_Yours_Is_Mine_poster.png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q3320085",
+    "year": 2013,
+    "title": "Monaco: What's Yours Is Mine",
+    "kind": "image",
+    "filename": "Monaco What's Yours Is Mine - Screenshot 4 (Casino Heist).png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Monaco_What%27s_Yours_Is_Mine_-_Screenshot_4_(Casino_Heist).png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q3320085",
+    "year": 2013,
+    "title": "Monaco: What's Yours Is Mine",
+    "kind": "logo",
+    "filename": "Monaco What's Yours Is Mine logo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Monaco_What%27s_Yours_Is_Mine_logo.png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
     "status": "needs_identity_and_license_review"
   },
   {

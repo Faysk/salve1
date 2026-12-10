@@ -11696,6 +11696,27 @@
     "status": "approved_preview"
   },
   {
+    "year": 2012,
+    "id": "Q1812427",
+    "title": "Legend of Grimrock",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 87.7,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1812427",
+    "igdb": "https://www.igdb.com/games/legend-of-grimrock",
+    "steam": "https://store.steampowered.com/app/207170",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Legend_of_Grimrock_DVD_cover.jpg",
+      "https://commons.wikimedia.org/wiki/File:Legend_of_grimrock_logo_2500px_transparent.png"
+    ],
+    "cover_candidates": [
+      "https://commons.wikimedia.org/wiki/File:Legend_of_Grimrock_DVD_cover.jpg"
+    ],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Legend_of_Grimrock_DVD_cover.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 2013,
     "id": "Q15916871",
     "title": "Charlie Murder",
@@ -11713,6 +11734,26 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_5.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2013,
+    "id": "Q3320085",
+    "title": "Monaco: What's Yours Is Mine",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 88.11,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q3320085",
+    "igdb": "https://www.igdb.com/games/monaco-whats-yours-is-mine",
+    "steam": "https://store.steampowered.com/app/113020",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Monaco_What%27s_Yours_Is_Mine_poster.png",
+      "https://commons.wikimedia.org/wiki/File:Monaco_What%27s_Yours_Is_Mine_-_Screenshot_4_(Casino_Heist).png",
+      "https://commons.wikimedia.org/wiki/File:Monaco_What%27s_Yours_Is_Mine_logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Monaco_What%27s_Yours_Is_Mine_poster.png",
     "status": "approved_preview"
   },
   {
@@ -11769,6 +11810,22 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Stephen%27s_Sausage_Roll_header.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2019,
+    "id": "Q19631660",
+    "title": "Outer Wilds",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 89.55,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q19631660",
+    "igdb": "https://www.igdb.com/games/outer-wilds",
+    "steam": "https://store.steampowered.com/app/753640",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Outer_Wilds_poster_(no_credits).jpg",
     "status": "approved_preview"
   },
   {

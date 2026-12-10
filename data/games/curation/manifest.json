@@ -4,13 +4,13 @@
   "commons_as_of": "2026-12-06",
   "stats": {
     "matched_nominations": 301,
-    "candidates": 2082,
-    "with_igdb_reference": 1914,
-    "with_commons_candidate": 600,
-    "with_score": 1547,
+    "candidates": 2085,
+    "with_igdb_reference": 1917,
+    "with_commons_candidate": 602,
+    "with_score": 1550,
     "lane_editorial_nomination": 301,
     "lane_early_year_inventory": 247,
-    "lane_historical_media_lead": 6,
+    "lane_historical_media_lead": 9,
     "lane_historical_external_identity": 3,
     "lane_retro_reference": 240,
     "lane_coverage_research": 30,
@@ -349,18 +349,18 @@
     "2012": {
       "inventory": 1250,
       "original_inventory": 1250,
-      "candidates": 44,
+      "candidates": 45,
       "nominated": 6,
-      "scored": 40,
-      "commons_candidates": 16
+      "scored": 41,
+      "commons_candidates": 17
     },
     "2013": {
       "inventory": 1318,
       "original_inventory": 1318,
-      "candidates": 45,
+      "candidates": 46,
       "nominated": 6,
-      "scored": 42,
-      "commons_candidates": 26
+      "scored": 43,
+      "commons_candidates": 27
     },
     "2014": {
       "inventory": 1957,
@@ -405,9 +405,9 @@
     "2019": {
       "inventory": 6856,
       "original_inventory": 6856,
-      "candidates": 45,
+      "candidates": 46,
       "nominated": 6,
-      "scored": 44,
+      "scored": 45,
       "commons_candidates": 15
     },
     "2020": {
