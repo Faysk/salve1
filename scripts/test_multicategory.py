@@ -22,7 +22,7 @@ try:
    page=b.new_page(viewport={"width":width,"height":height},reduced_motion="reduce");errors=[];page.set_default_timeout(6000);page.on("pageerror",lambda e:errors.append(str(e)))
    page.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
    page.goto(base+"/");assert page.locator("h1").inner_text().replace("\n"," ")=="Escolha o que salvar"
-   assert page.locator(".tile").count()==4 and page.locator("a.tile").count()==2 and page.locator("article.anime h3").inner_text()=="Animes"
+   assert page.locator(".tile").count()==4 and page.locator("a.tile").count()==3 and page.locator("a.anime h3").inner_text()=="Animes"
    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
    assert page.locator(".art img").count()==4
    page.wait_for_function("Array.from(document.querySelectorAll(\'.art img\')).every(i=>i.complete&&i.naturalWidth>0)")
@@ -46,7 +46,7 @@ try:
    page.reload();assert page.locator("html").get_attribute("data-theme")=="light"
    assert page.locator('.salve-nav a[aria-current="page"]').inner_text().strip()=='In\u00edcio'
    assert page.locator('.salve-nav a').count()==5
-   for dest in ['filmes','animes']:
+   for dest in ['filmes']:
     page.locator(f'.salve-nav a[href="/#{dest}"]').click()
     assert page.locator('#'+dest).count()==1
    page.locator('.salve-nav a[href="/musicas/"]').click();page.wait_for_url('**/musicas/')
@@ -65,6 +65,12 @@ try:
    page.locator("a.games").click();page.wait_for_url("**/games/");page.locator("#cards .cover").first.wait_for(state="visible",timeout=10000)
    assert page.get_by_role("link",name="Músicas",exact=True).get_attribute("href")=="/musicas/"
    page.locator("a.brand").click();page.wait_for_url(base+"/")
+   page.locator("a.anime").click();page.wait_for_url("**/animes/")
+   assert page.locator(".salve-nav a[aria-current=page]").get_attribute("href")=="/animes/"
+   assert page.locator(".card").count()==4 and page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+   page.locator(".card").first.click();assert page.locator("#count").inner_text()=="1 / 3";page.reload();assert page.locator(".card").first.get_attribute("aria-pressed")=="true"
+   page.locator("#next").click();assert page.locator("#round").inner_text()=="1999";page.locator(".card").first.click();page.locator("#undo").click();assert page.locator("#count").inner_text()=="1 / 3"
+   assert before==page.evaluate("()=>[localStorage.getItem('salve1:v2'),localStorage.getItem('salve1:games:v1')]")
    page.goto(base+"/#mix=1950%3Aabcdefghijk");page.wait_for_url("**/musicas/#mix=*")
    for kind in ('escolha','trilha'):
     page.goto(base+'/'+kind+'.html#mix=1950%3A'+music_row[2])
