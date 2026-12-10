@@ -1,0 +1,41 @@
+"""Browser and manifest checks for the combined staged portal."""
+import argparse,hashlib,json,threading
+from functools import partial
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+parser=argparse.ArgumentParser();parser.add_argument("--stage",type=Path,required=True);a=parser.parse_args()
+p=a.stage/"public"
+m=json.loads((p/"portal-release.json").read_text(encoding="utf-8"))
+for name,digest in m["files"].items():assert hashlib.sha256((p/name).read_bytes()).hexdigest()==digest,name
+assert (p/"escolha.html").is_file() and (p/"trilha.html").is_file()
+music=json.loads((p/"release.json").read_text(encoding="utf-8"))
+for name,digest in music["files"].items():
+ if name!="index.html":assert hashlib.sha256((p/name).read_bytes()).hexdigest()==digest,name
+assert (p/"musicas/index.html").read_text(encoding="utf-8").split("<body",1)[1]==(p/"trilha.html").read_text(encoding="utf-8").split("<body",1)[1]
+server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(p)))
+threading.Thread(target=server.serve_forever,daemon=True).start();base=f"http://127.0.0.1:{server.server_port}"
+try:
+ with sync_playwright() as pw:
+  b=pw.chromium.launch(headless=True)
+  for width,height in [(320,740),(390,844),(1440,900)]:
+   page=b.new_page(viewport={"width":width,"height":height},reduced_motion="reduce");errors=[];page.on("pageerror",lambda e:errors.append(str(e)))
+   page.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
+   page.goto(base+"/");assert page.locator("h1").inner_text().replace("\n"," ")=="O que você salvaria?"
+   assert page.locator(".tile").count()==3 and page.locator("a.tile").count()==2
+   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+   page.evaluate("localStorage.setItem('salve1:v2',JSON.stringify({1950:'abcdefghijk'}));localStorage.setItem('salve1:games:v1',JSON.stringify({2004:'Q123'}))");page.reload()
+   assert page.locator("#music-progress").inner_text()=="1 de 77 anos salvos"
+   assert page.locator("#games-progress").inner_text()=="1 de 55 anos salvos"
+   page.locator("#theme").click();assert page.locator("html").get_attribute("data-theme")=="light"
+   page.reload();assert page.locator("html").get_attribute("data-theme")=="light"
+   page.locator("a.music").click();page.wait_for_url("**/musicas/");assert page.locator("#year").count()==1
+   page.locator("a.brand").click();page.wait_for_url(base+"/")
+   page.locator("a.games").click();page.wait_for_url("**/games/");assert page.locator("#cards .cover").first.is_visible(timeout=10000)
+   assert page.get_by_role("link",name="Músicas",exact=True).get_attribute("href")=="/musicas/"
+   page.locator("a.brand").click();page.wait_for_url(base+"/")
+   page.goto(base+"/#mix=1950%3Aabcdefghijk");page.wait_for_url("**/musicas/#mix=*")
+   assert not errors,errors
+   print("PASS portal",width,height,flush=True);page.close()
+  b.close()
+finally:server.shutdown()
