@@ -1,0 +1,358 @@
+{
+  "status": "review_only",
+  "source": "Wikidata",
+  "retrieval": "2026-12-10",
+  "responseSHA256": [
+    "d26e55d26766d260e6bc6a38d6367ddd31d5b6a36d3b37858e897a15d4028191",
+    "7bb2524b6a3297ce3a8e43edd6198400de60ee3abbdcef29bb169f091051e10f"
+  ],
+  "records": [
+    {
+      "localId": "film-1921-the-kid",
+      "qid": "Q374172",
+      "revision": 2575597030,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "imdbIds": [
+        "tt0012349"
+      ],
+      "tmdbIds": [
+        "10098"
+      ],
+      "posterCandidates": [
+        "The Kid (1921) poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-phantom-carriage",
+      "qid": "Q1193655",
+      "revision": 2576441580,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921,
+        1922
+      ],
+      "imdbIds": [
+        "tt0012364"
+      ],
+      "tmdbIds": [
+        "58129"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1921-four-horsemen",
+      "qid": "Q1219825",
+      "revision": 2577922935,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "imdbIds": [
+        "tt0012190"
+      ],
+      "tmdbIds": [
+        "31432"
+      ],
+      "posterCandidates": [
+        "Four Horsemen of the Apocalypse Poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-destiny",
+      "qid": "Q1199484",
+      "revision": 2570949407,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "imdbIds": [
+        "tt0012494"
+      ],
+      "tmdbIds": [
+        "29267"
+      ],
+      "posterCandidates": [
+        "Les Trois Lumières - 1922 poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-sheik",
+      "qid": "Q1196670",
+      "revision": 2578037444,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "imdbIds": [
+        "tt0012675"
+      ],
+      "tmdbIds": [
+        "36841"
+      ],
+      "posterCandidates": [
+        "The Sheik Poster 1921.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-orphans",
+      "qid": "Q232133",
+      "revision": 2577939635,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "imdbIds": [
+        "tt0012532"
+      ],
+      "tmdbIds": [
+        "42511"
+      ],
+      "posterCandidates": [
+        "Orphans of the Storm 1921 poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-three-musketeers",
+      "qid": "Q1218112",
+      "revision": 2575606614,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "imdbIds": [
+        "tt0012752"
+      ],
+      "tmdbIds": [
+        "82731"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1921-tolable-david",
+      "qid": "Q3019070",
+      "revision": 2578043075,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "imdbIds": [
+        "tt0012763"
+      ],
+      "tmdbIds": [
+        "71436"
+      ],
+      "posterCandidates": [
+        "Tol'able David-Poster.JPG"
+      ]
+    },
+    {
+      "localId": "film-1939-gone-with-wind",
+      "qid": "Q2875",
+      "revision": 2577875553,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939,
+        1940,
+        1941,
+        1950,
+        1953
+      ],
+      "imdbIds": [
+        "tt0031381"
+      ],
+      "tmdbIds": [
+        "770"
+      ],
+      "posterCandidates": [
+        "Poster - Gone With the Wind 01.jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-wizard-oz",
+      "qid": null,
+      "revision": null,
+      "status": "unresolved_article",
+      "releaseYears": null,
+      "imdbIds": null,
+      "tmdbIds": null,
+      "posterCandidates": null
+    },
+    {
+      "localId": "film-1939-stagecoach",
+      "qid": "Q50714",
+      "revision": 2576426611,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0031971"
+      ],
+      "tmdbIds": [
+        "995"
+      ],
+      "posterCandidates": [
+        "Stagecoach (1939 poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-mr-smith",
+      "qid": "Q866120",
+      "revision": 2576438578,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0031679"
+      ],
+      "tmdbIds": [
+        "3083"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1939-wuthering",
+      "qid": "Q1140611",
+      "revision": 2573953693,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0032145"
+      ],
+      "tmdbIds": [
+        "3084"
+      ],
+      "posterCandidates": [
+        "Wuthering Heights (1939 poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-ninotchka",
+      "qid": "Q589894",
+      "revision": 2576434812,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0031725"
+      ],
+      "tmdbIds": [
+        "1859"
+      ],
+      "posterCandidates": [
+        "Ninotchka (1939 poster - Style D).jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-rules-game",
+      "qid": "Q748599",
+      "revision": 2576438133,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0031885"
+      ],
+      "tmdbIds": [
+        "776"
+      ],
+      "posterCandidates": [
+        "Rules of the Game (1939) - US rerelease poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-hunchback",
+      "qid": "Q1193924",
+      "revision": 2571115732,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0031455"
+      ],
+      "tmdbIds": [
+        "31685"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1939-of-mice-men",
+      "qid": "Q1620093",
+      "revision": 2577997043,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0031742"
+      ],
+      "tmdbIds": [
+        "51802"
+      ],
+      "posterCandidates": [
+        "Of Mice and Men poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-gunga-din",
+      "qid": "Q760012",
+      "revision": 2576438196,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0031398"
+      ],
+      "tmdbIds": [
+        "24965"
+      ],
+      "posterCandidates": [
+        "Gunga Din (1938 poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-the-women",
+      "qid": "Q348678",
+      "revision": 2573218605,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0032143"
+      ],
+      "tmdbIds": [
+        "22490"
+      ],
+      "posterCandidates": [
+        "Poster - Women, The 01.jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-dark-victory",
+      "qid": "Q771927",
+      "revision": 2560997838,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "imdbIds": [
+        "tt0031210"
+      ],
+      "tmdbIds": [
+        "27972"
+      ],
+      "posterCandidates": []
+    }
+  ]
+}
