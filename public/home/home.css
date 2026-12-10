@@ -64,3 +64,7 @@ a.tile:focus-visible{outline:2px solid var(--card-accent);outline-offset:3px;bor
 .movies .art::after{background:conic-gradient(from 64deg at 0% 3%,transparent 0deg,#ffd29b45 10deg,transparent 27deg)}
 .anime .art::after{background:radial-gradient(ellipse at 18% 28%,#ffd4ed99 0 2px,transparent 4px),radial-gradient(ellipse at 71% 21%,#ffd4ed99 0 3px,transparent 5px),radial-gradient(ellipse at 83% 65%,#f8afe399 0 3px,transparent 5px),radial-gradient(ellipse at 46% 41%,#ffd4ed88 0 2px,transparent 4px)}
 @media(prefers-reduced-motion:no-preference){a.tile:focus-visible .art::after{animation:ambient-pass 1.2s ease-out both}@media(hover:hover) and (pointer:fine){.tile:hover .art::after{animation:ambient-pass 1.2s ease-out both}}@keyframes ambient-pass{0%{opacity:0;transform:translate(-12%,-3%)}40%{opacity:.82}100%{opacity:0;transform:translate(12%,5%)}}.hero-artwork{animation:hero-arrive .65s ease-out backwards}@keyframes hero-arrive{from{opacity:.45;transform:translateX(7px)}to{opacity:1;transform:translateX(0)}}}
+
+/* Shared card title baseline, including the unreleased category. */
+.tile-body{min-height:136px}.tile-bottom{margin-top:auto}.tile.movies .tile-body{justify-content:flex-start}
+@media(max-width:480px){.tile-body{min-height:96px}}
