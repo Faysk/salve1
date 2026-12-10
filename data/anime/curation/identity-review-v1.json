@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-10",
-  "scope": "Identity and premiere-year review only; not final ranking or release approval. Source URLs are references, no media rights granted.",
+  "scope": "Identity and premiere-year editorial pilot, not ranking or production approval. Source rights and numerical popularity remain separate.",
   "legacyStorageKey": "salve1:animes:preview:v1",
   "items": [
     {
@@ -632,6 +632,426 @@
         },
         {
           "url": "https://en.pierrot.jp/archive/2000/tv00_20.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q6524368",
+      "qid": "Q6524368",
+      "year": 1965,
+      "title": "Kimba, o Leão Branco",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q6524368",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://tezukaosamu.net/en/anime/33.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q133186401",
+      "qid": "Q133186401",
+      "year": 1967,
+      "title": "Speed Racer",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q133186401",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://tatsunoko.co.jp/en/works/mach-go-go-go-speed-racer/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q101244908",
+      "qid": "Q101244908",
+      "year": 1998,
+      "title": "Cowboy Bebop",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q101244908",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-world.net/titles/pickup_041.php",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q718624",
+      "qid": "Q718624",
+      "year": 2006,
+      "title": "Death Note",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q718624",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ntv.co.jp/english/pc/2011/03/death-note-1.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q4384067",
+      "qid": "Q4384067",
+      "year": 2006,
+      "title": "Code Geass: Lelouch of the Rebellion",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q4384067",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-world.net/news/news.php?id=17984",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q12500134",
+      "qid": "Q12500134",
+      "year": 2007,
+      "title": "Naruto: Shippuden",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q12500134",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/2005/tv00_23.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q98836216",
+      "qid": "Q98836216",
+      "year": 2020,
+      "title": "Jujutsu Kaisen",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q98836216",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/news/announcements/2020/8/12/anime-jujutsu-kaisen-chega-com-exclusividade-crunchyroll-em-outubro",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q115792176",
+      "qid": "Q115792176",
+      "year": 2023,
+      "title": "Frieren e a Jornada para o Além",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q115792176",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/news/announcements/2023/7/15/anime-frieren-beyond-journeys-end-crunchyroll-setembro",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q196602",
+      "qid": "Q196602",
+      "year": 1989,
+      "title": "O Serviço de Entregas da Kiki",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q196602",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q167206",
+      "qid": "Q167206",
+      "year": 1994,
+      "title": "Pom Poko",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q167206",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q51543",
+      "qid": "Q51543",
+      "year": 2002,
+      "title": "O Reino dos Gatos",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q51543",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/baron/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q236728",
+      "qid": "Q236728",
+      "year": 2008,
+      "title": "Ponyo",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q236728",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q888131",
+      "qid": "Q888131",
+      "year": 2013,
+      "title": "Vidas ao Vento",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q888131",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q888136",
+      "qid": "Q888136",
+      "year": 2013,
+      "title": "O Conto da Princesa Kaguya",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q888136",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/kaguyahime/",
           "kind": "primary"
         }
       ],
