@@ -1,5 +1,5 @@
 'use strict';
-if(location.hash.startsWith('#mix='))location.replace('/musicas/'+location.search+location.hash);
+function legacyMix(){if(location.hash.startsWith('#mix='))location.replace('/musicas/'+location.search+location.hash)};legacyMix();window.addEventListener('hashchange',legacyMix);
 const theme=document.getElementById('theme');
 function applyTheme(v){document.documentElement.dataset.theme=v;theme.setAttribute('aria-pressed',String(v==='light'))}
 let current='dark';try{if(localStorage.getItem('salve1:home:theme')==='light')current='light'}catch{}

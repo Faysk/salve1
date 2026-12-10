@@ -31,7 +31,7 @@ try:
    page.reload();assert page.locator("html").get_attribute("data-theme")=="light"
    page.locator("a.music").click();page.wait_for_url("**/musicas/");assert page.locator("#year").count()==1
    page.locator("a.brand").click();page.wait_for_url(base+"/")
-   page.locator("a.games").click();page.wait_for_url("**/games/");assert page.locator("#cards .cover").first.is_visible(timeout=10000)
+   page.locator("a.games").click();page.wait_for_url("**/games/");page.locator("#cards .cover").first.wait_for(state="visible",timeout=10000)
    assert page.get_by_role("link",name="Músicas",exact=True).get_attribute("href")=="/musicas/"
    page.locator("a.brand").click();page.wait_for_url(base+"/")
    page.goto(base+"/#mix=1950%3Aabcdefghijk");page.wait_for_url("**/musicas/#mix=*")
