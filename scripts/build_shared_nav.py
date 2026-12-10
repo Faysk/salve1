@@ -7,7 +7,7 @@ ITEMS=[
  ('music','/musicas/','M\u00fasicas','<path d="M9 18V5l12-2v13M9 5l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="18" cy="16" rx="3" ry="2"/>'),
  ('games','/games/','Games','<path d="M6 7h12c3 0 5 5 4 9-1 3-4 1-6-1H8c-2 2-5 4-6 1-1-4 1-9 4-9zM7 10v5m-2.5-2.5h5m7-2h.1m3 3h.1"/>'),
  ('movies','/#filmes','Filmes','<rect x="3" y="7" width="18" height="14" rx="2"/><path d="m3 7 3-4h15l-3 4M10 11l5 3-5 3z"/>'),
- ('anime','/#animes','Animes','<path d="m12 2 2.8 6.2L22 9l-5.3 4.7L18 21l-6-3.5L6 21l1.3-7.3L2 9l7.2-.8z"/>')]
+ ('anime','/#animes','Animes','<path d="M2 3q10 3 20 0M3 6h18M5 10h14M7 6l-1 15M17 6l1 15M10 6v4m4-4v4"/>')]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def write(p,s):p.write_text(s,encoding='utf-8',newline='\n')
 def nav(active):
@@ -43,7 +43,7 @@ def apply(p):
         path=p/name;write(path,decorate(path.read_text(encoding='utf-8'),active))
     shutil.copyfile(ROOT/'public/home/nav.css',p/'home/nav.css')
     gp=p/'games/release.json';g=json.loads(gp.read_bytes());g['files']['index.html']=sha(p/'games/index.html');write(gp,json.dumps(g,indent=2)+'\n')
-    pp=p/'portal-release.json';m=json.loads(pp.read_bytes());m['version']='home-4-nav'
+    pp=p/'portal-release.json';m=json.loads(pp.read_bytes());m['version']='home-5-cinematic'
     for name in [*pages,'home/nav.css','games/release.json']:m['files'][name]=sha(p/name)
     write(pp,json.dumps(m,indent=2)+'\n')
     print('PASS shared navigation on five pages',flush=True)

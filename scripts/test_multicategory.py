@@ -21,9 +21,13 @@ try:
   for width,height in [(320,740),(390,844),(1280,720),(1440,900)]:
    page=b.new_page(viewport={"width":width,"height":height},reduced_motion="reduce");errors=[];page.set_default_timeout(6000);page.on("pageerror",lambda e:errors.append(str(e)))
    page.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
-   page.goto(base+"/");assert page.locator("h1").inner_text().replace("\n"," ")=="O que você salvaria?"
+   page.goto(base+"/");assert page.locator("h1").inner_text().replace("\n"," ")=="Escolha o que salvar"
    assert page.locator(".tile").count()==4 and page.locator("a.tile").count()==2 and page.locator("article.anime h3").inner_text()=="Animes"
    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+   assert page.locator(".art img").count()==4
+   page.wait_for_function("Array.from(document.querySelectorAll(\'.art img\')).every(i=>i.complete&&i.naturalWidth>0)")
+   assert page.evaluate("getComputedStyle(document.querySelector(\'.tile\')).animationName")=="none"
+   if width>=1280:assert page.evaluate("Array.from(document.querySelectorAll(\'.tile\')).every(e=>e.getBoundingClientRect().bottom<=innerHeight)")
    page.evaluate("localStorage.setItem('salve1:v2',JSON.stringify({1950:'abcdefghijk'}));localStorage.setItem('salve1:games:v1',JSON.stringify({2004:'Q123'}))");page.reload()
    assert page.locator("#music-progress").inner_text()=="1 de 77 anos salvos"
    assert page.locator("#games-progress").inner_text()=="1 de 55 anos salvos"

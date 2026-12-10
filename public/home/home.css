@@ -4,3 +4,54 @@
 .universal{margin-top:42px}.universal .section-head{flex-wrap:wrap;gap:8px}.universal .section-head h2{font-size:23px;letter-spacing:-.03em}.universal .section-head>span{letter-spacing:0;font-size:13px}.collection-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.collection-group{--card-accent:#f3a570;border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--surface);min-width:0}.collection-group.games{--card-accent:#8edbcf}.collection-group h3{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 14px;font-size:20px}.collection-count{font-size:13px;color:var(--muted);font-weight:600}.collection-meter{height:5px;border-radius:8px;background:var(--line);overflow:hidden;margin-bottom:16px}.collection-meter i{display:block;height:100%;background:var(--card-accent)}.collection-link{display:inline-block;font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:4px;padding-block:8px}.collection-details{margin-bottom:10px}.collection-details summary{cursor:pointer;padding:9px 0;font-size:14px}.collection-details summary:focus-visible{outline:2px solid var(--accent)}.collection-list{max-height:300px;overflow:auto;overflow-wrap:anywhere;font-size:14px}.collection-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.collection-year{color:var(--muted);font-size:13px;flex:none}.collection-item strong,.collection-item small{display:block}.collection-item small{color:var(--muted);margin-top:3px}.collection-retry{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px;margin-top:8px;cursor:pointer}.collection-note{font-size:12px;color:var(--muted);margin:12px 0 0}@media(max-width:720px){.collection-groups{grid-template-columns:1fr;gap:10px}.universal{margin-top:32px}.collection-group{padding:16px}}
 
 .anime{--card-accent:#f8b8ce}.anime .art{background:radial-gradient(ellipse at 50% 60%,#a55b79,#422b46 76%)}@media(min-width:1000px){.categories{grid-template-columns:repeat(4,minmax(0,1fr))}.tile-body{padding:17px 15px}.tile h3{font-size:29px}.art{height:clamp(150px,16vw,200px)}}@media(min-width:721px) and (max-width:999px){.categories{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Cinematic portal: original concept artwork, live text and controls. */
+.home-portal{background:radial-gradient(ellipse at 9% 0%,#36251f 0,transparent 36%),radial-gradient(ellipse at 91% 15%,#352239 0,transparent 43%),var(--bg);--surface:#191b25}
+.home-portal .wrap{max-width:1760px;padding-inline:clamp(16px,3vw,48px)}
+.home-portal header.salve-nav-header{height:auto;min-height:74px;padding-block:12px;gap:18px;border-color:var(--line)}
+.home-portal header.salve-nav-header .salve-nav{flex:0 1 auto;margin-left:auto;border:0;background:transparent;color:var(--fg);gap:5px}
+.home-portal header.salve-nav-header .salve-nav a{color:var(--fg);border-radius:999px;padding:8px 13px}
+.home-portal header.salve-nav-header .salve-nav a[aria-current="page"]{color:#18130c;background:#f3cd77;border-color:#f3cd77}
+.home-portal header.salve-nav-header .salve-nav a:hover:not([aria-current]){background:var(--surface);color:var(--fg)}
+.home-portal header.salve-nav-header .salve-nav .pending small{display:none}
+.home-portal .hero{position:relative;isolation:isolate;overflow:hidden;text-align:left;border-radius:20px;min-height:clamp(168px,17vw,238px);padding:clamp(24px,3.8vw,52px);margin:18px 0 24px;border:1px solid #53414d;background:#17141c;display:flex;flex-direction:column;justify-content:center;color:#fff4e8}
+.home-portal .hero::before{content:"";position:absolute;inset:0;z-index:-2;background-image:url('/home/hero-art.webp');background-repeat:no-repeat;background-size:auto 100%;background-position:right center}
+.home-portal .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#18141e 0%,#18141ef5 20%,#18141ecf 34%,#18141e22 72%,transparent)}
+.home-portal .hero .eyebrow{color:#f3cd77;font-size:10px!important;letter-spacing:.15em;margin:0 0 10px!important}
+.home-portal .hero h1{font-size:clamp(29px,3.5vw,53px);line-height:1.04;letter-spacing:-.045em;max-width:600px;font-weight:780}
+.home-portal .hero p:not(.eyebrow){color:#e4d8df;max-width:400px;margin:12px 0 0;font-size:clamp(13px,1.15vw,16px);line-height:1.45}
+.home-portal .section-head h2{font-size:clamp(17px,1.65vw,24px);font-weight:730}
+.home-portal .section-head{margin-bottom:12px;gap:12px}
+.collection-jump{font-size:13px;font-weight:650;color:var(--accent);white-space:nowrap;display:inline-flex;align-items:center;gap:6px;padding:8px 0}
+.home-portal .categories{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,20px)}
+.home-portal .tile{position:relative;border-radius:18px;display:flex;flex-direction:column;isolation:isolate;border-color:color-mix(in srgb,var(--card-accent) 48%,var(--line));box-shadow:0 8px 26px #0002;background:var(--surface);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.home-portal .music{--card-accent:#f6bf66}.home-portal .games{--card-accent:#55c7fb}.home-portal .movies{--card-accent:#fb8588}.home-portal .anime{--card-accent:#ed9fea}
+.home-portal .art{display:block;height:auto;min-height:0;aspect-ratio:1.65;overflow:hidden;background:#17151e}
+.home-portal .art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.home-portal .art::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#15131c72,transparent 22%)}
+.home-portal .number{top:12px;left:12px;background:#141219b8;color:#fff4e9;border:1px solid #ffffff3a;padding:5px 7px;border-radius:7px;letter-spacing:.1em;font-size:9px}
+.home-portal .tile-body{padding:clamp(12px,1.5vw,22px);background:linear-gradient(160deg,color-mix(in srgb,var(--card-accent) 8%,var(--surface)),var(--surface) 72%);gap:0}
+.home-portal .tile h3{display:flex;gap:9px;align-items:center;font-size:clamp(20px,2.1vw,31px);margin:7px 0 5px;line-height:1.15;letter-spacing:-.04em}
+.category-icon{width:1em;height:1em;flex:none;fill:none;stroke:var(--card-accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.home-portal .range{font-size:11px;font-weight:650;color:var(--muted)}
+.home-portal .tile p{font-size:13px;line-height:1.45;margin:0 0 12px}
+.home-portal .tile-bottom{font-size:11px;gap:4px}
+.home-portal .arrow{background:transparent;color:var(--card-accent);border:1px solid var(--card-accent);font-size:21px;width:34px;height:34px;transition:transform .25s ease,background .25s ease}
+.home-portal .lock{border-color:var(--line);color:var(--muted)}
+.home-portal .tile:is(:hover,:focus-visible) .art img{transform:scale(1.055)}
+.home-portal a.tile:is(:hover,:focus-visible){transform:translateY(-4px);border-color:var(--card-accent);box-shadow:0 0 25px color-mix(in srgb,var(--card-accent) 25%,transparent)}
+.home-portal a.tile:is(:hover,:focus-visible) .arrow{transform:translateX(2px);background:color-mix(in srgb,var(--card-accent) 16%,transparent)}
+.home-portal .universal{margin-top:30px}
+.home-portal .collection-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.home-portal .collection-group{padding:16px 18px;border-radius:14px;background:linear-gradient(115deg,color-mix(in srgb,var(--card-accent) 10%,var(--surface)),var(--surface) 65%);border-color:color-mix(in srgb,var(--card-accent) 25%,var(--line))}
+.home-portal .collection-group h3{font-size:17px;margin-bottom:10px}
+.home-portal .collection-meter{margin-bottom:6px}.home-portal .collection-link{font-size:12px;padding:5px 0}
+.home-portal .promise{margin:22px 0}.home-portal footer{min-height:52px}
+html[data-theme=light] .home-portal{--surface:#fff;background:radial-gradient(ellipse at 10% 0%,#f9e4ca,transparent 45%),radial-gradient(ellipse at 90% 15%,#f0d7ef,transparent 50%),var(--bg)}
+html[data-theme=light] .home-portal .category-icon,html[data-theme=light] .home-portal .arrow{color:#63435d;stroke:#63435d}
+html[data-theme=light] .home-portal .collection-jump{color:#795500}
+@media(min-width:1000px){.home-portal .hero::before{background-size:auto 115%}.home-portal .hero::after{background:linear-gradient(90deg,#18141e 0%,#18141ef5 21%,#18141e99 40%,transparent 67%)}}
+@media(max-width:900px){.home-portal header.salve-nav-header{gap:8px}.home-portal header.salve-nav-header .salve-nav{flex:1 0 100%;order:10;margin:0;padding:0;gap:1px}.home-portal header.salve-nav-header .salve-nav a{padding:7px 3px}.home-portal .categories{grid-template-columns:repeat(2,minmax(0,1fr))}.home-portal .hero{margin:12px 0 18px;min-height:155px;padding:20px}.home-portal .hero::before{background-position:72% center}.home-portal .hero::after{background:linear-gradient(90deg,#18141efb 5%,#18141ece 48%,#18141e44)}}
+@media(max-width:480px){.home-portal .wrap{padding-inline:12px}.home-portal .brand{font-size:27px}.home-portal header.salve-nav-header{min-height:0;padding-block:9px}.home-portal #theme{height:36px;width:36px;font-size:22px}.home-portal header.salve-nav-header .salve-nav a{padding:6px 2px;font-size:10px}.home-portal .hero{border-radius:14px;padding:16px;min-height:145px}.home-portal .hero h1{font-size:30px;max-width:220px}.home-portal .hero p:not(.eyebrow){max-width:220px;font-size:12px}.home-portal .hero .eyebrow{font-size:9px!important}.home-portal .tile{border-radius:13px}.home-portal .art{aspect-ratio:1.42}.home-portal .tile-body{padding:10px}.home-portal .tile h3{font-size:20px;gap:5px}.home-portal .tile p{display:none}.home-portal .number{font-size:8px;top:7px;left:7px;padding:4px 5px}.home-portal .range{font-size:9px;min-height:23px;display:flex;align-items:center}.home-portal .tile-bottom{font-size:10px;min-height:30px}.home-portal .arrow{width:26px;height:26px;font-size:16px}.home-portal .universal{margin-top:24px}.home-portal .collection-groups{grid-template-columns:1fr}.home-portal .collection-jump{font-size:11px}}
+@media(prefers-reduced-motion:no-preference){.home-portal .tile{animation:portal-enter .48s both cubic-bezier(.2,.7,.2,1)}.home-portal .tile:nth-child(2){animation-delay:.06s}.home-portal .tile:nth-child(3){animation-delay:.12s}.home-portal .tile:nth-child(4){animation-delay:.18s}@keyframes portal-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.home-portal .meter i,.home-portal .collection-meter i{animation:meter-reveal .6s ease-out both;transform-origin:left}@keyframes meter-reveal{from{transform:scaleX(0)}to{transform:scaleX(1)}}}
+@media(prefers-reduced-motion:reduce){.home-portal *, .home-portal *::before,.home-portal *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

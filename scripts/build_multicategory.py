@@ -3,7 +3,7 @@ import argparse,hashlib,json,shutil
 from pathlib import Path
 from build_games_public_preview import build
 from build_shared_nav import apply as apply_shared_nav
-from PIL import Image,ImageDraw,ImageFont
+from PIL import Image,ImageDraw,ImageFont,ImageOps
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def write(p,s):p.write_text(s,encoding="utf-8",newline="\n")
@@ -15,11 +15,10 @@ def og(path):
    except OSError:pass
   return ImageFont.load_default(size=size)
  d.text((70,53),"salve1.",font=font(54,True),fill="#f0d47a")
- d.text((70,147),"O que você salvaria?",font=font(75,True),fill="#f8f6f1")
+ d.text((70,147),"Escolha o que salvar",font=font(64,True),fill="#f8f6f1")
  d.text((72,250),"Uma escolha por ano. Uma coleção que é só sua.",font=font(32),fill="#a9aab4")
  for i,(label,bg,fg) in enumerate([("Músicas","#432c35","#f3a570"),("Games","#20323d","#8edbcf"),("Filmes","#392d4e","#d7bbff"),("Animes","#422b46","#f8b8ce")]):
-  x=70+i*270;d.rounded_rectangle((x,340,x+250,530),radius=24,fill=bg)
-  d.text((x+23,367),f"0{i+1}",font=font(24,True),fill=fg);d.text((x+23,432),label,font=font(38,True),fill="#f8f6f1")
+  x=70+i*270;art=ImageOps.fit(Image.open(path.parent/(["music","games","movies","anime"][i]+"-art.webp")),(250,146));im.paste(art,(x,320));d.rounded_rectangle((x,460,x+250,540),radius=12,fill=bg);d.text((x+16,478),label,font=font(36,True),fill="#f8f6f1")
  im.save(path,optimize=True)
 def assemble(out):
  build(out)
