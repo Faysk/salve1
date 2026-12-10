@@ -1,29 +1,46 @@
 'use strict';
 (() => {
  const root=document.getElementById('universal-collection');if(!root)return;
+ const animeData={1986:[['dragon-ball-1986','Dragon Ball','Aventura'],['saint-seiya-1986','Cavaleiros do Zod├¡aco','A├º├úo'],['castle-in-the-sky-1986','O Castelo no C├®u','Filme'],['maison-ikkoku-1986','Maison Ikkoku','Romance']],1999:[['one-piece-1999','One Piece','Aventura'],['digimon-adventure-1999','Digimon Adventure','Aventura'],['hunter-x-hunter-1999','Hunter ├ù Hunter (1999)','A├º├úo'],['great-teacher-onizuka-1999','Great Teacher Onizuka','Com├®dia']],2002:[['naruto-2002','Naruto','A├º├úo'],['ghost-in-the-shell-sac-2002','Ghost in the Shell: Stand Alone Complex','Fic├º├úo cient├¡fica'],['chobits-2002','Chobits','Romance'],['haibane-renmei-2002','Haibane Renmei','Drama']]};
  const categories=[
-  {id:'music',name:'Músicas',href:'/musicas/',key:'salve1:v2',first:1950,last:2026,valid:/^[A-Za-z0-9_-]{11}$/},
-  {id:'games',name:'Games',href:'/games/',key:'salve1:games:v1',first:1972,last:2026,valid:/^[QM][1-9]\d{0,14}$/}
+  {id:'music',name:'Músicas',href:'/musicas/',key:'salve1:v2',years:Array.from({length:77},(_,i)=>1950+i),valid:(y,id)=>/^[A-Za-z0-9_-]{11}$/.test(id)},
+  {id:'games',name:'Games',href:'/games/',key:'salve1:games:v1',years:Array.from({length:55},(_,i)=>1972+i),valid:(y,id)=>/^[QM][1-9]\d{0,14}$/.test(id)},
+  {id:'anime',name:'Animes',href:'/animes/',key:'salve1:animes:preview:v1',years:Object.keys(animeData).map(Number),valid:(y,id)=>animeData[y]?.some(r=>r[0]===id)}
  ];
  const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e};
- function picks(c){try{const raw=JSON.parse(localStorage.getItem(c.key)||'{}');if(!raw||Array.isArray(raw)||typeof raw!=='object')return [];return Object.entries(raw).filter(([y,id])=>/^\d{4}$/.test(y)&&+y>=c.first&&+y<=c.last&&typeof id==='string'&&c.valid.test(id)).sort((a,b)=>+a[0]-+b[0])}catch{return []}}
- const request=async url=>{const r=await fetch(url);if(!r.ok)throw Error('catalog');return r.json()};
- const total=root.querySelector('#universal-total'),groups=root.querySelector('#universal-groups');
- const percent=root.querySelector('#overall-percent'),started=root.querySelector('#started-count');
- const overall=root.querySelector('.overall-meter');
+ function picks(c){try{const raw=JSON.parse(localStorage.getItem(c.key)||'{}');if(!raw||Array.isArray(raw)||typeof raw!=='object')return [];return Object.entries(raw).filter(([y,id])=>/^\d{4}$/.test(y)&&c.years.includes(+y)&&typeof id==='string'&&c.valid(y,id)).sort((a,b)=>+a[0]-+b[0])}catch{return []}}
+ const cache=new Map();
+ function request(url){if(!cache.has(url)){const p=fetch(url).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).catch(e=>{cache.delete(url);throw e});cache.set(url,p)}return cache.get(url)}
+ const total=root.querySelector('#universal-total'),groups=root.querySelector('#universal-groups'),percent=root.querySelector('#overall-percent'),started=root.querySelector('#started-count'),overall=root.querySelector('.overall-meter');
+ const categoryFilter=root.querySelector('#collection-category'),decadeFilter=root.querySelector('#collection-decade'),reset=root.querySelector('#collection-reset'),filterStatus=root.querySelector('#collection-filter-status');
  const fmt=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:1})+'%';
+ const max=categories.reduce((s,c)=>s+c.years.length,0);
  let generation=0;
- function render(){generation++;groups.replaceChildren();let n=0,active=0;const max=categories.reduce((s,c)=>s+c.last-c.first+1,0);
-  for(const c of categories){const rows=picks(c);n+=rows.length;if(rows.length)active++;overall.querySelector('.'+c.id).style.width=(100*rows.length/max)+'%';const section=el('section',undefined,'collection-group '+c.id);const heading=el('h3',c.name);const count=el('span',rows.length+' / '+(c.last-c.first+1)+' · '+fmt(100*rows.length/(c.last-c.first+1)),'collection-count');heading.append(count);section.append(heading);
-   const bar=el('div',undefined,'collection-meter'),fill=el('i');fill.style.width=100*rows.length/(c.last-c.first+1)+'%';bar.setAttribute('role','progressbar');bar.setAttribute('aria-label',c.name);bar.setAttribute('aria-valuemin','0');bar.setAttribute('aria-valuemax',String(c.last-c.first+1));bar.setAttribute('aria-valuenow',String(rows.length));bar.append(fill);section.append(bar);
-   const link=el('a',rows.length?'Continuar escolhas ↗':'Começar ↗','collection-link');link.href=c.href;
-   if(rows.length){const detail=el('details',undefined,'collection-details'),summary=el('summary','Ver '+rows.length+' escolhas');const list=el('div',undefined,'collection-list');detail.append(summary,list);section.append(detail);let started=false;detail.addEventListener('toggle',async()=>{if(!detail.open||started)return;started=true;const g=generation;list.textContent='Carregando títulos…';
-    let names=new Map();try{if(c.id==='music'){const [base,pool,overrides]=await Promise.all([request('/catalog.json'),request('/pool.json'),request('/media-overrides.json').catch(()=>({}))]);for(const [y,id] of rows){const r=[...(base[y]||[]),...(pool[y]||[])].find(x=>x[2]===id);if(r){const o=overrides[y]?.[id]||{};names.set(y,{title:o.title||r[0],sub:o.artist||r[1]})}}}
-    else{const index=await request('/games/catalog-index.json');if(!/^v[0-9]+(?:-[a-z0-9]+)*$/.test(index.version))throw Error('index');for(let i=0;i<rows.length;i+=6){await Promise.all(rows.slice(i,i+6).map(async([y,id])=>{try{const data=await request('/games/catalog/'+index.version+'/'+y+'.json');const r=data.find(x=>x.id===id);if(r)names.set(y,{title:r.title})}catch{}}))}}}catch{}
-    if(g!==generation)return;list.replaceChildren();for(const [y] of rows){const item=el('div',undefined,'collection-item');item.append(el('span',y,'collection-year'));const body=el('div');const r=names.get(y);body.append(el('strong',r?.title||'Título indisponível'));if(r?.sub)body.append(el('small',r.sub));item.append(body);list.append(item)}if(names.size!==rows.length){const retry=el('button','Tentar carregar novamente','collection-retry');retry.type='button';retry.onclick=()=>{started=false;detail.open=false;setTimeout(()=>{detail.open=true},0)};list.append(retry)}
-   })}
-   section.append(link);groups.append(section)
-  }total.textContent=n+' de '+max+' escolhas possíveis';percent.textContent=fmt(100*n/max);started.textContent=active+' de '+categories.length+' universos iniciados';
+ function safeCommons(url,hosts){try{const u=new URL(url);return u.protocol==='https:'&&hosts.includes(u.hostname)?u.href:null}catch{return null}}
+ function renderItem(c,y,r){const item=el('div',undefined,'collection-item');const media=el('div',undefined,'collection-thumb');const img=el('img');img.src='/home/'+c.id+'-art.webp';img.alt='';img.loading='lazy';img.decoding='async';img.width=64;img.height=48;img.dataset.kind='category';media.append(img);
+  const body=el('div',undefined,'collection-item-body');body.append(el('span',y,'collection-year'),el('strong',r?.title||'Título indisponível'));if(r?.sub)body.append(el('small',r.sub));
+  if(c.id==='games'&&r?.cover){const cover=r.cover;const url=safeCommons(cover.url,['upload.wikimedia.org','thumb.wikimedia.org']),source=safeCommons(cover.source_page,['commons.wikimedia.org']);if(url&&source&&cover.credit&&cover.license){const real=el('img');real.alt='';real.loading='lazy';real.decoding='async';real.referrerPolicy='no-referrer';real.width=64;real.height=48;real.dataset.kind='reviewed';const credit=el('a',cover.kind==='logo'?'Créditos do logotipo':'Créditos da imagem','collection-credit');credit.href=source;credit.target='_blank';credit.rel='noopener noreferrer';credit.title=cover.credit+' · '+cover.license;real.addEventListener('load',()=>{img.replaceWith(real);body.append(credit)},{once:true});real.addEventListener('error',()=>real.remove(),{once:true});real.src=url}}
+  item.append(media,body);return item;
  }
+ async function resolve(c,rows){const names=new Map();if(c.id==='anime'){for(const [y,id] of rows){const r=animeData[y].find(x=>x[0]===id);if(r)names.set(y,{title:r[1],sub:r[2]})}return names}
+  if(c.id==='music'){const [base,pool,overrides]=await Promise.all([request('/catalog.json'),request('/pool.json'),request('/media-overrides.json').catch(()=>({}))]);for(const [y,id] of rows){const r=[...(base[y]||[]),...(pool[y]||[])].find(x=>x[2]===id);if(r){const o=overrides[y]?.[id]||{};names.set(y,{title:o.title||r[0],sub:o.artist||r[1]})}}}
+  else{const index=await request('/games/catalog-index.json');if(!/^v[0-9]+(?:-[a-z0-9]+)*$/.test(index.version))throw Error('index');for(let i=0;i<rows.length;i+=6)await Promise.all(rows.slice(i,i+6).map(async([y,id])=>{try{const data=await request('/games/catalog/'+index.version+'/'+y+'.json');const r=data.find(x=>x.id===id);if(r)names.set(y,{title:r.title,cover:r.cover})}catch{}}))}
+  return names
+ }
+ function render(){const g=++generation;groups.replaceChildren();let n=0,active=0,shown=0;const category=categoryFilter.value,decade=decadeFilter.value,filtered=category!=='all'||decade!=='all';
+  for(const c of categories){const all=picks(c);n+=all.length;if(all.length)active++;overall.querySelector('.'+c.id).style.width=(100*all.length/max)+'%';
+   if(category!=='all'&&category!==c.id)continue;const rows=all.filter(([y])=>decade==='all'||Math.floor(+y/10)*10===+decade);shown+=rows.length;
+   const section=el('section',undefined,'collection-group '+c.id),heading=el('h3',c.name),count=el('span',all.length+' / '+c.years.length+' · '+fmt(100*all.length/c.years.length),'collection-count');heading.append(count);section.append(heading);
+   const bar=el('div',undefined,'collection-meter'),fill=el('i');fill.style.width=100*all.length/c.years.length+'%';bar.setAttribute('role','progressbar');bar.setAttribute('aria-label',c.name);bar.setAttribute('aria-valuemin','0');bar.setAttribute('aria-valuemax',String(c.years.length));bar.setAttribute('aria-valuenow',String(all.length));bar.append(fill);section.append(bar);
+   const link=el('a',all.length?'Continuar escolhas ↗':'Começar ↗','collection-link');link.href=c.href;
+   if(rows.length){const detail=el('details',undefined,'collection-details'),summary=el('summary','Ver '+rows.length+' '+(rows.length===1?'escolha':'escolhas')),list=el('div',undefined,'collection-list');detail.append(summary,list);section.append(detail);let loading=false,loaded=false;
+    const load=async()=>{if(!detail.open||loading||loaded)return;loading=true;list.textContent='Carregando títulos…';let names=new Map();try{names=await resolve(c,rows)}catch{}if(g!==generation)return;list.replaceChildren();for(const [y] of rows)list.append(renderItem(c,y,names.get(y)));loading=false;loaded=true;if(names.size!==rows.length){const retry=el('button','Tentar carregar novamente','collection-retry');retry.type='button';retry.onclick=()=>{loaded=false;load()};list.append(retry)}};
+    detail.addEventListener('toggle',load);if(filtered){detail.open=true;load()}
+   }else if(filtered)section.append(el('p','Nenhuma escolha neste filtro.','collection-empty'));
+   section.append(link);groups.append(section)
+  }total.textContent=n+' de '+max+' escolhas possíveis';percent.textContent=fmt(100*n/max);started.textContent=active+' de '+categories.length+' universos iniciados';filterStatus.textContent=filtered?shown+' '+(shown===1?'escolha encontrada':'escolhas encontradas'):'';reset.hidden=!filtered;
+  const anime=picks(categories[2]).length;document.getElementById('anime-progress').textContent=anime?anime+' de 3 anos salvos':'3 anos na prévia';const meter=document.getElementById('anime-meter');meter.hidden=!anime;meter.firstElementChild.style.width=(100*anime/3)+'%';
+ }
+ categoryFilter.addEventListener('change',render);decadeFilter.addEventListener('change',render);reset.addEventListener('click',()=>{categoryFilter.value='all';decadeFilter.value='all';render();categoryFilter.focus()});
  render();window.addEventListener('storage',e=>{if(e.key===null||categories.some(c=>c.key===e.key))render()});window.addEventListener('pageshow',e=>{if(e.persisted)render()});
 })();
