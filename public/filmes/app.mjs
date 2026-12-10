@@ -1,4 +1,4 @@
-import {catalog} from './catalog.mjs';
+import {catalog} from './catalog.mjs?v=2';
 import {STORAGE_KEY,sanitize,round,rotate,select,summary} from './engine.mjs';
 const $=id=>document.getElementById(id),years=Object.keys(catalog).sort();
 let state=sanitize(catalog,null),storageOK=true;
@@ -8,6 +8,7 @@ function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));s
 function el(tag,txt){const x=document.createElement(tag);if(txt!==undefined)x.textContent=txt;return x}
 function render(){
  $('yearSelect').value=year;$('yearTitle').textContent=year;$('prev').disabled=year===years[0];$('next').disabled=year===years.at(-1);
+ $('shuffle').disabled=catalog[year].films.length<=10;document.body.dataset.era=String(Math.floor(Number(year)/10)*10);
  const chosen=catalog[year].films.find(f=>f.id===state.choices[year]);
  $('status').textContent=(chosen?'Salvo: '+chosen.title:'Escolha um favorito.')+(storageOK?'':' · Não foi possível gravar neste navegador.');
  $('clear').hidden=!chosen;$('count').textContent=summary(catalog,state).length+'/'+years.length;
