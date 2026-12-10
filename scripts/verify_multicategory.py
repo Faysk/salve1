@@ -51,6 +51,10 @@ def verify(p):
    assert b'class="salve-nav" aria-label="Universos Salve 1"' in raw,route
    assert ('href="'+active+'" aria-current="page"').encode() in raw,route
    assert b'href="/#filmes"' in raw and (b'href="/animes/"' if anime_ready else b'href="/#animes"') in raw,route
+ if 'battle/index.html' in portal['files']:
+  assert b'id="arena"' in fetch('/battle/')
+  for route in ('/','/musicas/','/games/','/escolha','/trilha','/animes/'):
+   assert b'Batalha Final' in fetch(route),route
  for year in (1950,2004,2026):
   r=json.loads(fetch("/api/ranking?year="+str(year)));assert r["year"]==year and r["total"]==sum(r["counts"].values())
  for path in ("/api/games/ranking?year=2004","/api/games/analytics/round"):
