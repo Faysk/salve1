@@ -2,6 +2,7 @@
 import argparse,hashlib,json,shutil
 from pathlib import Path
 from build_games_public_preview import build
+from build_shared_nav import apply as apply_shared_nav
 from PIL import Image,ImageDraw,ImageFont
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -40,6 +41,7 @@ def assemble(out):
  paths=["index.html","musicas/index.html","games/index.html","games/release.json","release.json",*[x.relative_to(p).as_posix() for x in sorted(home.iterdir())]]
  manifest={"version":"home-3","music_version":g["music_version"],"games_mode":g["mode"],"files":{name:sha(p/name) for name in paths}}
  write(p/"portal-release.json",json.dumps(manifest,indent=2)+"\n")
+ apply_shared_nav(p)
  print("PASS assembled portal, music and Games preview",flush=True)
 if __name__=="__main__":
  parser=argparse.ArgumentParser();parser.add_argument("--out",type=Path,required=True);a=parser.parse_args();assemble(a.out)

@@ -11,15 +11,15 @@ for name,digest in m["files"].items():assert hashlib.sha256((p/name).read_bytes(
 assert (p/"escolha.html").is_file() and (p/"trilha.html").is_file()
 music=json.loads((p/"release.json").read_text(encoding="utf-8"))
 for name,digest in music["files"].items():
- if name!="index.html":assert hashlib.sha256((p/name).read_bytes()).hexdigest()==digest,name
+ if name not in ("index.html","escolha.html","trilha.html"):assert hashlib.sha256((p/name).read_bytes()).hexdigest()==digest,name
 assert (p/"musicas/index.html").read_text(encoding="utf-8").split("<body",1)[1]==(p/"trilha.html").read_text(encoding="utf-8").split("<body",1)[1]
 server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(p)))
 threading.Thread(target=server.serve_forever,daemon=True).start();base=f"http://127.0.0.1:{server.server_port}"
 try:
  with sync_playwright() as pw:
   b=pw.chromium.launch(headless=True)
-  for width,height in [(320,740),(390,844),(1440,900)]:
-   page=b.new_page(viewport={"width":width,"height":height},reduced_motion="reduce");errors=[];page.on("pageerror",lambda e:errors.append(str(e)))
+  for width,height in [(320,740),(390,844),(1280,720),(1440,900)]:
+   page=b.new_page(viewport={"width":width,"height":height},reduced_motion="reduce");errors=[];page.set_default_timeout(6000);page.on("pageerror",lambda e:errors.append(str(e)))
    page.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
    page.goto(base+"/");assert page.locator("h1").inner_text().replace("\n"," ")=="O que você salvaria?"
    assert page.locator(".tile").count()==4 and page.locator("a.tile").count()==2 and page.locator("article.anime h3").inner_text()=="Animes"
@@ -40,12 +40,35 @@ try:
    assert before==page.evaluate("()=>[localStorage.getItem('salve1:v2'),localStorage.getItem('salve1:games:v1')]")
    page.locator("#theme").click();assert page.locator("html").get_attribute("data-theme")=="light"
    page.reload();assert page.locator("html").get_attribute("data-theme")=="light"
+   assert page.locator('.salve-nav a[aria-current="page"]').inner_text().strip()=='In\u00edcio'
+   assert page.locator('.salve-nav a').count()==5
+   for dest in ['filmes','animes']:
+    page.locator(f'.salve-nav a[href="/#{dest}"]').click()
+    assert page.locator('#'+dest).count()==1
+   page.locator('.salve-nav a[href="/musicas/"]').click();page.wait_for_url('**/musicas/')
+   page.wait_for_selector('.track')
+   assert page.locator('.salve-nav a[aria-current="page"]').inner_text().strip()=='M\u00fasicas'
+   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+   if width>=1280:assert page.locator('#tracks .track').count()==10 and page.evaluate("Array.from(document.querySelectorAll('#tracks .track')).every(e=>e.getBoundingClientRect().bottom<=innerHeight)")
+   page.locator('.salve-nav a[href="/games/"]').click();page.wait_for_url('**/games/')
+   page.locator('#cards .cover').first.wait_for()
+   assert page.locator('.salve-nav a[aria-current="page"]').inner_text().strip()=='Games'
+   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+   page.locator('.salve-nav a[href="/"]').click();page.wait_for_url(base+'/')
+   assert before==page.evaluate("()=>[localStorage.getItem('salve1:v2'),localStorage.getItem('salve1:games:v1')]")
    page.locator("a.music").click();page.wait_for_url("**/musicas/");assert page.locator("#year").count()==1
    page.locator("a.brand").click();page.wait_for_url(base+"/")
    page.locator("a.games").click();page.wait_for_url("**/games/");page.locator("#cards .cover").first.wait_for(state="visible",timeout=10000)
    assert page.get_by_role("link",name="Músicas",exact=True).get_attribute("href")=="/musicas/"
    page.locator("a.brand").click();page.wait_for_url(base+"/")
    page.goto(base+"/#mix=1950%3Aabcdefghijk");page.wait_for_url("**/musicas/#mix=*")
+   for kind in ('escolha','trilha'):
+    page.goto(base+'/'+kind+'.html#mix=1950%3A'+music_row[2])
+    page.wait_for_selector('#shareDialog[open]')
+    assert page.locator('.salve-nav a[aria-current="page"]').get_attribute('href')=='/musicas/'
+    page.locator('#closeShare').click()
+    assert page.get_by_role('link',name='Games',exact=True).is_visible()
+    assert before==page.evaluate("()=>[localStorage.getItem('salve1:v2'),localStorage.getItem('salve1:games:v1')]")
    assert not errors,errors
    print("PASS portal",width,height,flush=True);page.close()
   b.close()

@@ -44,6 +44,12 @@ def verify(p):
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:list(ex.map(check,jobs.items()))
  for path,marker in [("/",b"/home/home.js"),("/musicas/",b'id="year"'),("/games/",b'href="/musicas/"'),("/escolha",b'id="year"'),("/trilha",b'id="year"')]:
   assert marker in fetch(path),path
+ if 'home/nav.css' in portal['files']:
+  for route,active in [('/', '/'),('/musicas/','/musicas/'),('/games/','/games/'),('/escolha','/musicas/'),('/trilha','/musicas/')]:
+   raw=fetch(route)
+   assert b'class="salve-nav" aria-label="Universos Salve 1"' in raw,route
+   assert ('href="'+active+'" aria-current="page"').encode() in raw,route
+   assert b'href="/#filmes"' in raw and b'href="/#animes"' in raw,route
  for year in (1950,2004,2026):
   r=json.loads(fetch("/api/ranking?year="+str(year)));assert r["year"]==year and r["total"]==sum(r["counts"].values())
  for path in ("/api/games/ranking?year=2004","/api/games/analytics/round"):
