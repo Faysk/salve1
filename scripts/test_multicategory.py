@@ -22,7 +22,7 @@ try:
    page=b.new_page(viewport={"width":width,"height":height},reduced_motion="reduce");errors=[];page.on("pageerror",lambda e:errors.append(str(e)))
    page.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
    page.goto(base+"/");assert page.locator("h1").inner_text().replace("\n"," ")=="O que você salvaria?"
-   assert page.locator(".tile").count()==3 and page.locator("a.tile").count()==2
+   assert page.locator(".tile").count()==4 and page.locator("a.tile").count()==2 and page.locator("article.anime h3").inner_text()=="Animes"
    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
    page.evaluate("localStorage.setItem('salve1:v2',JSON.stringify({1950:'abcdefghijk'}));localStorage.setItem('salve1:games:v1',JSON.stringify({2004:'Q123'}))");page.reload()
    assert page.locator("#music-progress").inner_text()=="1 de 77 anos salvos"
