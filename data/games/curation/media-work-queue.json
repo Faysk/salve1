@@ -36,6 +36,40 @@
     "status": "approved_preview"
   },
   {
+    "year": 1976,
+    "id": "Q840560",
+    "title": "Death Race",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q840560",
+    "igdb": "https://www.igdb.com/games/death-race",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_221.JPG"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_221.JPG",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1976,
+    "id": "Q474102",
+    "title": "Night Driver",
+    "priority": "P0",
+    "nomination_order": 2,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q474102",
+    "igdb": "https://www.igdb.com/games/night-driver",
+    "steam": "",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Night_driver_arcade_machine.JPG",
+    "status": "approved_preview"
+  },
+  {
     "year": 1978,
     "id": "Q220665",
     "title": "Space Invaders",
@@ -75,6 +109,42 @@
     "status": "approved_preview"
   },
   {
+    "year": 1981,
+    "id": "Q12384",
+    "title": "Donkey Kong",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 58.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q12384",
+    "igdb": "https://www.igdb.com/games/donkey-kong",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Donkey_Kong_arcade.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_Arcadeautomat.PNG",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1981,
+    "id": "Q1182593",
+    "title": "Defender",
+    "priority": "P0",
+    "nomination_order": 7,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1182593",
+    "igdb": "https://www.igdb.com/games/defender",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 1984,
     "id": "Q1742194",
     "title": "King's Quest I",
@@ -90,6 +160,24 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest1.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1989,
+    "id": "Q4047361",
+    "title": "Prince of Persia",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 92.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q4047361",
+    "igdb": "https://www.igdb.com/games/prince-of-persia--2",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Prince_of_Persia_1_-_Macintosh_-_Starting_screen.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Prince_of_Persia_1_-_Macintosh_-_Starting_screen.png",
     "status": "approved_preview"
   },
   {
@@ -357,24 +445,6 @@
   },
   {
     "year": 1976,
-    "id": "Q840560",
-    "title": "Death Race",
-    "priority": "P0",
-    "nomination_order": 1,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q840560",
-    "igdb": "https://www.igdb.com/games/death-race",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_221.JPG"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1976,
     "id": "Q379904",
     "title": "Colossal Cave Adventure",
     "priority": "P0",
@@ -486,24 +556,6 @@
   },
   {
     "year": 1981,
-    "id": "Q12384",
-    "title": "Donkey Kong",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 58.0,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q12384",
-    "igdb": "https://www.igdb.com/games/donkey-kong",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Donkey_Kong_arcade.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1981,
     "id": "Q524267",
     "title": "Frogger",
     "priority": "P0",
@@ -570,24 +622,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Centipede_Cabaret_Arcade_Game.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1981,
-    "id": "Q1182593",
-    "title": "Defender",
-    "priority": "P0",
-    "nomination_order": 7,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1182593",
-    "igdb": "https://www.igdb.com/games/defender",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -1527,24 +1561,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Mega_Man_II_logo.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1989,
-    "id": "Q4047361",
-    "title": "Prince of Persia",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 92.0,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q4047361",
-    "igdb": "https://www.igdb.com/games/prince-of-persia--2",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Prince_of_Persia_1_-_Macintosh_-_Starting_screen.png"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -4026,22 +4042,6 @@
     "lane": "igdb",
     "reference": "https://www.wikidata.org/wiki/Q1341807",
     "igdb": "https://www.igdb.com/games/gran-trak-10",
-    "steam": "",
-    "commons_pages": [],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1976,
-    "id": "Q474102",
-    "title": "Night Driver",
-    "priority": "P0",
-    "nomination_order": 2,
-    "quality_score": null,
-    "lane": "igdb",
-    "reference": "https://www.wikidata.org/wiki/Q474102",
-    "igdb": "https://www.igdb.com/games/night-driver",
     "steam": "",
     "commons_pages": [],
     "cover_candidates": [],
@@ -11580,6 +11580,44 @@
     "status": "approved_preview"
   },
   {
+    "year": 2001,
+    "id": "Q486410",
+    "title": "Anarchy Online",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 83.31,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q486410",
+    "igdb": "https://www.igdb.com/games/anarchy-online",
+    "steam": "https://store.steampowered.com/app/396280",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Anarchy_Online_Land_Control_Area.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Anarchy_Online_Land_Control_Area.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2002,
+    "id": "Q580202",
+    "title": "Syberia",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 82.65,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q580202",
+    "igdb": "https://www.igdb.com/games/syberia",
+    "steam": "https://store.steampowered.com/app/46500",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Syberia_02_-_Oscar.jpg",
+      "https://commons.wikimedia.org/wiki/File:Syberia_04_-_Valadil%C3%A8ne.jpg",
+      "https://commons.wikimedia.org/wiki/File:Syberia-logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Syberia_02_-_Oscar.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 2008,
     "id": "Q608746",
     "title": "Gravity Bone",
@@ -11597,6 +11635,43 @@
       "https://commons.wikimedia.org/wiki/File:Gravity_Bone_cover.png"
     ],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Gravity_Bone_cover.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2009,
+    "id": "Q130887",
+    "title": "Killing Floor",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 80.35,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q130887",
+    "igdb": "https://www.igdb.com/games/killing-floor",
+    "steam": "https://store.steampowered.com/app/1250",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Killing_Floor_Biohazard1.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Killing_Floor_Biohazard1.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2012,
+    "id": "Q218568",
+    "title": "Super Hexagon",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 92.73,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q218568",
+    "igdb": "https://www.igdb.com/games/super-hexagon",
+    "steam": "https://store.steampowered.com/app/221640",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Super_Hexagon_-_iPad_Hexagon_02.png",
+      "https://commons.wikimedia.org/wiki/File:Super_Hexagon_(2012)_logo_official_(SGDB_93715).png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Super_Hexagon_-_iPad_Hexagon_02.png",
     "status": "approved_preview"
   },
   {
@@ -11618,6 +11693,45 @@
       "https://commons.wikimedia.org/wiki/File:Fez_(video_game)_cover_art.png"
     ],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Fez_(video_game)_cover_art.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2013,
+    "id": "Q15916871",
+    "title": "Charlie Murder",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 95.74,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q15916871",
+    "igdb": "https://www.igdb.com/games/charlie-murder",
+    "steam": "https://store.steampowered.com/app/405290",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_8.png",
+      "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_9.png",
+      "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_5.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_5.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2014,
+    "id": "Q17989013",
+    "title": "Abyss Odyssey",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 65.23,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q17989013",
+    "igdb": "https://www.igdb.com/games/abyss-odyssey",
+    "steam": "https://store.steampowered.com/app/255070",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Abyss_Odyssey_-_Screenshot_06.jpg",
+      "https://commons.wikimedia.org/wiki/File:Abyss_Odyssey_-_Screenshot_01.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Abyss_Odyssey_-_Screenshot_01.jpg",
     "status": "approved_preview"
   },
   {
@@ -12060,24 +12174,6 @@
     "status": "review_required"
   },
   {
-    "year": 2001,
-    "id": "Q486410",
-    "title": "Anarchy Online",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 83.31,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q486410",
-    "igdb": "https://www.igdb.com/games/anarchy-online",
-    "steam": "https://store.steampowered.com/app/396280",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Anarchy_Online_Land_Control_Area.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
     "year": 2002,
     "id": "Q604532",
     "title": "Soldat",
@@ -12090,26 +12186,6 @@
     "steam": "https://store.steampowered.com/app/638490",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Soldat_v1.7_killed.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2002,
-    "id": "Q580202",
-    "title": "Syberia",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 82.65,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q580202",
-    "igdb": "https://www.igdb.com/games/syberia",
-    "steam": "https://store.steampowered.com/app/46500",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Syberia_02_-_Oscar.jpg",
-      "https://commons.wikimedia.org/wiki/File:Syberia_04_-_Valadil%C3%A8ne.jpg",
-      "https://commons.wikimedia.org/wiki/File:Syberia-logo.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -12338,24 +12414,6 @@
     "status": "review_required"
   },
   {
-    "year": 2009,
-    "id": "Q130887",
-    "title": "Killing Floor",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 80.35,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q130887",
-    "igdb": "https://www.igdb.com/games/killing-floor",
-    "steam": "https://store.steampowered.com/app/1250",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Killing_Floor_Biohazard1.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
     "year": 2010,
     "id": "Q590342",
     "title": "World of Tanks",
@@ -12431,25 +12489,6 @@
   },
   {
     "year": 2012,
-    "id": "Q218568",
-    "title": "Super Hexagon",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 92.73,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q218568",
-    "igdb": "https://www.igdb.com/games/super-hexagon",
-    "steam": "https://store.steampowered.com/app/221640",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Super_Hexagon_-_iPad_Hexagon_02.png",
-      "https://commons.wikimedia.org/wiki/File:Super_Hexagon_(2012)_logo_official_(SGDB_93715).png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2012,
     "id": "Q45028",
     "title": "Halo 4",
     "priority": "P2",
@@ -12486,26 +12525,6 @@
     "status": "review_required"
   },
   {
-    "year": 2013,
-    "id": "Q15916871",
-    "title": "Charlie Murder",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 95.74,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q15916871",
-    "igdb": "https://www.igdb.com/games/charlie-murder",
-    "steam": "https://store.steampowered.com/app/405290",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_8.png",
-      "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_9.png",
-      "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_5.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
     "year": 2014,
     "id": "Q8262784",
     "title": "Hearthstone",
@@ -12518,25 +12537,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Pyrkon_2018_Heartstone_Cosplay.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2014,
-    "id": "Q17989013",
-    "title": "Abyss Odyssey",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 65.23,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q17989013",
-    "igdb": "https://www.igdb.com/games/abyss-odyssey",
-    "steam": "https://store.steampowered.com/app/255070",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Abyss_Odyssey_-_Screenshot_06.jpg",
-      "https://commons.wikimedia.org/wiki/File:Abyss_Odyssey_-_Screenshot_01.jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,

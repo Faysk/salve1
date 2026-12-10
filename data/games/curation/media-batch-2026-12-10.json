@@ -1,0 +1,121 @@
+{
+  "approved": [
+    {
+      "id": "Q4047361",
+      "year": 1989,
+      "title": "Prince of Persia",
+      "kind": "screenshot",
+      "source": "https://commons.wikimedia.org/wiki/File:Prince_of_Persia_1_-_Macintosh_-_Starting_screen.png",
+      "width": 500,
+      "height": 312,
+      "bytes": 261847
+    },
+    {
+      "id": "Q486410",
+      "year": 2001,
+      "title": "Anarchy Online",
+      "kind": "screenshot",
+      "source": "https://commons.wikimedia.org/wiki/File:Anarchy_Online_Land_Control_Area.png",
+      "width": 500,
+      "height": 375,
+      "bytes": 268339
+    },
+    {
+      "id": "Q580202",
+      "year": 2002,
+      "title": "Syberia",
+      "kind": "screenshot",
+      "source": "https://commons.wikimedia.org/wiki/File:Syberia_02_-_Oscar.jpg",
+      "width": 500,
+      "height": 375,
+      "bytes": 23951
+    },
+    {
+      "id": "Q130887",
+      "year": 2009,
+      "title": "Killing Floor",
+      "kind": "screenshot",
+      "source": "https://commons.wikimedia.org/wiki/File:Killing_Floor_Biohazard1.jpg",
+      "width": 500,
+      "height": 312,
+      "bytes": 44381
+    },
+    {
+      "id": "Q218568",
+      "year": 2012,
+      "title": "Super Hexagon",
+      "kind": "screenshot",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Hexagon_-_iPad_Hexagon_02.png",
+      "width": 500,
+      "height": 375,
+      "bytes": 38371
+    },
+    {
+      "id": "Q15916871",
+      "year": 2013,
+      "title": "Charlie Murder",
+      "kind": "screenshot",
+      "source": "https://commons.wikimedia.org/wiki/File:Charlie_Murder_screenshot_5.png",
+      "width": 500,
+      "height": 281,
+      "bytes": 183494
+    },
+    {
+      "id": "Q17989013",
+      "year": 2014,
+      "title": "Abyss Odyssey",
+      "kind": "screenshot",
+      "source": "https://commons.wikimedia.org/wiki/File:Abyss_Odyssey_-_Screenshot_01.jpg",
+      "width": 500,
+      "height": 281,
+      "bytes": 59975
+    },
+    {
+      "id": "Q474102",
+      "year": 1976,
+      "title": "Night Driver",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Night_driver_arcade_machine.JPG",
+      "width": 500,
+      "height": 494,
+      "bytes": 65339
+    },
+    {
+      "id": "Q840560",
+      "year": 1976,
+      "title": "Death Race",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_221.JPG",
+      "width": 500,
+      "height": 667,
+      "bytes": 111016
+    },
+    {
+      "id": "Q12384",
+      "year": 1981,
+      "title": "Donkey Kong",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_Arcadeautomat.PNG",
+      "width": 500,
+      "height": 750,
+      "bytes": 419932
+    },
+    {
+      "id": "Q1182593",
+      "year": 1981,
+      "title": "Defender",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
+      "width": 500,
+      "height": 708,
+      "bytes": 141236
+    }
+  ],
+  "rejected": [],
+  "deferred": [
+    {
+      "id": "Q1141140",
+      "reason": "Little Big Adventure source image dates original to 1994; catalog currently places it in 1996. Resolve before display."
+    }
+  ]
+}

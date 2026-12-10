@@ -10,7 +10,7 @@ def https(value):
   p=urlparse(value);return p.scheme=="https" and bool(p.hostname) and p.username is None and p.password is None
  except ValueError:return False
 def valid_asset(a):
- return isinstance(a,dict) and a.get("status")=="approved" and all(https(a.get(k)) for k in ("url","source_page","rights_evidence","license_url")) and all(type(a.get(k)) is int and a[k]>0 for k in ("width","height")) and all(isinstance(a.get(k),str) and a[k].strip() for k in ("credit","license","reviewed_at","kind")) and a["kind"] in ("cover","key_art","historical_image","logo") and a.get("display_allowed") is True
+ return isinstance(a,dict) and a.get("status")=="approved" and all(https(a.get(k)) for k in ("url","source_page","rights_evidence","license_url")) and all(type(a.get(k)) is int and a[k]>0 for k in ("width","height")) and all(isinstance(a.get(k),str) and a[k].strip() for k in ("credit","license","reviewed_at","kind")) and a["kind"] in ("cover","key_art","historical_image","logo","screenshot") and a.get("display_allowed") is True
 def compile_year(year,source,approved=None,preview_media=None):
  rows=[];ids=set();fixed=0
  for r in source:
@@ -23,7 +23,7 @@ def compile_year(year,source,approved=None,preview_media=None):
    asset=(preview_media or {}).get(q)
    if asset is not None:
     if not valid_asset(asset) or not https(asset.get("license_url")):raise ValueError("preview asset "+q)
-    cover={k:asset[k] for k in ("url","width","height","credit","source_page","license","license_url","rights_evidence")};cover["share_allowed"]=False
+    cover={k:asset[k] for k in ("url","width","height","credit","source_page","license","license_url","rights_evidence")};cover["share_allowed"]=False;cover["kind"]=asset["kind"]
   else:
    v=approved.get(q)
    if v is None:continue
@@ -32,7 +32,7 @@ def compile_year(year,source,approved=None,preview_media=None):
    tier=v["tier"];asset=v["asset"];cover={k:asset[k] for k in ("url","width","height")}
    reference=v.get("reference")
    if reference is not None and (not https(reference) or v.get("reference_verified") is not True):raise ValueError("reference "+q)
-   cover["credit"]=asset["credit"];cover["source_page"]=asset["source_page"];cover["license"]=asset["license"];cover["license_url"]=asset["license_url"];cover["rights_evidence"]=asset["rights_evidence"];cover["share_allowed"]=asset.get("share_allowed") is True
+   cover["credit"]=asset["credit"];cover["source_page"]=asset["source_page"];cover["license"]=asset["license"];cover["license_url"]=asset["license_url"];cover["rights_evidence"]=asset["rights_evidence"];cover["share_allowed"]=asset.get("share_allowed") is True;cover["kind"]=asset["kind"]
   fixed+=tier=="fixed"
   if fixed>5:raise ValueError("too many fixed")
   rows.append({"id":q,"title":r.get("display_title",r["title"]),"tier":tier,"reference":reference,"cover":cover})
