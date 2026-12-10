@@ -22,7 +22,7 @@ try:
    page=b.new_page(viewport={"width":width,"height":height},reduced_motion="reduce");errors=[];page.on("pageerror",lambda e:errors.append(str(e)))
    page.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
    page.goto(base+"/");assert page.locator("h1").inner_text().replace("\n"," ")=="O que você salvaria?"
-   assert page.locator(".tile").count()==4 and page.locator("a.tile").count()==2 and page.locator("article.anime h3").inner_text()=="Animes"
+   assert page.locator(".tile").count()==4 and page.locator("a.tile").count()==3 and page.locator("article.anime h3").inner_text()=="Animes"
    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
    page.evaluate("localStorage.setItem('salve1:v2',JSON.stringify({1950:'abcdefghijk'}));localStorage.setItem('salve1:games:v1',JSON.stringify({2004:'Q123'}))");page.reload()
    assert page.locator("#music-progress").inner_text()=="1 de 77 anos salvos"
@@ -45,6 +45,10 @@ try:
    page.locator("a.games").click();page.wait_for_url("**/games/");page.locator("#cards .cover").first.wait_for(state="visible",timeout=10000)
    assert page.get_by_role("link",name="Músicas",exact=True).get_attribute("href")=="/musicas/"
    page.locator("a.brand").click();page.wait_for_url(base+"/")
+   page.locator("a.anime").click();page.wait_for_url("**/animes/");assert page.locator(".card").count()==4
+   page.locator(".card").first.click();assert page.locator("#count").inner_text()=="1 / 3";page.reload();assert page.locator(".card").first.get_attribute("aria-pressed")=="true"
+   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth");assert before==page.evaluate("()=>[localStorage.getItem('salve1:v2'),localStorage.getItem('salve1:games:v1')]")
+   page.locator("#next").click();assert page.locator("#round").inner_text()=="1999";page.locator(".card").first.click();page.locator("#undo").click();assert page.locator("#count").inner_text()=="1 / 3"
    page.goto(base+"/#mix=1950%3Aabcdefghijk");page.wait_for_url("**/musicas/#mix=*")
    assert not errors,errors
    print("PASS portal",width,height,flush=True);page.close()
