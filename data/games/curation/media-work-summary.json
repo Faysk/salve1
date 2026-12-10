@@ -1,7 +1,7 @@
 {
-  "total": 2082,
+  "total": 2085,
   "lanes": {
-    "approved": 50,
+    "approved": 53,
     "igdb": 1335,
     "manual": 109,
     "commons_image": 132,
@@ -12,7 +12,7 @@
   "priority": {
     "P0": 301,
     "P1": 371,
-    "P2": 1410
+    "P2": 1413
   },
   "years": {
     "1972": {
@@ -287,13 +287,13 @@
       "commons_logo": 12,
       "igdb": 26,
       "steam": 1,
-      "approved": 2,
+      "approved": 3,
       "commons_image": 2,
       "manual": 1
     },
     "2013": {
       "igdb": 19,
-      "approved": 2,
+      "approved": 3,
       "commons_logo": 23,
       "commons_image": 1
     },
@@ -337,7 +337,8 @@
     "2019": {
       "igdb": 30,
       "commons_logo": 12,
-      "commons_image": 3
+      "commons_image": 3,
+      "approved": 1
     },
     "2020": {
       "commons_cover": 1,
@@ -382,7 +383,7 @@
       "manual": 1
     }
   },
-  "years_with_approved_media": 32,
+  "years_with_approved_media": 33,
   "approved_ids": [
     "Q1114596",
     "Q11168",
@@ -397,7 +398,9 @@
     "Q1742194",
     "Q1751498",
     "Q17989013",
+    "Q1812427",
     "Q193581",
+    "Q19631660",
     "Q1986744",
     "Q20031743",
     "Q211735",
@@ -413,6 +416,7 @@
     "Q279446",
     "Q28451532",
     "Q3182559",
+    "Q3320085",
     "Q3965806",
     "Q4039627",
     "Q4047361",

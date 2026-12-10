@@ -1251,6 +1251,67 @@
     "cultural_evidence": []
   },
   {
+    "id": "Q19631660",
+    "title": "Outer Wilds",
+    "year": 2019,
+    "source_year": 2019,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": 89.55,
+    "confidence": "high",
+    "critic_score": 85.5,
+    "steam_reviews": 111575,
+    "platforms": [
+      {
+        "id": "Q13361286",
+        "name": "Xbox One"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q14116",
+        "name": "macOS"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q5014725",
+        "name": "PlayStation 4"
+      },
+      {
+        "id": "Q63184502",
+        "name": "PlayStation 5"
+      },
+      {
+        "id": "Q98973368",
+        "name": "Xbox Series X and Series S"
+      }
+    ],
+    "flags": [
+      "edition_relation_review",
+      "multiple_release_years"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q19631660",
+      "wikipedia": "https://en.wikipedia.org/wiki/Outer_Wilds",
+      "igdb": "https://www.igdb.com/games/outer-wilds",
+      "steam": "https://store.steampowered.com/app/753640"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
     "id": "Q62569141",
     "title": "Risk of Rain 2",
     "year": 2019,

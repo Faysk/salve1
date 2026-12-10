@@ -46,5 +46,32 @@
     "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-LostSecretoftheRainforest.jpg",
     "reason": "historical_media_lead",
     "status": "review_only"
+  },
+  {
+    "id": "Q1812427",
+    "year": 2012,
+    "title": "Legend of Grimrock",
+    "source": "https://commons.wikimedia.org/wiki/File:Legend_of_Grimrock_DVD_cover.jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only",
+    "relevance_source": "https://store.steampowered.com/app/207170/Legend_of_Grimrock"
+  },
+  {
+    "id": "Q3320085",
+    "year": 2013,
+    "title": "Monaco: What's Yours Is Mine",
+    "source": "https://commons.wikimedia.org/wiki/File:Monaco_What%27s_Yours_Is_Mine_poster.png",
+    "reason": "historical_media_lead",
+    "status": "review_only",
+    "relevance_source": "https://www.prnewswire.com/news-releases/twelfth-annual-independent-games-festival-announces-winners-pocketwatch-games-cooperative-adventure-caper-monaco-steals-the-show-along-with-the-20000-grand-prize-87426507.html"
+  },
+  {
+    "id": "Q19631660",
+    "year": 2019,
+    "title": "Outer Wilds",
+    "source": "https://commons.wikimedia.org/wiki/File:Outer_Wilds_poster_(no_credits).jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only",
+    "relevance_source": "https://www.bafta.org/media-centre/press-releases/winners-announced-british-academy-games-awards-2020/"
   }
 ]
