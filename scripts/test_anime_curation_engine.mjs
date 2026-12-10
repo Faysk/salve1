@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import {scoreAnime,animeRound,WEIGHTS} from './anime-curation-engine.mjs';
+const ev=value=>({value,sources:['https://example.org/evidence']});
+assert.equal(scoreAnime({}).score,null);
+const full=Object.fromEntries(Object.keys(WEIGHTS).map(k=>[k,ev(80)]));
+assert.deepEqual(scoreAnime(full),{score:80,coverage:100,missing:[],rankingReady:true,anchorReady:true});
+assert.equal(scoreAnime({globalPopularity:ev(100)}).rankingReady,false);
+assert.equal(scoreAnime({globalPopularity:ev(0)}).score,0);
+assert.equal(scoreAnime({...full,brRelevance:null}).anchorReady,false);
+assert.equal(scoreAnime({...full,brRelevance:null}).score,80);
+assert.throws(()=>scoreAnime({globalPopularity:{value:90,sources:[]}}));
+assert.throws(()=>scoreAnime({fake:ev(80)}));
+assert.throws(()=>scoreAnime({brRelevance:ev(101)}));
+const pool=Array.from({length:28},(_,i)=>({id:'anime:Q'+(i+1),year:1999,score:100-i,approved:i<24,anchor:i<4}));
+const fixed=pool.slice(0,4).map(x=>x.id);
+let seen=[], drawn=[];
+for(let i=0;i<3;i++){
+ const r=animeRound(pool,1999,null,seen,()=>0);
+ assert.equal(r.items.length,10);
+ assert.equal(new Set(r.items.map(x=>x.id)).size,10);
+ assert.deepEqual(r.items.slice(0,4).map(x=>x.id),fixed);
+ assert.ok(r.items.every(x=>x.approved));
+ drawn.push(...r.items.slice(4).map(x=>x.id));seen=r.nextSeenIds;
+}
+assert.equal(new Set(drawn).size,18);
+const next=animeRound(pool,1999,null,seen,()=>0);
+assert.equal(new Set([...drawn,...next.items.slice(4,6).map(x=>x.id)]).size,20);
+assert.equal(next.nextSeenIds.length,4);
+const saved=animeRound(pool,1999,'anime:Q24',[],()=>0.5);
+assert.ok(saved.items.some(x=>x.id==='anime:Q24'));
+assert.equal(saved.savedUnavailable,false);
+assert.equal(animeRound(pool,1999,'anime:Q999',[],()=>0).savedUnavailable,true);
+assert.equal(animeRound(pool.slice(0,3),1999).items.length,3);
+assert.equal(animeRound(pool,2000).items.length,0);
+assert.throws(()=>animeRound([...pool,pool[0]],1999));
+assert.throws(()=>animeRound(pool,1999,null,[],()=>1));
+console.log('PASS weighted scoring, missing evidence, readiness gates, rotation, cycle exhaustion, pins, short pools and invalid inputs');
