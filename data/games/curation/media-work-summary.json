@@ -1,11 +1,11 @@
 {
   "total": 2082,
   "lanes": {
-    "approved": 20,
-    "igdb": 1336,
+    "approved": 31,
+    "igdb": 1335,
     "manual": 109,
-    "commons_image": 144,
-    "commons_logo": 426,
+    "commons_image": 135,
+    "commons_logo": 425,
     "commons_cover": 10,
     "steam": 37
   },
@@ -38,10 +38,11 @@
       "igdb": 12
     },
     "1976": {
-      "commons_image": 5,
-      "igdb": 12,
+      "commons_image": 4,
+      "approved": 2,
       "manual": 6,
-      "commons_logo": 1
+      "commons_logo": 1,
+      "igdb": 11
     },
     "1977": {
       "commons_cover": 1,
@@ -69,10 +70,10 @@
       "approved": 1
     },
     "1981": {
-      "commons_image": 7,
+      "approved": 3,
+      "commons_image": 5,
       "commons_logo": 1,
-      "igdb": 12,
-      "approved": 1
+      "igdb": 12
     },
     "1982": {
       "commons_logo": 3,
@@ -119,12 +120,12 @@
       "manual": 2
     },
     "1989": {
-      "commons_logo": 4,
+      "approved": 2,
       "commons_image": 4,
       "igdb": 26,
+      "commons_logo": 3,
       "manual": 2,
-      "steam": 1,
-      "approved": 1
+      "steam": 1
     },
     "1990": {
       "commons_logo": 6,
@@ -203,15 +204,17 @@
     },
     "2001": {
       "commons_logo": 14,
-      "commons_image": 2,
+      "commons_image": 1,
       "igdb": 26,
       "steam": 2,
-      "manual": 2
+      "manual": 2,
+      "approved": 1
     },
     "2002": {
       "commons_logo": 12,
       "igdb": 23,
-      "commons_image": 2,
+      "commons_image": 1,
+      "approved": 1,
       "steam": 1
     },
     "2003": {
@@ -256,9 +259,10 @@
     "2009": {
       "igdb": 27,
       "commons_logo": 7,
-      "commons_image": 5,
+      "commons_image": 4,
       "commons_cover": 1,
       "steam": 1,
+      "approved": 1,
       "manual": 1
     },
     "2010": {
@@ -276,20 +280,22 @@
       "commons_logo": 12,
       "igdb": 26,
       "steam": 1,
-      "commons_image": 3,
-      "approved": 1,
+      "approved": 2,
+      "commons_image": 2,
       "manual": 1
     },
     "2013": {
       "igdb": 19,
       "commons_logo": 24,
-      "commons_image": 2
+      "approved": 1,
+      "commons_image": 1
     },
     "2014": {
       "commons_logo": 16,
       "igdb": 30,
-      "commons_image": 3,
-      "manual": 2
+      "commons_image": 2,
+      "manual": 2,
+      "approved": 1
     },
     "2015": {
       "commons_cover": 1,
@@ -368,14 +374,20 @@
       "manual": 1
     }
   },
-  "years_with_approved_media": 17,
+  "years_with_approved_media": 23,
   "approved_ids": [
     "Q1114596",
+    "Q1182593",
     "Q1192945",
+    "Q12384",
+    "Q130887",
+    "Q15916871",
     "Q1742194",
     "Q1751498",
+    "Q17989013",
     "Q20031743",
     "Q216293",
+    "Q218568",
     "Q220665",
     "Q23303396",
     "Q23886905",
@@ -384,11 +396,16 @@
     "Q28451532",
     "Q3965806",
     "Q4039627",
+    "Q4047361",
     "Q4052351",
+    "Q474102",
+    "Q486410",
+    "Q580202",
     "Q588963",
     "Q608746",
     "Q644433",
     "Q748890",
+    "Q840560",
     "Q930283"
   ],
   "note": "Discovery lanes are mutually exclusive, not permission. Only separately reviewed-preview-media records are approved for prototype display."

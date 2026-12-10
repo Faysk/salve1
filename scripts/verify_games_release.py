@@ -36,6 +36,7 @@ def verify(games,approval_path,*,curation=ROOT):
    if q in seen:raise ValueError("duplicate identity across years")
    seen.add(q)
    a=approvals[q]["asset"]
+   if a["kind"]=="screenshot":raise ValueError(f"{q}: screenshot requires explicit production policy review")
    if a["kind"]=="logo":raise ValueError(f"{q}: logo alone is not a production cover")
    if a["kind"]=="historical_image" and y>=1980:raise ValueError(f"{q}: historical photo requires explicit policy review")
    if not a.get("rights_evidence") or not a.get("license_url"):raise ValueError("missing rights evidence")
