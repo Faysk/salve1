@@ -102,7 +102,7 @@
       "format": "TV",
       "legacyId": "maison-ikkoku-1986",
       "identityStatus": "matched",
-      "premiereReview": "secondary_confirmed",
+      "premiereReview": "primary_confirmed",
       "evidence": [
         {
           "url": "https://www.wikidata.org/wiki/Q16143145",
@@ -111,6 +111,10 @@
         {
           "url": "https://www.furinkan.com/maison/anime/tv1.html",
           "kind": "secondary"
+        },
+        {
+          "url": "https://www.shopro.co.jp/license/title/202/",
+          "kind": "primary"
         }
       ],
       "eligibility": "review_pending",
@@ -312,7 +316,7 @@
       "format": "TV",
       "legacyId": "chobits-2002",
       "identityStatus": "matched",
-      "premiereReview": "secondary_confirmed",
+      "premiereReview": "primary_confirmed",
       "evidence": [
         {
           "url": "https://www.wikidata.org/wiki/Q100776005",
@@ -321,6 +325,10 @@
         {
           "url": "https://theanimelist.net/anime/chobits",
           "kind": "secondary"
+        },
+        {
+          "url": "https://www.tbs.co.jp/chobits/about/",
+          "kind": "primary"
         }
       ],
       "eligibility": "review_pending",
@@ -342,7 +350,7 @@
       "format": "TV",
       "legacyId": "haibane-renmei-2002",
       "identityStatus": "matched",
-      "premiereReview": "secondary_confirmed",
+      "premiereReview": "primary_confirmed",
       "evidence": [
         {
           "url": "https://www.wikidata.org/wiki/Q1479392",
@@ -351,6 +359,10 @@
         {
           "url": "https://www.tvmaze.com/shows/11862/haibane-renmei",
           "kind": "secondary"
+        },
+        {
+          "url": "https://www.fujitv.co.jp/b_hp/haibane/",
+          "kind": "primary"
         }
       ],
       "eligibility": "review_pending",
