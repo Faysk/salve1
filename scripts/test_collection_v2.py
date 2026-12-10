@@ -16,7 +16,7 @@ try:
    page=ctx.new_page();page.goto(base+'/');page.wait_for_selector('.collection-group.anime')
    assert page.locator('#universal-total').inner_text()=='0 de 135 escolhas possíveis'
    assert page.locator('#started-count').inner_text()=='0 de 3 universos iniciados'
-   m=json.loads((root/'catalog.json').read_text(encoding='utf-8'))['1950'][0];g=json.loads((root/'games/catalog/v14-review/2004.json').read_text(encoding='utf-8'))[0]
+   m=json.loads((root/'catalog.json').read_text(encoding='utf-8'))['1950'][0];version=json.loads((root/'games/catalog-index.json').read_text(encoding='utf-8'))['version'];g=json.loads((root/'games/catalog'/version/'2004.json').read_text(encoding='utf-8'))[0]
    page.evaluate("([m,g])=>{localStorage.setItem('salve1:v2',JSON.stringify({1950:m}));localStorage.setItem('salve1:games:v1',JSON.stringify({2004:g}));localStorage.setItem('salve1:animes:preview:v1',JSON.stringify({1986:'dragon-ball-1986',1999:'one-piece-1999',2002:'one-piece-1999'}))}",[m[2],g['id']]);page.reload()
    keys=['salve1:v2','salve1:games:v1','salve1:animes:preview:v1'];before=page.evaluate('keys=>keys.map(k=>localStorage.getItem(k))',keys)
    assert page.locator('#universal-total').inner_text()=='4 de 135 escolhas possíveis'

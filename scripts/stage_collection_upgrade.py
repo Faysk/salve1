@@ -10,7 +10,7 @@ def stage(baseline,out):
  manifests={n:load(old/n) for n in ('portal-release.json','release.json','games/release.json')}
  for n,m in manifests.items():assert m==json.loads(fetch('/'+n)),n+' live changed'
  portal=manifests['portal-release.json'];assert portal['version']=='home-8-panorama'
- assert manifests['games/release.json']['catalog']=='v14-review'
+ assert re.fullmatch(r'v\d+-review',manifests['games/release.json']['catalog'])
  for n,h in portal['files'].items():assert digest((old/n).read_bytes())==h,n
  for n,h in manifests['games/release.json']['files'].items():assert digest((old/'games'/n).read_bytes())==h,n
  for n,h in manifests['release.json']['files'].items():
@@ -31,6 +31,6 @@ def stage(baseline,out):
   if x.is_file() and '.wrangler' not in x.relative_to(baseline).parts:
    rel=x.relative_to(baseline)
    if rel.as_posix().removeprefix('public/') not in changed:assert digest(x.read_bytes())==digest((out/rel).read_bytes()),str(rel)
- print('PASS home-only stage; exact live Games v14, music and anime preserved',flush=True)
+ print('PASS home-only stage; exact live Games, music and anime preserved',flush=True)
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--baseline',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args();stage(a.baseline,a.out)
