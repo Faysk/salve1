@@ -33,6 +33,13 @@ try:
    page.locator('.collection-group.games summary').click();page.locator('.collection-group.games .collection-item strong').wait_for()
    assert page.locator('.collection-group.games .collection-item strong').inner_text()==g['title']
    assert page.locator('.collection-group.games .collection-thumb img').count()==1
+   # Test reviewed-media success without relying on third-party network: mock only the known cover URL.
+   if g.get('cover') and g['cover'].get('url'):
+    page.route(g['cover']['url'],lambda route:route.fulfill(status=200,content_type='image/webp',body=(root/'home/games-art.webp').read_bytes()))
+    page.locator('#collection-category').select_option('games')
+    page.locator('.collection-thumb img[data-kind=reviewed]').wait_for()
+    assert page.locator('.collection-credit').get_attribute('href')==g['cover']['source_page']
+    page.locator('#collection-reset').click()
    assert before==page.evaluate('keys=>keys.map(k=>localStorage.getItem(k))',keys)
    page.locator('#theme').click();assert page.locator('html').get_attribute('data-theme')=='light'
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
