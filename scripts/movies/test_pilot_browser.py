@@ -25,6 +25,9 @@ def main():
                 page.on("pageerror",lambda e:errs.append(str(e)))
                 page.goto(url)
                 page.locator(".movie").first.wait_for()
+                assert page.locator(".movie").count()==8
+                assert page.locator("#shuffle").is_disabled()
+                page.locator("#yearSelect").select_option("1994")
                 assert page.locator(".movie").count()==10
                 before=page.locator(".movie .art strong").all_text_contents()
                 page.locator("#shuffle").click()
@@ -37,17 +40,22 @@ def main():
                     assert page.locator(".movie[data-selected=true]").count()==1
                 page.reload()
                 page.locator(".movie").first.wait_for()
+                page.locator("#yearSelect").select_option("1994")
                 assert page.locator(".movie[data-selected=true] .art strong").inner_text()==saved
                 page.locator("#next").click()
                 assert page.locator("#yearTitle").inner_text()=="1999"
                 page.locator(".movie button").first.click()
-                assert page.locator("#count").inner_text()=="2/3"
+                assert page.locator("#count").inner_text()=="2/8"
                 page.locator("#collection").click()
                 assert page.locator("#savedList li").count()==2
                 page.locator("#back").click()
                 page.locator("#clear").click()
-                assert page.locator("#count").inner_text()=="1/3"
+                assert page.locator("#count").inner_text()=="1/8"
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                for year in ["1921","1939","1977","1985","1994","1999","2002","2019"]:
+                    page.locator("#yearSelect").select_option(year)
+                    assert page.locator(".movie").count()==(8 if year=="1921" else 10)
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert not errs,errs
                 results.append({"viewport":f"{width}x{height}","cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"pageErrors":errs})
                 page.close()

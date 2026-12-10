@@ -1,0 +1,8 @@
+# Movie pilot expansion — 2026-12-10
+Refs #1. 92 editorial candidates across 1921 (8), 1939, 1977, 1985, 1994, 1999, 2002, 2019 (12 each). 56 additions; prior 36 IDs and entries preserved. Year-specific references recorded in catalog, not individual identity verification or a measured popularity ranking. 1921 shows 8 and disables shuffle instead of fabricating candidates. Added decade-specific editorial palettes; no external poster/trailer assets. No changes to storage schema, worker, D1, or other category modules.
+## Test evidence
+Pinned implementation 94c0169bf25f4d641465ffa256092f009140695e. Node 6/6 pass, syntax check pass. Playwright Chromium real isolated HTTP server, 390x844 and 1440x900: all 8 years navigated, expected number of cards, rotation, persistence, collection, undo, no horizontal overflow, no JS page errors, exit 0. No accessibility audit or native share validation. 
+## Deployment coordination
+Live checks returned 200 for /, /musicas/, /games/, /animes/, 404 for /filmes/. Multiple active shared Worker stages including anime3 and battle2 observed. Do not deploy from stale main or replace concurrent changes. Merge the film-only module into the latest coordinated stage; update the shared navigation and home tile, collection adapter if necessary; verify all categories after deploy. No production deploy here. 
+## Remaining
+Individual identity/year evidence, complete international discovery, calibrated scoring, 99 other years, authorized posters and trailers, improved sharing, community ranking, full QA and shared production integration. No service cost incurred.
