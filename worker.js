@@ -8,6 +8,7 @@ async function sha(value){return Array.from(new Uint8Array(await crypto.subtle.d
 async function boundedJSON(req){const declared=req.headers.get('Content-Length');if(declared&&(!/^\d+$/.test(declared)||Number(declared)>300))return {error:413};if(!req.body)return {error:400};const reader=req.body.getReader(),decoder=new TextDecoder('utf-8',{fatal:true});let size=0,text='';try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>300){await reader.cancel();return {error:413}}text+=decoder.decode(value,{stream:true})}text+=decoder.decode();return {value:JSON.parse(text)}}catch{return {error:400}}finally{reader.releaseLock()}}
 const limited=()=>json({error:'Muitas solicitações. Aguarde um minuto e tente novamente.'},429,{'Retry-After':'60'});
 export default {async scheduled(event,env,ctx){if(env.GAMES_ANALYTICS_RETENTION_ENABLED==='1')ctx.waitUntil(purgeGamesAnalytics(env))},async fetch(req,env){const u=new URL(req.url);if(!u.pathname.startsWith('/api/'))return env.ASSETS.fetch(req);
+if(env.GAMES_PUBLIC_PREVIEW==='1'&&u.pathname.startsWith('/api/games/'))return json({error:'Games preview: community services disabled'},503);
 if(u.pathname.startsWith('/api/games/analytics/'))return gamesAnalytics(req,env);
  if(u.pathname.startsWith('/api/games/'))return gamesRanking(req,env);
 try{
