@@ -107,3 +107,74 @@ dialog{border:1px solid var(--line);border-radius:20px;background:var(--panel);c
 .media-kind{position:absolute;z-index:2;bottom:8px;left:8px;border-radius:6px;padding:4px 7px;background:#0b0e16e8;color:#fff;font-size:10px;font-weight:650;pointer-events:none}
 
 .cover[data-media=logo]{background:#e9edf3}.cover[data-media=logo][data-logo-background=dark]{background:#151b25}.cover[data-media=logo] .artwork{inset:10%;width:80%;height:80%;object-fit:contain}
+
+/* V14: artwork-first round layout, with bounded two-row desktop gallery. */
+main,footer,header{max-width:1600px;padding-inline:clamp(10px,2.4vw,36px)}
+header{padding-block:8px;gap:9px}
+header.salve-nav-header.salve-nav-header{padding-block:7px;gap:6px}
+header.salve-nav-header.salve-nav-header .salve-nav{padding:3px}
+main{padding-top:7px;padding-bottom:12px}
+.demo{margin:0 0 5px;text-align:right;font-size:10px;line-height:1.3}
+.progress-label{margin-bottom:4px;line-height:1.3;font-size:10px;letter-spacing:.035em}
+.progress{height:3px}
+#round{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:12px;align-items:center}
+#round .year-row{grid-column:2;grid-row:1;display:flex;gap:8px;margin:9px 0 5px}
+.year-row>div{display:flex;align-items:center;gap:8px}
+.year-row .era-label{display:none}
+.year-row h1{font-size:clamp(36px,4vw,58px);letter-spacing:-.06em;line-height:1.05}
+.year-row button{width:38px;height:40px;min-height:40px;border-radius:10px}
+.year-tools{margin:0;gap:5px}
+.year-tools #yearSelect{padding:5px 7px;min-height:40px;font-size:12px}
+.year-tools #timelineButton{width:40px;height:40px;min-height:40px}
+#round .prompt{grid-column:1;grid-row:1;margin:0;text-align:left;font-size:clamp(13px,1.4vw,17px)}
+#round .actions{grid-column:3;grid-row:1;justify-self:end;justify-content:flex-end;gap:5px}
+#round .actions button{min-height:40px;padding:8px 11px;font-size:12px}
+#round #status{grid-column:1/-1;grid-row:2;margin:3px 0 6px;min-height:0;font-size:11px}
+#round #status:empty{margin:0;min-height:0}
+#round #retry{grid-column:1/-1;grid-row:3}
+#round #cards{grid-column:1/-1;grid-row:4;width:100%;margin:7px auto 0;max-width:min(100%,1440px,calc((100svh - 260px)*1.875 + 40px));gap:10px}
+#round .game{gap:4px}
+#round .cover{border-radius:11px;box-shadow:0 4px 14px #0004}
+#round .caption{font-size:12px;min-height:29px;align-items:center;line-height:1.2}
+#round .caption span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#round .reference{width:30px;height:30px;min-height:30px}
+#round .fallback{gap:6px;padding:10px 8px 22px}
+#round .fallback .media-note{bottom:8px;font-size:9px}
+#round .fallback>small:not(.media-note){display:none}
+#round .fallback img{width:36px}
+#round .fallback span{font-size:clamp(11px,1.1vw,15px)}
+#round .media-kind{font-size:9px;bottom:6px;left:6px;padding:3px 6px}
+#round .cover:not([data-media=logo]) .artwork{object-fit:contain}
+#saved.cards{max-width:1440px}
+#credits{max-width:1440px;margin:12px auto;font-size:11px}
+footer{padding-block:10px;margin-top:8px}
+@media(min-width:851px) and (max-height:650px){#round #cards{max-width:min(100%,850px)}}
+@media(max-width:850px){
+ #round{grid-template-columns:minmax(0,1fr) auto;column-gap:5px}
+ #round .year-row{grid-column:1/-1;grid-row:1;justify-self:center;margin:8px 0 4px}
+ #round .prompt{grid-column:1;grid-row:2;margin:0}
+ #round .actions{grid-column:2;grid-row:2;justify-self:end}
+ #round #status{grid-row:3}
+ #round #retry{grid-row:4}
+ #round #cards{grid-row:5;max-width:100%;gap:9px;margin-top:7px}
+}
+@media(max-width:550px){
+ header.salve-nav-header.salve-nav-header{padding-block:5px;gap:5px}
+ header.salve-nav-header.salve-nav-header .salve-nav a{min-height:34px;padding-block:4px}
+ .demo{text-align:left;margin-bottom:4px}
+ #round .year-row{gap:5px}
+ .year-row>div{gap:5px}
+ .year-row h1{font-size:38px}
+ .year-row button{width:36px;height:40px;min-height:40px}
+ .year-tools{gap:4px}
+ .year-tools #yearSelect{padding-inline:3px;font-size:11px}
+ .year-tools #timelineButton{width:36px}
+ #round .prompt{font-size:13px}
+ #round .actions button{font-size:11px;padding:6px 8px}
+ #round .caption{font-size:12px;min-height:29px}
+ #round .fallback img{width:34px}
+ #round .fallback span{font-size:13px}
+ #round #cards{gap:9px 8px}
+}
+@media(max-width:350px){.year-row h1{font-size:33px}#round .prompt{font-size:12px}#round .actions button{padding-inline:6px}#round .fallback span{font-size:11px}}
+

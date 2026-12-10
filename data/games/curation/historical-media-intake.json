@@ -113,5 +113,53 @@
     "source": "https://commons.wikimedia.org/wiki/File:Manifold_Garden_poster_art.jpg",
     "reason": "historical_media_lead",
     "status": "review_only"
+  },
+  {
+    "id": "Q3245478",
+    "year": 1988,
+    "title": "Gold Rush!",
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-GoldRush.jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only"
+  },
+  {
+    "id": "Q177459",
+    "year": 1985,
+    "title": "King's Quest II",
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest2.jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only"
+  },
+  {
+    "id": "Q1552491",
+    "year": 1988,
+    "title": "King's Quest IV",
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest4.jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only"
+  },
+  {
+    "id": "Q1742200",
+    "year": 1992,
+    "title": "King's Quest VI: Heir Today, Gone Tomorrow",
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest6.jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only"
+  },
+  {
+    "id": "Q3965803",
+    "year": 1986,
+    "title": "Space Quest I",
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest1_EGA.jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only"
+  },
+  {
+    "id": "Q955755",
+    "year": 1991,
+    "title": "Space Quest IV",
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest4.jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only"
   }
 ]

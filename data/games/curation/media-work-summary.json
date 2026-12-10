@@ -1,8 +1,8 @@
 {
-  "total": 2090,
+  "total": 2095,
   "lanes": {
-    "approved": 58,
-    "igdb": 1335,
+    "approved": 64,
+    "igdb": 1334,
     "manual": 109,
     "commons_image": 132,
     "commons_logo": 410,
@@ -11,8 +11,8 @@
   },
   "priority": {
     "P0": 301,
-    "P1": 371,
-    "P2": 1418
+    "P1": 372,
+    "P2": 1422
   },
   "years": {
     "1972": {
@@ -95,7 +95,7 @@
       "manual": 1
     },
     "1985": {
-      "approved": 1,
+      "approved": 2,
       "commons_image": 5,
       "igdb": 14,
       "manual": 2,
@@ -106,7 +106,8 @@
       "commons_image": 3,
       "commons_logo": 2,
       "manual": 3,
-      "igdb": 20
+      "igdb": 20,
+      "approved": 1
     },
     "1987": {
       "commons_logo": 4,
@@ -118,8 +119,9 @@
     },
     "1988": {
       "commons_logo": 4,
-      "igdb": 25,
-      "manual": 2
+      "igdb": 24,
+      "manual": 2,
+      "approved": 2
     },
     "1989": {
       "approved": 2,
@@ -139,13 +141,14 @@
       "commons_logo": 7,
       "commons_image": 1,
       "igdb": 23,
-      "manual": 2
+      "manual": 2,
+      "approved": 1
     },
     "1992": {
       "commons_image": 1,
       "commons_logo": 7,
       "igdb": 32,
-      "approved": 1,
+      "approved": 2,
       "manual": 1,
       "steam": 1
     },
@@ -384,7 +387,7 @@
       "manual": 1
     }
   },
-  "years_with_approved_media": 34,
+  "years_with_approved_media": 37,
   "approved_ids": [
     "Q1114596",
     "Q11168",
@@ -394,11 +397,14 @@
     "Q1269114",
     "Q130887",
     "Q149106",
+    "Q1552491",
     "Q15916871",
     "Q163628",
     "Q17154554",
     "Q1742194",
+    "Q1742200",
     "Q1751498",
+    "Q177459",
     "Q17989013",
     "Q1812427",
     "Q193581",
@@ -420,7 +426,9 @@
     "Q279446",
     "Q28451532",
     "Q3182559",
+    "Q3245478",
     "Q3320085",
+    "Q3965803",
     "Q3965806",
     "Q4039627",
     "Q4047361",
@@ -443,6 +451,7 @@
     "Q840560",
     "Q930283",
     "Q94797",
+    "Q955755",
     "Q96247255"
   ],
   "note": "Discovery lanes are mutually exclusive, not permission. Only separately reviewed-preview-media records are approved for prototype display."

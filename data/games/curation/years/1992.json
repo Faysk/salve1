@@ -1542,6 +1542,62 @@
     "cultural_evidence": []
   },
   {
+    "id": "Q1742200",
+    "title": "King's Quest VI: Heir Today, Gone Tomorrow",
+    "year": 1992,
+    "source_year": 1992,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": 84.0,
+    "confidence": "low",
+    "critic_score": 84.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      }
+    ],
+    "flags": [],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1742200",
+      "wikipedia": "https://en.wikipedia.org/wiki/King%27s_Quest_VI",
+      "igdb": "https://www.igdb.com/games/king-s-quest-vi-heir-today-gone-tomorrow",
+      "mobygames": "https://www.mobygames.com/game/131"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SierraOnLine-Box-KingsQuest6.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest6.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
     "id": "Q3954072",
     "title": "Secret Agent",
     "year": 1992,

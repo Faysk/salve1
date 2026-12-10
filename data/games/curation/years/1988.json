@@ -957,6 +957,59 @@
     "cultural_evidence": []
   },
   {
+    "id": "Q3245478",
+    "title": "Gold Rush!",
+    "year": 1988,
+    "source_year": 1988,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "steam_reach",
+      "historical_media_lead"
+    ],
+    "quality_score": 81.77,
+    "confidence": "low",
+    "critic_score": 88.0,
+    "steam_reviews": 419,
+    "platforms": [
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3245478",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gold_Rush%21",
+      "igdb": "https://www.igdb.com/games/gold-rush",
+      "steam": "https://store.steampowered.com/app/308000"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
     "id": "Q55518348",
     "title": "Turbo Cup",
     "year": 1988,
@@ -1084,6 +1137,71 @@
     "reference_status": "unverified",
     "cover_status": "pending",
     "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
+    "id": "Q1552491",
+    "title": "King's Quest IV",
+    "year": 1988,
+    "source_year": 1988,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": 93.0,
+    "confidence": "low",
+    "critic_score": 93.0,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q3017175",
+        "name": "Apple II"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1552491",
+      "wikipedia": "https://en.wikipedia.org/wiki/King%27s_Quest_IV",
+      "igdb": "https://www.igdb.com/games/king-s-quest-iv-the-perils-of-rosella"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SierraOnLine-Box-KingsQuest4.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest4.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
     "editorial_status": "pending",
     "proposed_tier": "rotation_review",
     "cultural_evidence": []
@@ -1229,58 +1347,6 @@
       "igdb": "https://www.igdb.com/games/f-19-stealth-fighter",
       "steam": "https://store.steampowered.com/app/347250",
       "mobygames": "https://www.mobygames.com/game/512"
-    },
-    "reference_status": "unverified",
-    "cover_status": "pending",
-    "media_candidates": [],
-    "editorial_status": "pending",
-    "proposed_tier": "rotation_review",
-    "cultural_evidence": []
-  },
-  {
-    "id": "Q3245478",
-    "title": "Gold Rush!",
-    "year": 1988,
-    "source_year": 1988,
-    "release_override": null,
-    "nomination_order": null,
-    "reasons": [
-      "steam_reach"
-    ],
-    "quality_score": 81.77,
-    "confidence": "low",
-    "critic_score": 88.0,
-    "steam_reviews": 419,
-    "platforms": [
-      {
-        "id": "Q1282269",
-        "name": "Apple IIGS"
-      },
-      {
-        "id": "Q13522376",
-        "name": "Classic Mac OS"
-      },
-      {
-        "id": "Q1406",
-        "name": "Microsoft Windows"
-      },
-      {
-        "id": "Q170434",
-        "name": "DOS"
-      },
-      {
-        "id": "Q627302",
-        "name": "Atari ST"
-      }
-    ],
-    "flags": [
-      "imprecise_date"
-    ],
-    "references": {
-      "wikidata": "https://www.wikidata.org/wiki/Q3245478",
-      "wikipedia": "https://en.wikipedia.org/wiki/Gold_Rush%21",
-      "igdb": "https://www.igdb.com/games/gold-rush",
-      "steam": "https://store.steampowered.com/app/308000"
     },
     "reference_status": "unverified",
     "cover_status": "pending",

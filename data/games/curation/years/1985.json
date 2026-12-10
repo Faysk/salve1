@@ -1448,6 +1448,64 @@
     "cultural_evidence": []
   },
   {
+    "id": "Q177459",
+    "title": "King's Quest II",
+    "year": 1985,
+    "source_year": 1985,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q177459",
+      "wikipedia": "https://en.wikipedia.org/wiki/King%27s_Quest_II",
+      "igdb": "https://www.igdb.com/games/king-s-quest-ii-romancing-the-throne",
+      "mobygames": "https://www.mobygames.com/game/123"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SierraOnLine-Box-KingsQuest2.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest2.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
     "id": "Q300483",
     "title": "A Mind Forever Voyaging",
     "year": 1985,

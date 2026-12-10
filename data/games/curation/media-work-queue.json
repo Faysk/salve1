@@ -5332,6 +5332,22 @@
     "status": "approved_preview"
   },
   {
+    "year": 1988,
+    "id": "Q3245478",
+    "title": "Gold Rush!",
+    "priority": "P1",
+    "nomination_order": null,
+    "quality_score": 81.77,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q3245478",
+    "igdb": "https://www.igdb.com/games/gold-rush",
+    "steam": "https://store.steampowered.com/app/308000",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-GoldRush.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 1992,
     "id": "Q1192945",
     "title": "The Dagger of Amon Ra",
@@ -11526,6 +11542,42 @@
     "status": "approved_preview"
   },
   {
+    "year": 1985,
+    "id": "Q177459",
+    "title": "King's Quest II",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q177459",
+    "igdb": "https://www.igdb.com/games/king-s-quest-ii-romancing-the-throne",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest2.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest2.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1986,
+    "id": "Q3965803",
+    "title": "Space Quest I",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q3965803",
+    "igdb": "https://www.igdb.com/games/space-quest-the-sarien-encounter",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest1_EGA.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest1_EGA.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 1987,
     "id": "Q590699",
     "title": "Leisure Suit Larry in the Land of the Lounge Lizards",
@@ -11544,6 +11596,24 @@
     "status": "approved_preview"
   },
   {
+    "year": 1988,
+    "id": "Q1552491",
+    "title": "King's Quest IV",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 93.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1552491",
+    "igdb": "https://www.igdb.com/games/king-s-quest-iv-the-perils-of-rosella",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest4.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest4.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 1989,
     "id": "Q3965806",
     "title": "Space Quest III",
@@ -11559,6 +11629,42 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest3.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1991,
+    "id": "Q955755",
+    "title": "Space Quest IV",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 80.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q955755",
+    "igdb": "https://www.igdb.com/games/space-quest-iv-roger-wilco-and-the-time-rippers",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest4.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest4.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1992,
+    "id": "Q1742200",
+    "title": "King's Quest VI: Heir Today, Gone Tomorrow",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 84.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1742200",
+    "igdb": "https://www.igdb.com/games/king-s-quest-vi-heir-today-gone-tomorrow",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest6.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest6.jpg",
     "status": "approved_preview"
   },
   {
@@ -20105,22 +20211,6 @@
     "reference": "https://www.wikidata.org/wiki/Q3255718",
     "igdb": "https://www.igdb.com/games/f-19-stealth-fighter",
     "steam": "https://store.steampowered.com/app/347250",
-    "commons_pages": [],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1988,
-    "id": "Q3245478",
-    "title": "Gold Rush!",
-    "priority": "P2",
-    "nomination_order": null,
-    "quality_score": 81.77,
-    "lane": "igdb",
-    "reference": "https://www.wikidata.org/wiki/Q3245478",
-    "igdb": "https://www.igdb.com/games/gold-rush",
-    "steam": "https://store.steampowered.com/app/308000",
     "commons_pages": [],
     "cover_candidates": [],
     "approved_source": null,

@@ -4,13 +4,13 @@
   "commons_as_of": "2026-12-06",
   "stats": {
     "matched_nominations": 301,
-    "candidates": 2090,
-    "with_igdb_reference": 1922,
-    "with_commons_candidate": 607,
-    "with_score": 1554,
+    "candidates": 2095,
+    "with_igdb_reference": 1927,
+    "with_commons_candidate": 612,
+    "with_score": 1557,
     "lane_editorial_nomination": 301,
     "lane_early_year_inventory": 247,
-    "lane_historical_media_lead": 14,
+    "lane_historical_media_lead": 20,
     "lane_historical_external_identity": 3,
     "lane_retro_reference": 240,
     "lane_coverage_research": 30,
@@ -133,18 +133,18 @@
     "1985": {
       "inventory": 621,
       "original_inventory": 622,
-      "candidates": 25,
+      "candidates": 26,
       "nominated": 6,
       "scored": 19,
-      "commons_candidates": 8
+      "commons_candidates": 9
     },
     "1986": {
       "inventory": 653,
       "original_inventory": 653,
-      "candidates": 28,
+      "candidates": 29,
       "nominated": 6,
       "scored": 21,
-      "commons_candidates": 5
+      "commons_candidates": 6
     },
     "1987": {
       "inventory": 800,
@@ -157,10 +157,10 @@
     "1988": {
       "inventory": 734,
       "original_inventory": 734,
-      "candidates": 31,
+      "candidates": 32,
       "nominated": 4,
-      "scored": 26,
-      "commons_candidates": 4
+      "scored": 27,
+      "commons_candidates": 5
     },
     "1989": {
       "inventory": 719,
@@ -181,18 +181,18 @@
     "1991": {
       "inventory": 895,
       "original_inventory": 895,
-      "candidates": 33,
+      "candidates": 34,
       "nominated": 6,
-      "scored": 29,
-      "commons_candidates": 8
+      "scored": 30,
+      "commons_candidates": 9
     },
     "1992": {
       "inventory": 1007,
       "original_inventory": 1007,
-      "candidates": 43,
+      "candidates": 44,
       "nominated": 5,
-      "scored": 36,
-      "commons_candidates": 9
+      "scored": 37,
+      "commons_candidates": 10
     },
     "1993": {
       "inventory": 982,

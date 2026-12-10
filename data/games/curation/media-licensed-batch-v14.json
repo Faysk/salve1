@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q3245478",
+    "title": "Gold Rush!",
+    "year": 1988,
+    "kind": "cover",
+    "width": 500,
+    "height": 635,
+    "bytes": 142690,
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-GoldRush.jpg"
+  },
+  {
+    "id": "Q177459",
+    "title": "King's Quest II",
+    "year": 1985,
+    "kind": "cover",
+    "width": 500,
+    "height": 638,
+    "bytes": 92987,
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest2.jpg"
+  },
+  {
+    "id": "Q1552491",
+    "title": "King's Quest IV",
+    "year": 1988,
+    "kind": "cover",
+    "width": 500,
+    "height": 628,
+    "bytes": 104240,
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest4.jpg"
+  },
+  {
+    "id": "Q1742200",
+    "title": "King's Quest VI: Heir Today, Gone Tomorrow",
+    "year": 1992,
+    "kind": "cover",
+    "width": 500,
+    "height": 631,
+    "bytes": 88812,
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-KingsQuest6.jpg"
+  },
+  {
+    "id": "Q3965803",
+    "title": "Space Quest I",
+    "year": 1986,
+    "kind": "cover",
+    "width": 500,
+    "height": 685,
+    "bytes": 65979,
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest1_EGA.jpg"
+  },
+  {
+    "id": "Q955755",
+    "title": "Space Quest IV",
+    "year": 1991,
+    "kind": "cover",
+    "width": 500,
+    "height": 630,
+    "bytes": 113026,
+    "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest4.jpg"
+  }
+]

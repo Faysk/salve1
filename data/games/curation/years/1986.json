@@ -1510,6 +1510,72 @@
     "cultural_evidence": []
   },
   {
+    "id": "Q3965803",
+    "title": "Space Quest I",
+    "year": 1986,
+    "source_year": 1986,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q100047",
+        "name": "Commodore Amiga"
+      },
+      {
+        "id": "Q1282269",
+        "name": "Apple IIGS"
+      },
+      {
+        "id": "Q13522376",
+        "name": "Classic Mac OS"
+      },
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q170434",
+        "name": "DOS"
+      },
+      {
+        "id": "Q627302",
+        "name": "Atari ST"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q3965803",
+      "wikipedia": "https://en.wikipedia.org/wiki/Space_Quest_I",
+      "igdb": "https://www.igdb.com/games/space-quest-the-sarien-encounter",
+      "mobygames": "https://www.mobygames.com/game/114"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "SierraOnLine-Box-SpaceQuest1 EGA.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest1_EGA.jpg",
+        "license_code": "cc-by-sa-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
     "id": "Q4698709",
     "title": "Airheart",
     "year": 1986,

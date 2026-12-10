@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-10",
-  "total": 58,
-  "ok": 58,
+  "total": 64,
+  "ok": 64,
   "requires_review": 0,
   "results": [
     {
@@ -77,6 +77,15 @@
       "height": 373
     },
     {
+      "id": "Q1552491",
+      "kind": "cover",
+      "status": "ok",
+      "bytes": 104240,
+      "sha256": "ef19c1f0d7aee67395a67be79c7e661f3726857450489159d123ce794575a1e5",
+      "width": 500,
+      "height": 628
+    },
+    {
       "id": "Q15916871",
       "kind": "screenshot",
       "status": "ok",
@@ -113,6 +122,15 @@
       "height": 632
     },
     {
+      "id": "Q1742200",
+      "kind": "cover",
+      "status": "ok",
+      "bytes": 88812,
+      "sha256": "06dc2a8691dae8d10e2af5655c41de9d9f9afa4deb3fcfca3c362ec14896c03f",
+      "width": 500,
+      "height": 631
+    },
+    {
       "id": "Q1751498",
       "kind": "cover",
       "status": "ok",
@@ -120,6 +138,15 @@
       "sha256": "30bf989c53ead91cac0e5052fd5ab226cfbdca6bf521fd953121769593dcc3f3",
       "width": 500,
       "height": 658
+    },
+    {
+      "id": "Q177459",
+      "kind": "cover",
+      "status": "ok",
+      "bytes": 92987,
+      "sha256": "eb579c1ea563705ac0048781dd757bd5dc099b6aacb80faba51f0f7366bff5e5",
+      "width": 500,
+      "height": 638
     },
     {
       "id": "Q17989013",
@@ -311,6 +338,15 @@
       "height": 124
     },
     {
+      "id": "Q3245478",
+      "kind": "cover",
+      "status": "ok",
+      "bytes": 142690,
+      "sha256": "42a32475923cb4af8284486dbc6a15d981eb8bf09f0a60d6865f49db2ffef19f",
+      "width": 500,
+      "height": 635
+    },
+    {
       "id": "Q3320085",
       "kind": "key_art",
       "status": "ok",
@@ -318,6 +354,15 @@
       "sha256": "c808c38f1c638ba0556d748d9fc2d47aa3385cb243c28bc2013ea975ffa0b36d",
       "width": 500,
       "height": 766
+    },
+    {
+      "id": "Q3965803",
+      "kind": "cover",
+      "status": "ok",
+      "bytes": 65979,
+      "sha256": "b46381a9118681b3f340296cea10a77cb439b66e6b5bacfee8606944686ca83d",
+      "width": 500,
+      "height": 685
     },
     {
       "id": "Q3965806",
@@ -516,6 +561,15 @@
       "sha256": "fd3255c5534accc760aa732071ae5ef1a84ec77d6a6fd3c618a2980b33a56720",
       "width": 500,
       "height": 386
+    },
+    {
+      "id": "Q955755",
+      "kind": "cover",
+      "status": "ok",
+      "bytes": 113026,
+      "sha256": "9b711042ea514072dc23a7f2427bda6cd96f6289fa6922f0a313d1ec85f06a6d",
+      "width": 500,
+      "height": 630
     },
     {
       "id": "Q96247255",
