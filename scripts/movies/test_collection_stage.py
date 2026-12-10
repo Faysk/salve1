@@ -26,7 +26,8 @@ def smoke(root):
         with sync_playwright() as p:
             browser=p.chromium.launch(headless=True)
             for width,height in [(390,844),(1440,900)]:
-                page=browser.new_page(viewport={"width":width,"height":height})
+                context=browser.new_context(viewport={"width":width,"height":height})
+                page=context.new_page()
                 errs=[]
                 page.on("pageerror",lambda e:errs.append(str(e)))
                 page.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
@@ -59,7 +60,7 @@ def smoke(root):
                 peer.close()
                 assert not errs,errs
                 results.append({"viewport":f"{width}x{height}","filmCapacity":8,"combinedCapacity":140,"validPicks":2,"crossYearRejected":True,"titles":True,"musicGamesPreserved":True,"crossTabUpdate":True,"noOverflow":True,"pageErrors":errs})
-                page.close()
+                context.close()
             # Simulate failure of the movie module: old collection must still work.
             page=browser.new_page()
             page.route("**/filmes/catalog.mjs*",lambda route:route.abort())
