@@ -163,6 +163,25 @@
     "status": "approved_preview"
   },
   {
+    "year": 1985,
+    "id": "Q11168",
+    "title": "Super Mario Bros.",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 98.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q11168",
+    "igdb": "https://www.igdb.com/games/super-mario-bros",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:2023-04-16_13-07-37_necronomi-con.jpg",
+      "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros._Logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros._Logo.svg",
+    "status": "approved_preview"
+  },
+  {
     "year": 1989,
     "id": "Q4047361",
     "title": "Prince of Persia",
@@ -178,6 +197,263 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Prince_of_Persia_1_-_Macintosh_-_Starting_screen.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1997,
+    "id": "Q214232",
+    "title": "Final Fantasy VII",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 81.89,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q214232",
+    "igdb": "https://www.igdb.com/games/final-fantasy-vii",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VII_wordmark.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VII_wordmark.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2000,
+    "id": "Q163628",
+    "title": "Counter-Strike",
+    "priority": "P0",
+    "nomination_order": 2,
+    "quality_score": 97.4,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q163628",
+    "igdb": "https://www.igdb.com/games/counter-strike",
+    "steam": "https://store.steampowered.com/app/10",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Counter-Strike.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Counter-Strike.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2001,
+    "id": "Q149106",
+    "title": "Grand Theft Auto III",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 93.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q149106",
+    "igdb": "https://www.igdb.com/games/grand-theft-auto-iii",
+    "steam": "https://store.steampowered.com/app/12100",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_III_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_III_logo.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2004,
+    "id": "Q83265",
+    "title": "Grand Theft Auto: San Andreas",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 92.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q83265",
+    "igdb": "https://www.igdb.com/games/grand-theft-auto-san-andreas",
+    "steam": "https://store.steampowered.com/app/12120",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_San_Andreas_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_San_Andreas_logo.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2004,
+    "id": "Q193581",
+    "title": "Half-Life 2",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": 95.04,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q193581",
+    "igdb": "https://www.igdb.com/games/half-life-2",
+    "steam": "https://store.steampowered.com/app/220",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Half-Life_2_text_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Half-Life_2_text_logo.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2004,
+    "id": "Q726190",
+    "title": "Need for Speed: Underground 2",
+    "priority": "P0",
+    "nomination_order": 4,
+    "quality_score": 80.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q726190",
+    "igdb": "https://www.igdb.com/games/need-for-speed-underground-2",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:NFSU2.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:NFSU2.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2007,
+    "id": "Q57270",
+    "title": "BioShock",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 92.17,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q57270",
+    "igdb": "https://www.igdb.com/games/bioshock",
+    "steam": "https://store.steampowered.com/app/7670",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:BioShock-Logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:BioShock-Logo.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2008,
+    "id": "Q94797",
+    "title": "Grand Theft Auto IV",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 89.77,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q94797",
+    "igdb": "https://www.igdb.com/games/grand-theft-auto-iv",
+    "steam": "https://store.steampowered.com/app/12210",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:GTA_IV_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:GTA_IV_logo.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2009,
+    "id": "Q211735",
+    "title": "Assassin's Creed II",
+    "priority": "P0",
+    "nomination_order": 2,
+    "quality_score": 86.82,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q211735",
+    "igdb": "https://www.igdb.com/games/assassin-s-creed-ii",
+    "steam": "https://store.steampowered.com/app/33230",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Assassin%27s_Creed_II_by_Reindertot.jpg",
+      "https://commons.wikimedia.org/wiki/File:Assassins_Creed_II_game_logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Assassins_Creed_II_game_logo.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2010,
+    "id": "Q548203",
+    "title": "Red Dead Redemption",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 86.35,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q548203",
+    "igdb": "https://www.igdb.com/games/red-dead-redemption",
+    "steam": "https://store.steampowered.com/app/2668510",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Red-Dead-Redemption-Logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Red-Dead-Redemption-Logo.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2011,
+    "id": "Q279446",
+    "title": "Portal 2",
+    "priority": "P0",
+    "nomination_order": 3,
+    "quality_score": 97.08,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q279446",
+    "igdb": "https://www.igdb.com/games/portal-2",
+    "steam": "https://store.steampowered.com/app/620",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Portal_2_pax_prime_2010.jpg",
+      "https://commons.wikimedia.org/wiki/File:Portal_2_Official_Logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Portal_2_Official_Logo.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2013,
+    "id": "Q1986744",
+    "title": "The Last of Us",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": 91.55,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1986744",
+    "igdb": "https://www.igdb.com/games/the-last-of-us",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:The_Last_of_Us_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:The_Last_of_Us_logo.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2015,
+    "id": "Q4267401",
+    "title": "The Witcher 3: Wild Hunt",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 94.37,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q4267401",
+    "igdb": "https://www.igdb.com/games/the-witcher-3-wild-hunt",
+    "steam": "https://store.steampowered.com/app/292030",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:The_Witcher_3_-_Standard_Edition_Unboxing_(Official_Trailer)_cover.jpg",
+      "https://commons.wikimedia.org/wiki/File:EN_The-Witcher-3_Logo-Black_RGB.svg"
+    ],
+    "cover_candidates": [
+      "https://commons.wikimedia.org/wiki/File:The_Witcher_3_-_Standard_Edition_Unboxing_(Official_Trailer)_cover.jpg"
+    ],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:EN_The-Witcher-3_Logo-Black_RGB.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2015,
+    "id": "Q17154554",
+    "title": "Bloodborne",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": 91.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q17154554",
+    "igdb": "https://www.igdb.com/games/bloodborne",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Bloodborne_logo_black.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Bloodborne_logo_black.svg",
     "status": "approved_preview"
   },
   {
@@ -203,6 +479,24 @@
   },
   {
     "year": 2018,
+    "id": "Q27438121",
+    "title": "Red Dead Redemption 2",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 94.09,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q27438121",
+    "igdb": "https://www.igdb.com/games/red-dead-redemption-2",
+    "steam": "https://store.steampowered.com/app/1174180",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Red_Dead_Redemption_2_Logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Red_Dead_Redemption_2_Logo.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2018,
     "id": "Q28451532",
     "title": "Celeste",
     "priority": "P0",
@@ -220,6 +514,60 @@
       "https://commons.wikimedia.org/wiki/File:Celeste_box_art_full.png"
     ],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Celeste_box_art_full.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2020,
+    "id": "Q3182559",
+    "title": "Cyberpunk 2077",
+    "priority": "P0",
+    "nomination_order": 2,
+    "quality_score": 80.5,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q3182559",
+    "igdb": "https://www.igdb.com/games/cyberpunk-2077",
+    "steam": "https://store.steampowered.com/app/1091500",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Cyberpunk_2077_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Cyberpunk_2077_logo.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2022,
+    "id": "Q64826862",
+    "title": "Elden Ring",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 94.25,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q64826862",
+    "igdb": "https://www.igdb.com/games/elden-ring",
+    "steam": "https://store.steampowered.com/app/1245620",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Elden_Ring_logo_black.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Elden_Ring_logo_black.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2022,
+    "id": "Q96247255",
+    "title": "Stray",
+    "priority": "P0",
+    "nomination_order": 3,
+    "quality_score": 88.68,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q96247255",
+    "igdb": "https://www.igdb.com/games/stray",
+    "steam": "https://store.steampowered.com/app/1332010",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Stray_text-only_logo_black.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Stray_text-only_logo_black.svg",
     "status": "approved_preview"
   },
   {
@@ -322,27 +670,6 @@
     ],
     "cover_candidates": [
       "https://commons.wikimedia.org/wiki/File:Free_depiction_of_the_Fallout_New_Vegas_Xbox_360_box_art_(cropped).png"
-    ],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2015,
-    "id": "Q4267401",
-    "title": "The Witcher 3: Wild Hunt",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 94.37,
-    "lane": "commons_cover",
-    "reference": "https://www.wikidata.org/wiki/Q4267401",
-    "igdb": "https://www.igdb.com/games/the-witcher-3-wild-hunt",
-    "steam": "https://store.steampowered.com/app/292030",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:The_Witcher_3_-_Standard_Edition_Unboxing_(Official_Trailer)_cover.jpg",
-      "https://commons.wikimedia.org/wiki/File:EN_The-Witcher-3_Logo-Black_RGB.svg"
-    ],
-    "cover_candidates": [
-      "https://commons.wikimedia.org/wiki/File:The_Witcher_3_-_Standard_Edition_Unboxing_(Official_Trailer)_cover.jpg"
     ],
     "approved_source": null,
     "status": "review_required"
@@ -759,25 +1086,6 @@
   },
   {
     "year": 1985,
-    "id": "Q11168",
-    "title": "Super Mario Bros.",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 98.0,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q11168",
-    "igdb": "https://www.igdb.com/games/super-mario-bros",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:2023-04-16_13-07-37_necronomi-con.jpg",
-      "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros._Logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1985,
     "id": "Q956303",
     "title": "Ghosts 'n Goblins",
     "priority": "P0",
@@ -1145,25 +1453,6 @@
     "status": "review_required"
   },
   {
-    "year": 2009,
-    "id": "Q211735",
-    "title": "Assassin's Creed II",
-    "priority": "P0",
-    "nomination_order": 2,
-    "quality_score": 86.82,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q211735",
-    "igdb": "https://www.igdb.com/games/assassin-s-creed-ii",
-    "steam": "https://store.steampowered.com/app/33230",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Assassin%27s_Creed_II_by_Reindertot.jpg",
-      "https://commons.wikimedia.org/wiki/File:Assassins_Creed_II_game_logo.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
     "year": 2011,
     "id": "Q49740",
     "title": "Minecraft",
@@ -1177,25 +1466,6 @@
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Minecraft_-_Block_breaking_(Full_frame).png",
       "https://commons.wikimedia.org/wiki/File:Minecraft_Logo.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2011,
-    "id": "Q279446",
-    "title": "Portal 2",
-    "priority": "P0",
-    "nomination_order": 3,
-    "quality_score": 97.08,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q279446",
-    "igdb": "https://www.igdb.com/games/portal-2",
-    "steam": "https://store.steampowered.com/app/620",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Portal_2_pax_prime_2010.jpg",
-      "https://commons.wikimedia.org/wiki/File:Portal_2_Official_Logo.png"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -1965,24 +2235,6 @@
   },
   {
     "year": 1997,
-    "id": "Q214232",
-    "title": "Final Fantasy VII",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 81.89,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q214232",
-    "igdb": "https://www.igdb.com/games/final-fantasy-vii",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VII_wordmark.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1997,
     "id": "Q2007022",
     "title": "Castlevania: Symphony of the Night",
     "priority": "P0",
@@ -2199,24 +2451,6 @@
   },
   {
     "year": 2000,
-    "id": "Q163628",
-    "title": "Counter-Strike",
-    "priority": "P0",
-    "nomination_order": 2,
-    "quality_score": 97.4,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q163628",
-    "igdb": "https://www.igdb.com/games/counter-strike",
-    "steam": "https://store.steampowered.com/app/10",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Counter-Strike.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2000,
     "id": "Q474573",
     "title": "Final Fantasy IX",
     "priority": "P0",
@@ -2246,24 +2480,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Perfect_Dark_logo_black.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2001,
-    "id": "Q149106",
-    "title": "Grand Theft Auto III",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 93.0,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q149106",
-    "igdb": "https://www.igdb.com/games/grand-theft-auto-iii",
-    "steam": "https://store.steampowered.com/app/12100",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_III_logo.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -2487,42 +2703,6 @@
   },
   {
     "year": 2004,
-    "id": "Q83265",
-    "title": "Grand Theft Auto: San Andreas",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 92.0,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q83265",
-    "igdb": "https://www.igdb.com/games/grand-theft-auto-san-andreas",
-    "steam": "https://store.steampowered.com/app/12120",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_San_Andreas_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2004,
-    "id": "Q193581",
-    "title": "Half-Life 2",
-    "priority": "P0",
-    "nomination_order": 1,
-    "quality_score": 95.04,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q193581",
-    "igdb": "https://www.igdb.com/games/half-life-2",
-    "steam": "https://store.steampowered.com/app/220",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Half-Life_2_text_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2004,
     "id": "Q131007",
     "title": "World of Warcraft",
     "priority": "P0",
@@ -2552,24 +2732,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Halo2_blackbg_logo.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2004,
-    "id": "Q726190",
-    "title": "Need for Speed: Underground 2",
-    "priority": "P0",
-    "nomination_order": 4,
-    "quality_score": 80.0,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q726190",
-    "igdb": "https://www.igdb.com/games/need-for-speed-underground-2",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:NFSU2.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -2794,24 +2956,6 @@
   },
   {
     "year": 2007,
-    "id": "Q57270",
-    "title": "BioShock",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 92.17,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q57270",
-    "igdb": "https://www.igdb.com/games/bioshock",
-    "steam": "https://store.steampowered.com/app/7670",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:BioShock-Logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2007,
     "id": "Q76255",
     "title": "Call of Duty 4: Modern Warfare",
     "priority": "P0",
@@ -2920,24 +3064,6 @@
   },
   {
     "year": 2008,
-    "id": "Q94797",
-    "title": "Grand Theft Auto IV",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 89.77,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q94797",
-    "igdb": "https://www.igdb.com/games/grand-theft-auto-iv",
-    "steam": "https://store.steampowered.com/app/12210",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:GTA_IV_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2008,
     "id": "Q846167",
     "title": "Metal Gear Solid 4: Guns of the Patriots",
     "priority": "P0",
@@ -3021,24 +3147,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Demon%27s_Souls_logo_black.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2010,
-    "id": "Q548203",
-    "title": "Red Dead Redemption",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 86.35,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q548203",
-    "igdb": "https://www.igdb.com/games/red-dead-redemption",
-    "steam": "https://store.steampowered.com/app/2668510",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Red-Dead-Redemption-Logo.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -3172,24 +3280,6 @@
   },
   {
     "year": 2013,
-    "id": "Q1986744",
-    "title": "The Last of Us",
-    "priority": "P0",
-    "nomination_order": 1,
-    "quality_score": 91.55,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q1986744",
-    "igdb": "https://www.igdb.com/games/the-last-of-us",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:The_Last_of_Us_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2013,
     "id": "Q1757876",
     "title": "Tomb Raider",
     "priority": "P0",
@@ -3291,24 +3381,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Destiny_Logo.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2015,
-    "id": "Q17154554",
-    "title": "Bloodborne",
-    "priority": "P0",
-    "nomination_order": 1,
-    "quality_score": 91.0,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q17154554",
-    "igdb": "https://www.igdb.com/games/bloodborne",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Bloodborne_logo_black.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -3497,24 +3569,6 @@
   },
   {
     "year": 2018,
-    "id": "Q27438121",
-    "title": "Red Dead Redemption 2",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 94.09,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q27438121",
-    "igdb": "https://www.igdb.com/games/red-dead-redemption-2",
-    "steam": "https://store.steampowered.com/app/1174180",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Red_Dead_Redemption_2_Logo.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2018,
     "id": "Q25340029",
     "title": "Spider-Man",
     "priority": "P0",
@@ -3641,24 +3695,6 @@
   },
   {
     "year": 2020,
-    "id": "Q3182559",
-    "title": "Cyberpunk 2077",
-    "priority": "P0",
-    "nomination_order": 2,
-    "quality_score": 80.5,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q3182559",
-    "igdb": "https://www.igdb.com/games/cyberpunk-2077",
-    "steam": "https://store.steampowered.com/app/1091500",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Cyberpunk_2077_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2020,
     "id": "Q59756366",
     "title": "Hades",
     "priority": "P0",
@@ -3749,24 +3785,6 @@
   },
   {
     "year": 2022,
-    "id": "Q64826862",
-    "title": "Elden Ring",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 94.25,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q64826862",
-    "igdb": "https://www.igdb.com/games/elden-ring",
-    "steam": "https://store.steampowered.com/app/1245620",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Elden_Ring_logo_black.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2022,
     "id": "Q96216443",
     "title": "Horizon Forbidden West",
     "priority": "P0",
@@ -3778,24 +3796,6 @@
     "steam": "https://store.steampowered.com/app/2420110",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Horizon_Forbidden_West_logo_black.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 2022,
-    "id": "Q96247255",
-    "title": "Stray",
-    "priority": "P0",
-    "nomination_order": 3,
-    "quality_score": 88.68,
-    "lane": "commons_logo",
-    "reference": "https://www.wikidata.org/wiki/Q96247255",
-    "igdb": "https://www.igdb.com/games/stray",
-    "steam": "https://store.steampowered.com/app/1332010",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Stray_text-only_logo_black.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,

@@ -22,7 +22,7 @@
       "flags": [
         "multiple_release_years"
       ],
-      "preview_media": false,
+      "preview_media": true,
       "production_approved": false
     },
     {

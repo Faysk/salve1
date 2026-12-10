@@ -1,15 +1,17 @@
 {
-  "catalog": "v10-review",
+  "catalog": "v11-review",
   "totals": {
     "candidates": 2082,
     "fixed": 252,
-    "fixed_with_media": 10,
-    "media": 31,
+    "fixed_with_media": 29,
+    "media": 50,
     "covers_or_key_art": 16,
     "screenshots": 7,
     "photos": 8,
+    "logos": 19,
+    "fixed_with_nonlogo": 10,
     "shortlist": 811,
-    "shortlist_with_media": 15
+    "shortlist_with_media": 34
   },
   "years": [
     {
@@ -21,6 +23,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 1,
+      "logos": 0,
+      "fixed_with_nonlogo": 1,
       "shortlist": 11,
       "shortlist_with_media": 1
     },
@@ -33,6 +37,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 1,
+      "logos": 0,
+      "fixed_with_nonlogo": 1,
       "shortlist": 9,
       "shortlist_with_media": 1
     },
@@ -45,6 +51,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 11,
       "shortlist_with_media": 0
     },
@@ -57,6 +65,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -69,6 +79,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 2,
+      "logos": 0,
+      "fixed_with_nonlogo": 2,
       "shortlist": 15,
       "shortlist_with_media": 2
     },
@@ -81,6 +93,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -93,6 +107,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 1,
+      "logos": 0,
+      "fixed_with_nonlogo": 1,
       "shortlist": 15,
       "shortlist_with_media": 1
     },
@@ -105,6 +121,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 1,
+      "logos": 0,
+      "fixed_with_nonlogo": 1,
       "shortlist": 15,
       "shortlist_with_media": 1
     },
@@ -117,6 +135,8 @@
       "covers_or_key_art": 1,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 1
     },
@@ -129,6 +149,8 @@
       "covers_or_key_art": 1,
       "screenshots": 0,
       "photos": 2,
+      "logos": 0,
+      "fixed_with_nonlogo": 1,
       "shortlist": 15,
       "shortlist_with_media": 2
     },
@@ -141,6 +163,8 @@
       "covers_or_key_art": 1,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -153,6 +177,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -165,6 +191,8 @@
       "covers_or_key_art": 1,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 1,
       "shortlist": 15,
       "shortlist_with_media": 1
     },
@@ -172,13 +200,15 @@
       "year": 1985,
       "candidates": 25,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 1,
+      "media": 1,
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 1986,
@@ -189,6 +219,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -201,6 +233,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -213,6 +247,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -225,6 +261,8 @@
       "covers_or_key_art": 1,
       "screenshots": 1,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 1,
       "shortlist": 15,
       "shortlist_with_media": 1
     },
@@ -237,6 +275,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -249,6 +289,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -261,6 +303,8 @@
       "covers_or_key_art": 1,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -273,6 +317,8 @@
       "covers_or_key_art": 3,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -285,6 +331,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -297,6 +345,8 @@
       "covers_or_key_art": 1,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -309,6 +359,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -316,13 +368,15 @@
       "year": 1997,
       "candidates": 39,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 1,
+      "media": 1,
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 1998,
@@ -333,6 +387,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -345,6 +401,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -352,25 +410,29 @@
       "year": 2000,
       "candidates": 38,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 1,
+      "media": 1,
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 2001,
       "candidates": 46,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 1,
+      "fixed_with_media": 1,
+      "media": 2,
       "covers_or_key_art": 0,
       "screenshots": 1,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 2002,
@@ -381,6 +443,8 @@
       "covers_or_key_art": 0,
       "screenshots": 1,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -393,6 +457,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -400,13 +466,15 @@
       "year": 2004,
       "candidates": 37,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 3,
+      "media": 3,
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 3,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 3
     },
     {
       "year": 2005,
@@ -417,6 +485,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -429,6 +499,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -436,61 +508,71 @@
       "year": 2007,
       "candidates": 42,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 1,
+      "media": 1,
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 2008,
       "candidates": 40,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 1,
+      "fixed_with_media": 1,
+      "media": 2,
       "covers_or_key_art": 1,
       "screenshots": 0,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 2009,
       "candidates": 42,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 1,
+      "fixed_with_media": 1,
+      "media": 2,
       "covers_or_key_art": 0,
       "screenshots": 1,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 2010,
       "candidates": 43,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 1,
+      "media": 1,
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 2011,
       "candidates": 45,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 1,
+      "media": 1,
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 2012,
@@ -501,6 +583,8 @@
       "covers_or_key_art": 1,
       "screenshots": 1,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 1
     },
@@ -508,13 +592,15 @@
       "year": 2013,
       "candidates": 45,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 1,
+      "fixed_with_media": 1,
+      "media": 2,
       "covers_or_key_art": 0,
       "screenshots": 1,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 2014,
@@ -525,6 +611,8 @@
       "covers_or_key_art": 0,
       "screenshots": 1,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -532,13 +620,15 @@
       "year": 2015,
       "candidates": 44,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 2,
+      "fixed_with_media": 2,
+      "media": 4,
       "covers_or_key_art": 2,
       "screenshots": 0,
       "photos": 0,
+      "logos": 2,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 1
+      "shortlist_with_media": 3
     },
     {
       "year": 2016,
@@ -549,6 +639,8 @@
       "covers_or_key_art": 1,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 1
     },
@@ -561,6 +653,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -568,13 +662,15 @@
       "year": 2018,
       "candidates": 47,
       "fixed": 5,
-      "fixed_with_media": 1,
-      "media": 1,
+      "fixed_with_media": 2,
+      "media": 2,
       "covers_or_key_art": 1,
       "screenshots": 0,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 1,
       "shortlist": 15,
-      "shortlist_with_media": 1
+      "shortlist_with_media": 2
     },
     {
       "year": 2019,
@@ -585,6 +681,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -592,13 +690,15 @@
       "year": 2020,
       "candidates": 41,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 1,
+      "media": 1,
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 1,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 2021,
@@ -609,6 +709,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -616,13 +718,15 @@
       "year": 2022,
       "candidates": 43,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 2,
+      "media": 2,
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 2,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 2
     },
     {
       "year": 2023,
@@ -633,6 +737,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -645,6 +751,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -657,6 +765,8 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     },
@@ -669,16 +779,18 @@
       "covers_or_key_art": 0,
       "screenshots": 0,
       "photos": 0,
+      "logos": 0,
+      "fixed_with_nonlogo": 0,
       "shortlist": 15,
       "shortlist_with_media": 0
     }
   ],
-  "missing_by_role": {
+  "needs_nonlogo_by_role": {
     "fixed": 242,
     "shortlist": 558,
     "other": 1251
   },
-  "years_with_media": 23,
+  "years_with_media": 32,
   "years_with_five_media": 0,
   "years_with_ten_media": 0,
   "note": "Preview coverage, not final production approval. Prioritize fixed, then shortlist; 1990s/2000s/2010s first within each group."

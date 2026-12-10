@@ -70,7 +70,9 @@ def main():
  print(json.dumps({"unique_slugs":len(unique),"ambiguous_slugs":len(ambiguous),"previously_checked":len(records),"fetch":a.fetch}))
  if not a.fetch:return
  client,token=credentials()
- todo=[s for s in sorted(unique) if s not in records][:max(0,a.limit)]
+ priority_file=ROOT/"media-priority-missing.json"
+ priority={r["id"]:i for i,r in enumerate(json.loads(priority_file.read_text(encoding="utf-8")))} if priority_file.exists() else {}
+ todo=sorted((s for s in unique if s not in records),key=lambda slug:(priority.get(unique[slug]["id"],999999),slug))[:max(0,a.limit)]
  for i in range(0,len(todo),40):
   batch=todo[i:i+40]
   try:rows=fetch_batch(batch,client,token)

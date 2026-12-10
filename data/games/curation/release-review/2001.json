@@ -19,7 +19,7 @@
         "mobile_browser"
       ],
       "flags": [],
-      "preview_media": false,
+      "preview_media": true,
       "production_approved": false
     },
     {
