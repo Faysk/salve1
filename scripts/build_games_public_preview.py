@@ -24,12 +24,20 @@ def build(out):
  assert count==len(media)
  # Keep music byte-identical to current release manifest.
  music=load(public/"release.json")
- actual={p.name:sha(p) for p in public.iterdir() if p.is_file() and p.name!="release.json" and not p.name.startswith("_")}
- assert actual==music["files"]
+ actual={p.name:p.read_bytes() for p in public.iterdir() if p.is_file() and p.name!="release.json" and not p.name.startswith("_")}
+ assert set(actual)==set(music["files"])
+ for name,b in actual.items():
+  expected=music["files"][name]
+  if hashlib.sha256(b).hexdigest()!=expected:
+   b=b.replace(b"\r\n",b"\n")
+   assert hashlib.sha256(b).hexdigest()==expected,name
+   actual[name]=b
  out.mkdir(parents=True)
  dst=out/"public";dst.mkdir()
  for p in public.iterdir():
-  if p.is_file():shutil.copy2(p,dst/p.name)
+  if p.is_file():
+   if p.name in actual:(dst/p.name).write_bytes(actual[p.name])
+   else:shutil.copy2(p,dst/p.name)
  target=dst/"games";target.mkdir()
  for p in g.iterdir():
   if p.is_file():shutil.copy2(p,target/p.name)
