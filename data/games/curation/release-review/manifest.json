@@ -4,7 +4,7 @@
     "shortlist": 811,
     "deferred": 70,
     "fixed_proposals": 252,
-    "with_preview_media": 15,
+    "with_preview_media": 34,
     "years_with_minimum": 54,
     "years_with_target": 52
   },
@@ -133,7 +133,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "1986": {
       "proposed_fixed": 5,
@@ -241,7 +241,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 1,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "1998": {
       "proposed_fixed": 5,
@@ -268,7 +268,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "2001": {
       "proposed_fixed": 5,
@@ -277,7 +277,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "2002": {
       "proposed_fixed": 5,
@@ -304,7 +304,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 3
     },
     "2005": {
       "proposed_fixed": 5,
@@ -331,7 +331,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "2008": {
       "proposed_fixed": 5,
@@ -340,7 +340,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "2009": {
       "proposed_fixed": 5,
@@ -349,7 +349,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "2010": {
       "proposed_fixed": 5,
@@ -358,7 +358,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "2011": {
       "proposed_fixed": 5,
@@ -367,7 +367,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 1,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "2012": {
       "proposed_fixed": 5,
@@ -385,7 +385,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 3,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "2014": {
       "proposed_fixed": 5,
@@ -403,7 +403,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 2,
-      "with_preview_media": 1
+      "with_preview_media": 3
     },
     "2016": {
       "proposed_fixed": 5,
@@ -430,7 +430,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 3,
-      "with_preview_media": 1
+      "with_preview_media": 2
     },
     "2019": {
       "proposed_fixed": 5,
@@ -448,7 +448,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 4,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "2021": {
       "proposed_fixed": 5,
@@ -466,7 +466,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 11,
-      "with_preview_media": 0
+      "with_preview_media": 2
     },
     "2023": {
       "proposed_fixed": 5,

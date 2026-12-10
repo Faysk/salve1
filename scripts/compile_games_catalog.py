@@ -23,7 +23,7 @@ def compile_year(year,source,approved=None,preview_media=None):
    asset=(preview_media or {}).get(q)
    if asset is not None:
     if not valid_asset(asset) or not https(asset.get("license_url")):raise ValueError("preview asset "+q)
-    cover={k:asset[k] for k in ("url","width","height","credit","source_page","license","license_url","rights_evidence")};cover["share_allowed"]=False;cover["kind"]=asset["kind"]
+    cover={k:asset[k] for k in ("url","width","height","credit","source_page","license","license_url","rights_evidence")};cover["share_allowed"]=False;cover["kind"]=asset["kind"];cover.update({"background":asset["background"]} if asset["kind"]=="logo" and asset.get("background") in ("light","dark") else {})
   else:
    v=approved.get(q)
    if v is None:continue
@@ -32,7 +32,7 @@ def compile_year(year,source,approved=None,preview_media=None):
    tier=v["tier"];asset=v["asset"];cover={k:asset[k] for k in ("url","width","height")}
    reference=v.get("reference")
    if reference is not None and (not https(reference) or v.get("reference_verified") is not True):raise ValueError("reference "+q)
-   cover["credit"]=asset["credit"];cover["source_page"]=asset["source_page"];cover["license"]=asset["license"];cover["license_url"]=asset["license_url"];cover["rights_evidence"]=asset["rights_evidence"];cover["share_allowed"]=asset.get("share_allowed") is True;cover["kind"]=asset["kind"]
+   cover["credit"]=asset["credit"];cover["source_page"]=asset["source_page"];cover["license"]=asset["license"];cover["license_url"]=asset["license_url"];cover["rights_evidence"]=asset["rights_evidence"];cover["share_allowed"]=asset.get("share_allowed") is True;cover["kind"]=asset["kind"];cover.update({"background":asset["background"]} if asset["kind"]=="logo" and asset.get("background") in ("light","dark") else {})
   fixed+=tier=="fixed"
   if fixed>5:raise ValueError("too many fixed")
   rows.append({"id":q,"title":r.get("display_title",r["title"]),"tier":tier,"reference":reference,"cover":cover})

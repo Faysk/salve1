@@ -105,3 +105,5 @@ dialog{border:1px solid var(--line);border-radius:20px;background:var(--panel);c
 
 
 .media-kind{position:absolute;z-index:2;bottom:8px;left:8px;border-radius:6px;padding:4px 7px;background:#0b0e16e8;color:#fff;font-size:10px;font-weight:650;pointer-events:none}
+
+.cover[data-media=logo]{background:#e9edf3}.cover[data-media=logo][data-logo-background=dark]{background:#151b25}.cover[data-media=logo] .artwork{inset:10%;width:80%;height:80%;object-fit:contain}

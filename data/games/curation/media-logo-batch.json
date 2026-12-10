@@ -1,0 +1,163 @@
+{
+  "approved": [
+    {
+      "id": "Q83265",
+      "year": 2004,
+      "title": "Grand Theft Auto: San Andreas",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_San_Andreas_logo.svg",
+      "width": 500,
+      "height": 446
+    },
+    {
+      "id": "Q193581",
+      "year": 2004,
+      "title": "Half-Life 2",
+      "source": "https://commons.wikimedia.org/wiki/File:Half-Life_2_text_logo.svg",
+      "width": 500,
+      "height": 38
+    },
+    {
+      "id": "Q726190",
+      "year": 2004,
+      "title": "Need for Speed: Underground 2",
+      "source": "https://commons.wikimedia.org/wiki/File:NFSU2.svg",
+      "width": 500,
+      "height": 229
+    },
+    {
+      "id": "Q149106",
+      "year": 2001,
+      "title": "Grand Theft Auto III",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_III_logo.svg",
+      "width": 500,
+      "height": 373
+    },
+    {
+      "id": "Q94797",
+      "year": 2008,
+      "title": "Grand Theft Auto IV",
+      "source": "https://commons.wikimedia.org/wiki/File:GTA_IV_logo.svg",
+      "width": 500,
+      "height": 386
+    },
+    {
+      "id": "Q548203",
+      "year": 2010,
+      "title": "Red Dead Redemption",
+      "source": "https://commons.wikimedia.org/wiki/File:Red-Dead-Redemption-Logo.svg",
+      "width": 500,
+      "height": 210
+    },
+    {
+      "id": "Q279446",
+      "year": 2011,
+      "title": "Portal 2",
+      "source": "https://commons.wikimedia.org/wiki/File:Portal_2_Official_Logo.png",
+      "width": 500,
+      "height": 163
+    },
+    {
+      "id": "Q1986744",
+      "year": 2013,
+      "title": "The Last of Us",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Last_of_Us_logo.svg",
+      "width": 500,
+      "height": 108
+    },
+    {
+      "id": "Q214232",
+      "year": 1997,
+      "title": "Final Fantasy VII",
+      "source": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VII_wordmark.svg",
+      "width": 500,
+      "height": 85
+    },
+    {
+      "id": "Q27438121",
+      "year": 2018,
+      "title": "Red Dead Redemption 2",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Dead_Redemption_2_Logo.png",
+      "width": 500,
+      "height": 181
+    },
+    {
+      "id": "Q64826862",
+      "year": 2022,
+      "title": "Elden Ring",
+      "source": "https://commons.wikimedia.org/wiki/File:Elden_Ring_logo_black.svg",
+      "width": 500,
+      "height": 74
+    },
+    {
+      "id": "Q57270",
+      "year": 2007,
+      "title": "BioShock",
+      "source": "https://commons.wikimedia.org/wiki/File:BioShock-Logo.svg",
+      "width": 500,
+      "height": 183
+    },
+    {
+      "id": "Q11168",
+      "year": 1985,
+      "title": "Super Mario Bros.",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros._Logo.svg",
+      "width": 500,
+      "height": 199
+    },
+    {
+      "id": "Q163628",
+      "year": 2000,
+      "title": "Counter-Strike",
+      "source": "https://commons.wikimedia.org/wiki/File:Counter-Strike.svg",
+      "width": 500,
+      "height": 36
+    },
+    {
+      "id": "Q4267401",
+      "year": 2015,
+      "title": "The Witcher 3: Wild Hunt",
+      "source": "https://commons.wikimedia.org/wiki/File:EN_The-Witcher-3_Logo-Black_RGB.svg",
+      "width": 500,
+      "height": 246
+    },
+    {
+      "id": "Q211735",
+      "year": 2009,
+      "title": "Assassin's Creed II",
+      "source": "https://commons.wikimedia.org/wiki/File:Assassins_Creed_II_game_logo.png",
+      "width": 500,
+      "height": 151
+    },
+    {
+      "id": "Q3182559",
+      "year": 2020,
+      "title": "Cyberpunk 2077",
+      "source": "https://commons.wikimedia.org/wiki/File:Cyberpunk_2077_logo.svg",
+      "width": 500,
+      "height": 124
+    },
+    {
+      "id": "Q17154554",
+      "year": 2015,
+      "title": "Bloodborne",
+      "source": "https://commons.wikimedia.org/wiki/File:Bloodborne_logo_black.svg",
+      "width": 500,
+      "height": 95
+    },
+    {
+      "id": "Q96247255",
+      "year": 2022,
+      "title": "Stray",
+      "source": "https://commons.wikimedia.org/wiki/File:Stray_text-only_logo_black.svg",
+      "width": 500,
+      "height": 204
+    }
+  ],
+  "rejected": [
+    {
+      "id": "Q94671",
+      "file": "Grand Theft Auto Vice City logo.svg",
+      "reason": "explicit text-logo tag required"
+    }
+  ]
+}
