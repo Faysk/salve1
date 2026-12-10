@@ -22,6 +22,15 @@ with sync_playwright() as p:
   assert page.locator("#posterCanvas").evaluate("(c)=>c.width===1080&&c.height===1350&&c.getContext('2d').getImageData(0,0,1,1).data[3]===255")
   with page.expect_download() as d:page.locator("#posterDownload").click()
   b=Path(d.value.path()).read_bytes();assert b[:8]==b"\x89PNG\r\n\x1a\n" and struct.unpack(">II",b[16:24])==(1080,1350) and len(b)>10000
+  page.locator("#posterStory").click()
+  assert page.locator("#posterStory").get_attribute("aria-pressed")=="true"
+  assert page.locator("#posterCanvas").evaluate("(c)=>c.width===1080&&c.height===1920")
+  with page.expect_download() as story:page.locator("#posterDownload").click()
+  sb=Path(story.value.path()).read_bytes();assert sb[:8]==b"\x89PNG\r\n\x1a\n" and struct.unpack(">II",sb[16:24])==(1080,1920)
+  assert story.value.suggested_filename=="salve1-games-story.png"
+  page.locator("#posterPortrait").click();assert page.locator("#posterCanvas").evaluate("(c)=>c.height===1350")
+  assert page.locator('meta[property="og:image"]').get_attribute("content").endswith("/games/og-games.png")
+  og=page.request.get(url+"og-games.png");assert og.ok and struct.unpack(">II",og.body()[16:24])==(1200,630)
   assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
   page.keyboard.press("Escape");assert not page.locator("#posterDialog").is_visible()
   page.get_by_role("button",name="Compartilhar escolha de 2004").click()
@@ -38,7 +47,7 @@ with sync_playwright() as p:
   assert page.evaluate("localStorage.getItem('salve1:v2')")=="music-sentinel"
   assert page.locator("#posterButton").is_disabled()
   assert not errors,errors
-  print(f"PASS {w}x{h}: PNG 1080x1350 ({len(b)} bytes), single poster, dialog Escape, guest comparison and storage isolation")
+  print(f"PASS {w}x{h}: PNG 1080x1350 ({len(b)} bytes), Story 1080x1920, OG 1200x630, single poster, dialog Escape, guest comparison and storage isolation")
   page.close()
  browser.close()
 server.shutdown()

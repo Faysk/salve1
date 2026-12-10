@@ -1,0 +1,52 @@
+[
+  {
+    "viewport": "390x844",
+    "state": "dark artwork",
+    "violations": []
+  },
+  {
+    "viewport": "390x844",
+    "state": "light artwork",
+    "violations": []
+  },
+  {
+    "viewport": "390x844",
+    "state": "light timeline",
+    "violations": []
+  },
+  {
+    "viewport": "390x844",
+    "state": "light collection filtered",
+    "violations": []
+  },
+  {
+    "viewport": "390x844",
+    "state": "light poster",
+    "violations": []
+  },
+  {
+    "viewport": "1440x900",
+    "state": "dark artwork",
+    "violations": []
+  },
+  {
+    "viewport": "1440x900",
+    "state": "light artwork",
+    "violations": []
+  },
+  {
+    "viewport": "1440x900",
+    "state": "light timeline",
+    "violations": []
+  },
+  {
+    "viewport": "1440x900",
+    "state": "light collection filtered",
+    "violations": []
+  },
+  {
+    "viewport": "1440x900",
+    "state": "light poster",
+    "violations": []
+  }
+]

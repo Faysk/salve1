@@ -23,3 +23,16 @@ export function drawPoster(canvas,rows,kind='collection'){const ctx=canvas.getCo
  ctx.fillStyle='#303b4b';ctx.fillRect(64,1235,952,2);ctx.fillStyle=c;ctx.font='700 34px system-ui';ctx.fillText('salve1.faysk.dev/games',64,1298);canvas.setAttribute('aria-label',kind==='single'?'Cart\u00e3o da escolha de '+rows[0]?.year:'Cart\u00e3o de '+rows.length+' jogos salvos');return canvas}
 export function pngBlob(canvas){return new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('PNG indispon\u00edvel')),'image/png'))}
 
+
+// Expand the original artwork into a full-bleed story without stretching it.
+export function drawStoryPoster(canvas,rows,kind){
+ const base=document.createElement('canvas');drawPoster(base,rows,kind);
+ canvas.width=1080;canvas.height=1920;const ctx=canvas.getContext('2d');
+ const bg=ctx.createLinearGradient(0,0,1080,1920);bg.addColorStop(0,'#1c2635');bg.addColorStop(1,'#0b0e16');ctx.fillStyle=bg;ctx.fillRect(0,0,1080,1920);
+ ctx.drawImage(base,0,240);const c=kind==='single'?accent(rows[0]?.year):palette[2020];
+ ctx.fillStyle=c;ctx.font='750 30px system-ui';ctx.textAlign='center';ctx.fillText('1972  /  2026',540,160);
+ ctx.strokeStyle=c;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(430,185);ctx.lineTo(650,185);ctx.stroke();
+ ctx.fillStyle='#f7f8ff';ctx.font='800 44px system-ui';ctx.fillText('Uma escolha por ano.',540,1750);
+ ctx.fillStyle=c;ctx.font='650 30px system-ui';ctx.fillText('Qual jogo voc\u00ea salvaria?',540,1806);
+ canvas.setAttribute('aria-label',base.getAttribute('aria-label')+' (Story)');return canvas
+}
