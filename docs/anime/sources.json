@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "category": "animes",
+  "status": "planning",
+  "publicRelease": false,
+  "asOf": "2026-12-10",
+  "yearRange": [
+    1963,
+    2026
+  ],
+  "sources": [
+    {
+      "id": "wikidata",
+      "status": "approved-metadata-only",
+      "license": "CC0",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "access": "https://query.wikidata.org/",
+      "query": "docs/anime/seed-query.rq"
+    },
+    {
+      "id": "madb",
+      "status": "review-per-resource",
+      "url": "https://mediag.bunka.go.jp/madb_lab/lod/download/",
+      "terms": "https://mediag.bunka.go.jp/madb_lab/about-en/",
+      "license": "CC BY 4.0 compatible terms with exceptions"
+    },
+    {
+      "id": "anilist",
+      "status": "blocked-for-catalog-storage",
+      "terms": "https://docs.anilist.co/guide/terms-of-use"
+    },
+    {
+      "id": "manami",
+      "status": "hold-license-and-freshness-review",
+      "license": "ODbL 1.0 / DbCL 1.0",
+      "url": "https://github.com/manami-project/anime-offline-database"
+    },
+    {
+      "id": "jbc-saint-seiya",
+      "status": "editorial-evidence",
+      "url": "https://editorajbc.com.br/2011/12/09/cavaleiros-do-zodiaco-saint-seiya-de-volta-as-bancas-em-janeiro/"
+    }
+  ],
+  "metrics": {
+    "observedCandidates": null,
+    "approvedCandidates": null,
+    "publicableCandidates": null
+  },
+  "images": {
+    "status": "rights-review-required",
+    "allowUnlicensedRehosting": false
+  },
+  "release": {
+    "blockedBy": "https://github.com/Faysk/salve1/issues/2",
+    "allowCategoryDeploy": false
+  }
+}
