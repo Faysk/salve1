@@ -43,7 +43,7 @@ def apply(p):
         path=p/name;write(path,decorate(path.read_text(encoding='utf-8'),active))
     shutil.copyfile(ROOT/'public/home/nav.css',p/'home/nav.css')
     gp=p/'games/release.json';g=json.loads(gp.read_bytes());g['files']['index.html']=sha(p/'games/index.html');write(gp,json.dumps(g,indent=2)+'\n')
-    pp=p/'portal-release.json';m=json.loads(pp.read_bytes());m['version']='home-5-cinematic'
+    pp=p/'portal-release.json';m=json.loads(pp.read_bytes());m['version']='home-6-immersive'
     for name in [*pages,'home/nav.css','games/release.json']:m['files'][name]=sha(p/name)
     write(pp,json.dumps(m,indent=2)+'\n')
     print('PASS shared navigation on five pages',flush=True)

@@ -24,7 +24,10 @@ try:
    page.goto(base+"/");assert page.locator("h1").inner_text().replace("\n"," ")=="Escolha o que salvar"
    assert page.locator(".tile").count()==4 and page.locator("a.tile").count()==2 and page.locator("article.anime h3").inner_text()=="Animes"
    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-   assert page.locator(".art img").count()==4
+   assert page.locator(".art img").count()==4 and page.locator(".hero-artwork img").count()==4
+   assert page.locator(".number").count()==0
+   assert page.locator(".home-tools a").get_attribute("href")=="#universal-collection"
+   if width>=1440:assert page.locator(".collection-groups").bounding_box()["y"]+page.locator(".collection-groups").bounding_box()["height"]<=height
    page.wait_for_function("Array.from(document.querySelectorAll(\'.art img\')).every(i=>i.complete&&i.naturalWidth>0)")
    assert page.evaluate("getComputedStyle(document.querySelector(\'.tile\')).animationName")=="none"
    if width>=1280:assert page.evaluate("Array.from(document.querySelectorAll(\'.tile\')).every(e=>e.getBoundingClientRect().bottom<=innerHeight)")
@@ -32,6 +35,8 @@ try:
    assert page.locator("#music-progress").inner_text()=="1 de 77 anos salvos"
    assert page.locator("#games-progress").inner_text()=="1 de 55 anos salvos"
    assert page.locator("#universal-total").inner_text()=="2 de 132 escolhas possíveis"
+   assert page.locator("#overall-percent").inner_text()=="1,5%"
+   assert page.locator("#started-count").inner_text()=="2 de 2 universos iniciados"
    music_row=json.loads((p/"catalog.json").read_text(encoding="utf-8"))["1950"][0]
    game_index=json.loads((p/"games/catalog-index.json").read_text(encoding="utf-8"))
    game_row=json.loads((p/"games/catalog"/game_index["version"]/"2004.json").read_text(encoding="utf-8"))[0]
