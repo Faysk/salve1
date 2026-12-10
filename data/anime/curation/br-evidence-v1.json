@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-10",
+  "scope": "Evidence of reception in Brazil; no numerical popularity claims. Separate Japanese premiere from Brazilian broadcast.",
+  "works": [
+    {
+      "id": "anime:Q3790110",
+      "brPremiereYear": 1994,
+      "evidence": [
+        {
+          "signal": "brazil_tv_broadcast",
+          "year": 1994,
+          "network": "Rede Manchete",
+          "url": "https://editorajbc.com.br/2011/12/09/cavaleiros-do-zodiaco-saint-seiya-de-volta-as-bancas-em-janeiro/",
+          "publisher": "Editora JBC"
+        },
+        {
+          "signal": "cultural_impact_editorial",
+          "url": "https://editorajbc.com.br/2017/05/02/mundo-geek-fala-sobre-cavaleiros-do-zodiaco/",
+          "publisher": "Editora JBC"
+        }
+      ],
+      "score": null
+    },
+    {
+      "id": "anime:Q286950",
+      "brPremiereYear": 1997,
+      "evidence": [
+        {
+          "signal": "brazil_tv_broadcast",
+          "year": 1997,
+          "network": "Rede Manchete",
+          "url": "https://www.crunchyroll.com/pt-pt/news/latest/2023/11/11/yu-yu-hakusho-serie-live-action-novo-trailer",
+          "publisher": "Crunchyroll"
+        },
+        {
+          "signal": "cultural_impact_editorial",
+          "url": "https://www.crunchyroll.com/pt-br/news/latest/2014/7/8/yu-yu-hakusho-ser-relanado-pela-jbc",
+          "publisher": "Crunchyroll"
+        }
+      ],
+      "score": null
+    }
+  ]
+}
