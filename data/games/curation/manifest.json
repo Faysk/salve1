@@ -4,13 +4,13 @@
   "commons_as_of": "2026-12-06",
   "stats": {
     "matched_nominations": 301,
-    "candidates": 2085,
-    "with_igdb_reference": 1917,
-    "with_commons_candidate": 602,
-    "with_score": 1550,
+    "candidates": 2090,
+    "with_igdb_reference": 1922,
+    "with_commons_candidate": 607,
+    "with_score": 1554,
     "lane_editorial_nomination": 301,
     "lane_early_year_inventory": 247,
-    "lane_historical_media_lead": 9,
+    "lane_historical_media_lead": 14,
     "lane_historical_external_identity": 3,
     "lane_retro_reference": 240,
     "lane_coverage_research": 30,
@@ -149,10 +149,10 @@
     "1987": {
       "inventory": 800,
       "original_inventory": 800,
-      "candidates": 35,
+      "candidates": 36,
       "nominated": 6,
-      "scored": 26,
-      "commons_candidates": 5
+      "scored": 27,
+      "commons_candidates": 6
     },
     "1988": {
       "inventory": 734,
@@ -197,10 +197,10 @@
     "1993": {
       "inventory": 982,
       "original_inventory": 982,
-      "candidates": 44,
+      "candidates": 45,
       "nominated": 5,
-      "scored": 34,
-      "commons_candidates": 11
+      "scored": 35,
+      "commons_candidates": 12
     },
     "1994": {
       "inventory": 1084,
@@ -373,18 +373,18 @@
     "2015": {
       "inventory": 2907,
       "original_inventory": 2907,
-      "candidates": 44,
+      "candidates": 45,
       "nominated": 6,
       "scored": 41,
-      "commons_candidates": 18
+      "commons_candidates": 19
     },
     "2016": {
       "inventory": 4580,
       "original_inventory": 4580,
-      "candidates": 43,
+      "candidates": 44,
       "nominated": 6,
-      "scored": 43,
-      "commons_candidates": 17
+      "scored": 44,
+      "commons_candidates": 18
     },
     "2017": {
       "inventory": 6077,
@@ -405,10 +405,10 @@
     "2019": {
       "inventory": 6856,
       "original_inventory": 6856,
-      "candidates": 46,
+      "candidates": 47,
       "nominated": 6,
-      "scored": 45,
-      "commons_candidates": 15
+      "scored": 46,
+      "commons_candidates": 16
     },
     "2020": {
       "inventory": 8447,

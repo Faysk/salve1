@@ -1332,6 +1332,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q590699",
+    "year": 1987,
+    "title": "Leisure Suit Larry in the Land of the Lounge Lizards",
+    "kind": "image",
+    "filename": "Leisure-Suit-Larry-1.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Leisure-Suit-Larry-1.jpg",
+    "license_code": "cc-by-sa-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q639619",
     "year": 1988,
     "title": "Super Mario Bros. 3",
@@ -1998,6 +2010,18 @@
     "kind": "image",
     "filename": "SierraOnLine-Box-LostSecretoftheRainforest.jpg",
     "source_page": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-LostSecretoftheRainforest.jpg",
+    "license_code": "cc-by-sa-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q1269114",
+    "year": 1993,
+    "title": "Freddy Pharkas: Frontier Pharmacist",
+    "kind": "image",
+    "filename": "Freddy Pharkas Frontier Pharmacist.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Freddy_Pharkas_Frontier_Pharmacist.jpg",
     "license_code": "cc-by-sa-4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "reuse_hint": "share-alike",
@@ -6336,6 +6360,30 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q19824579",
+    "year": 2015,
+    "title": "Alto's Adventure",
+    "kind": "image",
+    "filename": "Alto's Adventure screenshot - B04 Quarter Pipe.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Alto%27s_Adventure_screenshot_-_B04_Quarter_Pipe.png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q19824579",
+    "year": 2015,
+    "title": "Alto's Adventure",
+    "kind": "logo",
+    "filename": "Alto's Adventure logo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Alto%27s_Adventure_logo.png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q18515944",
     "year": 2016,
     "title": "Overwatch",
@@ -6596,6 +6644,30 @@
     "source_page": "https://commons.wikimedia.org/wiki/File:1979_Revolution_game_logo.png",
     "license_code": "cc-by-sa-4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q27940629",
+    "year": 2016,
+    "title": "Orwell: Keeping an Eye On You",
+    "kind": "image",
+    "filename": "Orwell video game header B capsule.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Orwell_video_game_header_B_capsule.png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q27940629",
+    "year": 2016,
+    "title": "Orwell: Keeping an Eye On You",
+    "kind": "logo",
+    "filename": "Orwell video game logo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Orwell_video_game_logo.png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "reuse_hint": "share-alike",
     "status": "needs_identity_and_license_review"
   },
@@ -7314,6 +7386,18 @@
     "kind": "logo",
     "filename": "AI Dungeon Logo.PNG",
     "source_page": "https://commons.wikimedia.org/wiki/File:AI_Dungeon_Logo.PNG",
+    "license_code": "pd",
+    "license_url": null,
+    "reuse_hint": "public-domain",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q51756888",
+    "year": 2019,
+    "title": "Manifold Garden",
+    "kind": "logo",
+    "filename": "ManifoldGarden logo solidhorizontal.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:ManifoldGarden_logo_solidhorizontal.png",
     "license_code": "pd",
     "license_url": null,
     "reuse_hint": "public-domain",

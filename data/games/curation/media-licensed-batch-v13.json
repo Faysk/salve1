@@ -1,0 +1,52 @@
+[
+  {
+    "id": "Q590699",
+    "title": "Leisure Suit Larry in the Land of the Lounge Lizards",
+    "year": 1987,
+    "kind": "cover",
+    "width": 500,
+    "height": 628,
+    "bytes": 97444,
+    "source": "https://commons.wikimedia.org/wiki/File:Leisure-Suit-Larry-1.jpg"
+  },
+  {
+    "id": "Q1269114",
+    "title": "Freddy Pharkas: Frontier Pharmacist",
+    "year": 1993,
+    "kind": "cover",
+    "width": 500,
+    "height": 619,
+    "bytes": 140690,
+    "source": "https://commons.wikimedia.org/wiki/File:Freddy_Pharkas_Frontier_Pharmacist.jpg"
+  },
+  {
+    "id": "Q19824579",
+    "title": "Alto's Adventure",
+    "year": 2015,
+    "kind": "key_art",
+    "width": 500,
+    "height": 750,
+    "bytes": 223817,
+    "source": "https://commons.wikimedia.org/wiki/File:Alto%27s_Adventure_promo_artwork_-_Poster.png"
+  },
+  {
+    "id": "Q27940629",
+    "title": "Orwell: Keeping an Eye On You",
+    "year": 2016,
+    "kind": "key_art",
+    "width": 500,
+    "height": 773,
+    "bytes": 100349,
+    "source": "https://commons.wikimedia.org/wiki/File:Orwell_video_game_poster.jpg"
+  },
+  {
+    "id": "Q51756888",
+    "title": "Manifold Garden",
+    "year": 2019,
+    "kind": "cover",
+    "width": 500,
+    "height": 700,
+    "bytes": 159459,
+    "source": "https://commons.wikimedia.org/wiki/File:Manifold_Garden_poster_art.jpg"
+  }
+]

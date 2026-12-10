@@ -11526,6 +11526,24 @@
     "status": "approved_preview"
   },
   {
+    "year": 1987,
+    "id": "Q590699",
+    "title": "Leisure Suit Larry in the Land of the Lounge Lizards",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 89.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q590699",
+    "igdb": "https://www.igdb.com/games/leisure-suit-larry-in-the-land-of-the-lounge-lizards",
+    "steam": "https://store.steampowered.com/app/763970",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Leisure-Suit-Larry-1.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Leisure-Suit-Larry-1.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 1989,
     "id": "Q3965806",
     "title": "Space Quest III",
@@ -11559,6 +11577,24 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest_5.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1993,
+    "id": "Q1269114",
+    "title": "Freddy Pharkas: Frontier Pharmacist",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 65.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1269114",
+    "igdb": "https://www.igdb.com/games/freddy-pharkas-frontier-pharmacist",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Freddy_Pharkas_Frontier_Pharmacist.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Freddy_Pharkas_Frontier_Pharmacist.jpg",
     "status": "approved_preview"
   },
   {
@@ -11794,6 +11830,25 @@
     "status": "approved_preview"
   },
   {
+    "year": 2015,
+    "id": "Q19824579",
+    "title": "Alto's Adventure",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q19824579",
+    "igdb": "https://www.igdb.com/games/altos-adventure",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Alto%27s_Adventure_screenshot_-_B04_Quarter_Pipe.png",
+      "https://commons.wikimedia.org/wiki/File:Alto%27s_Adventure_logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Alto%27s_Adventure_promo_artwork_-_Poster.png",
+    "status": "approved_preview"
+  },
+  {
     "year": 2016,
     "id": "Q23886905",
     "title": "Stephen's Sausage Roll",
@@ -11810,6 +11865,43 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Stephen%27s_Sausage_Roll_header.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2016,
+    "id": "Q27940629",
+    "title": "Orwell: Keeping an Eye On You",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 85.26,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q27940629",
+    "igdb": "https://www.igdb.com/games/orwell-keeping-an-eye-on-you--1",
+    "steam": "https://store.steampowered.com/app/491950",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Orwell_video_game_header_B_capsule.png",
+      "https://commons.wikimedia.org/wiki/File:Orwell_video_game_logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Orwell_video_game_poster.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2019,
+    "id": "Q51756888",
+    "title": "Manifold Garden",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 89.65,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q51756888",
+    "igdb": "https://www.igdb.com/games/manifold-garden",
+    "steam": "https://store.steampowered.com/app/473950",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:ManifoldGarden_logo_solidhorizontal.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Manifold_Garden_poster_art.jpg",
     "status": "approved_preview"
   },
   {

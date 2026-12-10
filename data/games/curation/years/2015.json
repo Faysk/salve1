@@ -2165,6 +2165,69 @@
     "cultural_evidence": []
   },
   {
+    "id": "Q19824579",
+    "title": "Alto's Adventure",
+    "year": 2015,
+    "source_year": 2015,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q1406",
+        "name": "Microsoft Windows"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q19824579",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alto%27s_Adventure",
+      "igdb": "https://www.igdb.com/games/altos-adventure",
+      "mobygames": "https://www.mobygames.com/game/79405"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Alto's Adventure screenshot - B04 Quarter Pipe.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Alto%27s_Adventure_screenshot_-_B04_Quarter_Pipe.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      },
+      {
+        "kind": "logo",
+        "filename": "Alto's Adventure logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Alto%27s_Adventure_logo.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
     "id": "Q24863502",
     "title": "100 Sleeping Princes and the Kingdom of Dreams",
     "year": 2015,

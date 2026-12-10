@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-10",
-  "total": 53,
-  "ok": 53,
+  "total": 58,
+  "ok": 58,
   "requires_review": 0,
   "results": [
     {
@@ -48,6 +48,15 @@
       "sha256": "06f236fd02c250bbf1159cbaa04ff31f64385a6ad2c1ffc1cb58447b48d00912",
       "width": 500,
       "height": 750
+    },
+    {
+      "id": "Q1269114",
+      "kind": "cover",
+      "status": "ok",
+      "bytes": 140690,
+      "sha256": "d9ba2c5a8af4c246faba4953c4aa036f5f09584a8ea752b3a9d73e1958d6e6a1",
+      "width": 500,
+      "height": 619
     },
     {
       "id": "Q130887",
@@ -147,6 +156,15 @@
       "sha256": "94ebc9fa0627c6d8b6ad19c765befd8ca621864eb4e09cb7574a21600993e54d",
       "width": 500,
       "height": 688
+    },
+    {
+      "id": "Q19824579",
+      "kind": "key_art",
+      "status": "ok",
+      "bytes": 223817,
+      "sha256": "c232444cc8531a46f94f7634bd13ab5cf7b07c4d458ec4fdcbbe4731b813ab79",
+      "width": 500,
+      "height": 750
     },
     {
       "id": "Q1986744",
@@ -257,6 +275,15 @@
       "height": 181
     },
     {
+      "id": "Q27940629",
+      "kind": "key_art",
+      "status": "ok",
+      "bytes": 100349,
+      "sha256": "2915fd652a28078c773df8c35f7494329cbfe972f52699360f4695a77afd806f",
+      "width": 500,
+      "height": 773
+    },
+    {
       "id": "Q279446",
       "kind": "logo",
       "status": "ok",
@@ -356,6 +383,15 @@
       "height": 375
     },
     {
+      "id": "Q51756888",
+      "kind": "cover",
+      "status": "ok",
+      "bytes": 159459,
+      "sha256": "7707b2bc297da4c204de183ecc5062404b8f0f5c0a9d0745ab7a159672483a84",
+      "width": 500,
+      "height": 700
+    },
+    {
       "id": "Q548203",
       "kind": "logo",
       "status": "ok",
@@ -390,6 +426,15 @@
       "sha256": "cf43bc1fbdee4dd76515589b70601a5708548e064996e9beef2aa38fbc425659",
       "width": 500,
       "height": 606
+    },
+    {
+      "id": "Q590699",
+      "kind": "cover",
+      "status": "ok",
+      "bytes": 97444,
+      "sha256": "a1378922d73276880ecf1086d70ea7f294cafe98498935fac6b6a54207bb084c",
+      "width": 500,
+      "height": 628
     },
     {
       "id": "Q608746",

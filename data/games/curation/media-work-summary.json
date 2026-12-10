@@ -1,7 +1,7 @@
 {
-  "total": 2085,
+  "total": 2090,
   "lanes": {
-    "approved": 53,
+    "approved": 58,
     "igdb": 1335,
     "manual": 109,
     "commons_image": 132,
@@ -12,7 +12,7 @@
   "priority": {
     "P0": 301,
     "P1": 371,
-    "P2": 1413
+    "P2": 1418
   },
   "years": {
     "1972": {
@@ -113,6 +113,7 @@
       "igdb": 27,
       "commons_image": 1,
       "manual": 2,
+      "approved": 1,
       "steam": 1
     },
     "1988": {
@@ -153,7 +154,7 @@
       "commons_logo": 5,
       "igdb": 29,
       "commons_image": 2,
-      "approved": 3,
+      "approved": 4,
       "manual": 3,
       "steam": 1
     },
@@ -305,7 +306,7 @@
       "approved": 1
     },
     "2015": {
-      "approved": 4,
+      "approved": 5,
       "commons_logo": 12,
       "igdb": 24,
       "commons_image": 2,
@@ -318,7 +319,7 @@
       "commons_image": 2,
       "steam": 1,
       "igdb": 25,
-      "approved": 1
+      "approved": 2
     },
     "2017": {
       "commons_logo": 15,
@@ -338,7 +339,7 @@
       "igdb": 30,
       "commons_logo": 12,
       "commons_image": 3,
-      "approved": 1
+      "approved": 2
     },
     "2020": {
       "commons_cover": 1,
@@ -383,13 +384,14 @@
       "manual": 1
     }
   },
-  "years_with_approved_media": 33,
+  "years_with_approved_media": 34,
   "approved_ids": [
     "Q1114596",
     "Q11168",
     "Q1182593",
     "Q1192945",
     "Q12384",
+    "Q1269114",
     "Q130887",
     "Q149106",
     "Q15916871",
@@ -401,6 +403,7 @@
     "Q1812427",
     "Q193581",
     "Q19631660",
+    "Q19824579",
     "Q1986744",
     "Q20031743",
     "Q211735",
@@ -413,6 +416,7 @@
     "Q2581523",
     "Q2708024",
     "Q27438121",
+    "Q27940629",
     "Q279446",
     "Q28451532",
     "Q3182559",
@@ -424,10 +428,12 @@
     "Q4267401",
     "Q474102",
     "Q486410",
+    "Q51756888",
     "Q548203",
     "Q57270",
     "Q580202",
     "Q588963",
+    "Q590699",
     "Q608746",
     "Q644433",
     "Q64826862",
