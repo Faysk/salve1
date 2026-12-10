@@ -43,9 +43,9 @@ def apply(p):
         path=p/name;write(path,decorate(path.read_text(encoding='utf-8'),active))
     shutil.copyfile(ROOT/'public/home/nav.css',p/'home/nav.css')
     gp=p/'games/release.json';g=json.loads(gp.read_bytes());g['files']['index.html']=sha(p/'games/index.html');write(gp,json.dumps(g,indent=2)+'\n')
-    pp=p/'portal-release.json';m=json.loads(pp.read_bytes());m['version']='home-7-anime-preview'
+    pp=p/'portal-release.json';m=json.loads(pp.read_bytes());m['version']='home-8-panorama'
     for name in [*pages,'home/nav.css','games/release.json']:m['files'][name]=sha(p/name)
     write(pp,json.dumps(m,indent=2)+'\n')
-    print('PASS shared navigation on five pages',flush=True)
+    print('PASS shared navigation on six pages',flush=True)
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--stage',type=Path,required=True);a=parser.parse_args();apply(a.stage/'public')

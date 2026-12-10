@@ -40,7 +40,7 @@ def assemble(out):
  # Music manifest remains the baseline engine release; portal manifest covers moved and new documents.
  paths=["index.html","musicas/index.html","games/index.html","games/release.json","release.json",*[x.relative_to(p).as_posix() for x in sorted(home.iterdir())]]
  paths.extend(x.relative_to(p).as_posix() for x in sorted((p/"animes").iterdir()) if x.is_file())
- manifest={"version":"home-7-anime-preview","music_version":g["music_version"],"games_mode":g["mode"],"files":{name:sha(p/name) for name in paths}}
+ manifest={"version":"home-8-panorama","music_version":g["music_version"],"games_mode":g["mode"],"files":{name:sha(p/name) for name in paths}}
  write(p/"portal-release.json",json.dumps(manifest,indent=2)+"\n")
  apply_shared_nav(p)
  print("PASS assembled portal, music and Games preview",flush=True)

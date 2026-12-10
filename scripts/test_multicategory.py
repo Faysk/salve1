@@ -24,7 +24,9 @@ try:
    page.goto(base+"/");assert page.locator("h1").inner_text().replace("\n"," ")=="Escolha o que salvar"
    assert page.locator(".tile").count()==4 and page.locator("a.tile").count()==3 and page.locator("a.anime h3").inner_text()=="Animes"
    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-   assert page.locator(".art img").count()==4 and page.locator(".hero-artwork img").count()==4
+   assert page.locator(".art img").count()==4 and page.locator(".hero-artwork img").count()==1
+   page.wait_for_function("document.querySelector(\'.hero-artwork img\').complete && document.querySelector(\'.hero-artwork img\').naturalWidth>0")
+   assert page.locator(".hero-artwork img").evaluate("i=>i.currentSrc").endswith("panorama-small.webp" if width<=720 else "panorama.webp")
    assert page.locator(".number").count()==0
    assert page.locator(".home-tools a").get_attribute("href")=="#universal-collection"
    if width>=1440:assert page.locator(".collection-groups").bounding_box()["y"]+page.locator(".collection-groups").bounding_box()["height"]<=height
