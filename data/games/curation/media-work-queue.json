@@ -11542,6 +11542,26 @@
     "status": "approved_preview"
   },
   {
+    "year": 1984,
+    "id": "Q55605",
+    "title": "Boulder Dash",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q55605",
+    "igdb": "https://www.igdb.com/games/boulder-dash",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Boulder_Dash_Cover_Art_1984-1988.jpg"
+    ],
+    "cover_candidates": [
+      "https://commons.wikimedia.org/wiki/File:Boulder_Dash_Cover_Art_1984-1988.jpg"
+    ],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Boulder_Dash_1984,_box_and_content.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 1985,
     "id": "Q177459",
     "title": "King's Quest II",
@@ -11899,6 +11919,24 @@
     "status": "approved_preview"
   },
   {
+    "year": 2013,
+    "id": "Q15277884",
+    "title": "Shelter",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 85.01,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q15277884",
+    "igdb": "https://www.igdb.com/games/shelter",
+    "steam": "https://store.steampowered.com/app/244710",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Shelter_-_Poster_1.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Shelter_-_Poster_1.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 2014,
     "id": "Q17989013",
     "title": "Abyss Odyssey",
@@ -11993,6 +12031,42 @@
     "status": "approved_preview"
   },
   {
+    "year": 2016,
+    "id": "Q23927058",
+    "title": "Severed",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 83.5,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q23927058",
+    "igdb": "https://www.igdb.com/games/severed",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Severed_video_game_logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Severed_hero_image_with_logo.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2016,
+    "id": "Q59848119",
+    "title": "Tomb of the Mask",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q59848119",
+    "igdb": "https://www.igdb.com/games/tomb-of-the-mask",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Mask_promo_art.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Mask_promo_art.png",
+    "status": "approved_preview"
+  },
+  {
     "year": 2019,
     "id": "Q51756888",
     "title": "Manifold Garden",
@@ -12024,6 +12098,22 @@
     "commons_pages": [],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Outer_Wilds_poster_(no_credits).jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 2022,
+    "id": "Q112118122",
+    "title": "APICO",
+    "priority": "P2",
+    "nomination_order": null,
+    "quality_score": 85.07,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q112118122",
+    "igdb": "https://www.igdb.com/games/apico",
+    "steam": "https://store.steampowered.com/app/1390190",
+    "commons_pages": [],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:APICO_Cover_Art.png",
     "status": "approved_preview"
   },
   {

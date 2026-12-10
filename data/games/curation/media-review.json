@@ -1080,6 +1080,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q55605",
+    "year": 1984,
+    "title": "Boulder Dash",
+    "kind": "image",
+    "filename": "Boulder Dash Cover Art 1984-1988.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Boulder_Dash_Cover_Art_1984-1988.jpg",
+    "license_code": "cc-by-sa-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q11168",
     "year": 1985,
     "title": "Super Mario Bros.",
@@ -5904,6 +5916,18 @@
     "status": "needs_identity_and_license_review"
   },
   {
+    "id": "Q15277884",
+    "year": 2013,
+    "title": "Shelter",
+    "kind": "image",
+    "filename": "Shelter - Poster 1.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Shelter_-_Poster_1.jpg",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
     "id": "Q4037583",
     "year": 2014,
     "title": "Dragon Age: Inquisition",
@@ -6726,6 +6750,30 @@
     "kind": "logo",
     "filename": "Orwell video game logo.png",
     "source_page": "https://commons.wikimedia.org/wiki/File:Orwell_video_game_logo.png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q23927058",
+    "year": 2016,
+    "title": "Severed",
+    "kind": "logo",
+    "filename": "Severed video game logo.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Severed_video_game_logo.png",
+    "license_code": "cc-by-sa-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "reuse_hint": "share-alike",
+    "status": "needs_identity_and_license_review"
+  },
+  {
+    "id": "Q59848119",
+    "year": 2016,
+    "title": "Tomb of the Mask",
+    "kind": "image",
+    "filename": "Tomb of the Mask promo art.png",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Mask_promo_art.png",
     "license_code": "cc-by-sa-3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "reuse_hint": "share-alike",

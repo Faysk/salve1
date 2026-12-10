@@ -1770,6 +1770,67 @@
     "cultural_evidence": []
   },
   {
+    "id": "Q23927058",
+    "title": "Severed",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": 83.5,
+    "confidence": "medium",
+    "critic_score": 83.5,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q188808",
+        "name": "PlayStation Vita"
+      },
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q203597",
+        "name": "Nintendo 3DS"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q56942",
+        "name": "Wii U"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q23927058",
+      "wikipedia": "https://en.wikipedia.org/wiki/Severed_%28video_game%29",
+      "igdb": "https://www.igdb.com/games/severed"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "logo",
+        "filename": "Severed video game logo.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Severed_video_game_logo.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
     "id": "Q20829312",
     "title": "Stellaris",
     "year": 2016,
@@ -2401,6 +2462,59 @@
     "reference_status": "unverified",
     "cover_status": "pending",
     "media_candidates": [],
+    "editorial_status": "pending",
+    "proposed_tier": "rotation_review",
+    "cultural_evidence": []
+  },
+  {
+    "id": "Q59848119",
+    "title": "Tomb of the Mask",
+    "year": 2016,
+    "source_year": 2016,
+    "release_override": null,
+    "nomination_order": null,
+    "reasons": [
+      "historical_media_lead"
+    ],
+    "quality_score": null,
+    "confidence": "none",
+    "critic_score": null,
+    "steam_reviews": null,
+    "platforms": [
+      {
+        "id": "Q19610114",
+        "name": "Nintendo Switch"
+      },
+      {
+        "id": "Q48493",
+        "name": "iOS"
+      },
+      {
+        "id": "Q94",
+        "name": "Android"
+      }
+    ],
+    "flags": [
+      "imprecise_date"
+    ],
+    "references": {
+      "wikidata": "https://www.wikidata.org/wiki/Q59848119",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tomb_of_the_Mask",
+      "igdb": "https://www.igdb.com/games/tomb-of-the-mask"
+    },
+    "reference_status": "unverified",
+    "cover_status": "pending",
+    "media_candidates": [
+      {
+        "kind": "image",
+        "filename": "Tomb of the Mask promo art.png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Mask_promo_art.png",
+        "license_code": "cc-by-sa-3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "reuse_hint": "share-alike",
+        "status": "needs_identity_and_license_review"
+      }
+    ],
     "editorial_status": "pending",
     "proposed_tier": "rotation_review",
     "cultural_evidence": []

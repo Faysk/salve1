@@ -161,5 +161,45 @@
     "source": "https://commons.wikimedia.org/wiki/File:SierraOnLine-Box-SpaceQuest4.jpg",
     "reason": "historical_media_lead",
     "status": "review_only"
+  },
+  {
+    "id": "Q55605",
+    "year": 1984,
+    "title": "Boulder Dash",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulder_Dash_1984,_box_and_content.jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only"
+  },
+  {
+    "id": "Q15277884",
+    "year": 2013,
+    "title": "Shelter",
+    "source": "https://commons.wikimedia.org/wiki/File:Shelter_-_Poster_1.jpg",
+    "reason": "historical_media_lead",
+    "status": "review_only"
+  },
+  {
+    "id": "Q23927058",
+    "year": 2016,
+    "title": "Severed",
+    "source": "https://commons.wikimedia.org/wiki/File:Severed_hero_image_with_logo.png",
+    "reason": "historical_media_lead",
+    "status": "review_only"
+  },
+  {
+    "id": "Q59848119",
+    "year": 2016,
+    "title": "Tomb of the Mask",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Mask_promo_art.png",
+    "reason": "historical_media_lead",
+    "status": "review_only"
+  },
+  {
+    "id": "Q112118122",
+    "year": 2022,
+    "title": "APICO",
+    "source": "https://commons.wikimedia.org/wiki/File:APICO_Cover_Art.png",
+    "reason": "historical_media_lead",
+    "status": "review_only"
   }
 ]

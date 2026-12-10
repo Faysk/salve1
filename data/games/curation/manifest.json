@@ -4,13 +4,13 @@
   "commons_as_of": "2026-12-06",
   "stats": {
     "matched_nominations": 301,
-    "candidates": 2095,
-    "with_igdb_reference": 1927,
-    "with_commons_candidate": 612,
-    "with_score": 1557,
+    "candidates": 2100,
+    "with_igdb_reference": 1932,
+    "with_commons_candidate": 616,
+    "with_score": 1560,
     "lane_editorial_nomination": 301,
     "lane_early_year_inventory": 247,
-    "lane_historical_media_lead": 20,
+    "lane_historical_media_lead": 25,
     "lane_historical_external_identity": 3,
     "lane_retro_reference": 240,
     "lane_coverage_research": 30,
@@ -125,10 +125,10 @@
     "1984": {
       "inventory": 541,
       "original_inventory": 540,
-      "candidates": 28,
+      "candidates": 29,
       "nominated": 6,
       "scored": 20,
-      "commons_candidates": 10
+      "commons_candidates": 11
     },
     "1985": {
       "inventory": 621,
@@ -357,10 +357,10 @@
     "2013": {
       "inventory": 1318,
       "original_inventory": 1318,
-      "candidates": 46,
+      "candidates": 47,
       "nominated": 6,
-      "scored": 43,
-      "commons_candidates": 27
+      "scored": 44,
+      "commons_candidates": 28
     },
     "2014": {
       "inventory": 1957,
@@ -381,10 +381,10 @@
     "2016": {
       "inventory": 4580,
       "original_inventory": 4580,
-      "candidates": 44,
+      "candidates": 46,
       "nominated": 6,
-      "scored": 44,
-      "commons_candidates": 18
+      "scored": 45,
+      "commons_candidates": 20
     },
     "2017": {
       "inventory": 6077,
@@ -429,9 +429,9 @@
     "2022": {
       "inventory": 11550,
       "original_inventory": 11549,
-      "candidates": 43,
+      "candidates": 44,
       "nominated": 6,
-      "scored": 43,
+      "scored": 44,
       "commons_candidates": 11
     },
     "2023": {
