@@ -1,0 +1,15 @@
+# Wikidata CC0 — candidate discovery, not a publishable catalog.
+# Change the two date boundaries for each year/decade batch.
+# P577 (publication date) and P580 (start time) are both candidates:
+# resolve earliest original premiere and conflicting dates separately.
+SELECT DISTINCT ?work ?workLabel ?kind ?date ?mal ?anilist ?madb WHERE {
+  VALUES ?kind { wd:Q63952888 wd:Q20650540 wd:Q117717390 wd:Q220898 wd:Q1047299 wd:Q113671041 wd:Q113687694 wd:Q11086742 }
+  ?work wdt:P31 ?kind .
+  { ?work wdt:P577 ?date . } UNION { ?work wdt:P580 ?date . }
+  FILTER(?date >= "1963-01-01T00:00:00Z"^^xsd:dateTime && ?date < "1970-01-01T00:00:00Z"^^xsd:dateTime)
+  OPTIONAL { ?work wdt:P4086 ?mal . }
+  OPTIONAL { ?work wdt:P8729 ?anilist . }
+  OPTIONAL { ?work wdt:P6368 ?madb . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "pt-br,pt,en,ja". }
+}
+ORDER BY ?work ?date
