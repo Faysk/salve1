@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-10",
+  "scope": "Identity and premiere-year review only; not final ranking or release approval. Source URLs are references, no media rights granted.",
+  "legacyStorageKey": "salve1:animes:preview:v1",
+  "items": [
+    {
+      "id": "anime:Q239506",
+      "qid": "Q239506",
+      "year": 1986,
+      "title": "Dragon Ball",
+      "format": "TV",
+      "legacyId": "dragon-ball-1986",
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q239506",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.toei-animation.com/catalog/dragon-ball/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3790110",
+      "qid": "Q3790110",
+      "year": 1986,
+      "title": "Cavaleiros do Zodíaco",
+      "format": "TV",
+      "legacyId": "saint-seiya-1986",
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3790110",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.toei-animation.com/catalog/saint-seiya/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q498577",
+      "qid": "Q498577",
+      "year": 1986,
+      "title": "O Castelo no Céu",
+      "format": "film",
+      "legacyId": "castle-in-the-sky-1986",
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q498577",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/laputa/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q16143145",
+      "qid": "Q16143145",
+      "year": 1986,
+      "title": "Maison Ikkoku",
+      "format": "TV",
+      "legacyId": "maison-ikkoku-1986",
+      "identityStatus": "matched",
+      "premiereReview": "secondary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q16143145",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.furinkan.com/maison/anime/tv1.html",
+          "kind": "secondary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q710324",
+      "qid": "Q710324",
+      "year": 1999,
+      "title": "One Piece",
+      "format": "TV",
+      "legacyId": "one-piece-1999",
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q710324",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.toei-animation.com/catalog/one-piece/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q689114",
+      "qid": "Q689114",
+      "year": 1999,
+      "title": "Digimon Adventure",
+      "format": "TV",
+      "legacyId": "digimon-adventure-1999",
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q689114",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.toei-animation.com/catalog/digimon/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q21232458",
+      "qid": "Q21232458",
+      "year": 1999,
+      "title": "Hunter × Hunter (1999)",
+      "format": "TV",
+      "legacyId": "hunter-x-hunter-1999",
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q21232458",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.nipponanimation.com/program/1803/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q120653495",
+      "qid": "Q120653495",
+      "year": 1999,
+      "title": "Great Teacher Onizuka",
+      "format": "TV",
+      "legacyId": "great-teacher-onizuka-1999",
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q120653495",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/1995/tv90_26.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q25929253",
+      "qid": "Q25929253",
+      "year": 2002,
+      "title": "Naruto",
+      "format": "TV",
+      "legacyId": "naruto-2002",
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q25929253",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/2000/tv00_13.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1776982",
+      "qid": "Q1776982",
+      "year": 2002,
+      "title": "Ghost in the Shell: Stand Alone Complex",
+      "format": "TV",
+      "legacyId": "ghost-in-the-shell-sac-2002",
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1776982",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://productionig.com/contents/works/03_/000198.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q100776005",
+      "qid": "Q100776005",
+      "year": 2002,
+      "title": "Chobits",
+      "format": "TV",
+      "legacyId": "chobits-2002",
+      "identityStatus": "matched",
+      "premiereReview": "secondary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q100776005",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://theanimelist.net/anime/chobits",
+          "kind": "secondary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1479392",
+      "qid": "Q1479392",
+      "year": 2002,
+      "title": "Haibane Renmei",
+      "format": "TV",
+      "legacyId": "haibane-renmei-2002",
+      "identityStatus": "matched",
+      "premiereReview": "secondary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1479392",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tvmaze.com/shows/11862/haibane-renmei",
+          "kind": "secondary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2868550",
+      "qid": "Q2868550",
+      "year": 1963,
+      "title": "Astro Boy",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2868550",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://tezukaosamu.net/en/anime/30.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q8885676",
+      "qid": "Q8885676",
+      "year": 1984,
+      "title": "Nausicaä do Vale do Vento",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q8885676",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q39571",
+      "qid": "Q39571",
+      "year": 1988,
+      "title": "Meu Amigo Totoro",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q39571",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q477916",
+      "qid": "Q477916",
+      "year": 1989,
+      "title": "Dragon Ball Z",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q477916",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.toei-animation.com/catalog/dragon-ball-z/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q704353",
+      "qid": "Q704353",
+      "year": 1992,
+      "title": "Sailor Moon",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q704353",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.toei-animation.com/catalog/sailor-moon/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q286950",
+      "qid": "Q286950",
+      "year": 1992,
+      "title": "Yu Yu Hakusho",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q286950",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/1990/tv90_08.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q186572",
+      "qid": "Q186572",
+      "year": 1997,
+      "title": "Princesa Mononoke",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q186572",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q155653",
+      "qid": "Q155653",
+      "year": 2001,
+      "title": "A Viagem de Chihiro",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q155653",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ghibli.jp/works/",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q5362638",
+      "qid": "Q5362638",
+      "year": 2004,
+      "title": "Bleach",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q5362638",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/2000/tv00_20.html",
+          "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    }
+  ]
+}
