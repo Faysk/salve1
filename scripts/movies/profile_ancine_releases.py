@@ -21,7 +21,7 @@ def normalized(s):
     return " ".join(re.findall(r"\w+", unicodedata.normalize("NFKD", s.casefold()).encode("ascii", "ignore").decode()))
 
 def audience(s):
-    if s.upper() in MISSING:
+    if s.upper() in MISSING or s.upper() == "#VALOR!":
         return None
     if not re.fullmatch(r"\d+|\d{1,3}(?:\.\d{3})+", s):
         raise ValueError("invalid audience")
@@ -63,6 +63,7 @@ def parse(raw, source):
             records.append({"source": source, "line": i, "releaseYearBR": y,
                             "titleBR": d[title_col], "certificate": ident,
                             "certificateRaw": d[id_col], "audienceBR": audience(d["Público acumulado"]),
+                            "audienceRaw": d["Público acumulado"],
                             "genre": d["Gênero"], "director": d.get("Direção"),
                             "nationality": d.get("Nacionalidade da obra"), "country": d.get("País(es) produtor(es) da obra"),
                             "releaseDateBR": d.get("Data de lançamento")})
@@ -112,6 +113,7 @@ def main():
         profiles[key] = {"sha256":hashlib.sha256(raw).hexdigest(), "accepted":len(rows),
                          "rejected":len(rejects), "rejectReasons":dict(collections.Counter(r["reason"] for r in rejects)),
                          "nonDataRows":notes, "missingAudience":sum(r["audienceBR"] is None for r in rows),
+                         "sourceAudienceErrors":sum(r["audienceRaw"].upper() == "#VALOR!" for r in rows),
                          "uniqueValidCertificates":len({r["certificate"] for r in rows if r["certificate"]}),
                          "years":dict(sorted(collections.Counter(r["releaseYearBR"] for r in rows).items()))}
     report = {"sources":profiles,"reconciliation":reconcile(records)}
