@@ -21,6 +21,7 @@ def inventory(path):
             if f.is_file() and ".wrangler" not in f.relative_to(path).parts}
 
 def adapt(js):
+    js=js.replace("\r\n","\n")
     js=one(js,"(() => {","(async () => {")
     js=one(js," ];\n const el=",''' ];
  // Use the canonical film catalog and storage validator; a failed film load
@@ -45,10 +46,10 @@ def adapt(js):
     # The helper itself must retain the original arithmetic.
     marker="const capacity=c=>c.capacity??(c.last-c.first+1);"
     js=one(js,marker,"const capacity=c=>c.capacity??CAPACITY_EXPR;")
-    if js.count(old)!=4: raise ValueError("Unexpected denominator count: "+str(js.count(old)))
+    js=one(js,"String(c.last-c.first+1)","String(capacity(c))")
+    if js.count(old)!=3: raise ValueError("Unexpected denominator count: "+str(js.count(old)))
     js=js.replace(old,"capacity(c)")
     js=one(js,"CAPACITY_EXPR","(c.last-c.first+1)")
-    js=one(js,"String(c.last-c.first+1)","String(capacity(c))")
     js=one(js,"else{const index=await request('/games/catalog-index.json');",'''else if(c.id==='movies'){
       for(const [y,id] of rows){const film=movieCatalog[y]?.films.find(f=>f.id===id);if(film)names.set(y,{title:film.title,sub:film.original})}
     }else{const index=await request('/games/catalog-index.json');''')
