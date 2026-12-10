@@ -27,6 +27,17 @@ try:
    page.evaluate("localStorage.setItem('salve1:v2',JSON.stringify({1950:'abcdefghijk'}));localStorage.setItem('salve1:games:v1',JSON.stringify({2004:'Q123'}))");page.reload()
    assert page.locator("#music-progress").inner_text()=="1 de 77 anos salvos"
    assert page.locator("#games-progress").inner_text()=="1 de 55 anos salvos"
+   assert page.locator("#universal-total").inner_text()=="2 de 132 escolhas possíveis"
+   music_row=json.loads((p/"catalog.json").read_text(encoding="utf-8"))["1950"][0]
+   game_index=json.loads((p/"games/catalog-index.json").read_text(encoding="utf-8"))
+   game_row=json.loads((p/"games/catalog"/game_index["version"]/"2004.json").read_text(encoding="utf-8"))[0]
+   page.evaluate("([m,g])=>{localStorage.setItem('salve1:v2',JSON.stringify({1950:m}));localStorage.setItem('salve1:games:v1',JSON.stringify({2004:g}))}",[music_row[2],game_row["id"]]);page.reload()
+   before=page.evaluate("()=>[localStorage.getItem('salve1:v2'),localStorage.getItem('salve1:games:v1')]")
+   page.locator(".collection-group.music summary").click();page.locator(".collection-group.music .collection-item strong").wait_for()
+   assert page.locator(".collection-group.music .collection-item strong").inner_text()!="Título indisponível"
+   page.locator(".collection-group.games summary").click();page.locator(".collection-group.games .collection-item strong").wait_for()
+   assert page.locator(".collection-group.games .collection-item strong").inner_text()==game_row["title"]
+   assert before==page.evaluate("()=>[localStorage.getItem('salve1:v2'),localStorage.getItem('salve1:games:v1')]")
    page.locator("#theme").click();assert page.locator("html").get_attribute("data-theme")=="light"
    page.reload();assert page.locator("html").get_attribute("data-theme")=="light"
    page.locator("a.music").click();page.wait_for_url("**/musicas/");assert page.locator("#year").count()==1
