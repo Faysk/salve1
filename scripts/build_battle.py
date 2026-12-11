@@ -11,10 +11,15 @@ def apply(p):
  pages=['index.html','musicas/index.html','games/index.html','escolha.html','trilha.html']
  if (p/'animes/index.html').exists():
   pages.append('animes/index.html')
-  raw=(p/'animes/app.js').read_text(encoding='utf-8')
-  match=re.search(r'const data=(\{[^\n]+?\});',raw)
-  assert match,'Anime preview source changed: update adapter'
-  catalog=ast.literal_eval(match.group(1))
+  catalog_path=p/'animes/catalog.js'
+  if catalog_path.is_file():
+   data=json.loads(catalog_path.read_text(encoding='utf-8').strip().removeprefix('window.SALVE_ANIME_CATALOG = ').removesuffix(';'))
+   catalog={y:[[r['storageId'],r['title'],'Filme' if r['format']=='film' else 'Série de TV'] for r in data['items'] if r['year']==y] for y in data['years']}
+  else:
+   raw=(p/'animes/app.js').read_text(encoding='utf-8')
+   match=re.search(r'const data=(\{[^\n]+?\});',raw)
+   assert match,'Anime preview source changed: update adapter'
+   catalog=ast.literal_eval(match.group(1))
   assert isinstance(catalog,dict) and all(isinstance(y,int) and isinstance(rows,list) and all(len(r)==3 and all(isinstance(x,str) for x in r) for r in rows) for y,rows in catalog.items())
   write(p/'battle/anime-catalog.json',json.dumps(catalog,ensure_ascii=False))
  else:
