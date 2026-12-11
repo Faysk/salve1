@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-10",
+  "reviewedAt": "2026-12-11",
   "scope": "Identity and premiere-year editorial pilot, not ranking or production approval. Source rights and numerical popularity remain separate.",
   "legacyStorageKey": "salve1:animes:preview:v1",
   "items": [
@@ -1053,6 +1053,1670 @@
         {
           "url": "https://www.ghibli.jp/works/kaguyahime/",
           "kind": "primary"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1072208",
+      "qid": "Q1072208",
+      "year": 1980,
+      "title": "Nils Holgersson",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1072208",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3216881",
+      "qid": "Q3216881",
+      "year": 1981,
+      "title": "Urusei Yatsura (1981)",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3216881",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q702501",
+      "qid": "Q702501",
+      "year": 1983,
+      "title": "Creamy Mami",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q702501",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2253218",
+      "qid": "Q2253218",
+      "year": 1984,
+      "title": "Persia, the Magic Fairy",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2253218",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q141514815",
+      "qid": "Q141514815",
+      "year": 1984,
+      "title": "Chikkun Takkun",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q141514815",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1133370",
+      "qid": "Q1133370",
+      "year": 1986,
+      "title": "Pastel Yumi",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1133370",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q141514708",
+      "qid": "Q141514708",
+      "year": 1986,
+      "title": "Ganbare, Kickers!",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q141514708",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3302386",
+      "qid": "Q3302386",
+      "year": 1987,
+      "title": "Kimagure Orange Road",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3302386",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q6730998",
+      "qid": "Q6730998",
+      "year": 1989,
+      "title": "Magical Hat",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q6730998",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q100827682",
+      "qid": "Q100827682",
+      "year": 1995,
+      "title": "Fushigi Yûgi",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q100827682",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q137801453",
+      "qid": "Q137801453",
+      "year": 1995,
+      "title": "Ninku",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q137801453",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q141712626",
+      "qid": "Q141712626",
+      "year": 1996,
+      "title": "Midori no Makibaō",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q141712626",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q123579231",
+      "qid": "Q123579231",
+      "year": 1997,
+      "title": "Flame of Recca",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q123579231",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q124472694",
+      "qid": "Q124472694",
+      "year": 1997,
+      "title": "Hyper Police",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q124472694",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2418770",
+      "qid": "Q2418770",
+      "year": 1998,
+      "title": "Fancy Lala",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2418770",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3909667",
+      "qid": "Q3909667",
+      "year": 1999,
+      "title": "Power Stone",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3909667",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q123487838",
+      "qid": "Q123487838",
+      "year": 2000,
+      "title": "Ceres, Celestial Legend",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q123487838",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q100606348",
+      "qid": "Q100606348",
+      "year": 2001,
+      "title": "Hikaru no Go",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q100606348",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q124654249",
+      "qid": "Q124654249",
+      "year": 2001,
+      "title": "Super Gals!",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q124654249",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q107349377",
+      "qid": "Q107349377",
+      "year": 2002,
+      "title": "The Twelve Kingdoms",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q107349377",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q113155235",
+      "qid": "Q113155235",
+      "year": 2002,
+      "title": "Tokyo Mew Mew",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q113155235",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q127272256",
+      "qid": "Q127272256",
+      "year": 2002,
+      "title": "Tokyo Underground",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q127272256",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q124570859",
+      "qid": "Q124570859",
+      "year": 2003,
+      "title": "Detective School Q",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q124570859",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3100830",
+      "qid": "Q3100830",
+      "year": 2003,
+      "title": "Saiyuki Reload",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3100830",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q127719119",
+      "qid": "Q127719119",
+      "year": 2004,
+      "title": "Midori Days",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q127719119",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3307774",
+      "qid": "Q3307774",
+      "year": 2004,
+      "title": "Mezzo DSA",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3307774",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3469323",
+      "qid": "Q3469323",
+      "year": 2004,
+      "title": "Saiyuki Reload Gunlock",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3469323",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q106597679",
+      "qid": "Q106597679",
+      "year": 2005,
+      "title": "Emma: A Victorian Romance",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q106597679",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q116979952",
+      "qid": "Q116979952",
+      "year": 2005,
+      "title": "Sugar Sugar Rune",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q116979952",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2408681",
+      "qid": "Q2408681",
+      "year": 2007,
+      "title": "Blue Dragon",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2408681",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q106567750",
+      "qid": "Q106567750",
+      "year": 2011,
+      "title": "Level E",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q106567750",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q64514538",
+      "qid": "Q64514538",
+      "year": 2011,
+      "title": "Beelzebub",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q64514538",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q103970675",
+      "qid": "Q103970675",
+      "year": 2012,
+      "title": "Kingdom",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q103970675",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q106595885",
+      "qid": "Q106595885",
+      "year": 2012,
+      "title": "Polar Bear Café",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q106595885",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q130376279",
+      "qid": "Q130376279",
+      "year": 2012,
+      "title": "Rock Lee & His Ninja Pals",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q130376279",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q106581652",
+      "qid": "Q106581652",
+      "year": 2014,
+      "title": "Baby Steps",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q106581652",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q40239998",
+      "qid": "Q40239998",
+      "year": 2014,
+      "title": "Tokyo Ghoul",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q40239998",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q91765288",
+      "qid": "Q91765288",
+      "year": 2014,
+      "title": "Yona of the Dawn",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q91765288",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q135263986",
+      "qid": "Q135263986",
+      "year": 2016,
+      "title": "Twin Star Exorcists",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q135263986",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q70331950",
+      "qid": "Q70331950",
+      "year": 2017,
+      "title": "Black Clover",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q70331950",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q100774832",
+      "qid": "Q100774832",
+      "year": 2017,
+      "title": "Boruto: Naruto Next Generations",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q100774832",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q137040925",
+      "qid": "Q137040925",
+      "year": 2017,
+      "title": "Saiyuki Reload Blast",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q137040925",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3403478",
+      "qid": "Q3403478",
+      "year": 1967,
+      "title": "A Princesa e o Cavaleiro",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3403478",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://tezukaosamu.net/en/anime/35.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2556944",
+      "qid": "Q2556944",
+      "year": 1986,
+      "title": "Maple Town",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2556944",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.toei-animation.com/catalog/mapple-town-story/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1066948",
+      "qid": "Q1066948",
+      "year": 1995,
+      "title": "Ghost in the Shell",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1066948",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.productionig.com/contents/works/02_/000037.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2470001",
+      "qid": "Q2470001",
+      "year": 1998,
+      "title": "Outlaw Star",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2470001",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=94",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q917980",
+      "qid": "Q917980",
+      "year": 2002,
+      "title": "Witch Hunter Robin",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q917980",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=2",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q696206",
+      "qid": "Q696206",
+      "year": 2002,
+      "title": "Mobile Suit Gundam SEED",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q696206",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-world.net/news/news_ttl.php?offset=40&title_id=1737",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q100944081",
+      "qid": "Q100944081",
+      "year": 2004,
+      "title": "Monster",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q100944081",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ntv.co.jp/monster/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q58466723",
+      "qid": "Q58466723",
+      "year": 2007,
+      "title": "Claymore",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q58466723",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.ntv.co.jp/claymore/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q105293782",
+      "qid": "Q105293782",
+      "year": 2023,
+      "title": "Hell's Paradise",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q105293782",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news/latest/2023/3/22/crunchyroll-spring-2023-dubs-include-hells-paradise-anime-and-more",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q115614814",
+      "qid": "Q115614814",
+      "year": 2023,
+      "title": "Trigun Stampede",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q115614814",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/simulcastcalendar?date=2023-03-28&filter=premium",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast/release year cross-check"
         }
       ],
       "eligibility": "review_pending",
