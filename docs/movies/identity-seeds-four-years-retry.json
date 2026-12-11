@@ -10,5 +10,11 @@
     "year": 2001,
     "article": "A Beautiful Mind",
     "site": "enwiki"
+  },
+  {
+    "localId": "film-2001-spirited-away",
+    "year": 2001,
+    "article": "Spirited Away",
+    "site": "enwiki"
   }
 ]
