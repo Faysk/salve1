@@ -52,5 +52,12 @@
         "period": 60
       }
     }
-  ]
+  ],
+  "vars": {
+    "GAMES_PUBLIC_PREVIEW": "1",
+    "GAMES_RANKING_ENABLED": "0",
+    "GAMES_ANALYTICS_ENABLED": "0",
+    "GAMES_ANALYTICS_RETENTION_ENABLED": "0",
+    "CHAMPION_RANKING_ENABLED": "1"
+  }
 }
