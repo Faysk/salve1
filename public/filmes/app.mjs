@@ -1,4 +1,4 @@
-import {catalog} from './catalog.mjs?v=3';
+import {catalog} from './catalog.mjs?v=4';
 import {STORAGE_KEY,sanitize,round,rotate,select,summary} from './engine.mjs';
 const $=id=>document.getElementById(id),years=Object.keys(catalog).sort();
 let state=sanitize(catalog,null),storageOK=true;
@@ -7,13 +7,15 @@ let year=years[0];
 const eras={
  '1920':['Cinema mudo','Piano, gestos e luz entre as sombras.'],
  '1930':['A era de ouro','A magia dos grandes estúdios.'],
+ '1940':['Cinema em tempos de guerra','Sombras, suspense e grandes romances.'],
  '1950':['Cinema em grande escala','Cores, musicais e histórias épicas.'],
  '1960':['Cinema em transformação','Novas linguagens, novos horizontes.'],
  '1970':['Nova Hollywood','Aventura, liberdade e o nascimento dos blockbusters.'],
  '1980':['A era das fitas VHS','Neon, aventura e trilhas inesquecíveis.'],
  '1990':['Sessão de nostalgia','O cinema que marcou uma geração.'],
  '2000':['O espetáculo digital','Novos mundos nas telonas.'],
- '2010':['Cinema contemporâneo','Grandes universos e histórias de todo o mundo.']
+ '2010':['Cinema contemporâneo','Grandes universos e histórias de todo o mundo.'],
+ '2020':['Novos horizontes','Da sala de cinema ao streaming: mundos em transformação.']
 };
 const tracks={
  'film-1939-wizard-oz':{title:'Over the Rainbow',artist:'Judy Garland',id:'XW5nIlIfR5s'},
