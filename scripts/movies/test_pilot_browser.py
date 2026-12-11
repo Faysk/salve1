@@ -69,8 +69,23 @@ def main():
                 assert not page.locator("#soundDialog").is_visible()
                 assert page.locator("#soundFrame iframe").count()==0
                 assert page.locator(".sound-button").first.evaluate("e=>e===document.activeElement")
+                for y,title,video,genre in [
+                    ("1939","O Mágico de Oz","XW5nIlIfR5s","fantasy"),
+                    ("1968","Era Uma Vez no Oeste","QLnW6IBGINI","western"),
+                    ("1977","Os Embalos de Sábado à Noite","fNFzfwLM72c","music"),
+                ]:
+                    page.locator("#yearSelect").select_option(y)
+                    card=page.locator(".movie").filter(has=page.get_by_role("button",name="Salvar "+title,exact=True))
+                    assert card.locator(".art").get_attribute("data-genre")==genre
+                    assert card.locator(".genre-motif").count()==1
+                    assert page.locator("#soundCount").inner_text().startswith("1 trilhas")
+                    card.get_by_role("button",name="Ouvir trilha de "+title,exact=True).click()
+                    assert page.locator("#soundFrame iframe").get_attribute("src")=="https://www.youtube-nocookie.com/embed/"+video
+                    page.keyboard.press("Escape")
+                    assert page.locator("#soundFrame iframe").count()==0
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert not errs,errs
-                results.append({"viewport":f"{width}x{height}","cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"pageErrors":errs})
+                results.append({"viewport":f"{width}x{height}","cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"newSoundtracks":3,"genreArt":True,"pageErrors":errs})
                 page.close()
             browser.close()
     finally: server.shutdown()
