@@ -23,6 +23,7 @@ def main():
                 page=browser.new_page(viewport={"width":width,"height":height})
                 errs=[]
                 page.on("pageerror",lambda e:errs.append(str(e)))
+                page.route("https://www.youtube-nocookie.com/**",lambda r:r.fulfill(status=200,content_type="text/html",body="<html>Player fixture</html>"))
                 page.goto(url)
                 page.locator(".movie").first.wait_for()
                 assert page.locator(".movie").count()==8
@@ -56,8 +57,20 @@ def main():
                     page.locator("#yearSelect").select_option(year)
                     assert page.locator(".movie").count()==(8 if year=="1921" else 10)
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                page.locator("#decadeSelect").select_option("1980")
+                assert page.locator("#yearTitle").inner_text()=="1985"
+                assert page.locator("body").get_attribute("data-era")=="1980"
+                assert page.locator("#soundFrame iframe").count()==0
+                page.get_by_role("button",name="Ouvir trilha de De Volta para o Futuro").click()
+                assert page.locator("#soundDialog").is_visible()
+                assert page.locator("#soundFrame iframe").get_attribute("src")=="https://www.youtube-nocookie.com/embed/AG4Za5MOcgw"
+                assert page.locator("#trackSource").get_attribute("href")=="https://www.youtube.com/watch?v=AG4Za5MOcgw"
+                page.keyboard.press("Escape")
+                assert not page.locator("#soundDialog").is_visible()
+                assert page.locator("#soundFrame iframe").count()==0
+                assert page.locator(".sound-button").first.evaluate("e=>e===document.activeElement")
                 assert not errs,errs
-                results.append({"viewport":f"{width}x{height}","cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"pageErrors":errs})
+                results.append({"viewport":f"{width}x{height}","cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"pageErrors":errs})
                 page.close()
             browser.close()
     finally: server.shutdown()
