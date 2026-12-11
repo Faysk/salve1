@@ -2793,6 +2793,550 @@
         "status": "unreviewed",
         "url": null
       }
+    },
+    {
+      "id": "anime:Q10419637",
+      "qid": "Q10419637",
+      "year": 1970,
+      "title": "Ashita no Joe",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q10419637",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/alltitles/1970s/029101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1155809",
+      "qid": "Q1155809",
+      "year": 1970,
+      "title": "As Aventuras de Hutch, a Abelha",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1155809",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://tatsunoko.co.jp/en/works/the-adventures-of-hutch-the-honey-bee/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q5389984",
+      "qid": "Q5389984",
+      "year": 1971,
+      "title": "Lupin III — Parte 1",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q5389984",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/alltitles/lupin/010101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q124358953",
+      "qid": "Q124358953",
+      "year": 1972,
+      "title": "Mazinger Z",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q124358953",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/mazingerz/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q700127",
+      "qid": "Q700127",
+      "year": 1972,
+      "title": "Gatchaman",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q700127",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://tatsunoko.co.jp/en/works/gatchaman/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q135215781",
+      "qid": "Q135215781",
+      "year": 1973,
+      "title": "Aim for the Ace! (1973)",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q135215781",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/alltitles/1970-01-01/-/1979-12-31/format/tv/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3699788",
+      "qid": "Q3699788",
+      "year": 1973,
+      "title": "Cutie Honey",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3699788",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/honey/story/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2478381",
+      "qid": "Q2478381",
+      "year": 1974,
+      "title": "Getter Robo",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2478381",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/getter/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1161517",
+      "qid": "Q1161517",
+      "year": 1975,
+      "title": "Getter Robo G",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1161517",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/getter_g/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q700424",
+      "qid": "Q700424",
+      "year": 1975,
+      "title": "Grendizer",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q700424",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/grendaizer/story/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q700044",
+      "qid": "Q700044",
+      "year": 1976,
+      "title": "Marco",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q700044",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.nipponanimation.com/program/962/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q4023763",
+      "qid": "Q4023763",
+      "year": 1977,
+      "title": "Zambot 3",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q4023763",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=18",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3700936",
+      "qid": "Q3700936",
+      "year": 1978,
+      "title": "Daitarn 3",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3700936",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-inc.co.jp/international/work/year.php?year=1970",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q117302589",
+      "qid": "Q117302589",
+      "year": 1978,
+      "title": "Capitão Harlock",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q117302589",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/captain_h/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q697616",
+      "qid": "Q697616",
+      "year": 1978,
+      "title": "Future Boy Conan",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q697616",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.nipponanimation.com/program/1295/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1134906",
+      "qid": "Q1134906",
+      "year": 1979,
+      "title": "Mobile Suit Gundam",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1134906",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=20",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q15058038",
+      "qid": "Q15058038",
+      "year": 1979,
+      "title": "A Rosa de Versalhes",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q15058038",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/alltitles/1970-01-01/-/1979-12-31/format/tv/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "studio catalogue, original TV broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
     }
   ]
 }
