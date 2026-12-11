@@ -1,0 +1,1115 @@
+{
+  "status": "review_only",
+  "source": "Wikidata",
+  "retrieval": "2026-12-11",
+  "count": 48,
+  "responseSHA256": [
+    "eb712847d654ba5003ee00386aa7d8cf0ffcddb72fa10b3601afee7d2e18bc05",
+    "64c81e480517eb462f9012952a64399f98c3aa4e31d757d673755f6e0ff71345",
+    "834dddb06f36d39ba01b638e446b7a0e14ce028c6a0e456473e5a161535627ca",
+    "42027229a407edaa43942edd7e096c94197f4192ae11d0617625dd612fc9ffdf",
+    "f794bf62a29fe4f0cba5187bb5223fe17ff6efe168d2650344b820c26a11d5bb",
+    "436aa3f60e0549de7052b8e6066e77cc14f73193154b7c30a12a16936740aaeb",
+    "6050b107d06076f846cb3443c1269e02e96f0ee5027a03c5a54d57cebc76d60a",
+    "7ab36f5c6d00564979be5d176b6c0b569906e840c57e40e1effc47e59b578dbe"
+  ],
+  "records": [
+    {
+      "localId": "film-1957-12-angry-men",
+      "expectedYear": 1957,
+      "article": "12 Angry Men",
+      "site": "enwiki",
+      "qid": "Q2345",
+      "revision": 2579033054,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957,
+        1958
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050083"
+      ],
+      "tmdbIds": [
+        "389"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1957-funny-face",
+      "expectedYear": 1957,
+      "article": "Funny Face",
+      "site": "enwiki",
+      "qid": "Q147068",
+      "revision": 2579029037,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050419"
+      ],
+      "tmdbIds": [
+        "13320"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1957-jailhouse-rock",
+      "expectedYear": 1957,
+      "article": "Jailhouse Rock (film)",
+      "site": "enwiki",
+      "qid": "Q536342",
+      "revision": 2579036797,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050556"
+      ],
+      "tmdbIds": [
+        "15697"
+      ],
+      "posterCandidates": [
+        "Jailhouse Rock (1957 poster - one-sheet).jpg"
+      ]
+    },
+    {
+      "localId": "film-1957-kwai",
+      "expectedYear": 1957,
+      "article": "The Bridge on the River Kwai",
+      "site": "enwiki",
+      "qid": "Q188718",
+      "revision": 2579031304,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957,
+        1958
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050212"
+      ],
+      "tmdbIds": [
+        "826"
+      ],
+      "posterCandidates": [
+        "The Bridge on the River Kwai (1958 US poster - Style A).jpg",
+        "The Bridge on the River Kwai (1958 US poster - Style B).jpg"
+      ]
+    },
+    {
+      "localId": "film-1957-mother-india",
+      "expectedYear": 1957,
+      "article": "Mother India",
+      "site": "enwiki",
+      "qid": "Q1411238",
+      "revision": 2576459469,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050188"
+      ],
+      "tmdbIds": [
+        "917"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1957-ok-corral",
+      "expectedYear": 1957,
+      "article": "Gunfight at the O.K. Corral (film)",
+      "site": "enwiki",
+      "qid": "Q232222",
+      "revision": 2579032554,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050468"
+      ],
+      "tmdbIds": [
+        "22201"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1957-old-yeller",
+      "expectedYear": 1957,
+      "article": "Old Yeller (film)",
+      "site": "enwiki",
+      "qid": "Q1851869",
+      "revision": 2579031457,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050798"
+      ],
+      "tmdbIds": [
+        "22660"
+      ],
+      "posterCandidates": [
+        "Old Yeller (1957 film poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1957-paths-glory",
+      "expectedYear": 1957,
+      "article": "Paths of Glory",
+      "site": "enwiki",
+      "qid": "Q747936",
+      "revision": 2579039623,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957,
+        1958,
+        1959
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050825"
+      ],
+      "tmdbIds": [
+        "975"
+      ],
+      "posterCandidates": [
+        "Paths of Glory (1957 poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1957-seventh-seal",
+      "expectedYear": 1957,
+      "article": "The Seventh Seal",
+      "site": "enwiki",
+      "qid": "Q217189",
+      "revision": 2576428478,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050976"
+      ],
+      "tmdbIds": [
+        "490"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1957-sweet-smell",
+      "expectedYear": 1957,
+      "article": "Sweet Smell of Success",
+      "site": "enwiki",
+      "qid": "Q1183253",
+      "revision": 2579026822,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957,
+        1958
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0051036"
+      ],
+      "tmdbIds": [
+        "976"
+      ],
+      "posterCandidates": [
+        "Sweet Smell of Success (1957 poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1957-throne-blood",
+      "expectedYear": 1957,
+      "article": "Throne of Blood",
+      "site": "enwiki",
+      "qid": "Q257818",
+      "revision": 2576437332,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050613"
+      ],
+      "tmdbIds": [
+        "3777"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1957-wild-strawberries",
+      "expectedYear": 1957,
+      "article": "Wild Strawberries (film)",
+      "site": "enwiki",
+      "qid": "Q239756",
+      "revision": 2577892025,
+      "status": "candidate_review",
+      "releaseYears": [
+        1957,
+        1958,
+        1959
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0050986"
+      ],
+      "tmdbIds": [
+        "614"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-bravo-guerreiro",
+      "expectedYear": 1968,
+      "article": "O Bravo Guerreiro",
+      "site": "ptwiki",
+      "qid": "Q16845984",
+      "revision": 2563446426,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0184303"
+      ],
+      "tmdbIds": [
+        "195282"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-bullitt",
+      "expectedYear": 1968,
+      "article": "Bullitt",
+      "site": "enwiki",
+      "qid": "Q261209",
+      "revision": 2579056820,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968,
+        1969
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0062765"
+      ],
+      "tmdbIds": [
+        "916"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-chitty",
+      "expectedYear": 1968,
+      "article": "Chitty Chitty Bang Bang",
+      "site": "enwiki",
+      "qid": "Q1637791",
+      "revision": 2572315838,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0062803"
+      ],
+      "tmdbIds": [
+        "11708"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-lion-winter",
+      "expectedYear": 1968,
+      "article": "The Lion in Winter (1968 film)",
+      "site": "enwiki",
+      "qid": "Q1195311",
+      "revision": 2570893672,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0063227"
+      ],
+      "tmdbIds": [
+        "18988"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-night-living-dead",
+      "expectedYear": 1968,
+      "article": "Night of the Living Dead",
+      "site": "enwiki",
+      "qid": "Q623051",
+      "revision": 2579060162,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968,
+        1971
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0063350"
+      ],
+      "tmdbIds": [
+        "10331"
+      ],
+      "posterCandidates": [
+        "Night Of The Living Dead (1968) - Poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1968-oliver",
+      "expectedYear": 1968,
+      "article": "Oliver! (film)",
+      "site": "enwiki",
+      "qid": "Q141359",
+      "revision": 2577032483,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0063385"
+      ],
+      "tmdbIds": [
+        "17917"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-planet-apes",
+      "expectedYear": 1968,
+      "article": "Planet of the Apes (1968 film)",
+      "site": "enwiki",
+      "qid": "Q59534",
+      "revision": 2579059995,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0063442"
+      ],
+      "tmdbIds": [
+        "871"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-romeo-juliet",
+      "expectedYear": 1968,
+      "article": "Romeo and Juliet (1968 film)",
+      "site": "enwiki",
+      "qid": "Q517265",
+      "revision": 2557079616,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0063518"
+      ],
+      "tmdbIds": [
+        "6003"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-rosemary",
+      "expectedYear": 1968,
+      "article": "Rosemary's Baby (film)",
+      "site": "enwiki",
+      "qid": "Q607179",
+      "revision": 2579060067,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0063522"
+      ],
+      "tmdbIds": [
+        "805"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-space-odyssey",
+      "expectedYear": 1968,
+      "article": "2001: A Space Odyssey",
+      "site": "enwiki",
+      "qid": "Q103474",
+      "revision": 2579053454,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968
+      ],
+      "classIds": [
+        "Q11424",
+        "Q196600"
+      ],
+      "imdbIds": [
+        "tt0062622"
+      ],
+      "tmdbIds": [
+        "62"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-west",
+      "expectedYear": 1968,
+      "article": "Once Upon a Time in the West",
+      "site": "enwiki",
+      "qid": "Q168154",
+      "revision": 2578304131,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968,
+        1969
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0064116"
+      ],
+      "tmdbIds": [
+        "335"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1968-yellow-submarine",
+      "expectedYear": 1968,
+      "article": "Yellow Submarine (film)",
+      "site": "enwiki",
+      "qid": "Q1131791",
+      "revision": 2570619402,
+      "status": "candidate_review",
+      "releaseYears": [
+        1968
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0063823"
+      ],
+      "tmdbIds": [
+        "12105"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-demolition-man",
+      "expectedYear": 1993,
+      "article": "Demolition Man (film)",
+      "site": "enwiki",
+      "qid": "Q470891",
+      "revision": 2579132758,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993,
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0106697"
+      ],
+      "tmdbIds": [
+        "9739"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-father",
+      "expectedYear": 1993,
+      "article": "In the Name of the Father",
+      "site": "enwiki",
+      "qid": "Q304074",
+      "revision": 2579128245,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993,
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0107207"
+      ],
+      "tmdbIds": [
+        "7984"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-free-willy",
+      "expectedYear": 1993,
+      "article": "Free Willy",
+      "site": "enwiki",
+      "qid": "Q473628",
+      "revision": 2579132249,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993,
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0106965"
+      ],
+      "tmdbIds": [
+        "1634"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-fugitive",
+      "expectedYear": 1993,
+      "article": "The Fugitive (1993 film)",
+      "site": "enwiki",
+      "qid": "Q156309",
+      "revision": 2579123784,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0106977"
+      ],
+      "tmdbIds": [
+        "5503"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-groundhog",
+      "expectedYear": 1993,
+      "article": "Groundhog Day (film)",
+      "site": "enwiki",
+      "qid": "Q488655",
+      "revision": 2579132806,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0107048"
+      ],
+      "tmdbIds": [
+        "137"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-jurassic-park",
+      "expectedYear": 1993,
+      "article": "Jurassic Park",
+      "site": "enwiki",
+      "qid": "Q167726",
+      "revision": 2579124546,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993,
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0107290"
+      ],
+      "tmdbIds": [
+        "329"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-last-action-hero",
+      "expectedYear": 1993,
+      "article": "Last Action Hero",
+      "site": "enwiki",
+      "qid": "Q858840",
+      "revision": 2579137708,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0107362"
+      ],
+      "tmdbIds": [
+        "9593"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-mrs-doubtfire",
+      "expectedYear": 1993,
+      "article": "Mrs. Doubtfire",
+      "site": "enwiki",
+      "qid": "Q483852",
+      "revision": 2579132794,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993,
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0107614"
+      ],
+      "tmdbIds": [
+        "788"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-nightmare-christmas",
+      "expectedYear": 1993,
+      "article": "The Nightmare Before Christmas",
+      "site": "enwiki",
+      "qid": "Q322328",
+      "revision": 2577145101,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993,
+        1994
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0107688"
+      ],
+      "tmdbIds": [
+        "9479"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-philadelphia",
+      "expectedYear": 1993,
+      "article": "Philadelphia (film)",
+      "site": "enwiki",
+      "qid": "Q204057",
+      "revision": 2579125930,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993,
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0107818"
+      ],
+      "tmdbIds": [
+        "9800"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-piano",
+      "expectedYear": 1993,
+      "article": "The Piano",
+      "site": "enwiki",
+      "qid": "Q117315",
+      "revision": 2574677569,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0107822"
+      ],
+      "tmdbIds": [
+        "713"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1993-schindler",
+      "expectedYear": 1993,
+      "article": "Schindler's List",
+      "site": "enwiki",
+      "qid": "Q483941",
+      "revision": 2579132285,
+      "status": "candidate_review",
+      "releaseYears": [
+        1993,
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0108052"
+      ],
+      "tmdbIds": [
+        "424"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-alice",
+      "expectedYear": 2010,
+      "article": "Alice in Wonderland (2010 film)",
+      "site": "enwiki",
+      "qid": "Q174385",
+      "revision": 2578668652,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1014759"
+      ],
+      "tmdbIds": [
+        "12155"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-black-swan",
+      "expectedYear": 2010,
+      "article": "Black Swan (film)",
+      "site": "enwiki",
+      "qid": "Q180214",
+      "revision": 2578669316,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010,
+        2011
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0947798"
+      ],
+      "tmdbIds": [
+        "44214"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-despicable-me",
+      "expectedYear": 2010,
+      "article": "Despicable Me (film)",
+      "site": "enwiki",
+      "qid": "Q4447",
+      "revision": 2577798842,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt1323594"
+      ],
+      "tmdbIds": [
+        "20352"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-dragon",
+      "expectedYear": 2010,
+      "article": "How to Train Your Dragon (2010 film)",
+      "site": "enwiki",
+      "qid": "Q373096",
+      "revision": 2574878362,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0892769"
+      ],
+      "tmdbIds": [
+        "10191"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-elite-squad-2",
+      "expectedYear": 2010,
+      "article": "Elite Squad: The Enemy Within",
+      "site": "enwiki",
+      "qid": "Q142695",
+      "revision": 2538007667,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1555149"
+      ],
+      "tmdbIds": [
+        "47931"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-harry-potter-7",
+      "expectedYear": 2010,
+      "article": "Harry Potter and the Deathly Hallows – Part 1",
+      "site": "enwiki",
+      "qid": "Q161678",
+      "revision": 2578631895,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0926084"
+      ],
+      "tmdbIds": [
+        "12444"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-inception",
+      "expectedYear": 2010,
+      "article": "Inception",
+      "site": "enwiki",
+      "qid": "Q25188",
+      "revision": 2578676882,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1375666"
+      ],
+      "tmdbIds": [
+        "27205"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-kings-speech",
+      "expectedYear": 2010,
+      "article": "The King's Speech",
+      "site": "enwiki",
+      "qid": "Q160060",
+      "revision": 2575144716,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010,
+        2011
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1504320"
+      ],
+      "tmdbIds": [
+        "45269"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-shutter-island",
+      "expectedYear": 2010,
+      "article": "Shutter Island (film)",
+      "site": "enwiki",
+      "qid": "Q210364",
+      "revision": 2575293466,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1130884"
+      ],
+      "tmdbIds": [
+        "11324"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-social-network",
+      "expectedYear": 2010,
+      "article": "The Social Network",
+      "site": "enwiki",
+      "qid": "Q185888",
+      "revision": 2578670048,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1285016"
+      ],
+      "tmdbIds": [
+        "37799"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-tangled",
+      "expectedYear": 2010,
+      "article": "Tangled",
+      "site": "enwiki",
+      "qid": "Q188439",
+      "revision": 2577275618,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010,
+        2011
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0398286"
+      ],
+      "tmdbIds": [
+        "38757"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2010-toy-story-3",
+      "expectedYear": 2010,
+      "article": "Toy Story 3",
+      "site": "enwiki",
+      "qid": "Q187278",
+      "revision": 2578047332,
+      "status": "candidate_review",
+      "releaseYears": [
+        2010
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0435761"
+      ],
+      "tmdbIds": [
+        "10193"
+      ],
+      "posterCandidates": []
+    }
+  ]
+}
