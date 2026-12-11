@@ -38,3 +38,31 @@ export const themes = {
     "source": "https://en.dragon-ball-official.com/news/01_913.html"
   }
 };
+
+// Official gallery stills, under the studio's common-sense use notice; visually reviewed, resized without cropping.
+export const stills = {
+  "anime:Q498577": {
+    "file": "laputa.webp",
+    "source": "https://www.ghibli.jp/works/laputa/",
+    "original": "https://www.ghibli.jp/gallery/laputa001.jpg",
+    "credit": "© 1986 Hayao Miyazaki/Studio Ghibli"
+  },
+  "anime:Q39571": {
+    "file": "totoro.webp",
+    "source": "https://www.ghibli.jp/works/totoro/",
+    "original": "https://www.ghibli.jp/gallery/totoro001.jpg",
+    "credit": "© 1988 Hayao Miyazaki/Studio Ghibli"
+  },
+  "anime:Q196602": {
+    "file": "majo.webp",
+    "source": "https://www.ghibli.jp/works/majo/",
+    "original": "https://www.ghibli.jp/gallery/majo001.jpg",
+    "credit": "© 1989 Eiko Kadono/Hayao Miyazaki/Studio Ghibli, N"
+  },
+  "anime:Q8885676": {
+    "file": "nausicaa.webp",
+    "source": "https://www.ghibli.jp/works/nausicaa/",
+    "original": "https://www.ghibli.jp/gallery/nausicaa001.jpg",
+    "credit": "© 1984 Hayao Miyazaki/Studio Ghibli, H"
+  }
+};
