@@ -11,7 +11,10 @@ import shutil
 NAV = '<a href="/#filmes" class="pending" aria-label="Filmes, em breve">'
 NEW_NAV = '<a href="/filmes/" aria-label="Filmes">'
 PAGES = ("index.html","musicas/index.html","games/index.html","animes/index.html")
-MOVIE_FILES = ("index.html","style.css","app.mjs","engine.mjs","catalog.mjs","icon.svg")
+MOVIE_FILES = ("index.html","style.css","app.mjs","engine.mjs","catalog.mjs","icon.svg",
+               "posters/film-1921-the-kid.webp",
+               "posters/film-1921-orphans.webp",
+               "posters/film-1921-tolable-david.webp")
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -83,7 +86,10 @@ def prepare(base, movies, target):
         if (base/name).is_file(): shutil.copy2(base/name,target/name)
     for rel,data in planned.items(): (target/rel).write_bytes(data)
     (target/"public/filmes").mkdir()
-    for name in MOVIE_FILES: shutil.copy2(movies/name,target/"public/filmes"/name)
+    for name in MOVIE_FILES:
+        dest=target/"public/filmes"/name
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(movies/name,dest)
     after=inventory(target)
     changed={k for k in before.keys() & after.keys() if before[k]!=after[k]}
     added=after.keys()-before.keys()

@@ -17,6 +17,29 @@ const eras={
  '2010':['Cinema contemporâneo','Grandes universos e histórias de todo o mundo.'],
  '2020':['Novos horizontes','Da sala de cinema ao streaming: mundos em transformação.']
 };
+const posters={
+  "film-1921-the-kid": {
+    "src": "/filmes/posters/film-1921-the-kid.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Kid_(1921)_poster.jpg",
+    "credit": "First National / Wikimedia Commons (digitalização Heritage Auctions)",
+    "width": 260,
+    "height": 384
+  },
+  "film-1921-orphans": {
+    "src": "/filmes/posters/film-1921-orphans.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_1921_poster.jpg",
+    "credit": "D.W. Griffith Productions / Wikimedia Commons",
+    "width": 260,
+    "height": 358
+  },
+  "film-1921-tolable-david": {
+    "src": "/filmes/posters/film-1921-tolable-david.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tol%27able_David-Poster.JPG",
+    "credit": "Autor desconhecido / Inspiration Pictures / Wikimedia Commons",
+    "width": 260,
+    "height": 387
+  }
+};
 const tracks={
  'film-1939-wizard-oz':{title:'Over the Rainbow',artist:'Judy Garland',id:'XW5nIlIfR5s'},
  'film-1977-saturday-night':{title:"Stayin' Alive",artist:'Bee Gees',id:'fNFzfwLM72c'},
@@ -71,7 +94,17 @@ function render(){
   const card=el('article');card.className='movie';card.dataset.selected=String(f.id===chosen?.id);
   const art=el('div');art.className='art';art.dataset.genre=genreStyle(f.genre);art.dataset.tone=String([...f.id].reduce((a,c)=>a+c.charCodeAt(0),0)%4);
   const motif=el('i');motif.className='genre-motif';motif.setAttribute('aria-hidden','true');art.append(motif,el('small',year+' / SALVE 1'),el('strong',f.title),el('span',f.genre));
-  const info=el('div');info.className='info';const meta=el('p',f.original);meta.title=f.original;info.append(meta);const actions=el('div');actions.className='card-actions';
+  const poster=posters[f.id];
+  if(poster){
+   const image=el('img');image.className='historical-poster';image.alt='Cartaz histórico de '+f.title;
+   image.width=poster.width;image.height=poster.height;image.loading='lazy';image.decoding='async';
+   image.addEventListener('load',()=>{art.dataset.posterReady='true'},{once:true});
+   image.addEventListener('error',()=>{image.remove();delete art.dataset.posterReady},{once:true});
+   art.prepend(image);image.src=poster.src;
+  }
+  const info=el('div');info.className='info';const meta=el('p',f.original);meta.title=f.original;info.append(meta);
+  if(poster){const credit=el('a','Fonte do cartaz ↗');credit.className='poster-credit';credit.href=poster.source;credit.target='_blank';credit.rel='noopener noreferrer';credit.title=poster.credit;credit.setAttribute('aria-label','Fonte do cartaz de '+f.title+' · '+poster.credit);info.append(credit)}
+  const actions=el('div');actions.className='card-actions';
   const b=el('button',f.id===chosen?.id?'✓ Salvo':'Salvar');b.type='button';b.setAttribute('aria-label','Salvar '+f.title);b.setAttribute('aria-pressed',String(f.id===chosen?.id));
   b.addEventListener('click',()=>{select(catalog,year,f.id,state);persist();render();const buttons=[...$('films').querySelectorAll('button')];buttons.find(x=>x.getAttribute('aria-label')==='Salvar '+f.title)?.focus()});
   actions.append(b);if(tracks[f.id]){const sound=el('button','♫ Trilha');sound.type='button';sound.className='sound-button';sound.setAttribute('aria-label','Ouvir trilha de '+f.title);sound.title='Ouvir trilha sonora';sound.onclick=()=>openSound(f,sound);actions.append(sound)}info.append(actions);card.append(art,info);$('films').append(card)
