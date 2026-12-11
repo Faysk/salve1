@@ -1,7 +1,7 @@
 'use strict';
 (() => {
  const root=document.getElementById('universal-collection');if(!root)return;
- const animeData={1986:[['dragon-ball-1986','Dragon Ball','Aventura'],['saint-seiya-1986','Cavaleiros do Zod├¡aco','A├º├úo'],['castle-in-the-sky-1986','O Castelo no C├®u','Filme'],['maison-ikkoku-1986','Maison Ikkoku','Romance']],1999:[['one-piece-1999','One Piece','Aventura'],['digimon-adventure-1999','Digimon Adventure','Aventura'],['hunter-x-hunter-1999','Hunter ├ù Hunter (1999)','A├º├úo'],['great-teacher-onizuka-1999','Great Teacher Onizuka','Com├®dia']],2002:[['naruto-2002','Naruto','A├º├úo'],['ghost-in-the-shell-sac-2002','Ghost in the Shell: Stand Alone Complex','Fic├º├úo cient├¡fica'],['chobits-2002','Chobits','Romance'],['haibane-renmei-2002','Haibane Renmei','Drama']]};
+ const animeCatalog=window.SALVE_ANIME_CATALOG;const animeData=Object.fromEntries(animeCatalog.years.map(y=>[y,animeCatalog.items.filter(r=>r.year===y).map(r=>[r.storageId,r.title,r.format==='film'?'Filme':'Série de TV'])]));
  const categories=[
   {id:'music',name:'Músicas',href:'/musicas/',key:'salve1:v2',years:Array.from({length:77},(_,i)=>1950+i),valid:(y,id)=>/^[A-Za-z0-9_-]{11}$/.test(id)},
   {id:'games',name:'Games',href:'/games/',key:'salve1:games:v1',years:Array.from({length:55},(_,i)=>1972+i),valid:(y,id)=>/^[QM][1-9]\d{0,14}$/.test(id)},
@@ -39,7 +39,7 @@
    }else if(filtered)section.append(el('p','Nenhuma escolha neste filtro.','collection-empty'));
    section.append(link);groups.append(section)
   }total.textContent=n+' de '+max+' escolhas possíveis';percent.textContent=fmt(100*n/max);started.textContent=active+' de '+categories.length+' universos iniciados';filterStatus.textContent=filtered?shown+' '+(shown===1?'escolha encontrada':'escolhas encontradas'):'';reset.hidden=!filtered;
-  const anime=picks(categories[2]).length;document.getElementById('anime-progress').textContent=anime?anime+' de 3 anos salvos':'3 anos na prévia';const meter=document.getElementById('anime-meter');meter.hidden=!anime;meter.firstElementChild.style.width=(100*anime/3)+'%';
+  const anime=picks(categories[2]).length;document.getElementById('anime-progress').textContent=anime?anime+' de '+categories[2].years.length+' anos salvos':categories[2].years.length+' anos na prévia';const meter=document.getElementById('anime-meter');meter.hidden=!anime;meter.firstElementChild.style.width=(100*anime/categories[2].years.length)+'%';
  }
  categoryFilter.addEventListener('change',render);decadeFilter.addEventListener('change',render);reset.addEventListener('click',()=>{categoryFilter.value='all';decadeFilter.value='all';render();categoryFilter.focus()});
  render();window.addEventListener('storage',e=>{if(e.key===null||categories.some(c=>c.key===e.key))render()});window.addEventListener('pageshow',e=>{if(e.persisted)render()});
