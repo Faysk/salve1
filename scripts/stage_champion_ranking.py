@@ -28,7 +28,7 @@ def stage(baseline,out,local_test=False):
   dst=p/'battle'/n;shutil.copyfile(ROOT/'public/battle'/n,dst);portal['files']['battle/'+n]=digest(dst.read_bytes())
  for n in ('worker.js','champion-ranking.mjs'):shutil.copyfile(ROOT/n,out/n)
  cfg=load(out/'wrangler.json');cfg.setdefault('vars',{})['CHAMPION_RANKING_ENABLED']='0';write(out/'wrangler.json',cfg)
- portal['version']='home-13-champions-staged';write(p/'portal-release.json',portal)
+ portal['version']=portal['version']+'-champions-staged';write(p/'portal-release.json',portal)
  assert load(p/'release.json')==manifests['release.json'] and load(p/'games/release.json')==manifests['games/release.json']
  allowed={'public/portal-release.json','public/battle/app.mjs','public/battle/battle.css','public/battle/index.html','public/battle/ranking.mjs','public/battle/privacy.html','worker.js','champion-ranking.mjs','wrangler.json'}
  def files(root):return {f.relative_to(root).as_posix():digest(f.read_bytes()) for f in root.rglob('*') if f.is_file() and '.wrangler' not in f.parts}
