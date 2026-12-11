@@ -10,8 +10,8 @@ def stage(baseline,out):
  manifests={n:load(old/n) for n in ('portal-release.json','release.json','games/release.json')}
  for n,m in manifests.items():assert m==json.loads(fetch('/'+n)),n+' live changed'
  portal=manifests['portal-release.json']
- assert portal['version']=='home-10-collection'
- assert 'battle/index.html' not in portal['files'],'battle integration requires separate validation'
+ assert portal['version']=='home-11-battle-collection'
+ assert 'battle/index.html' in portal['files'],'expected live battle integration'
  for n,h in portal['files'].items():assert digest((old/n).read_bytes())==h,n
  for n,h in manifests['games/release.json']['files'].items():assert digest((old/'games'/n).read_bytes())==h,n
  for n,h in manifests['release.json']['files'].items():
@@ -26,16 +26,26 @@ def stage(baseline,out):
  changed={'index.html','home/collection.js'}
  for name in ('app.js','style.css','catalog.js','engine.mjs','index.html'):
   src=ROOT/'public/animes'/name;dst=p/'animes'/name
-  if name=='index.html':dst.write_text(decorate(src.read_text(encoding='utf-8'),'anime'),encoding='utf-8',newline='\n')
+  if name=='index.html':
+   page=decorate(src.read_text(encoding='utf-8'),'anime')
+   page=page.replace('</head>','<link rel="stylesheet" href="/battle/entry.css?v=1"></head>',1).replace('<ul id="saved"></ul>','<ul id="saved"></ul><a class="battle-entry" href="/battle/?edition=anime">Batalha Final &#8599;</a>',1)
+   dst.write_text(page,encoding='utf-8',newline='\n')
   else:shutil.copyfile(src,dst)
   changed.add('animes/'+name)
+ catalog=json.loads((p/'animes/catalog.js').read_text(encoding='utf-8').strip().removeprefix('window.SALVE_ANIME_CATALOG = ').removesuffix(';'))
+ battle={str(y):[[r['storageId'],r['title'],'Filme' if r['format']=='film' else 'Série de TV'] for r in catalog['items'] if r['year']==y] for y in catalog['years']}
+ previous=load(old/'battle/anime-catalog.json')
+ for year,rows in previous.items():
+  assert all(any(new[0]==r[0] and new[1]==r[1] for new in battle[year]) for r in rows),year
+ write(p/'battle/anime-catalog.json',battle)
+ changed.add('battle/anime-catalog.json')
  for name in changed:portal['files'][name]=digest((p/name).read_bytes())
- portal['version']='home-11-anime-editorial';write(p/'portal-release.json',portal)
+ portal['version']='home-12-anime-editorial';write(p/'portal-release.json',portal)
  changed.add('portal-release.json')
  for f in baseline.rglob('*'):
   if f.is_file() and '.wrangler' not in f.relative_to(baseline).parts:
    rel=f.relative_to(baseline)
    if rel.as_posix().removeprefix('public/') not in changed:assert digest(f.read_bytes())==digest((out/rel).read_bytes()),str(rel)
- print('PASS exact live baseline; anime and collection overlay only',flush=True)
+ print('PASS exact live baseline; anime, collection and battle catalog overlay only',flush=True)
 if __name__=='__main__':
  a=argparse.ArgumentParser();a.add_argument('--baseline',type=Path,required=True);a.add_argument('--out',type=Path,required=True);args=a.parse_args();stage(args.baseline,args.out)
