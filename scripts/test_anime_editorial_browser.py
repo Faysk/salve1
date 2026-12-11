@@ -33,7 +33,21 @@ try:
     page.locator('[data-close="player-dialog"]').click()
     page.wait_for_function("document.querySelectorAll('#player-slot iframe').length===0")
    page.locator('#year').select_option('1986')
-   assert page.locator('#catalog-summary').inner_text()=='130 obras · 64 anos · edição editorial'
+   for y,title,video in [('1999','Digimon Adventure','bzLgbHY5xbs'),('2019','Demon Slayer','TqyfmFaZlqw')]:
+    page.locator('#year').select_option(y)
+    page.locator('.card').filter(has_text=title).locator('.listen').click()
+    assert video in page.locator('#player-slot iframe').get_attribute('src')
+    page.locator('[data-close="player-dialog"]').click()
+    page.wait_for_function("document.querySelectorAll('#player-slot iframe').length===0")
+   for y,title,artist in [('1996','Dragon Ball GT','Ricardo F'),('1998','Sakura Card Captors','Soraya Orenga')]:
+    page.locator('#year').select_option(y)
+    card=page.locator('.card').filter(has_text=title)
+    assert card.locator('.theme-language').count()==1
+    assert artist in card.inner_text()
+    assert 'Brasil' in card.locator('.card-actions a').get_attribute('href')
+    assert card.locator('.listen').count()==0
+   page.locator('#year').select_option('1986')
+   assert page.locator('#catalog-summary').inner_text()=='163 obras · 64 anos · edição editorial'
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
    page.locator('#year').select_option('2023');assert page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').count()==1
    page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').locator('.save').click();assert page.locator('#count').inner_text()=='3 / 64'
