@@ -1,10 +1,11 @@
 import {animeRound} from './engine.mjs';
 import {themes,stills} from './themes.mjs?v=4';
+import {editorialArt} from './editorial-art.mjs?v=1';
 const catalog=window.SALVE_ANIME_CATALOG;
 if(!catalog||catalog.version!=='editorial-pilot-1')throw Error('Missing anime catalog');
 const {items,years}=catalog, key='salve1:animes:preview:v1', rotationKey='salve1:animes:rotation:v1';
 const $=id=>document.getElementById(id);
-let raw={}, rotation={}, storageOK=true, writable=true, round=[], activeYear=1986;
+let raw={}, rotation={}, storageOK=true, writable=true, round=[], activeYear=1986, previews=false;
 function read(key){try{const value=JSON.parse(localStorage.getItem(key)||'{}');if(!value||typeof value!=='object'||Array.isArray(value))throw Error('invalid storage');return value}catch{storageOK=false;if(key==='salve1:animes:preview:v1')writable=false;return {}}}
 raw=read(key);rotation=read(rotationKey);
 function write(key,value){if(key==='salve1:animes:preview:v1'&&!writable){storageOK=false;return}try{localStorage.setItem(key,JSON.stringify(value))}catch{storageOK=false}}
@@ -39,9 +40,10 @@ function render(){
  round.forEach((r,i)=>{
   const chosen=selected?.id===r.id,t=themes[r.id],still=stills[r.id];
   const b=make('article','card'+(chosen?' selected':''));b.dataset.id=r.storageId;
-  const art=make('div','cover');art.style.setProperty('--tone',['#bd6350','#a76e91','#527c83','#897949','#79619c','#477b75'][i%6]);art.setAttribute('aria-hidden','true');
-  art.append(make('span','cover-mark',r.format==='film'?'映画':'アニメ'),make('span','cover-year',String(r.year)),make('span','cover-tag'+(chosen?' saved':''),chosen?'✓ SALVO':'ARTE EDITORIAL'));
+  const art=make('div','cover');art.style.setProperty('--tone',['#bd6350','#a76e91','#527c83','#897949','#79619c','#477b75'][i%6]);
+  const design=editorialArt(r), artwork=make('img','editorial-art');artwork.src=design.url;artwork.alt='';artwork.dataset.motif=design.kind;art.append(artwork,make('span','cover-title',r.title),make('span','cover-year',String(r.year)),make('span','cover-tag'+(chosen?' saved':''),chosen?'✓ SALVO':'ARTE EDITORIAL'));
   if(still){const img=make('img','official-still');img.src='/animes/'+still.file;img.alt='';img.loading='lazy';img.decoding='async';img.addEventListener('load',()=>art.classList.add('has-still'),{once:true});img.addEventListener('error',()=>img.remove(),{once:true});art.prepend(img)}
+  if(!still&&previews&&t?.video){const preview=make('button','video-preview');preview.type='button';preview.setAttribute('aria-label','Reproduzir '+t.title+' no YouTube');const img=make('img');img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.src='https://i.ytimg.com/vi/'+t.video+'/hqdefault.jpg';preview.hidden=true;img.addEventListener('load',()=>{if(img.naturalWidth>120){art.classList.add('has-preview');preview.hidden=false}else preview.remove()},{once:true});img.addEventListener('error',()=>preview.remove(),{once:true});preview.append(img,make('span','video-mark','YouTube ▶'));preview.onclick=()=>listen(r);art.append(preview)}
   const cap=make('div','caption');cap.append(make('strong','',r.title),make('small','',r.format==='film'?'Filme':'Série de TV'));if(t?.language==='pt-BR')cap.append(make('small','theme-language',t.version));if(t)cap.append(make('small','',t.title+' · '+t.artist));
   const actions=make('div','card-actions');
   if(t?.video){const sound=make('button','listen','▶ Ouvir tema');sound.type='button';sound.setAttribute('aria-label','Ouvir '+t.title+' — '+r.title);sound.onclick=()=>listen(r);actions.append(sound)}
@@ -67,6 +69,7 @@ $('previous').onclick=()=>changeYear(years[years.indexOf(activeYear)-1]);
 $('shuffle').onclick=()=>{makeRound(true);render()};
 $('undo').onclick=()=>{const copy={...raw};delete copy[activeYear];raw=copy;write(key,raw);render();$('year').focus()};
 $('play').onclick=()=>$('cards').querySelector('.save')?.focus();
+$('preview-toggle').onclick=()=>{previews=!previews;$('preview-toggle').setAttribute('aria-pressed',String(previews));$('preview-toggle').textContent=previews?'Prévias YouTube: ligadas':'Prévias YouTube: desligadas';render()};
 $('collection-open').onclick=()=>$('collection-dialog').showModal();
 $('about').onclick=()=>$('source-dialog').showModal();
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
