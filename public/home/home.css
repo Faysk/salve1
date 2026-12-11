@@ -136,3 +136,50 @@ a.tile:focus-visible{outline:2px solid var(--card-accent);outline-offset:3px;bor
  .home-portal .tile,.home-portal .hero,.home-portal .range,.home-portal .tile p,.home-portal .hero p:not(.eyebrow){color:CanvasText}
  .home-portal .retro-bar i,.home-portal .overall-meter i,.home-portal .collection-meter i{background:Highlight}
 }
+
+/* Cinematic finish: distinct accents, restrained motion, no new network assets. */
+.home-portal #categories .section-head .collection-jump{gap:7px}
+.home-portal #categories .section-head .collection-jump[href="/battle/"]{background:var(--surface);border-color:color-mix(in srgb,var(--accent) 55%,var(--line));color:var(--accent)}
+.home-portal #categories .section-head .collection-jump[href="/battle/"] svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.home-portal .tile{box-shadow:0 6px 18px #0002,inset 0 1px #ffffff12}
+.home-portal .art{inset:0 0 15%;background:#15151d}
+.home-portal .art img{object-position:center 42%;filter:saturate(1.06)}
+.home-portal .tile:after{background:linear-gradient(0deg,#14141d 0%,#14141dfc 22%,#14141deb 38%,#14141d55 58%,transparent 78%)}
+.home-portal .tile h3 .category-icon{filter:drop-shadow(0 1px 5px color-mix(in srgb,var(--card-accent) 24%,transparent))}
+.home-portal .tile-body{gap:6px}
+.home-portal .pending-label{background:#15151df2;border-color:#fff4}
+.home-portal .tile.movies{border-color:color-mix(in srgb,var(--card-accent) 26%,#45404c)}
+.home-portal .tile.movies .art img{filter:saturate(.76)}
+.home-portal .collection-group{box-shadow:0 3px 12px #0000000e}
+.home-portal .collection-group .collection-meter{height:6px}
+.home-portal .collection-export button:not(:disabled){box-shadow:0 1px 2px #00000012}
+.home-portal #collection-poster:not(:disabled){box-shadow:0 2px 9px #f3cd7724}
+.home-portal .art::before{content:"";position:absolute;inset:-12%;z-index:1;pointer-events:none;opacity:0;transform:translateX(-85%);background:linear-gradient(105deg,transparent 37%,#ffffff12 48%,#ffffff26 50%,transparent 62%)}
+@media(min-width:1001px){
+ .home-portal #categories .section-head h2{margin-right:auto}
+ .home-portal #categories .section-head .collection-jump{flex:none}
+}
+@media(max-width:600px){
+ .home-portal .art{bottom:23%}
+ .home-portal .art img{object-position:center}
+ .home-portal .tile-body{gap:4px}
+ .home-portal .tile h3{line-height:1.2}
+ .home-portal .pending-label{font-size:10px;max-width:calc(100% - 14px);white-space:normal}
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
+ .home-portal a.tile:hover .art::before{animation:salve-light-sweep .85s cubic-bezier(.2,.6,.3,1) both}
+ .home-portal a.tile:hover .art img{transform:scale(1.035)}
+ .home-portal a.tile:hover{transform:translateY(-2px);box-shadow:0 10px 24px #0004,0 0 14px color-mix(in srgb,var(--card-accent) 16%,transparent)}
+ .home-portal .collection-export button:not(:disabled):hover{transform:translateY(-1px)}
+ .home-portal .collection-export button:not(:disabled){transition:transform .16s ease,background-color .16s ease,border-color .16s ease}
+ .home-portal .tile.movies:hover .art::after{animation:none}
+}
+@media(prefers-reduced-motion:no-preference){
+ .home-portal a.tile:focus-visible .art::before{animation:salve-light-sweep .85s ease-out both}
+ @keyframes salve-light-sweep{0%{opacity:0;transform:translateX(-85%)}20%{opacity:.7}85%{opacity:.65}100%{opacity:0;transform:translateX(85%)}}
+}
+@media(forced-colors:active){
+ .home-portal .art::before,.home-portal .art::after{display:none}
+ .home-portal .tile:after{background:Canvas}
+ .home-portal .tile h3 .category-icon{filter:none;stroke:CanvasText}
+}
