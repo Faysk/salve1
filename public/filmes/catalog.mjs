@@ -342,6 +342,98 @@ export const catalog = {
       }
     ]
   },
+  "1960": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/1961",
+      "https://en.wikipedia.org/wiki/1960_in_film"
+    ],
+    "films": [
+      {
+        "id": "film-1960-psycho",
+        "title": "Psicose",
+        "original": "Psycho",
+        "genre": "Terror",
+        "fixed": true
+      },
+      {
+        "id": "film-1960-apartment",
+        "title": "Se Meu Apartamento Falasse",
+        "original": "The Apartment",
+        "genre": "Comédia / drama",
+        "fixed": true
+      },
+      {
+        "id": "film-1960-spartacus",
+        "title": "Spartacus",
+        "original": "Spartacus",
+        "genre": "Drama histórico",
+        "fixed": true
+      },
+      {
+        "id": "film-1960-dolce-vita",
+        "title": "A Doce Vida",
+        "original": "La dolce vita",
+        "genre": "Drama",
+        "fixed": true
+      },
+      {
+        "id": "film-1960-magnificent-seven",
+        "title": "Sete Homens e um Destino",
+        "original": "The Magnificent Seven",
+        "genre": "Faroeste",
+        "fixed": false
+      },
+      {
+        "id": "film-1960-exodus",
+        "title": "Êxodo",
+        "original": "Exodus",
+        "genre": "Drama histórico",
+        "fixed": false
+      },
+      {
+        "id": "film-1960-time-machine",
+        "title": "A Máquina do Tempo",
+        "original": "The Time Machine",
+        "genre": "Ficção científica",
+        "fixed": false
+      },
+      {
+        "id": "film-1960-breathless",
+        "title": "Acossado",
+        "original": "À bout de souffle",
+        "genre": "Crime",
+        "fixed": false
+      },
+      {
+        "id": "film-1960-l-avventura",
+        "title": "A Aventura",
+        "original": "L'avventura",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1960-peeping-tom",
+        "title": "A Tortura do Medo",
+        "original": "Peeping Tom",
+        "genre": "Terror",
+        "fixed": false
+      },
+      {
+        "id": "film-1960-swiss-family",
+        "title": "A Cidadela dos Robinsons",
+        "original": "Swiss Family Robinson",
+        "genre": "Aventura",
+        "fixed": false
+      },
+      {
+        "id": "film-1960-eyes-without-face",
+        "title": "Os Olhos sem Rosto",
+        "original": "Les yeux sans visage",
+        "genre": "Terror",
+        "fixed": false
+      }
+    ]
+  },
   "1968": {
     "sources": [
       "https://www.oscars.org/oscars/ceremonies/1969/R",
@@ -430,6 +522,98 @@ export const catalog = {
         "title": "O Bravo Guerreiro",
         "original": "O Bravo Guerreiro",
         "genre": "Drama • Brasil",
+        "fixed": false
+      }
+    ]
+  },
+  "1975": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/1976",
+      "https://en.wikipedia.org/wiki/1975_in_film"
+    ],
+    "films": [
+      {
+        "id": "film-1975-jaws",
+        "title": "Tubarão",
+        "original": "Jaws",
+        "genre": "Suspense",
+        "fixed": true
+      },
+      {
+        "id": "film-1975-cuckoo",
+        "title": "Um Estranho no Ninho",
+        "original": "One Flew Over the Cuckoo's Nest",
+        "genre": "Drama",
+        "fixed": true
+      },
+      {
+        "id": "film-1975-holy-grail",
+        "title": "Monty Python em Busca do Cálice Sagrado",
+        "original": "Monty Python and the Holy Grail",
+        "genre": "Comédia",
+        "fixed": true
+      },
+      {
+        "id": "film-1975-dog-day",
+        "title": "Um Dia de Cão",
+        "original": "Dog Day Afternoon",
+        "genre": "Crime",
+        "fixed": true
+      },
+      {
+        "id": "film-1975-barry-lyndon",
+        "title": "Barry Lyndon",
+        "original": "Barry Lyndon",
+        "genre": "Drama histórico",
+        "fixed": false
+      },
+      {
+        "id": "film-1975-rocky-horror",
+        "title": "The Rocky Horror Picture Show",
+        "original": "The Rocky Horror Picture Show",
+        "genre": "Musical",
+        "fixed": false
+      },
+      {
+        "id": "film-1975-nashville",
+        "title": "Nashville",
+        "original": "Nashville",
+        "genre": "Drama / música",
+        "fixed": false
+      },
+      {
+        "id": "film-1975-three-days",
+        "title": "Três Dias do Condor",
+        "original": "Three Days of the Condor",
+        "genre": "Suspense",
+        "fixed": false
+      },
+      {
+        "id": "film-1975-man-who-king",
+        "title": "O Homem que Queria Ser Rei",
+        "original": "The Man Who Would Be King",
+        "genre": "Aventura",
+        "fixed": false
+      },
+      {
+        "id": "film-1975-mirror",
+        "title": "O Espelho",
+        "original": "Zerkalo",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1975-picnic",
+        "title": "Picnic na Montanha Misteriosa",
+        "original": "Picnic at Hanging Rock",
+        "genre": "Mistério",
+        "fixed": false
+      },
+      {
+        "id": "film-1975-stepford",
+        "title": "As Esposas de Stepford",
+        "original": "The Stepford Wives",
+        "genre": "Ficção científica",
         "fixed": false
       }
     ]
@@ -992,6 +1176,98 @@ export const catalog = {
       }
     ]
   },
+  "2001": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/2002",
+      "https://en.wikipedia.org/wiki/2001_in_film"
+    ],
+    "films": [
+      {
+        "id": "film-2001-fellowship",
+        "title": "O Senhor dos Anéis: A Sociedade do Anel",
+        "original": "The Lord of the Rings: The Fellowship of the Ring",
+        "genre": "Fantasia",
+        "fixed": true
+      },
+      {
+        "id": "film-2001-harry-potter",
+        "title": "Harry Potter e a Pedra Filosofal",
+        "original": "Harry Potter and the Philosopher's Stone",
+        "genre": "Fantasia",
+        "fixed": true
+      },
+      {
+        "id": "film-2001-shrek",
+        "title": "Shrek",
+        "original": "Shrek",
+        "genre": "Animação",
+        "fixed": true
+      },
+      {
+        "id": "film-2001-monsters",
+        "title": "Monstros S.A.",
+        "original": "Monsters, Inc.",
+        "genre": "Animação",
+        "fixed": true
+      },
+      {
+        "id": "film-2001-amelie",
+        "title": "O Fabuloso Destino de Amélie Poulain",
+        "original": "Le Fabuleux Destin d'Amélie Poulain",
+        "genre": "Romance",
+        "fixed": false
+      },
+      {
+        "id": "film-2001-beautiful-mind",
+        "title": "Uma Mente Brilhante",
+        "original": "A Beautiful Mind",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2001-fast-furious",
+        "title": "Velozes e Furiosos",
+        "original": "The Fast and the Furious",
+        "genre": "Ação",
+        "fixed": false
+      },
+      {
+        "id": "film-2001-ocean-eleven",
+        "title": "Onze Homens e um Segredo",
+        "original": "Ocean's Eleven",
+        "genre": "Crime",
+        "fixed": false
+      },
+      {
+        "id": "film-2001-spirited-away",
+        "title": "A Viagem de Chihiro",
+        "original": "Sen to Chihiro no kamikakushi",
+        "genre": "Animação",
+        "fixed": false
+      },
+      {
+        "id": "film-2001-moulin-rouge",
+        "title": "Moulin Rouge: Amor em Vermelho",
+        "original": "Moulin Rouge!",
+        "genre": "Musical",
+        "fixed": false
+      },
+      {
+        "id": "film-2001-pearl-harbor",
+        "title": "Pearl Harbor",
+        "original": "Pearl Harbor",
+        "genre": "Guerra",
+        "fixed": false
+      },
+      {
+        "id": "film-2001-behind-sun",
+        "title": "Abril Despedaçado",
+        "original": "Abril Despedaçado",
+        "genre": "Drama • Brasil",
+        "fixed": false
+      }
+    ]
+  },
   "2002": {
     "sources": [
       "https://www.boxofficemojo.com/year/world/2002/?grossesOption=totalGrosses",
@@ -1266,6 +1542,98 @@ export const catalog = {
         "title": "Alice no País das Maravilhas",
         "original": "Alice in Wonderland",
         "genre": "Fantasia",
+        "fixed": false
+      }
+    ]
+  },
+  "2014": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/2015",
+      "https://en.wikipedia.org/wiki/2014_in_film"
+    ],
+    "films": [
+      {
+        "id": "film-2014-interstellar",
+        "title": "Interestelar",
+        "original": "Interstellar",
+        "genre": "Ficção científica",
+        "fixed": true
+      },
+      {
+        "id": "film-2014-guardians",
+        "title": "Guardiões da Galáxia",
+        "original": "Guardians of the Galaxy",
+        "genre": "Ação",
+        "fixed": true
+      },
+      {
+        "id": "film-2014-whiplash",
+        "title": "Whiplash: Em Busca da Perfeição",
+        "original": "Whiplash",
+        "genre": "Drama / música",
+        "fixed": true
+      },
+      {
+        "id": "film-2014-john-wick",
+        "title": "De Volta ao Jogo",
+        "original": "John Wick",
+        "genre": "Ação",
+        "fixed": true
+      },
+      {
+        "id": "film-2014-grand-budapest",
+        "title": "O Grande Hotel Budapeste",
+        "original": "The Grand Budapest Hotel",
+        "genre": "Comédia / drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2014-gone-girl",
+        "title": "Garota Exemplar",
+        "original": "Gone Girl",
+        "genre": "Suspense",
+        "fixed": false
+      },
+      {
+        "id": "film-2014-birdman",
+        "title": "Birdman",
+        "original": "Birdman or (The Unexpected Virtue of Ignorance)",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2014-boyhood",
+        "title": "Boyhood: Da Infância à Juventude",
+        "original": "Boyhood",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2014-big-hero",
+        "title": "Operação Big Hero",
+        "original": "Big Hero 6",
+        "genre": "Animação",
+        "fixed": false
+      },
+      {
+        "id": "film-2014-edge-tomorrow",
+        "title": "No Limite do Amanhã",
+        "original": "Edge of Tomorrow",
+        "genre": "Ficção científica",
+        "fixed": false
+      },
+      {
+        "id": "film-2014-imitation-game",
+        "title": "O Jogo da Imitação",
+        "original": "The Imitation Game",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2014-today-alone",
+        "title": "Hoje Eu Quero Voltar Sozinho",
+        "original": "Hoje Eu Quero Voltar Sozinho",
+        "genre": "Romance • Brasil",
         "fixed": false
       }
     ]
