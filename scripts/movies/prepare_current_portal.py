@@ -39,7 +39,7 @@ def main():
     html=path.read_text(encoding="utf-8")
     html=replace_one(html,'<i class="anime"></i>','<i class="anime"></i><i class="movies"></i>')
     html=replace_one(html,'<option value="anime">Animes</option>','<option value="anime">Animes</option><option value="movies">Filmes</option>')
-    html=replace_one(html,'<option value="1950">1950s</option>','<option value="1920">1920s</option><option value="1930">1930s</option><option value="1950">1950s</option>')
+    html=replace_one(html,'<option value="1950">1950s</option>','<option value="1920">1920s</option><option value="1930">1930s</option><option value="1940">1940s</option><option value="1950">1950s</option>')
     html,n=re.subn(r'/home/collection\.js\?v=[a-zA-Z0-9-]+','/home/collection.js?v=movies-'+version.group(1),html)
     if n!=1:raise ValueError("Unexpected collection script")
     path.write_bytes(html.encode("utf-8"))
