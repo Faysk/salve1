@@ -1,0 +1,367 @@
+[
+  {
+    "localId": "film-1977-star-wars",
+    "year": 1977,
+    "article": "Star Wars (film)"
+  },
+  {
+    "localId": "film-1977-close-encounters",
+    "year": 1977,
+    "article": "Close Encounters of the Third Kind"
+  },
+  {
+    "localId": "film-1977-saturday-night",
+    "year": 1977,
+    "article": "Saturday Night Fever"
+  },
+  {
+    "localId": "film-1977-annie-hall",
+    "year": 1977,
+    "article": "Annie Hall"
+  },
+  {
+    "localId": "film-1977-spy-loved-me",
+    "year": 1977,
+    "article": "The Spy Who Loved Me (film)"
+  },
+  {
+    "localId": "film-1977-smokey",
+    "year": 1977,
+    "article": "Smokey and the Bandit"
+  },
+  {
+    "localId": "film-1977-suspiria",
+    "year": 1977,
+    "article": "Suspiria"
+  },
+  {
+    "localId": "film-1977-eraserhead",
+    "year": 1977,
+    "article": "Eraserhead"
+  },
+  {
+    "localId": "film-1977-trawler",
+    "year": 1977,
+    "article": "O Trapalhão nas Minas do Rei Salomão"
+  },
+  {
+    "localId": "film-1977-lucio-flavio",
+    "year": 1977,
+    "article": "Lúcio Flávio, o Passageiro da Agonia"
+  },
+  {
+    "localId": "film-1977-mar-rosas",
+    "year": 1977,
+    "article": "Mar de Rosas"
+  },
+  {
+    "localId": "film-1977-rescuers",
+    "year": 1977,
+    "article": "The Rescuers"
+  },
+  {
+    "localId": "film-1985-back-future",
+    "year": 1985,
+    "article": "Back to the Future"
+  },
+  {
+    "localId": "film-1985-goonies",
+    "year": 1985,
+    "article": "The Goonies"
+  },
+  {
+    "localId": "film-1985-rocky-iv",
+    "year": 1985,
+    "article": "Rocky IV"
+  },
+  {
+    "localId": "film-1985-color-purple",
+    "year": 1985,
+    "article": "The Color Purple (1985 film)"
+  },
+  {
+    "localId": "film-1985-rambo-ii",
+    "year": 1985,
+    "article": "Rambo: First Blood Part II"
+  },
+  {
+    "localId": "film-1985-breakfast-club",
+    "year": 1985,
+    "article": "The Breakfast Club"
+  },
+  {
+    "localId": "film-1985-brazil",
+    "year": 1985,
+    "article": "Brazil (1985 film)"
+  },
+  {
+    "localId": "film-1985-ran",
+    "year": 1985,
+    "article": "Ran (film)"
+  },
+  {
+    "localId": "film-1985-commando",
+    "year": 1985,
+    "article": "Commando (1985 film)"
+  },
+  {
+    "localId": "film-1985-mad-max",
+    "year": 1985,
+    "article": "Mad Max Beyond Thunderdome"
+  },
+  {
+    "localId": "film-1985-marvada-carne",
+    "year": 1985,
+    "article": "A Marvada Carne"
+  },
+  {
+    "localId": "film-1985-hora-estrela",
+    "year": 1985,
+    "article": "Hour of the Star (film)"
+  },
+  {
+    "localId": "film-1994-forrest-gump",
+    "year": 1994,
+    "article": "Forrest Gump"
+  },
+  {
+    "localId": "film-1994-shawshank",
+    "year": 1994,
+    "article": "The Shawshank Redemption"
+  },
+  {
+    "localId": "film-1994-pulp-fiction",
+    "year": 1994,
+    "article": "Pulp Fiction"
+  },
+  {
+    "localId": "film-1994-lion-king",
+    "year": 1994,
+    "article": "The Lion King"
+  },
+  {
+    "localId": "film-1994-mask",
+    "year": 1994,
+    "article": "The Mask (1994 film)"
+  },
+  {
+    "localId": "film-1994-speed",
+    "year": 1994,
+    "article": "Speed (1994 film)"
+  },
+  {
+    "localId": "film-1994-leon",
+    "year": 1994,
+    "article": "Léon: The Professional"
+  },
+  {
+    "localId": "film-1994-true-lies",
+    "year": 1994,
+    "article": "True Lies"
+  },
+  {
+    "localId": "film-1994-vampire",
+    "year": 1994,
+    "article": "Interview with the Vampire (film)"
+  },
+  {
+    "localId": "film-1994-ace-ventura",
+    "year": 1994,
+    "article": "Ace Ventura: Pet Detective"
+  },
+  {
+    "localId": "film-1994-stargate",
+    "year": 1994,
+    "article": "Stargate (film)"
+  },
+  {
+    "localId": "film-1994-lamarca",
+    "year": 1994,
+    "article": "Lamarca (film)"
+  },
+  {
+    "localId": "film-1999-matrix",
+    "year": 1999,
+    "article": "The Matrix"
+  },
+  {
+    "localId": "film-1999-fight-club",
+    "year": 1999,
+    "article": "Fight Club"
+  },
+  {
+    "localId": "film-1999-sixth-sense",
+    "year": 1999,
+    "article": "The Sixth Sense"
+  },
+  {
+    "localId": "film-1999-green-mile",
+    "year": 1999,
+    "article": "The Green Mile (film)"
+  },
+  {
+    "localId": "film-1999-toy-story-2",
+    "year": 1999,
+    "article": "Toy Story 2"
+  },
+  {
+    "localId": "film-1999-mummy",
+    "year": 1999,
+    "article": "The Mummy (1999 film)"
+  },
+  {
+    "localId": "film-1999-american-pie",
+    "year": 1999,
+    "article": "American Pie (film)"
+  },
+  {
+    "localId": "film-1999-tarzan",
+    "year": 1999,
+    "article": "Tarzan (1999 film)"
+  },
+  {
+    "localId": "film-1999-phantom-menace",
+    "year": 1999,
+    "article": "Star Wars: Episode I – The Phantom Menace"
+  },
+  {
+    "localId": "film-1999-bicentennial",
+    "year": 1999,
+    "article": "Bicentennial Man (film)"
+  },
+  {
+    "localId": "film-1999-american-beauty",
+    "year": 1999,
+    "article": "American Beauty (1999 film)"
+  },
+  {
+    "localId": "film-1999-orfeu",
+    "year": 1999,
+    "article": "Orfeu (film)"
+  },
+  {
+    "localId": "film-2002-two-towers",
+    "year": 2002,
+    "article": "The Lord of the Rings: The Two Towers"
+  },
+  {
+    "localId": "film-2002-spider-man",
+    "year": 2002,
+    "article": "Spider-Man (2002 film)"
+  },
+  {
+    "localId": "film-2002-city-god",
+    "year": 2002,
+    "article": "City of God (2002 film)"
+  },
+  {
+    "localId": "film-2002-chamber-secrets",
+    "year": 2002,
+    "article": "Harry Potter and the Chamber of Secrets (film)"
+  },
+  {
+    "localId": "film-2002-ice-age",
+    "year": 2002,
+    "article": "Ice Age (2002 film)"
+  },
+  {
+    "localId": "film-2002-pianist",
+    "year": 2002,
+    "article": "The Pianist (2002 film)"
+  },
+  {
+    "localId": "film-2002-catch-me",
+    "year": 2002,
+    "article": "Catch Me If You Can"
+  },
+  {
+    "localId": "film-2002-minority-report",
+    "year": 2002,
+    "article": "Minority Report (film)"
+  },
+  {
+    "localId": "film-2002-lilo-stitch",
+    "year": 2002,
+    "article": "Lilo & Stitch"
+  },
+  {
+    "localId": "film-2002-chicago",
+    "year": 2002,
+    "article": "Chicago (2002 film)"
+  },
+  {
+    "localId": "film-2002-madame-sata",
+    "year": 2002,
+    "article": "Madame Satã (film)"
+  },
+  {
+    "localId": "film-2002-bourne",
+    "year": 2002,
+    "article": "The Bourne Identity (2002 film)"
+  },
+  {
+    "localId": "film-2019-endgame",
+    "year": 2019,
+    "article": "Avengers: Endgame"
+  },
+  {
+    "localId": "film-2019-parasite",
+    "year": 2019,
+    "article": "Parasite (2019 film)"
+  },
+  {
+    "localId": "film-2019-joker",
+    "year": 2019,
+    "article": "Joker (2019 film)"
+  },
+  {
+    "localId": "film-2019-bacurau",
+    "year": 2019,
+    "article": "Bacurau"
+  },
+  {
+    "localId": "film-2019-1917",
+    "year": 2019,
+    "article": "1917 (2019 film)"
+  },
+  {
+    "localId": "film-2019-hollywood",
+    "year": 2019,
+    "article": "Once Upon a Time in Hollywood"
+  },
+  {
+    "localId": "film-2019-knives-out",
+    "year": 2019,
+    "article": "Knives Out"
+  },
+  {
+    "localId": "film-2019-frozen-2",
+    "year": 2019,
+    "article": "Frozen II"
+  },
+  {
+    "localId": "film-2019-ford-ferrari",
+    "year": 2019,
+    "article": "Ford v Ferrari"
+  },
+  {
+    "localId": "film-2019-toy-story-4",
+    "year": 2019,
+    "article": "Toy Story 4"
+  },
+  {
+    "localId": "film-2019-aladdin",
+    "year": 2019,
+    "article": "Aladdin (2019 film)"
+  },
+  {
+    "localId": "film-2019-little-women",
+    "year": 2019,
+    "article": "Little Women (2019 film)"
+  },
+  {
+    "localId": "film-1939-wizard-oz",
+    "year": 1939,
+    "article": "The Wizard of Oz"
+  }
+]
