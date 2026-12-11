@@ -44,7 +44,7 @@ export async function makeRetroPoster(s,format){
  text(x,'escolhas salvas',350,top+174,38,'#f3cd77',750,640);
  text(x,s.distinctYears+' anos distintos · '+(s.first===null?'—':s.first===s.last?s.first:s.first+'–'+s.last),350,top+218,31,'#e4e0ea',600,640);
  text(x,'Mais escolhas: '+(s.leaders.length?s.leaders.map(d=>String(d)).join(' · '):'—'),margin,top+270,30,'#f8f6f1',650,952);
- const chartTop=story?535:365,footer=H-(story?250:48),chartBottom=footer-(story?250:170);
+ const chartTop=story?555:390,footer=H-(story?250:48),chartBottom=footer-(story?250:170);
  text(x,'ESCOLHAS POR DÉCADA',margin,chartTop-22,28,'#f3cd77',750);
  const step=(chartBottom-chartTop)/Math.max(1,s.decades.length);
  for(let i=0;i<s.decades.length;i++){
