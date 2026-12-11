@@ -46,19 +46,20 @@ def main():
                 page.locator("#next").click()
                 assert page.locator("#yearTitle").inner_text()=="1999"
                 page.locator(".movie button").first.click()
-                assert page.locator("#count").inner_text()=="2/14"
+                assert page.locator("#count").inner_text()=="2/16"
                 page.locator("#collection").click()
                 assert page.locator("#savedList li").count()==2
                 page.locator("#back").click()
                 page.locator("#clear").click()
-                assert page.locator("#count").inner_text()=="1/14"
+                assert page.locator("#count").inner_text()=="1/16"
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-                for year in ["1921","1939","1942","1957","1968","1977","1985","1993","1994","1999","2002","2010","2019","2022"]:
+                for year in ["1921","1939","1942","1957","1968","1977","1982","1985","1993","1994","1999","2002","2008","2010","2019","2022"]:
                     page.locator("#yearSelect").select_option(year)
                     assert page.locator(".movie").count()==(8 if year=="1921" else 10)
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 page.locator("#decadeSelect").select_option("1980")
-                assert page.locator("#yearTitle").inner_text()=="1985"
+                assert page.locator("#yearTitle").inner_text()=="1982"
+                page.locator("#yearSelect").select_option("1985")
                 assert page.locator("body").get_attribute("data-era")=="1980"
                 page.locator("#soundFrame iframe").wait_for(state="detached")
                 page.get_by_role("button",name="Ouvir trilha de De Volta para o Futuro").click()
