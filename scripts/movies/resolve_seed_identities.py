@@ -32,7 +32,7 @@ def review(seed,entity):
     dates=values(entity,"P577")
     years=sorted({int(d["time"][1:5]) for d in dates if isinstance(d,dict) and d.get("precision",0)>=9 and re.match(r"^\+\d{4}-",d.get("time",""))})
     classes=[v.get("id") for v in values(entity,"P31") if isinstance(v,dict)]
-    film_class=bool({"Q11424","Q202866"} & set(classes))
+    film_class=bool({"Q11424","Q202866","Q20650540"} & set(classes))
     ids=values(entity,"P345")
     status="candidate_review"
     if not film_class: status="class_review"

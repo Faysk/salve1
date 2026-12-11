@@ -1,0 +1,482 @@
+[
+  {
+    "localId": "film-1960-psycho",
+    "year": 1960,
+    "article": "Psycho (1960 film)",
+    "site": "enwiki",
+    "title": "Psicose",
+    "original": "Psycho",
+    "genre": "Terror",
+    "fixed": true
+  },
+  {
+    "localId": "film-1960-apartment",
+    "year": 1960,
+    "article": "The Apartment",
+    "site": "enwiki",
+    "title": "Se Meu Apartamento Falasse",
+    "original": "The Apartment",
+    "genre": "Comédia / drama",
+    "fixed": true
+  },
+  {
+    "localId": "film-1960-spartacus",
+    "year": 1960,
+    "article": "Spartacus (film)",
+    "site": "enwiki",
+    "title": "Spartacus",
+    "original": "Spartacus",
+    "genre": "Drama histórico",
+    "fixed": true
+  },
+  {
+    "localId": "film-1960-dolce-vita",
+    "year": 1960,
+    "article": "La Dolce Vita",
+    "site": "enwiki",
+    "title": "A Doce Vida",
+    "original": "La dolce vita",
+    "genre": "Drama",
+    "fixed": true
+  },
+  {
+    "localId": "film-1960-magnificent-seven",
+    "year": 1960,
+    "article": "The Magnificent Seven (1960 film)",
+    "site": "enwiki",
+    "title": "Sete Homens e um Destino",
+    "original": "The Magnificent Seven",
+    "genre": "Faroeste",
+    "fixed": false
+  },
+  {
+    "localId": "film-1960-exodus",
+    "year": 1960,
+    "article": "Exodus (1960 film)",
+    "site": "enwiki",
+    "title": "Êxodo",
+    "original": "Exodus",
+    "genre": "Drama histórico",
+    "fixed": false
+  },
+  {
+    "localId": "film-1960-time-machine",
+    "year": 1960,
+    "article": "The Time Machine (1960 film)",
+    "site": "enwiki",
+    "title": "A Máquina do Tempo",
+    "original": "The Time Machine",
+    "genre": "Ficção científica",
+    "fixed": false
+  },
+  {
+    "localId": "film-1960-breathless",
+    "year": 1960,
+    "article": "Breathless (1960 film)",
+    "site": "enwiki",
+    "title": "Acossado",
+    "original": "À bout de souffle",
+    "genre": "Crime",
+    "fixed": false
+  },
+  {
+    "localId": "film-1960-l-avventura",
+    "year": 1960,
+    "article": "L'Avventura",
+    "site": "enwiki",
+    "title": "A Aventura",
+    "original": "L'avventura",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1960-peeping-tom",
+    "year": 1960,
+    "article": "Peeping Tom (1960 film)",
+    "site": "enwiki",
+    "title": "A Tortura do Medo",
+    "original": "Peeping Tom",
+    "genre": "Terror",
+    "fixed": false
+  },
+  {
+    "localId": "film-1960-swiss-family",
+    "year": 1960,
+    "article": "Swiss Family Robinson (1960 film)",
+    "site": "enwiki",
+    "title": "A Cidadela dos Robinsons",
+    "original": "Swiss Family Robinson",
+    "genre": "Aventura",
+    "fixed": false
+  },
+  {
+    "localId": "film-1960-eyes-without-face",
+    "year": 1960,
+    "article": "Eyes Without a Face (film)",
+    "site": "enwiki",
+    "title": "Os Olhos sem Rosto",
+    "original": "Les yeux sans visage",
+    "genre": "Terror",
+    "fixed": false
+  },
+  {
+    "localId": "film-1975-jaws",
+    "year": 1975,
+    "article": "Jaws (film)",
+    "site": "enwiki",
+    "title": "Tubarão",
+    "original": "Jaws",
+    "genre": "Suspense",
+    "fixed": true
+  },
+  {
+    "localId": "film-1975-cuckoo",
+    "year": 1975,
+    "article": "One Flew Over the Cuckoo's Nest (film)",
+    "site": "enwiki",
+    "title": "Um Estranho no Ninho",
+    "original": "One Flew Over the Cuckoo's Nest",
+    "genre": "Drama",
+    "fixed": true
+  },
+  {
+    "localId": "film-1975-holy-grail",
+    "year": 1975,
+    "article": "Monty Python and the Holy Grail",
+    "site": "enwiki",
+    "title": "Monty Python em Busca do Cálice Sagrado",
+    "original": "Monty Python and the Holy Grail",
+    "genre": "Comédia",
+    "fixed": true
+  },
+  {
+    "localId": "film-1975-dog-day",
+    "year": 1975,
+    "article": "Dog Day Afternoon",
+    "site": "enwiki",
+    "title": "Um Dia de Cão",
+    "original": "Dog Day Afternoon",
+    "genre": "Crime",
+    "fixed": true
+  },
+  {
+    "localId": "film-1975-barry-lyndon",
+    "year": 1975,
+    "article": "Barry Lyndon",
+    "site": "enwiki",
+    "title": "Barry Lyndon",
+    "original": "Barry Lyndon",
+    "genre": "Drama histórico",
+    "fixed": false
+  },
+  {
+    "localId": "film-1975-rocky-horror",
+    "year": 1975,
+    "article": "The Rocky Horror Picture Show",
+    "site": "enwiki",
+    "title": "The Rocky Horror Picture Show",
+    "original": "The Rocky Horror Picture Show",
+    "genre": "Musical",
+    "fixed": false
+  },
+  {
+    "localId": "film-1975-nashville",
+    "year": 1975,
+    "article": "Nashville (film)",
+    "site": "enwiki",
+    "title": "Nashville",
+    "original": "Nashville",
+    "genre": "Drama / música",
+    "fixed": false
+  },
+  {
+    "localId": "film-1975-three-days",
+    "year": 1975,
+    "article": "Three Days of the Condor",
+    "site": "enwiki",
+    "title": "Três Dias do Condor",
+    "original": "Three Days of the Condor",
+    "genre": "Suspense",
+    "fixed": false
+  },
+  {
+    "localId": "film-1975-man-who-king",
+    "year": 1975,
+    "article": "The Man Who Would Be King (film)",
+    "site": "enwiki",
+    "title": "O Homem que Queria Ser Rei",
+    "original": "The Man Who Would Be King",
+    "genre": "Aventura",
+    "fixed": false
+  },
+  {
+    "localId": "film-1975-mirror",
+    "year": 1975,
+    "article": "Mirror (1975 film)",
+    "site": "enwiki",
+    "title": "O Espelho",
+    "original": "Zerkalo",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1975-picnic",
+    "year": 1975,
+    "article": "Picnic at Hanging Rock (film)",
+    "site": "enwiki",
+    "title": "Picnic na Montanha Misteriosa",
+    "original": "Picnic at Hanging Rock",
+    "genre": "Mistério",
+    "fixed": false
+  },
+  {
+    "localId": "film-1975-stepford",
+    "year": 1975,
+    "article": "The Stepford Wives (1975 film)",
+    "site": "enwiki",
+    "title": "As Esposas de Stepford",
+    "original": "The Stepford Wives",
+    "genre": "Ficção científica",
+    "fixed": false
+  },
+  {
+    "localId": "film-2001-fellowship",
+    "year": 2001,
+    "article": "The Lord of the Rings: The Fellowship of the Ring",
+    "site": "enwiki",
+    "title": "O Senhor dos Anéis: A Sociedade do Anel",
+    "original": "The Lord of the Rings: The Fellowship of the Ring",
+    "genre": "Fantasia",
+    "fixed": true
+  },
+  {
+    "localId": "film-2001-harry-potter",
+    "year": 2001,
+    "article": "Harry Potter and the Philosopher's Stone (film)",
+    "site": "enwiki",
+    "title": "Harry Potter e a Pedra Filosofal",
+    "original": "Harry Potter and the Philosopher's Stone",
+    "genre": "Fantasia",
+    "fixed": true
+  },
+  {
+    "localId": "film-2001-shrek",
+    "year": 2001,
+    "article": "Shrek",
+    "site": "enwiki",
+    "title": "Shrek",
+    "original": "Shrek",
+    "genre": "Animação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2001-monsters",
+    "year": 2001,
+    "article": "Monsters, Inc.",
+    "site": "enwiki",
+    "title": "Monstros S.A.",
+    "original": "Monsters, Inc.",
+    "genre": "Animação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2001-amelie",
+    "year": 2001,
+    "article": "Amélie",
+    "site": "enwiki",
+    "title": "O Fabuloso Destino de Amélie Poulain",
+    "original": "Le Fabuleux Destin d'Amélie Poulain",
+    "genre": "Romance",
+    "fixed": false
+  },
+  {
+    "localId": "film-2001-beautiful-mind",
+    "year": 2001,
+    "article": "A Beautiful Mind (film)",
+    "site": "enwiki",
+    "title": "Uma Mente Brilhante",
+    "original": "A Beautiful Mind",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2001-fast-furious",
+    "year": 2001,
+    "article": "The Fast and the Furious (2001 film)",
+    "site": "enwiki",
+    "title": "Velozes e Furiosos",
+    "original": "The Fast and the Furious",
+    "genre": "Ação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2001-ocean-eleven",
+    "year": 2001,
+    "article": "Ocean's Eleven",
+    "site": "enwiki",
+    "title": "Onze Homens e um Segredo",
+    "original": "Ocean's Eleven",
+    "genre": "Crime",
+    "fixed": false
+  },
+  {
+    "localId": "film-2001-spirited-away",
+    "year": 2001,
+    "article": "Spirited Away",
+    "site": "enwiki",
+    "title": "A Viagem de Chihiro",
+    "original": "Sen to Chihiro no kamikakushi",
+    "genre": "Animação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2001-moulin-rouge",
+    "year": 2001,
+    "article": "Moulin Rouge!",
+    "site": "enwiki",
+    "title": "Moulin Rouge: Amor em Vermelho",
+    "original": "Moulin Rouge!",
+    "genre": "Musical",
+    "fixed": false
+  },
+  {
+    "localId": "film-2001-pearl-harbor",
+    "year": 2001,
+    "article": "Pearl Harbor (film)",
+    "site": "enwiki",
+    "title": "Pearl Harbor",
+    "original": "Pearl Harbor",
+    "genre": "Guerra",
+    "fixed": false
+  },
+  {
+    "localId": "film-2001-behind-sun",
+    "year": 2001,
+    "article": "Behind the Sun (film)",
+    "site": "enwiki",
+    "title": "Abril Despedaçado",
+    "original": "Abril Despedaçado",
+    "genre": "Drama • Brasil",
+    "fixed": false
+  },
+  {
+    "localId": "film-2014-interstellar",
+    "year": 2014,
+    "article": "Interstellar (film)",
+    "site": "enwiki",
+    "title": "Interestelar",
+    "original": "Interstellar",
+    "genre": "Ficção científica",
+    "fixed": true
+  },
+  {
+    "localId": "film-2014-guardians",
+    "year": 2014,
+    "article": "Guardians of the Galaxy (film)",
+    "site": "enwiki",
+    "title": "Guardiões da Galáxia",
+    "original": "Guardians of the Galaxy",
+    "genre": "Ação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2014-whiplash",
+    "year": 2014,
+    "article": "Whiplash (2014 film)",
+    "site": "enwiki",
+    "title": "Whiplash: Em Busca da Perfeição",
+    "original": "Whiplash",
+    "genre": "Drama / música",
+    "fixed": true
+  },
+  {
+    "localId": "film-2014-john-wick",
+    "year": 2014,
+    "article": "John Wick (film)",
+    "site": "enwiki",
+    "title": "De Volta ao Jogo",
+    "original": "John Wick",
+    "genre": "Ação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2014-grand-budapest",
+    "year": 2014,
+    "article": "The Grand Budapest Hotel",
+    "site": "enwiki",
+    "title": "O Grande Hotel Budapeste",
+    "original": "The Grand Budapest Hotel",
+    "genre": "Comédia / drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2014-gone-girl",
+    "year": 2014,
+    "article": "Gone Girl (film)",
+    "site": "enwiki",
+    "title": "Garota Exemplar",
+    "original": "Gone Girl",
+    "genre": "Suspense",
+    "fixed": false
+  },
+  {
+    "localId": "film-2014-birdman",
+    "year": 2014,
+    "article": "Birdman (film)",
+    "site": "enwiki",
+    "title": "Birdman",
+    "original": "Birdman or (The Unexpected Virtue of Ignorance)",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2014-boyhood",
+    "year": 2014,
+    "article": "Boyhood (2014 film)",
+    "site": "enwiki",
+    "title": "Boyhood: Da Infância à Juventude",
+    "original": "Boyhood",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2014-big-hero",
+    "year": 2014,
+    "article": "Big Hero 6 (film)",
+    "site": "enwiki",
+    "title": "Operação Big Hero",
+    "original": "Big Hero 6",
+    "genre": "Animação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2014-edge-tomorrow",
+    "year": 2014,
+    "article": "Edge of Tomorrow",
+    "site": "enwiki",
+    "title": "No Limite do Amanhã",
+    "original": "Edge of Tomorrow",
+    "genre": "Ficção científica",
+    "fixed": false
+  },
+  {
+    "localId": "film-2014-imitation-game",
+    "year": 2014,
+    "article": "The Imitation Game",
+    "site": "enwiki",
+    "title": "O Jogo da Imitação",
+    "original": "The Imitation Game",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2014-today-alone",
+    "year": 2014,
+    "article": "The Way He Looks",
+    "site": "enwiki",
+    "title": "Hoje Eu Quero Voltar Sozinho",
+    "original": "Hoje Eu Quero Voltar Sozinho",
+    "genre": "Romance • Brasil",
+    "fixed": false
+  }
+]

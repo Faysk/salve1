@@ -1,0 +1,20 @@
+[
+  {
+    "localId": "film-1960-magnificent-seven",
+    "year": 1960,
+    "article": "The Magnificent Seven",
+    "site": "enwiki"
+  },
+  {
+    "localId": "film-2001-beautiful-mind",
+    "year": 2001,
+    "article": "A Beautiful Mind",
+    "site": "enwiki"
+  },
+  {
+    "localId": "film-2001-spirited-away",
+    "year": 2001,
+    "article": "Spirited Away",
+    "site": "enwiki"
+  }
+]

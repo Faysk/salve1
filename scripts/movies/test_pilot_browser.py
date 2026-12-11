@@ -1,5 +1,6 @@
 """Browser smoke test of the isolated movie pilot; requires Python Playwright + Chromium."""
 import functools
+import re
 import http.server
 import json
 from pathlib import Path
@@ -12,6 +13,9 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
 
 def main():
     root=Path(__file__).resolve().parents[2]/"public"
+    source=(root/"filmes/catalog.mjs").read_text(encoding="utf-8")
+    catalog=json.loads(re.search(r"export const catalog = (\{.*\});\s*$",source,re.S).group(1))
+    years=sorted(catalog)
     server=http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(root)))
     threading.Thread(target=server.serve_forever,daemon=True).start()
     url=f"http://127.0.0.1:{server.server_port}/filmes/"
@@ -44,21 +48,21 @@ def main():
                 page.locator("#yearSelect").select_option("1994")
                 assert page.locator(".movie[data-selected=true] .art strong").inner_text()==saved
                 page.locator("#next").click()
-                assert page.locator("#yearTitle").inner_text()=="1999"
+                assert page.locator("#yearTitle").inner_text()==years[years.index("1994")+1]
                 page.locator(".movie button").first.click()
-                assert page.locator("#count").inner_text()=="2/16"
+                assert page.locator("#count").inner_text()==f"2/{len(years)}"
                 page.locator("#collection").click()
                 assert page.locator("#savedList li").count()==2
                 page.locator("#back").click()
                 page.locator("#clear").click()
-                assert page.locator("#count").inner_text()=="1/16"
+                assert page.locator("#count").inner_text()==f"1/{len(years)}"
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-                for year in ["1921","1939","1942","1957","1968","1977","1982","1985","1993","1994","1999","2002","2008","2010","2019","2022"]:
+                for year in years:
                     page.locator("#yearSelect").select_option(year)
-                    assert page.locator(".movie").count()==(8 if year=="1921" else 10)
+                    assert page.locator(".movie").count()==min(10,len(catalog[year]["films"]))
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 page.locator("#decadeSelect").select_option("1980")
-                assert page.locator("#yearTitle").inner_text()=="1982"
+                assert page.locator("#yearTitle").inner_text()==next(y for y in years if y.startswith("198"))
                 page.locator("#yearSelect").select_option("1985")
                 assert page.locator("body").get_attribute("data-era")=="1980"
                 page.locator("#soundFrame iframe").wait_for(state="detached")
@@ -86,7 +90,7 @@ def main():
                     page.locator("#soundFrame iframe").wait_for(state="detached")
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert not errs,errs
-                results.append({"viewport":f"{width}x{height}","cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"newSoundtracks":3,"genreArt":True,"pageErrors":errs})
+                results.append({"viewport":f"{width}x{height}","yearsTested":len(years),"cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"newSoundtracks":3,"genreArt":True,"pageErrors":errs})
                 page.close()
             browser.close()
     finally: server.shutdown()
