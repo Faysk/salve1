@@ -1,0 +1,102 @@
+{
+  "checked_at": "2026-12-11T01:19:54.087064+00:00",
+  "results": [
+    {
+      "id": "Q323862",
+      "expected_title": "Dragonborn",
+      "url": "https://www.youtube.com/watch?v=813-3iL5OsE",
+      "metadata_title": "Dragonborn",
+      "author": "Jeremy Soule - Topic",
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q49740",
+      "expected_title": "Sweden",
+      "url": "https://www.youtube.com/watch?v=5w3rRFWzjcM",
+      "metadata_title": "Sweden",
+      "author": "Daniel Rosenfeld - Topic",
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q810662",
+      "expected_title": "Build That Wall (Zia's Theme)",
+      "url": "https://www.youtube.com/watch?v=o3SZee4YZX8",
+      "metadata_title": "Bastion Original Soundtrack - Build That Wall (Zia's Theme)",
+      "author": "Supergiant Games",
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q1986744",
+      "expected_title": "The Last of Us",
+      "url": "https://www.youtube.com/watch?v=Y2UOwvUQ8L0",
+      "metadata_title": "The Last of Us",
+      "author": "Gustavo Santaolalla - Topic",
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q28451532",
+      "expected_title": "First Steps",
+      "url": "https://www.youtube.com/watch?v=YehZRWg14HA",
+      "metadata_title": "First Steps",
+      "author": "KURAINE - Topic",
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q27438121",
+      "expected_title": "Unshaken",
+      "url": "https://www.youtube.com/watch?v=88-sq5MFx4o",
+      "metadata_title": "Unshaken",
+      "author": "D'Angelo - Topic",
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q276217",
+      "expected_title": "Halo",
+      "url": "https://open.spotify.com/album/2Zatj8FPmof2YCaUeSrYDt",
+      "metadata_title": "Halo (Original Soundtrack)",
+      "author": null,
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q2377",
+      "expected_title": "Baba Yetu",
+      "url": "https://www.youtube.com/watch?v=IJiHDmyhE1A",
+      "metadata_title": "Christopher Tin - Baba Yetu (Official Video) feat. Soweto Gospel Choir",
+      "author": "Christopher Tin",
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q279446",
+      "expected_title": "Want You Gone",
+      "url": "https://open.spotify.com/album/5l1BFWphq5XiWlpbYUjrhr",
+      "metadata_title": "Portal 2: Songs to Test By (Collectors Edition)",
+      "author": null,
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q4267401",
+      "expected_title": "The Trail",
+      "url": "https://open.spotify.com/track/3PTnvifdJ0MAjFNJXghuTY",
+      "metadata_title": "The Trail",
+      "author": null,
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q513867",
+      "expected_title": "BFG Division",
+      "url": "https://www.youtube.com/watch?v=Jm932Sqwf5E",
+      "metadata_title": "DOOM - Original Game Soundtrack - Mick Gordon & id Software",
+      "author": "Bethesda Softworks",
+      "status": "metadata_available"
+    },
+    {
+      "id": "Q59756366",
+      "expected_title": "Out of Tartarus",
+      "url": "https://www.youtube.com/watch?v=3GRKJ87S5cI",
+      "metadata_title": "Hades: Original Soundtrack - Full Album",
+      "author": "Supergiant Games",
+      "status": "metadata_available"
+    }
+  ],
+  "note": "Metadata availability is not actual playback, region availability, rights or identity approval. Album links require manual track selection."
+}

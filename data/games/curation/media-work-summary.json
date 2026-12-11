@@ -1,10 +1,10 @@
 {
   "total": 2100,
   "lanes": {
-    "approved": 74,
+    "approved": 76,
     "igdb": 1334,
     "manual": 109,
-    "commons_image": 127,
+    "commons_image": 125,
     "commons_logo": 410,
     "commons_cover": 9,
     "steam": 37
@@ -64,8 +64,8 @@
       "commons_image": 7
     },
     "1980": {
-      "commons_image": 3,
-      "approved": 3,
+      "approved": 4,
+      "commons_image": 2,
       "igdb": 13,
       "commons_logo": 1
     },
@@ -77,10 +77,10 @@
     },
     "1982": {
       "commons_logo": 3,
-      "commons_image": 6,
+      "commons_image": 5,
       "igdb": 15,
-      "manual": 3,
-      "approved": 1
+      "approved": 2,
+      "manual": 3
     },
     "1983": {
       "commons_image": 3,
@@ -407,6 +407,7 @@
     "Q15916871",
     "Q163628",
     "Q17154554",
+    "Q173626",
     "Q1742194",
     "Q1742200",
     "Q1751498",
@@ -419,6 +420,7 @@
     "Q1986744",
     "Q20031743",
     "Q211735",
+    "Q2141683",
     "Q214232",
     "Q216293",
     "Q218568",

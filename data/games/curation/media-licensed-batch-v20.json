@@ -1,0 +1,30 @@
+{
+  "approved": [
+    {
+      "id": "Q173626",
+      "year": 1980,
+      "title": "Pac-Man",
+      "source": "https://commons.wikimedia.org/wiki/File:Pac-Man_gameplay.png",
+      "width": 453,
+      "height": 580,
+      "bytes": 106674
+    },
+    {
+      "id": "Q2141683",
+      "year": 1982,
+      "title": "Ms. Pac-Man",
+      "source": "https://commons.wikimedia.org/wiki/File:Ms._Pac-Man_gameplay_Screenshot.png",
+      "width": 452,
+      "height": 604,
+      "bytes": 94895
+    }
+  ],
+  "parent": "https://commons.wikimedia.org/wiki/File:PAC-MAN_Museum_Trailer.webm",
+  "parent_revision": 1288209801,
+  "deferred": [
+    {
+      "file": "Galaga arcade gameplay.png",
+      "reason": "Commons licence review needed"
+    }
+  ]
+}

@@ -129,6 +129,24 @@
   },
   {
     "year": 1980,
+    "id": "Q173626",
+    "title": "Pac-Man",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q173626",
+    "igdb": "",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Pac-Man_gameplay_(1x_pixel-perfect_recreation).png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Pac-Man_gameplay.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1980,
     "id": "Q1192794",
     "title": "Missile Command",
     "priority": "P0",
@@ -216,6 +234,24 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1982,
+    "id": "Q2141683",
+    "title": "Ms. Pac-Man",
+    "priority": "P0",
+    "nomination_order": 4,
+    "quality_score": 71.63,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q2141683",
+    "igdb": "https://www.igdb.com/games/ms-pac-man",
+    "steam": "https://store.steampowered.com/app/403410",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Ms._Pac-Man_gameplay_Screenshot.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Ms._Pac-Man_gameplay_Screenshot.png",
     "status": "approved_preview"
   },
   {
@@ -882,24 +918,6 @@
   },
   {
     "year": 1980,
-    "id": "Q173626",
-    "title": "Pac-Man",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q173626",
-    "igdb": "",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Pac-Man_gameplay_(1x_pixel-perfect_recreation).png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1980,
     "id": "Q379915",
     "title": "Adventure",
     "priority": "P0",
@@ -1004,24 +1022,6 @@
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Dig_Dug_(Taizo_Hori)_and_Pooka_characters.png",
       "https://commons.wikimedia.org/wiki/File:Dig_Dug-Logo-o.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1982,
-    "id": "Q2141683",
-    "title": "Ms. Pac-Man",
-    "priority": "P0",
-    "nomination_order": 4,
-    "quality_score": 71.63,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q2141683",
-    "igdb": "https://www.igdb.com/games/ms-pac-man",
-    "steam": "https://store.steampowered.com/app/403410",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Ms._Pac-Man_gameplay_Screenshot.png"
     ],
     "cover_candidates": [],
     "approved_source": null,

@@ -1,5 +1,5 @@
 """Verify the current catalog's image availability without copying artwork to Git."""
-import argparse,concurrent.futures,hashlib,io,json,urllib.request
+import datetime,argparse,concurrent.futures,hashlib,io,json,urllib.request
 from pathlib import Path
 from PIL import Image
 ROOT=Path("data/games/curation")
@@ -20,7 +20,7 @@ def main():
  a=argparse.ArgumentParser();a.add_argument("--out",type=Path,default=ROOT/"media-health.json");args=a.parse_args()
  media=json.loads((ROOT/"reviewed-preview-media.json").read_text(encoding="utf-8-sig"))
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:rows=list(pool.map(check,sorted(media.items())))
- out={"checked_at":"2026-12-10","total":len(rows),"ok":sum(r["status"]=="ok" for r in rows),"requires_review":sum(r["status"]!="ok" for r in rows),"results":rows}
+ out={"checked_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"total":len(rows),"ok":sum(r["status"]=="ok" for r in rows),"requires_review":sum(r["status"]!="ok" for r in rows),"results":rows}
  args.out.write_text(json.dumps(out,indent=2)+"\n",encoding="utf-8")
  print({k:v for k,v in out.items() if k!="results"})
  for r in rows:

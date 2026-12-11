@@ -1,10 +1,10 @@
 {
   "status": "discovery_only",
-  "updated_at": "2026-12-11T00:11:24.277359+00:00",
-  "targets": 12,
-  "unique_files": 48,
-  "associations": 48,
-  "new_associations": 44,
+  "updated_at": "2026-12-11T01:18:59.474215+00:00",
+  "targets": 24,
+  "unique_files": 122,
+  "associations": 124,
+  "new_associations": 115,
   "records": [
     {
       "id": "Q1198491",
@@ -968,6 +968,1487 @@
             5312
           ],
           "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Cosplay_of_Jade%2C_Skarlet%2C_and_Kitana_from_Mortal_Kombat_at_Tampa_Bay_ComicCon_2015.jpg/500px-Cosplay_of_Jade%2C_Skarlet%2C_and_Kitana_from_Mortal_Kombat_at_Tampa_Bay_ComicCon_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q18940",
+      "year": 1992,
+      "title": "Wolfenstein 3D",
+      "query": "intitle:\"Wolfenstein 3D\"",
+      "results": [
+        {
+          "file": "NikolasKHF - Bagian 1 - Wolfenstein 3D.ogg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NikolasKHF_-_Bagian_1_-_Wolfenstein_3D.ogg",
+          "license": "CC BY-SA 4.0",
+          "artist": "NikolasKHF",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1085231765,
+          "category_truncated": false,
+          "dimensions": [
+            0,
+            0
+          ],
+          "thumbnail": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "NikolasKHF - Bagian 4 - Wolfenstein 3D.ogg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NikolasKHF_-_Bagian_4_-_Wolfenstein_3D.ogg",
+          "license": "CC BY-SA 4.0",
+          "artist": "NikolasKHF",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1041705875,
+          "category_truncated": false,
+          "dimensions": [
+            0,
+            0
+          ],
+          "thumbnail": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Wolfenstein 3D (51265021481).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Wolfenstein_3D_(51265021481).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Exey Panteleev from Moscow, Russia",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1228725701,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1280
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Wolfenstein_3D_%2851265021481%29.jpg/500px-Wolfenstein_3D_%2851265021481%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Matt Chat 268- Tom Hall on Wolfenstein 3D, Doom, and Leaving id.webm",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Matt_Chat_268-_Tom_Hall_on_Wolfenstein_3D,_Doom,_and_Leaving_id.webm",
+          "license": "CC BY 3.0",
+          "artist": "Matt Barton",
+          "status": "blocked_review",
+          "flags": [
+            "Category:License review needed (video)"
+          ],
+          "revision": 1130338026,
+          "category_truncated": false,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Matt_Chat_268-_Tom_Hall_on_Wolfenstein_3D%2C_Doom%2C_and_Leaving_id.webm/500px-Matt_Chat_268-_Tom_Hall_on_Wolfenstein_3D%2C_Doom%2C_and_Leaving_id.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "NikolasKHF - Bagian 5 - Wolfenstein 3D.ogg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NikolasKHF_-_Bagian_5_-_Wolfenstein_3D.ogg",
+          "license": "CC BY-SA 4.0",
+          "artist": "NikolasKHF",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1127339987,
+          "category_truncated": false,
+          "dimensions": [
+            0,
+            0
+          ],
+          "thumbnail": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "NikolasKHF - Bagian 3 - Wolfenstein 3D.ogg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NikolasKHF_-_Bagian_3_-_Wolfenstein_3D.ogg",
+          "license": "CC BY-SA 4.0",
+          "artist": "NikolasKHF",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1085232557,
+          "category_truncated": false,
+          "dimensions": [
+            0,
+            0
+          ],
+          "thumbnail": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "NikolasKHF - Bagian 2 - Wolfenstein 3D.ogg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NikolasKHF_-_Bagian_2_-_Wolfenstein_3D.ogg",
+          "license": "CC BY-SA 4.0",
+          "artist": "NikolasKHF",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1085232142,
+          "category_truncated": false,
+          "dimensions": [
+            0,
+            0
+          ],
+          "thumbnail": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q35627",
+      "year": 1992,
+      "title": "Sonic the Hedgehog 2",
+      "query": "intitle:\"Sonic the Hedgehog 2\"",
+      "results": [
+        {
+          "file": "Sonic the Hedgehog 2 logo.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Sonic_the_Hedgehog_2_logo.png",
+          "license": "Public domain",
+          "artist": "Sega / Sonic Team",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1310808444,
+          "category_truncated": false,
+          "dimensions": [
+            403,
+            155
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sonic_the_Hedgehog_2_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Various Sonic the Hedgehog 2 sounds.wav",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Various_Sonic_the_Hedgehog_2_sounds.wav",
+          "license": "CC BY 4.0",
+          "artist": "Knites",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1309548343,
+          "category_truncated": false,
+          "dimensions": [
+            0,
+            0
+          ],
+          "thumbnail": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q596631",
+      "year": 1992,
+      "title": "Dune II",
+      "query": "intitle:\"Dune II\"",
+      "results": [
+        {
+          "file": "Amrum inland dune II (28955972092).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Amrum_inland_dune_II_(28955972092).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Till Westermayer from Freiburg, Germany",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 895225443,
+          "category_truncated": false,
+          "dimensions": [
+            3362,
+            1817
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Amrum_inland_dune_II_%2828955972092%29.jpg/500px-Amrum_inland_dune_II_%2828955972092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Piet mondrian, dune II, 1909.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Piet_mondrian,_dune_II,_1909.jpg",
+          "license": "CC BY 3.0",
+          "artist": "Sailko",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1023524825,
+          "category_truncated": false,
+          "dimensions": [
+            3756,
+            3108
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Piet_mondrian%2C_dune_II%2C_1909.jpg/500px-Piet_mondrian%2C_dune_II%2C_1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Dune II floppy disks 20210313.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Dune_II_floppy_disks_20210313.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1215001290,
+          "category_truncated": false,
+          "dimensions": [
+            2400,
+            1800
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Dune_II_floppy_disks_20210313.jpg/500px-Dune_II_floppy_disks_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Dune II floppy disks 20210314.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Dune_II_floppy_disks_20210314.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1215001296,
+          "category_truncated": false,
+          "dimensions": [
+            2560,
+            1920
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dune_II_floppy_disks_20210314.jpg/500px-Dune_II_floppy_disks_20210314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q1060323",
+      "year": 1993,
+      "title": "The Legend of Zelda: Link's Awakening",
+      "query": "intitle:\"The Legend of Zelda: Link's Awakening\"",
+      "results": [
+        {
+          "file": "Koholint Island - The Legend of Zelda - Link's Awakening.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Koholint_Island_-_The_Legend_of_Zelda_-_Link%27s_Awakening.svg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Archimëa",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1249049154,
+          "category_truncated": false,
+          "dimensions": [
+            595,
+            344
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Koholint_Island_-_The_Legend_of_Zelda_-_Link%27s_Awakening.svg/500px-Koholint_Island_-_The_Legend_of_Zelda_-_Link%27s_Awakening.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "The Legend of Zelda Link's Awakening.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_Link%27s_Awakening.png",
+          "license": "Public domain",
+          "artist": "Kigsz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1114679760,
+          "category_truncated": false,
+          "dimensions": [
+            484,
+            223
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/3a/The_Legend_of_Zelda_Link%27s_Awakening.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "The Legend of Zelda Link's Awakening (2019).png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_Link%27s_Awakening_(2019).png",
+          "license": "Public domain",
+          "artist": "Grezzo, Nintendo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1185584806,
+          "category_truncated": false,
+          "dimensions": [
+            5212,
+            2096
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/The_Legend_of_Zelda_Link%27s_Awakening_%282019%29.png/500px-The_Legend_of_Zelda_Link%27s_Awakening_%282019%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "The Legend of Zelda Link's Awakening DX.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_Link%27s_Awakening_DX.png",
+          "license": "Public domain",
+          "artist": "Kigsz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1114680014,
+          "category_truncated": false,
+          "dimensions": [
+            468,
+            279
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/dd/The_Legend_of_Zelda_Link%27s_Awakening_DX.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q1326889",
+      "year": 1993,
+      "title": "Star Fox",
+      "query": "intitle:\"Star Fox\"",
+      "results": [
+        {
+          "file": "SNES Arwing (Detailed Version from Star Fox 1993).tif",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:SNES_Arwing_(Detailed_Version_from_Star_Fox_1993).tif",
+          "license": "CC BY-SA 4.0",
+          "artist": "Tdhla1",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1056171098,
+          "category_truncated": false,
+          "dimensions": [
+            4000,
+            2206
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/SNES_Arwing_%28Detailed_Version_from_Star_Fox_1993%29.tif/lossless-page1-500px-SNES_Arwing_%28Detailed_Version_from_Star_Fox_1993%29.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Star Fox Interface de.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Star_Fox_Interface_de.svg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Jean-Frédéric , translation: SVGTranslate",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1277739411,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Star_Fox_Interface_de.svg/500px-Star_Fox_Interface_de.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Star Fox Zero, playable in cockpits (18870870922).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Star_Fox_Zero,_playable_in_cockpits_(18870870922).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "dalvenjah from USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 950934284,
+          "category_truncated": false,
+          "dimensions": [
+            2768,
+            1848
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Star_Fox_Zero%2C_playable_in_cockpits_%2818870870922%29.jpg/500px-Star_Fox_Zero%2C_playable_in_cockpits_%2818870870922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Star Fox with Kirby Cosplayer at Fanime 2009.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Star_Fox_with_Kirby_Cosplayer_at_Fanime_2009.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Andrew Evans",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1207612058,
+          "category_truncated": false,
+          "dimensions": [
+            1067,
+            1600
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Star_Fox_with_Kirby_Cosplayer_at_Fanime_2009.jpg/500px-Star_Fox_with_Kirby_Cosplayer_at_Fanime_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "SDCC 15 - Star Fox (19491088100).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:SDCC_15_-_Star_Fox_(19491088100).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "William Tung from USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1228430196,
+          "category_truncated": false,
+          "dimensions": [
+            5184,
+            3456
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/SDCC_15_-_Star_Fox_%2819491088100%29.jpg/500px-SDCC_15_-_Star_Fox_%2819491088100%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Star Fox Interface.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Star_Fox_Interface.svg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Jean-Frédéric",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1225217652,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Star_Fox_Interface.svg/500px-Star_Fox_Interface.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Star Fox Awesome.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Star_Fox_Awesome.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Roxanne Ready",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 921165985,
+          "category_truncated": false,
+          "dimensions": [
+            1536,
+            2048
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Star_Fox_Awesome.jpg/500px-Star_Fox_Awesome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Star Fox Interface Textless.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Star_Fox_Interface_Textless.svg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Jean-Frédéric",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 457194453,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Star_Fox_Interface_Textless.svg/500px-Star_Fox_Interface_Textless.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q189784",
+      "year": 1993,
+      "title": "Doom",
+      "query": "intitle:\"Doom\"",
+      "results": [
+        {
+          "file": "Pentagram Hammer of Doom X Wuerzburg 2015 8.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Pentagram_Hammer_of_Doom_X_Wuerzburg_2015_8.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Denis Barthel",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1109478357,
+          "category_truncated": false,
+          "dimensions": [
+            5304,
+            7952
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Pentagram_Hammer_of_Doom_X_Wuerzburg_2015_8.jpg/500px-Pentagram_Hammer_of_Doom_X_Wuerzburg_2015_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Hammer of Doom X Würzburg Caronte 1.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hammer_of_Doom_X_W%C3%BCrzburg_Caronte_1.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Denis Barthel",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1291451967,
+          "category_truncated": false,
+          "dimensions": [
+            5304,
+            5739
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hammer_of_Doom_X_W%C3%BCrzburg_Caronte_1.jpg/500px-Hammer_of_Doom_X_W%C3%BCrzburg_Caronte_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Hammer of Doom X Würzburg My Dying Bride 7.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hammer_of_Doom_X_W%C3%BCrzburg_My_Dying_Bride_7.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Denis Barthel",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1196836115,
+          "category_truncated": false,
+          "dimensions": [
+            5026,
+            3350
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Hammer_of_Doom_X_W%C3%BCrzburg_My_Dying_Bride_7.jpg/500px-Hammer_of_Doom_X_W%C3%BCrzburg_My_Dying_Bride_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Hammer of Doom X Würzburg Candlemass 15.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hammer_of_Doom_X_W%C3%BCrzburg_Candlemass_15.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Denis Barthel",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1271925774,
+          "category_truncated": false,
+          "dimensions": [
+            6000,
+            4000
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Hammer_of_Doom_X_W%C3%BCrzburg_Candlemass_15.jpg/500px-Hammer_of_Doom_X_W%C3%BCrzburg_Candlemass_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Hammer of Doom X Würzburg Candlemass 11.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hammer_of_Doom_X_W%C3%BCrzburg_Candlemass_11.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Denis Barthel",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1175045139,
+          "category_truncated": false,
+          "dimensions": [
+            3681,
+            4436
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hammer_of_Doom_X_W%C3%BCrzburg_Candlemass_11.jpg/500px-Hammer_of_Doom_X_W%C3%BCrzburg_Candlemass_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Hammer of Doom X Würzburg Skepticism 9.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hammer_of_Doom_X_W%C3%BCrzburg_Skepticism_9.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Denis Barthel",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1291452205,
+          "category_truncated": false,
+          "dimensions": [
+            5722,
+            3815
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hammer_of_Doom_X_W%C3%BCrzburg_Skepticism_9.jpg/500px-Hammer_of_Doom_X_W%C3%BCrzburg_Skepticism_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Pentagram Hammer of Doom X Wuerzburg 2015 2.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Pentagram_Hammer_of_Doom_X_Wuerzburg_2015_2.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Denis Barthel",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1075716884,
+          "category_truncated": false,
+          "dimensions": [
+            7952,
+            5304
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Pentagram_Hammer_of_Doom_X_Wuerzburg_2015_2.jpg/500px-Pentagram_Hammer_of_Doom_X_Wuerzburg_2015_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Hammer of Doom X Würzburg Skepticism 7.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hammer_of_Doom_X_W%C3%BCrzburg_Skepticism_7.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Denis Barthel",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1291452200,
+          "category_truncated": false,
+          "dimensions": [
+            3828,
+            5742
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Hammer_of_Doom_X_W%C3%BCrzburg_Skepticism_7.jpg/500px-Hammer_of_Doom_X_W%C3%BCrzburg_Skepticism_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q6497116",
+      "year": 1993,
+      "title": "Myst",
+      "query": "intitle:\"Myst\"",
+      "results": [
+        {
+          "file": "Kristi Myst and Lizzy Borden.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kristi_Myst_and_Lizzy_Borden.jpg",
+          "license": "CC BY-SA 2.5",
+          "artist": "Photo from www.lukeisback.com",
+          "status": "permission_lead",
+          "flags": [],
+          "revision": 1299052489,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kristi_Myst_and_Lizzy_Borden.jpg/500px-Kristi_Myst_and_Lizzy_Borden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [
+            "Category:Items with VRTS permission confirmed"
+          ],
+          "review_required": true
+        },
+        {
+          "file": "Sandsjöbacka Naturreservat lub 2024-04-01 img21 Gunnes myst.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Sandsj%C3%B6backa_Naturreservat_lub_2024-04-01_img21_Gunnes_myst.jpg",
+          "license": "CC BY 4.0",
+          "artist": "Lukas Beck",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 968523922,
+          "category_truncated": false,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Sandsj%C3%B6backa_Naturreservat_lub_2024-04-01_img21_Gunnes_myst.jpg/500px-Sandsj%C3%B6backa_Naturreservat_lub_2024-04-01_img21_Gunnes_myst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Myst logo.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Myst_logo.png",
+          "license": "Public domain",
+          "artist": "Cyan Worlds",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1126247668,
+          "category_truncated": false,
+          "dimensions": [
+            267,
+            74
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/90/Myst_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Wpvg wp myst.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Wpvg_wp_myst.svg",
+          "license": "CC BY-SA 3.0",
+          "artist": "SharkD",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1268264988,
+          "category_truncated": false,
+          "dimensions": [
+            12,
+            54
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wpvg_wp_myst.svg/500px-Wpvg_wp_myst.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Myst Oakland Freights Graffiti Art (3152712216).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Myst_Oakland_Freights_Graffiti_Art_(3152712216).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "A Syn from California",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1159078949,
+          "category_truncated": false,
+          "dimensions": [
+            1632,
+            1224
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Myst_Oakland_Freights_Graffiti_Art_%283152712216%29.jpg/500px-Myst_Oakland_Freights_Graffiti_Art_%283152712216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Sandsjöbacka Naturreservat lub 2024-04-01 img18 Gunnes myst.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Sandsj%C3%B6backa_Naturreservat_lub_2024-04-01_img18_Gunnes_myst.jpg",
+          "license": "CC BY 4.0",
+          "artist": "Lukas Beck",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1202963079,
+          "category_truncated": false,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sandsj%C3%B6backa_Naturreservat_lub_2024-04-01_img18_Gunnes_myst.jpg/500px-Sandsj%C3%B6backa_Naturreservat_lub_2024-04-01_img18_Gunnes_myst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Heuchera Amethyst Myst 0zz.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Heuchera_Amethyst_Myst_0zz.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Photo by David J. Stang",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 967648782,
+          "category_truncated": false,
+          "dimensions": [
+            3504,
+            2336
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Heuchera_Amethyst_Myst_0zz.jpg/500px-Heuchera_Amethyst_Myst_0zz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Kristi Myst Jessica Darlin 2.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kristi_Myst_Jessica_Darlin_2.jpg",
+          "license": "CC BY-SA 2.5",
+          "artist": "Lukeford.com ( permission here )",
+          "status": "permission_lead",
+          "flags": [],
+          "revision": 1299048241,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kristi_Myst_Jessica_Darlin_2.jpg/500px-Kristi_Myst_Jessica_Darlin_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [
+            "Category:Items with VRTS permission confirmed"
+          ],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q843486",
+      "year": 1993,
+      "title": "Mortal Kombat II",
+      "query": "intitle:\"Mortal Kombat II\"",
+      "results": [
+        {
+          "file": "Mortal Kombat II Official Trailer 2.webm",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mortal_Kombat_II_Official_Trailer_2.webm",
+          "license": "CC BY 4.0",
+          "artist": "Mortal Kombat",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1287265305,
+          "category_truncated": false,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mortal_Kombat_II_Official_Trailer_2.webm/500px-Mortal_Kombat_II_Official_Trailer_2.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Martyn Ford at the 2025 NYCC Mortal Kombat II Panel (cropped).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Martyn_Ford_at_the_2025_NYCC_Mortal_Kombat_II_Panel_(cropped).jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Vbrunophotog",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1254553136,
+          "category_truncated": false,
+          "dimensions": [
+            1605,
+            2140
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Martyn_Ford_at_the_2025_NYCC_Mortal_Kombat_II_Panel_%28cropped%29.jpg/500px-Martyn_Ford_at_the_2025_NYCC_Mortal_Kombat_II_Panel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Tati Gabrielle at the 2025 NYCC Mortal Kombat II Panel (cropped).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Tati_Gabrielle_at_the_2025_NYCC_Mortal_Kombat_II_Panel_(cropped).jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Vbrunophotog",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1224838676,
+          "category_truncated": false,
+          "dimensions": [
+            1155,
+            1636
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tati_Gabrielle_at_the_2025_NYCC_Mortal_Kombat_II_Panel_%28cropped%29.jpg/500px-Tati_Gabrielle_at_the_2025_NYCC_Mortal_Kombat_II_Panel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Ed Boon at the 2025 NYCC Mortal Kombat II Panel.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Boon_at_the_2025_NYCC_Mortal_Kombat_II_Panel.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Vbrunophotog",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1224944346,
+          "category_truncated": false,
+          "dimensions": [
+            4580,
+            4160
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ed_Boon_at_the_2025_NYCC_Mortal_Kombat_II_Panel.jpg/500px-Ed_Boon_at_the_2025_NYCC_Mortal_Kombat_II_Panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Jax as depicted in Mortal Kombat II (2026 film) (cropped).png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Jax_as_depicted_in_Mortal_Kombat_II_(2026_film)_(cropped).png",
+          "license": "CC BY 3.0",
+          "artist": "Mortal Kombat",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free works"
+          ],
+          "revision": 1285789101,
+          "category_truncated": false,
+          "dimensions": [
+            684,
+            721
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Jax_as_depicted_in_Mortal_Kombat_II_%282026_film%29_%28cropped%29.png/500px-Jax_as_depicted_in_Mortal_Kombat_II_%282026_film%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mortal Kombat II Official Red Band Trailer.webm",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mortal_Kombat_II_Official_Red_Band_Trailer.webm",
+          "license": "CC BY 3.0",
+          "artist": "Mortal Kombat",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free works",
+            "Category:License review needed (video)"
+          ],
+          "revision": 1255299284,
+          "category_truncated": false,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mortal_Kombat_II_Official_Red_Band_Trailer.webm/500px-Mortal_Kombat_II_Official_Red_Band_Trailer.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Sonya Blade as depicted in Mortal Kombat II (2026 film).png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Sonya_Blade_as_depicted_in_Mortal_Kombat_II_(2026_film).png",
+          "license": "CC BY 3.0",
+          "artist": "Mortal Kombat",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free works"
+          ],
+          "revision": 1265809583,
+          "category_truncated": false,
+          "dimensions": [
+            1920,
+            800
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Sonya_Blade_as_depicted_in_Mortal_Kombat_II_%282026_film%29.png/500px-Sonya_Blade_as_depicted_in_Mortal_Kombat_II_%282026_film%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Johnny Cage as depicted in Mortal Kombat II (2026 film) (cropped).png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Johnny_Cage_as_depicted_in_Mortal_Kombat_II_(2026_film)_(cropped).png",
+          "license": "CC BY 3.0",
+          "artist": "Mortal Kombat",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free works"
+          ],
+          "revision": 1257746398,
+          "category_truncated": false,
+          "dimensions": [
+            831,
+            800
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Johnny_Cage_as_depicted_in_Mortal_Kombat_II_%282026_film%29_%28cropped%29.png/500px-Johnny_Cage_as_depicted_in_Mortal_Kombat_II_%282026_film%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q1142893",
+      "year": 1994,
+      "title": "Tekken",
+      "query": "intitle:\"Tekken\"",
+      "results": [
+        {
+          "file": "Tekken cosplay models at E3 2012 (7350567214).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Tekken_cosplay_models_at_E3_2012_(7350567214).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Sergey Galyonkin from Raleigh, USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1147736145,
+          "category_truncated": false,
+          "dimensions": [
+            2132,
+            3670
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Tekken_cosplay_models_at_E3_2012_%287350567214%29.jpg/500px-Tekken_cosplay_models_at_E3_2012_%287350567214%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Tekken series logo.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Tekken_series_logo.svg",
+          "license": "Public domain",
+          "artist": "Bandai Namco Studios , Bandai Namco Holdings .",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1309636349,
+          "category_truncated": false,
+          "dimensions": [
+            512,
+            67
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tekken_series_logo.svg/500px-Tekken_series_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Street Fighter x TEKKEN fake logo.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Street_Fighter_x_TEKKEN_fake_logo.png",
+          "license": "Public domain",
+          "artist": "Capcom , Namco Bandai",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1252442536,
+          "category_truncated": false,
+          "dimensions": [
+            626,
+            642
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Street_Fighter_x_TEKKEN_fake_logo.png/500px-Street_Fighter_x_TEKKEN_fake_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "BEST of EVO 2017 - TEKKEN 7 - RECAP.webm",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:BEST_of_EVO_2017_-_TEKKEN_7_-_RECAP.webm",
+          "license": "CC BY 3.0",
+          "artist": "Bandai Namco Entertainment America",
+          "status": "blocked_review",
+          "flags": [
+            "Category:License review needed (video)"
+          ],
+          "revision": 1071830845,
+          "category_truncated": false,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/BEST_of_EVO_2017_-_TEKKEN_7_-_RECAP.webm/500px-BEST_of_EVO_2017_-_TEKKEN_7_-_RECAP.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "I think I found Hwoarang's Tekken 3 background stage. (16127222644).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:I_think_I_found_Hwoarang%27s_Tekken_3_background_stage._(16127222644).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Johnny Silvercloud",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1141243765,
+          "category_truncated": false,
+          "dimensions": [
+            5493,
+            3090
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/I_think_I_found_Hwoarang%27s_Tekken_3_background_stage._%2816127222644%29.jpg/500px-I_think_I_found_Hwoarang%27s_Tekken_3_background_stage._%2816127222644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "San Diego Comic-Con 2012 - Tekken Cosplay (7585201770).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:San_Diego_Comic-Con_2012_-_Tekken_Cosplay_(7585201770).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "William Tung from USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1169406429,
+          "category_truncated": false,
+          "dimensions": [
+            3264,
+            2448
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/San_Diego_Comic-Con_2012_-_Tekken_Cosplay_%287585201770%29.jpg/500px-San_Diego_Comic-Con_2012_-_Tekken_Cosplay_%287585201770%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "E3 Expo 2012 - Tekken Tag Tournament Savini (7640966010).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:E3_Expo_2012_-_Tekken_Tag_Tournament_Savini_(7640966010).jpg",
+          "license": "CC BY 2.0",
+          "artist": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1309172017,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/E3_Expo_2012_-_Tekken_Tag_Tournament_Savini_%287640966010%29.jpg/500px-E3_Expo_2012_-_Tekken_Tag_Tournament_Savini_%287640966010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "E3 Expo 2012 - Tekken Tag Tournament Savini.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:E3_Expo_2012_-_Tekken_Tag_Tournament_Savini.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Pop Culture Geek",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1290949884,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/E3_Expo_2012_-_Tekken_Tag_Tournament_Savini.jpg/500px-E3_Expo_2012_-_Tekken_Tag_Tournament_Savini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q1194825",
+      "year": 1994,
+      "title": "Super Metroid",
+      "query": "intitle:\"Super Metroid\"",
+      "results": [
+        {
+          "file": "Super Metroid See You Next Mission End Screen.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Metroid_See_You_Next_Mission_End_Screen.png",
+          "license": "CC BY-SA 2.0",
+          "artist": "kevin",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1029006702,
+          "category_truncated": false,
+          "dimensions": [
+            1034,
+            803
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Super_Metroid_See_You_Next_Mission_End_Screen.png/500px-Super_Metroid_See_You_Next_Mission_End_Screen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Steve Russell watching Super Metroid.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Steve_Russell_watching_Super_Metroid.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "vonguard",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1264501947,
+          "category_truncated": false,
+          "dimensions": [
+            2256,
+            1496
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Steve_Russell_watching_Super_Metroid.jpg/500px-Steve_Russell_watching_Super_Metroid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super-Metroid-Logo.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super-Metroid-Logo.png",
+          "license": "Public domain",
+          "artist": "Nintendo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1114681020,
+          "category_truncated": false,
+          "dimensions": [
+            774,
+            327
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Super-Metroid-Logo.png/500px-Super-Metroid-Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q518987",
+      "year": 1994,
+      "title": "Donkey Kong Country",
+      "query": "intitle:\"Donkey Kong Country\"",
+      "results": [
+        {
+          "file": "Donkey Kong Country 3 - Dixie Kong's Double Trouble! Logo.webp",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_Country_3_-_Dixie_Kong%27s_Double_Trouble!_Logo.webp",
+          "license": "Public domain",
+          "artist": "Rare/ Nintendo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1085076700,
+          "category_truncated": false,
+          "dimensions": [
+            1200,
+            865
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Donkey_Kong_Country_3_-_Dixie_Kong%27s_Double_Trouble%21_Logo.webp/500px-Donkey_Kong_Country_3_-_Dixie_Kong%27s_Double_Trouble%21_Logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Donkey kong country 2 logo.webp",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Donkey_kong_country_2_logo.webp",
+          "license": "Public domain",
+          "artist": "Nintendo / Rare",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1049760731,
+          "category_truncated": false,
+          "dimensions": [
+            1000,
+            563
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Donkey_kong_country_2_logo.webp/500px-Donkey_kong_country_2_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Donkey Kong Country Logo.webp",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_Country_Logo.webp",
+          "license": "Public domain",
+          "artist": "Nintendo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1280242912,
+          "category_truncated": false,
+          "dimensions": [
+            4500,
+            2325
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Donkey_Kong_Country_Logo.webp/500px-Donkey_Kong_Country_Logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Entrance to Donkey Kong Country.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Donkey_Kong_Country.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Avatar5991",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1230956985,
+          "category_truncated": false,
+          "dimensions": [
+            3024,
+            4032
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Entrance_to_Donkey_Kong_Country.jpg/500px-Entrance_to_Donkey_Kong_Country.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Donkey Kong Country 2 - Diddy's Kong Quest Logo.webp",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_Country_2_-_Diddy%27s_Kong_Quest_Logo.webp",
+          "license": "Public domain",
+          "artist": "Nintendo / Rare",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1090106347,
+          "category_truncated": false,
+          "dimensions": [
+            2437,
+            2123
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Donkey_Kong_Country_2_-_Diddy%27s_Kong_Quest_Logo.webp/500px-Donkey_Kong_Country_2_-_Diddy%27s_Kong_Quest_Logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "GDC Conference with Donkey Kong Country Returns staff.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:GDC_Conference_with_Donkey_Kong_Country_Returns_staff.jpg",
+          "license": "CC BY 2.0",
+          "artist": "The Photo Group",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1140359142,
+          "category_truncated": false,
+          "dimensions": [
+            4256,
+            2832
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/GDC_Conference_with_Donkey_Kong_Country_Returns_staff.jpg/500px-GDC_Conference_with_Donkey_Kong_Country_Returns_staff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Donkey Kong Country - Team SuperPlayLive - Mang'Azur 2014 - P1830506.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_Country_-_Team_SuperPlayLive_-_Mang%27Azur_2014_-_P1830506.JPG",
+          "license": "CC BY-SA 3.0",
+          "artist": "Yves Tennevin",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1211215828,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            3456
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Donkey_Kong_Country_-_Team_SuperPlayLive_-_Mang%27Azur_2014_-_P1830506.JPG/500px-Donkey_Kong_Country_-_Team_SuperPlayLive_-_Mang%27Azur_2014_-_P1830506.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Donkey Kong Country - Team SuperPlayLive - Mang'Azur 2014 - P1830511.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_Country_-_Team_SuperPlayLive_-_Mang%27Azur_2014_-_P1830511.JPG",
+          "license": "CC BY-SA 3.0",
+          "artist": "Yves Tennevin",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1211216443,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            3456
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Donkey_Kong_Country_-_Team_SuperPlayLive_-_Mang%27Azur_2014_-_P1830511.JPG/500px-Donkey_Kong_Country_-_Team_SuperPlayLive_-_Mang%27Azur_2014_-_P1830511.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q535940",
+      "year": 1994,
+      "title": "Final Fantasy VI",
+      "query": "intitle:\"Final Fantasy VI\"",
+      "results": [
+        {
+          "file": "Final Fantasy VI Battle Interface.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_Battle_Interface.svg",
+          "license": "CC0",
+          "artist": "Anidae",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1098875446,
+          "category_truncated": false,
+          "dimensions": [
+            549,
+            144
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Final_Fantasy_VI_Battle_Interface.svg/500px-Final_Fantasy_VI_Battle_Interface.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Final Fantasy VI cosplay by Tántalus Cosplay 06.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_06.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Ivanhercaz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1219209311,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            3072
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_06.jpg/500px-Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Final Fantasy VI World of Ruin 01.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_World_of_Ruin_01.svg",
+          "license": "CC0",
+          "artist": "Anidae",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1108093170,
+          "category_truncated": false,
+          "dimensions": [
+            1455,
+            1397
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Final_Fantasy_VI_World_of_Ruin_01.svg/500px-Final_Fantasy_VI_World_of_Ruin_01.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Final Fantasy VI cosplay by Tántalus Cosplay 02.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Ivanhercaz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1152674320,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            3072
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_02.jpg/500px-Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Final Fantasy VI cosplay by Tántalus Cosplay 18.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_18.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Ivanhercaz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1252837623,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            3072
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_18.jpg/500px-Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Final Fantasy VI cosplay by Tántalus Cosplay 05.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_05.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Ivanhercaz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1252837553,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            3072
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_05.jpg/500px-Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Final Fantasy VI cosplay by Tántalus Cosplay 11.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_11.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Ivanhercaz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1252837590,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            3072
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_11.jpg/500px-Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Final Fantasy VI cosplay by Tántalus Cosplay 01.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Ivanhercaz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1252837540,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            3072
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_01.jpg/500px-Final_Fantasy_VI_cosplay_by_T%C3%A1ntalus_Cosplay_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "permission_categories": [],
           "review_required": true
         }

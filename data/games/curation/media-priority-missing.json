@@ -2023,20 +2023,6 @@
   },
   {
     "year": 1980,
-    "id": "Q173626",
-    "title": "Pac-Man",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q173626",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Pac-Man_gameplay_(1x_pixel-perfect_recreation).png"
-    ]
-  },
-  {
-    "year": 1980,
     "id": "Q379915",
     "title": "Adventure",
     "role": "fixed",
@@ -2160,20 +2146,6 @@
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Dig_Dug_(Taizo_Hori)_and_Pooka_characters.png",
       "https://commons.wikimedia.org/wiki/File:Dig_Dug-Logo-o.svg"
-    ]
-  },
-  {
-    "year": 1982,
-    "id": "Q2141683",
-    "title": "Ms. Pac-Man",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/ms-pac-man",
-    "steam": "https://store.steampowered.com/app/403410",
-    "reference": "https://www.wikidata.org/wiki/Q2141683",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Ms._Pac-Man_gameplay_Screenshot.png"
     ]
   },
   {

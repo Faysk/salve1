@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-11",
-  "fixed_targets": 238,
-  "with_historical_publisher": 229,
+  "fixed_targets": 236,
+  "with_historical_publisher": 227,
   "without_historical_publisher": [
     "Q286205",
     "M1503",
@@ -868,49 +868,6 @@
       "status": "research_lead"
     },
     {
-      "publisher_id": "Q149947",
-      "publisher": "Midway Games",
-      "titles": [
-        {
-          "id": "Q150294",
-          "year": 1992,
-          "title": "Mortal Kombat"
-        },
-        {
-          "id": "Q6497116",
-          "year": 1993,
-          "title": "Myst"
-        },
-        {
-          "id": "Q217423",
-          "year": 1996,
-          "title": "Quake"
-        },
-        {
-          "id": "Q173626",
-          "year": 1980,
-          "title": "Pac-Man"
-        },
-        {
-          "id": "Q1043534",
-          "year": 1981,
-          "title": "Galaga"
-        },
-        {
-          "id": "Q2141683",
-          "year": 1982,
-          "title": "Ms. Pac-Man"
-        },
-        {
-          "id": "Q1788165",
-          "year": 1983,
-          "title": "Spy Hunter"
-        }
-      ],
-      "count": 7,
-      "status": "research_lead"
-    },
-    {
       "publisher_id": "Q13409231",
       "publisher": "Atari, Inc.",
       "titles": [
@@ -1096,23 +1053,23 @@
       "status": "research_lead"
     },
     {
-      "publisher_id": "Q309996",
-      "publisher": "Namco",
+      "publisher_id": "Q149947",
+      "publisher": "Midway Games",
       "titles": [
         {
-          "id": "Q1142893",
-          "year": 1994,
-          "title": "Tekken"
+          "id": "Q150294",
+          "year": 1992,
+          "title": "Mortal Kombat"
         },
         {
-          "id": "Q4267401",
-          "year": 2015,
-          "title": "The Witcher 3: Wild Hunt"
+          "id": "Q6497116",
+          "year": 1993,
+          "title": "Myst"
         },
         {
-          "id": "Q173626",
-          "year": 1980,
-          "title": "Pac-Man"
+          "id": "Q217423",
+          "year": 1996,
+          "title": "Quake"
         },
         {
           "id": "Q1043534",
@@ -1120,9 +1077,9 @@
           "title": "Galaga"
         },
         {
-          "id": "Q204105",
-          "year": 1982,
-          "title": "Dig Dug"
+          "id": "Q1788165",
+          "year": 1983,
+          "title": "Spy Hunter"
         }
       ],
       "count": 5,
@@ -1296,6 +1253,34 @@
           "id": "Q64826862",
           "year": 2022,
           "title": "Elden Ring"
+        }
+      ],
+      "count": 4,
+      "status": "research_lead"
+    },
+    {
+      "publisher_id": "Q309996",
+      "publisher": "Namco",
+      "titles": [
+        {
+          "id": "Q1142893",
+          "year": 1994,
+          "title": "Tekken"
+        },
+        {
+          "id": "Q4267401",
+          "year": 2015,
+          "title": "The Witcher 3: Wild Hunt"
+        },
+        {
+          "id": "Q1043534",
+          "year": 1981,
+          "title": "Galaga"
+        },
+        {
+          "id": "Q204105",
+          "year": 1982,
+          "title": "Dig Dug"
         }
       ],
       "count": 4,
@@ -5169,25 +5154,6 @@
       "rights_status": "needs_current_rightsholder"
     },
     {
-      "id": "Q173626",
-      "year": 1980,
-      "title": "Pac-Man",
-      "current_visual": "none",
-      "igdb": "",
-      "steam": "",
-      "historical_publishers": [
-        {
-          "id": "Q149947",
-          "name": "Midway Games"
-        },
-        {
-          "id": "Q309996",
-          "name": "Namco"
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
       "id": "Q379915",
       "year": 1980,
       "title": "Adventure",
@@ -5322,21 +5288,6 @@
         {
           "id": "Q309996",
           "name": "Namco"
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
-      "id": "Q2141683",
-      "year": 1982,
-      "title": "Ms. Pac-Man",
-      "current_visual": "none",
-      "igdb": "https://www.igdb.com/games/ms-pac-man",
-      "steam": "https://store.steampowered.com/app/403410",
-      "historical_publishers": [
-        {
-          "id": "Q149947",
-          "name": "Midway Games"
         }
       ],
       "rights_status": "needs_current_rightsholder"

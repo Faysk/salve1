@@ -4,7 +4,7 @@
     "shortlist": 811,
     "deferred": 70,
     "fixed_proposals": 252,
-    "with_preview_media": 39,
+    "with_preview_media": 41,
     "years_with_minimum": 54,
     "years_with_target": 52
   },
@@ -88,7 +88,7 @@
       "missing_fixed_nominations": 1,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 3
+      "with_preview_media": 4
     },
     "1981": {
       "proposed_fixed": 5,
@@ -106,7 +106,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "1983": {
       "proposed_fixed": 5,
