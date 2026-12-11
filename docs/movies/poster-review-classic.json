@@ -1,0 +1,148 @@
+{
+  "status": "review_only",
+  "source": "Wikimedia Commons",
+  "retrieval": "2026-12-10",
+  "responseSHA256": "370cab45161e8aa5ddd349262b8433ca89ae3f34bae688a5a9501b9e950d2e75",
+  "records": [
+    {
+      "title": "File:The Sheik Poster 1921.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Sheik_Poster_1921.jpg",
+      "sha1": "3481f54c4a8e9229a0ef5232652eff31adf03490",
+      "width": 260,
+      "height": 396,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Four Horsemen of the Apocalypse Poster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Four_Horsemen_of_the_Apocalypse_Poster.jpg",
+      "sha1": "06ae2b7668580b82b06384d99c8870c8819ac7b2",
+      "width": 580,
+      "height": 858,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Poster - Gone With the Wind 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Poster_-_Gone_With_the_Wind_01.jpg",
+      "sha1": "a22f0617667015c7466ed466a21e1d3e3fa77055",
+      "width": 1299,
+      "height": 2000,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Poster - Women, The 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Poster_-_Women,_The_01.jpg",
+      "sha1": "63c631c21cc88a7efb552325e8b2f3f0ec87a7cd",
+      "width": 2164,
+      "height": 3250,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Orphans of the Storm 1921 poster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_1921_poster.jpg",
+      "sha1": "475f7bbcdb80805c1752cbf0d1eccdeba19ccd23",
+      "width": 500,
+      "height": 688,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Of Mice and Men poster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Of_Mice_and_Men_poster.jpg",
+      "sha1": "842c7f9b18bde42de7525882c23bf2ec7c4193f0",
+      "width": 1370,
+      "height": 2048,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Tol'able David-Poster.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Tol%27able_David-Poster.JPG",
+      "sha1": "78a0bb8ef5c97c4bdeae6fd8ce43f6b0f2af4f60",
+      "width": 1000,
+      "height": 1488,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Stagecoach (1939 poster).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Stagecoach_(1939_poster).jpg",
+      "sha1": "925ba038749fdc4ec6c38a6b5a5233d3fe1ce86e",
+      "width": 1970,
+      "height": 2937,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Wuthering Heights (1939 poster).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuthering_Heights_(1939_poster).jpg",
+      "sha1": "c242b16efba7688d4b9322b0ccf0b3d150bb8b04",
+      "width": 1958,
+      "height": 2929,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Ninotchka (1939 poster - Style D).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ninotchka_(1939_poster_-_Style_D).jpg",
+      "sha1": "25aaa3ed4e1c0c9e9fc707e0a1f23ce9eb62771f",
+      "width": 1946,
+      "height": 2933,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Gunga Din (1938 poster).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gunga_Din_(1938_poster).jpg",
+      "sha1": "10ad434bc441ed9c222c2df10abc6d2dd8b7ba9d",
+      "width": 1973,
+      "height": 2934,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:The Kid (1921) poster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Kid_(1921)_poster.jpg",
+      "sha1": "a01fba7b5ec302a8b7e528fa3a02c56d715dbfcc",
+      "width": 1991,
+      "height": 2939,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Les Trois Lumières - 1922 poster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Les_Trois_Lumi%C3%A8res_-_1922_poster.jpg",
+      "sha1": "2e03d3d9085cfd1ffa20a4b0c50fd5be66c932fb",
+      "width": 1479,
+      "height": 1083,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    },
+    {
+      "title": "File:Rules of the Game (1939) - US rerelease poster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rules_of_the_Game_(1939)_-_US_rerelease_poster.jpg",
+      "sha1": "99c2749f5127ba36dc64de82be69acef13982083",
+      "width": 1968,
+      "height": 2916,
+      "license": "Public domain",
+      "copyrighted": "False",
+      "approvedForPublic": false
+    }
+  ]
+}
