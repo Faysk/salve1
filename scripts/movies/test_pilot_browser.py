@@ -78,7 +78,7 @@ def main():
                     card=page.locator(".movie").filter(has=page.get_by_role("button",name="Salvar "+title,exact=True))
                     assert card.locator(".art").get_attribute("data-genre")==genre
                     assert card.locator(".genre-motif").count()==1
-                    assert page.locator("#soundCount").inner_text().startswith("1 trilhas")
+                    assert page.locator("#soundCount").inner_text().startswith("1 trilha ")
                     card.get_by_role("button",name="Ouvir trilha de "+title,exact=True).click()
                     assert page.locator("#soundFrame iframe").get_attribute("src")=="https://www.youtube-nocookie.com/embed/"+video
                     page.keyboard.press("Escape")
