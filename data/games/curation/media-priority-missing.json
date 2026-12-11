@@ -2023,21 +2023,6 @@
   },
   {
     "year": 1980,
-    "id": "Q1192794",
-    "title": "Missile Command",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/missile-command",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q1192794",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Missile_Command.jpg",
-      "https://commons.wikimedia.org/wiki/File:Missile-command-logo.png"
-    ]
-  },
-  {
-    "year": 1980,
     "id": "Q173626",
     "title": "Pac-Man",
     "role": "fixed",
@@ -2063,20 +2048,6 @@
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Easter_Egg_on_Atari_(Jakks_Pacific)_Port.jpg",
       "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Protagonist_-_Correct_Sword.png"
-    ]
-  },
-  {
-    "year": 1980,
-    "id": "Q55616",
-    "title": "Battlezone",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/battlezone--1",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q55616",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_205.JPG"
     ]
   },
   {
@@ -2405,20 +2376,6 @@
     "reference": "https://www.wikidata.org/wiki/Q1043375",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Castlevania_logo_original.svg"
-    ]
-  },
-  {
-    "year": 1986,
-    "id": "Q1142287",
-    "title": "Out Run",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/outrun",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q1142287",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Outrun-sit-down-cabinet.jpg"
     ]
   },
   {

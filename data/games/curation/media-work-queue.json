@@ -128,6 +128,43 @@
     "status": "approved_preview"
   },
   {
+    "year": 1980,
+    "id": "Q1192794",
+    "title": "Missile Command",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1192794",
+    "igdb": "https://www.igdb.com/games/missile-command",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Missile_Command.jpg",
+      "https://commons.wikimedia.org/wiki/File:Missile-command-logo.png"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Missile_Command.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1980,
+    "id": "Q55616",
+    "title": "Battlezone",
+    "priority": "P0",
+    "nomination_order": 2,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q55616",
+    "igdb": "https://www.igdb.com/games/battlezone--1",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_205.JPG"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_205.JPG",
+    "status": "approved_preview"
+  },
+  {
     "year": 1981,
     "id": "Q12384",
     "title": "Donkey Kong",
@@ -216,6 +253,24 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros._Logo.svg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1986,
+    "id": "Q1142287",
+    "title": "Out Run",
+    "priority": "P0",
+    "nomination_order": 3,
+    "quality_score": 78.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1142287",
+    "igdb": "https://www.igdb.com/games/outrun",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Outrun-sit-down-cabinet.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Out_Run.jpg",
     "status": "approved_preview"
   },
   {
@@ -845,43 +900,6 @@
   },
   {
     "year": 1980,
-    "id": "Q1192794",
-    "title": "Missile Command",
-    "priority": "P0",
-    "nomination_order": 1,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1192794",
-    "igdb": "https://www.igdb.com/games/missile-command",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Missile_Command.jpg",
-      "https://commons.wikimedia.org/wiki/File:Missile-command-logo.png"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1980,
-    "id": "Q55616",
-    "title": "Battlezone",
-    "priority": "P0",
-    "nomination_order": 2,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q55616",
-    "igdb": "https://www.igdb.com/games/battlezone--1",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_205.JPG"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1980,
     "id": "Q379915",
     "title": "Adventure",
     "priority": "P0",
@@ -1152,24 +1170,6 @@
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_-_Golden_Catridge.jpg",
       "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1986,
-    "id": "Q1142287",
-    "title": "Out Run",
-    "priority": "P0",
-    "nomination_order": 3,
-    "quality_score": 78.0,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1142287",
-    "igdb": "https://www.igdb.com/games/outrun",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Outrun-sit-down-cabinet.jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,

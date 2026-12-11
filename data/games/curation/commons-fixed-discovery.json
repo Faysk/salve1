@@ -1,0 +1,978 @@
+{
+  "status": "discovery_only",
+  "updated_at": "2026-12-11T00:11:24.277359+00:00",
+  "targets": 12,
+  "unique_files": 48,
+  "associations": 48,
+  "new_associations": 44,
+  "records": [
+    {
+      "id": "Q1198491",
+      "year": 1990,
+      "title": "F-Zero",
+      "query": "intitle:\"F-Zero\"",
+      "results": [
+        {
+          "file": "F-ZERO AX メモリーカードへのダウンロード.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:F-ZERO_AX_%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%89%E3%81%B8%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89.png",
+          "license": "CC BY-SA 3.0",
+          "artist": "",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 895042560,
+          "category_truncated": false,
+          "dimensions": [
+            300,
+            250
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8c/F-ZERO_AX_%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%89%E3%81%B8%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "F-Zero AX deluxe cabinet.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:F-Zero_AX_deluxe_cabinet.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Segadatabase",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1053865348,
+          "category_truncated": false,
+          "dimensions": [
+            1024,
+            768
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/F-Zero_AX_deluxe_cabinet.jpg/500px-F-Zero_AX_deluxe_cabinet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "F-ZERO AX 新規ライセンスカード作成.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:F-ZERO_AX_%E6%96%B0%E8%A6%8F%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90.png",
+          "license": "CC BY-SA 3.0",
+          "artist": "",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1110330053,
+          "category_truncated": false,
+          "dimensions": [
+            300,
+            163
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/3b/F-ZERO_AX_%E6%96%B0%E8%A6%8F%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "F-Zero AX Cabinet 07-04-2026.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:F-Zero_AX_Cabinet_07-04-2026.jpg",
+          "license": "CC0",
+          "artist": "GuiltyGearFan37",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1298052988,
+          "category_truncated": false,
+          "dimensions": [
+            3024,
+            4032
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/F-Zero_AX_Cabinet_07-04-2026.jpg/500px-F-Zero_AX_Cabinet_07-04-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "F-Zero AX 2026-08-14.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:F-Zero_AX_2026-08-14.jpg",
+          "license": "CC0",
+          "artist": "GuiltyGearFan37",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1298052961,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            3456
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/F-Zero_AX_2026-08-14.jpg/500px-F-Zero_AX_2026-08-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "F-ZERO AX 開始時のデータ読込.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:F-ZERO_AX_%E9%96%8B%E5%A7%8B%E6%99%82%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E8%AA%AD%E8%BE%BC.png",
+          "license": "CC BY-SA 3.0",
+          "artist": "",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1238406001,
+          "category_truncated": false,
+          "dimensions": [
+            300,
+            250
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2d/F-ZERO_AX_%E9%96%8B%E5%A7%8B%E6%99%82%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E8%AA%AD%E8%BE%BC.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "F-ZERO AX ライセンスカードへの書込.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:F-ZERO_AX_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89%E3%81%B8%E3%81%AE%E6%9B%B8%E8%BE%BC.png",
+          "license": "CC BY-SA 3.0",
+          "artist": "",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 971759150,
+          "category_truncated": false,
+          "dimensions": [
+            300,
+            164
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/69/F-ZERO_AX_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89%E3%81%B8%E3%81%AE%E6%9B%B8%E8%BE%BC.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "F-zero pcb.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:F-zero_pcb.JPG",
+          "license": "CC BY-SA 4.0",
+          "artist": "Martravi",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1238409157,
+          "category_truncated": false,
+          "dimensions": [
+            4752,
+            3168
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/F-zero_pcb.JPG/500px-F-zero_pcb.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q150146",
+      "year": 1990,
+      "title": "Fire Emblem: Shadow Dragon and the Blade of Light",
+      "query": "intitle:\"Fire Emblem: Shadow Dragon and the Blade of Light\"",
+      "results": []
+    },
+    {
+      "id": "Q179247",
+      "year": 1990,
+      "title": "The Secret of Monkey Island",
+      "query": "intitle:\"The Secret of Monkey Island\"",
+      "results": []
+    },
+    {
+      "id": "Q2014874",
+      "year": 1990,
+      "title": "Mega Man 3",
+      "query": "intitle:\"Mega Man 3\"",
+      "results": []
+    },
+    {
+      "id": "Q853143",
+      "year": 1990,
+      "title": "Super Mario World",
+      "query": "intitle:\"Super Mario World\"",
+      "results": [
+        {
+          "file": "SFC Super Mario World cassette 20090828.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:SFC_Super_Mario_World_cassette_20090828.jpg",
+          "license": "Public domain",
+          "artist": "Y katsu 810",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1313874326,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/SFC_Super_Mario_World_cassette_20090828.jpg/500px-SFC_Super_Mario_World_cassette_20090828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super Mario World game logo.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_World_game_logo.svg",
+          "license": "Public domain",
+          "artist": "Arnaud.ramey , MicroCitron and JaffaCakeLover",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1301913523,
+          "category_truncated": false,
+          "dimensions": [
+            512,
+            154
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Super_Mario_World_game_logo.svg/500px-Super_Mario_World_game_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super Mario World game over screen.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_World_game_over_screen.png",
+          "license": "Public domain",
+          "artist": "Nintendo Entertainment Analysis & Development",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1272994240,
+          "category_truncated": false,
+          "dimensions": [
+            256,
+            224
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/87/Super_Mario_World_game_over_screen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super-mario-world-2013.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super-mario-world-2013.svg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Nintendo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1284240692,
+          "category_truncated": false,
+          "dimensions": [
+            2500,
+            706
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Super-mario-world-2013.svg/500px-Super-mario-world-2013.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super Mario World box logo.svg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_World_box_logo.svg",
+          "license": "Public domain",
+          "artist": "Arnaud Ramey",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1284240859,
+          "category_truncated": false,
+          "dimensions": [
+            512,
+            154
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Super_Mario_World_box_logo.svg/500px-Super_Mario_World_box_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "En-Super Mario World-Article.ogg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:En-Super_Mario_World-Article.ogg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Speaker: SimLibrarian Authors of the article",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1229006562,
+          "category_truncated": false,
+          "dimensions": [
+            0,
+            0
+          ],
+          "thumbnail": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super Mario World cassette on Super Nintendo Entertainment System 20080610.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_World_cassette_on_Super_Nintendo_Entertainment_System_20080610.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Dhscommtech",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1206115531,
+          "category_truncated": false,
+          "dimensions": [
+            3456,
+            2304
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Super_Mario_World_cassette_on_Super_Nintendo_Entertainment_System_20080610.jpg/500px-Super_Mario_World_cassette_on_Super_Nintendo_Entertainment_System_20080610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super Mario World 1-1.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_World_1-1.svg",
+          "license": "CC0",
+          "artist": "Mercury",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1306944725,
+          "category_truncated": false,
+          "dimensions": [
+            900,
+            200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Super_Mario_World_1-1.svg/500px-Super_Mario_World_1-1.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q1133204",
+      "year": 1991,
+      "title": "Street Fighter II",
+      "query": "intitle:\"Street Fighter II\"",
+      "results": [
+        {
+          "file": "Street Fighter II arcade-20061027.jpg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Street_Fighter_II_arcade-20061027.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Jonathan Sloan from Burnaby, Canada",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1246909392,
+          "category_truncated": false,
+          "dimensions": [
+            426,
+            640
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Street_Fighter_II_arcade-20061027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Street Fighter II arcade machine.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Street_Fighter_II_arcade_machine.jpg",
+          "license": "CC BY 2.0",
+          "artist": "John Turner",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1133188865,
+          "category_truncated": false,
+          "dimensions": [
+            3456,
+            4608
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Street_Fighter_II_arcade_machine.jpg/500px-Street_Fighter_II_arcade_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Arcade1up Space Invaders, Arcade1up Street Fighter II Arcade Games.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Arcade1up_Space_Invaders,_Arcade1up_Street_Fighter_II_Arcade_Games.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Tim Sheerman-Chase",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1062471479,
+          "category_truncated": false,
+          "dimensions": [
+            3456,
+            4608
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Arcade1up_Space_Invaders%2C_Arcade1up_Street_Fighter_II_Arcade_Games.jpg/500px-Arcade1up_Space_Invaders%2C_Arcade1up_Street_Fighter_II_Arcade_Games.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q257469",
+      "year": 1991,
+      "title": "Another World",
+      "query": "intitle:\"Another World\"",
+      "results": [
+        {
+          "file": "Hall Another World and Yet the Same 1607 Cornell CUL PJM 1009 01.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hall_Another_World_and_Yet_the_Same_1607_Cornell_CUL_PJM_1009_01.jpg",
+          "license": "Public domain",
+          "artist": "Hall, Joseph, 1574-1656",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1248109623,
+          "category_truncated": false,
+          "dimensions": [
+            6371,
+            6026
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Hall_Another_World_and_Yet_the_Same_1607_Cornell_CUL_PJM_1009_01.jpg/500px-Hall_Another_World_and_Yet_the_Same_1607_Cornell_CUL_PJM_1009_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "George Reinholt Victoria Wyndham Another World 1973 (Wyndham cropped).JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:George_Reinholt_Victoria_Wyndham_Another_World_1973_(Wyndham_cropped).JPG",
+          "license": "Public domain",
+          "artist": "NBC Television",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1271311733,
+          "category_truncated": false,
+          "dimensions": [
+            284,
+            378
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8f/George_Reinholt_Victoria_Wyndham_Another_World_1973_%28Wyndham_cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "John Getz Jeanne Lange Another World 1974.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:John_Getz_Jeanne_Lange_Another_World_1974.jpg",
+          "license": "Public domain",
+          "artist": "NBC Television",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1039733270,
+          "category_truncated": false,
+          "dimensions": [
+            561,
+            730
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/John_Getz_Jeanne_Lange_Another_World_1974.jpg/500px-John_Getz_Jeanne_Lange_Another_World_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Barbara Rodell Micki Grant Another World 1968.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Barbara_Rodell_Micki_Grant_Another_World_1968.JPG",
+          "license": "Public domain",
+          "artist": "NBC Television",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1272240303,
+          "category_truncated": false,
+          "dimensions": [
+            554,
+            744
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Barbara_Rodell_Micki_Grant_Another_World_1968.JPG/500px-Barbara_Rodell_Micki_Grant_Another_World_1968.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "The Thing From Another World (1951 poster).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Thing_From_Another_World_(1951_poster).jpg",
+          "license": "Public domain",
+          "artist": "Presumably a work-for-hire for the film's distributor, RKO Radio Pictures .",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1282937299,
+          "category_truncated": false,
+          "dimensions": [
+            1904,
+            2935
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Thing_From_Another_World_%281951_poster%29.jpg/500px-The_Thing_From_Another_World_%281951_poster%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Barbara Rodell Another World 1968 (cropped).JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Barbara_Rodell_Another_World_1968_(cropped).JPG",
+          "license": "Public domain",
+          "artist": "NBC Television",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1059004505,
+          "category_truncated": false,
+          "dimensions": [
+            249,
+            355
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Barbara_Rodell_Another_World_1968_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Leon Russom Toni Kalem Another World 1976.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Leon_Russom_Toni_Kalem_Another_World_1976.JPG",
+          "license": "Public domain",
+          "artist": "NBC Television",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1108392490,
+          "category_truncated": false,
+          "dimensions": [
+            469,
+            623
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Leon_Russom_Toni_Kalem_Another_World_1976.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Toni Kalem Another World 1976 (cropped).JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Toni_Kalem_Another_World_1976_(cropped).JPG",
+          "license": "Public domain",
+          "artist": "NBC Television",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1226996450,
+          "category_truncated": false,
+          "dimensions": [
+            210,
+            288
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/56/Toni_Kalem_Another_World_1976_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q370055",
+      "year": 1991,
+      "title": "The Legend of Zelda: A Link to the Past",
+      "query": "intitle:\"The Legend of Zelda: A Link to the Past\"",
+      "results": [
+        {
+          "file": "The Legend of Zelda A Link to the Past.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_A_Link_to_the_Past.png",
+          "license": "Public domain",
+          "artist": "Kigsz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1114679719,
+          "category_truncated": false,
+          "dimensions": [
+            484,
+            223
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/31/The_Legend_of_Zelda_A_Link_to_the_Past.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "The Legend of Zelda A Link to the Past and Four Swords.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_A_Link_to_the_Past_and_Four_Swords.png",
+          "license": "Public domain",
+          "artist": "Kigsz",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1114679688,
+          "category_truncated": false,
+          "dimensions": [
+            464,
+            276
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/94/The_Legend_of_Zelda_A_Link_to_the_Past_and_Four_Swords.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q37123",
+      "year": 1991,
+      "title": "Sonic the Hedgehog (Sega Genesis/Mega Drive)",
+      "query": "intitle:\"Sonic the Hedgehog (Sega Genesis/Mega Drive)\"",
+      "results": []
+    },
+    {
+      "id": "Q864177",
+      "year": 1991,
+      "title": "Lemmings",
+      "query": "intitle:\"Lemmings\"",
+      "results": [
+        {
+          "file": "'Lemmings' sculpture - detail (geograph 6299613).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:%27Lemmings%27_sculpture_-_detail_(geograph_6299613).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Graham Hogg",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1175937087,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%27Lemmings%27_sculpture_-_detail_%28geograph_6299613%29.jpg/500px-%27Lemmings%27_sculpture_-_detail_%28geograph_6299613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Lemmings väg Tallkrogen 2015a.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lemmings_v%C3%A4g_Tallkrogen_2015a.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Holger.Ellgaard",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1277880419,
+          "category_truncated": false,
+          "dimensions": [
+            3332,
+            1408
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Lemmings_v%C3%A4g_Tallkrogen_2015a.jpg/500px-Lemmings_v%C3%A4g_Tallkrogen_2015a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Grizzy and lemmings cartoon network logo (fanmade).png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Grizzy_and_lemmings_cartoon_network_logo_(fanmade).png",
+          "license": "Public domain",
+          "artist": "Grizzy and lemmings",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1285396961,
+          "category_truncated": false,
+          "dimensions": [
+            2573,
+            1540
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Grizzy_and_lemmings_cartoon_network_logo_%28fanmade%29.png/500px-Grizzy_and_lemmings_cartoon_network_logo_%28fanmade%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Nl-bruine lemmings.ogg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Nl-bruine_lemmings.ogg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Marcel coenders",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1104203746,
+          "category_truncated": false,
+          "dimensions": [
+            0,
+            0
+          ],
+          "thumbnail": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "De Lemmings - Frits Lambrechts 1 (cropped).png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:De_Lemmings_-_Frits_Lambrechts_1_(cropped).png",
+          "license": "CC BY-SA 3.0 nl",
+          "artist": "VARA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1169271666,
+          "category_truncated": false,
+          "dimensions": [
+            370,
+            398
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/39/De_Lemmings_-_Frits_Lambrechts_1_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Lemmings Prototype (8755200225).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lemmings_Prototype_(8755200225).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Schezar from New York City, USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1104990857,
+          "category_truncated": false,
+          "dimensions": [
+            2560,
+            1920
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Lemmings_Prototype_%288755200225%29.jpg/500px-Lemmings_Prototype_%288755200225%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "PSM V11 D421 Group of lemmings.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:PSM_V11_D421_Group_of_lemmings.jpg",
+          "license": "Public domain",
+          "artist": "Unknown author Unknown author",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 557135790,
+          "category_truncated": false,
+          "dimensions": [
+            1716,
+            1277
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/PSM_V11_D421_Group_of_lemmings.jpg/500px-PSM_V11_D421_Group_of_lemmings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Lemmings, one stopper one walker.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lemmings,_one_stopper_one_walker.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Andreas Gohr",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1124265409,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lemmings%2C_one_stopper_one_walker.jpg/500px-Lemmings%2C_one_stopper_one_walker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q1061560",
+      "year": 1992,
+      "title": "Super Mario Kart",
+      "query": "intitle:\"Super Mario Kart\"",
+      "results": [
+        {
+          "file": "Super Mario Kart sur Super Nintendo (16943702866).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_Kart_sur_Super_Nintendo_(16943702866).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Frédéric BISSON from Rouen, France",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1279912557,
+          "category_truncated": false,
+          "dimensions": [
+            2968,
+            4452
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Super_Mario_Kart_sur_Super_Nintendo_%2816943702866%29.jpg/500px-Super_Mario_Kart_sur_Super_Nintendo_%2816943702866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super-Mario-Kart-Logo.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super-Mario-Kart-Logo.png",
+          "license": "Public domain",
+          "artist": "Unknown author Unknown author",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1246105951,
+          "category_truncated": false,
+          "dimensions": [
+            1280,
+            400
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Super-Mario-Kart-Logo.png/500px-Super-Mario-Kart-Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super Mario Kart.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_Kart.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Christian Rosenberger",
+          "status": "permission_lead",
+          "flags": [],
+          "revision": 953067460,
+          "category_truncated": false,
+          "dimensions": [
+            952,
+            952
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Super_Mario_Kart.jpg/500px-Super_Mario_Kart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [
+            "Category:Items with VRTS permission confirmed"
+          ],
+          "review_required": true
+        }
+      ]
+    },
+    {
+      "id": "Q150294",
+      "year": 1992,
+      "title": "Mortal Kombat",
+      "query": "intitle:\"Mortal Kombat\"",
+      "results": [
+        {
+          "file": "Mortal Kombat 1 – Invasions Season 2 Trailer.webm",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mortal_Kombat_1_%E2%80%93_Invasions_Season_2_Trailer.webm",
+          "license": "CC BY 3.0",
+          "artist": "Mortal Kombat",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free Mortal Kombat works",
+            "Category:License review needed (video)"
+          ],
+          "revision": 1281238511,
+          "category_truncated": false,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Mortal_Kombat_1_%E2%80%93_Invasions_Season_2_Trailer.webm/500px-Mortal_Kombat_1_%E2%80%93_Invasions_Season_2_Trailer.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mortal Kombat 1 - Official Kombat Pack Roster Reveal Trailer.webm",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mortal_Kombat_1_-_Official_Kombat_Pack_Roster_Reveal_Trailer.webm",
+          "license": "CC BY 3.0",
+          "artist": "Mortal Kombat",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free Mortal Kombat works",
+            "Category:License review needed (video)"
+          ],
+          "revision": 1281237669,
+          "category_truncated": false,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mortal_Kombat_1_-_Official_Kombat_Pack_Roster_Reveal_Trailer.webm/500px-Mortal_Kombat_1_-_Official_Kombat_Pack_Roster_Reveal_Trailer.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "New Zealand, Wildfoods Festival in Hokitika, Cosplay of Mortal Kombat, March 2011.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:New_Zealand,_Wildfoods_Festival_in_Hokitika,_Cosplay_of_Mortal_Kombat,_March_2011.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Eli Duke",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1288122810,
+          "category_truncated": false,
+          "dimensions": [
+            4752,
+            3168
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/New_Zealand%2C_Wildfoods_Festival_in_Hokitika%2C_Cosplay_of_Mortal_Kombat%2C_March_2011.jpg/500px-New_Zealand%2C_Wildfoods_Festival_in_Hokitika%2C_Cosplay_of_Mortal_Kombat%2C_March_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Shang Tsung in Mortal Kombat 11.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Shang_Tsung_in_Mortal_Kombat_11.png",
+          "license": "CC BY 3.0",
+          "artist": "NetherRealm Studios (Developer), Warner Bros. Interactive Entertainment (Publisher)",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 919429023,
+          "category_truncated": false,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shang_Tsung_in_Mortal_Kombat_11.png/500px-Shang_Tsung_in_Mortal_Kombat_11.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mortal Kombat Legacy Kollection - Official Announce Trailer.webm",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mortal_Kombat_Legacy_Kollection_-_Official_Announce_Trailer.webm",
+          "license": "CC BY 3.0",
+          "artist": "Midway Games and Digital Eclipse",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free Mortal Kombat works",
+            "Category:License review needed (video)"
+          ],
+          "revision": 1281775639,
+          "category_truncated": false,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mortal_Kombat_Legacy_Kollection_-_Official_Announce_Trailer.webm/500px-Mortal_Kombat_Legacy_Kollection_-_Official_Announce_Trailer.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mortal Kombat II Official Trailer 2.webm",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mortal_Kombat_II_Official_Trailer_2.webm",
+          "license": "CC BY 4.0",
+          "artist": "Mortal Kombat",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1287265305,
+          "category_truncated": false,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mortal_Kombat_II_Official_Trailer_2.webm/500px-Mortal_Kombat_II_Official_Trailer_2.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Ed Boon at the 2025 NYCC Mortal Kombat II Panel.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Boon_at_the_2025_NYCC_Mortal_Kombat_II_Panel.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Vbrunophotog",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1224944346,
+          "category_truncated": false,
+          "dimensions": [
+            4580,
+            4160
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ed_Boon_at_the_2025_NYCC_Mortal_Kombat_II_Panel.jpg/500px-Ed_Boon_at_the_2025_NYCC_Mortal_Kombat_II_Panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Cosplay of Jade, Skarlet, and Kitana from Mortal Kombat at Tampa Bay ComicCon 2015.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Jade,_Skarlet,_and_Kitana_from_Mortal_Kombat_at_Tampa_Bay_ComicCon_2015.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Michel Curi",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1235059249,
+          "category_truncated": false,
+          "dimensions": [
+            2988,
+            5312
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Cosplay_of_Jade%2C_Skarlet%2C_and_Kitana_from_Mortal_Kombat_at_Tampa_Bay_ComicCon_2015.jpg/500px-Cosplay_of_Jade%2C_Skarlet%2C_and_Kitana_from_Mortal_Kombat_at_Tampa_Bay_ComicCon_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ]
+    }
+  ],
+  "note": "Filename search is not proof of game identity, edition, copyright clearance or image quality. All results require manual review; never compiled into public data."
+}

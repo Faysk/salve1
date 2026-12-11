@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-10",
-  "total": 71,
-  "ok": 71,
+  "total": 74,
+  "ok": 74,
   "requires_review": 0,
   "results": [
     {
@@ -41,6 +41,15 @@
       "height": 667
     },
     {
+      "id": "Q1142287",
+      "kind": "historical_image",
+      "status": "ok",
+      "bytes": 72796,
+      "sha256": "09759319ada13662f43b1b12bb8ab4d3794e7c63b277eac9cc4ad4bfd77d4dac",
+      "width": 500,
+      "height": 447
+    },
+    {
       "id": "Q1182593",
       "kind": "historical_image",
       "status": "ok",
@@ -57,6 +66,15 @@
       "sha256": "a5bb9f308f3098ff1e11011c9bcb1cb316141f50cd794c130e7e37c025070451",
       "width": 500,
       "height": 597
+    },
+    {
+      "id": "Q1192794",
+      "kind": "historical_image",
+      "status": "ok",
+      "bytes": 107410,
+      "sha256": "173cc206c00dfe6da74ff4034f957a2604d5c74b8ffcd1a2ec0945ffc401cf96",
+      "width": 500,
+      "height": 889
     },
     {
       "id": "Q1192945",
@@ -498,6 +516,15 @@
       "sha256": "a7cc9872286dde23daac04fbc7f86d2957ea384015bce446270519512b2f9b15",
       "width": 500,
       "height": 375
+    },
+    {
+      "id": "Q55616",
+      "kind": "historical_image",
+      "status": "ok",
+      "bytes": 148446,
+      "sha256": "00c394604054d8f8c341efadb83775e02d1023dcfa53228369b528b5b207d926",
+      "width": 500,
+      "height": 913
     },
     {
       "id": "Q57270",

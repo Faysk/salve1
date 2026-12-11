@@ -1,0 +1,42 @@
+{
+  "approved": [
+    {
+      "id": "Q1192794",
+      "year": 1980,
+      "title": "Missile Command",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Missile_Command.jpg",
+      "width": 500,
+      "height": 889,
+      "bytes": 107410
+    },
+    {
+      "id": "Q55616",
+      "year": 1980,
+      "title": "Battlezone",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_205.JPG",
+      "width": 500,
+      "height": 913,
+      "bytes": 148446
+    },
+    {
+      "id": "Q1142287",
+      "year": 1986,
+      "title": "Out Run",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Out_Run.jpg",
+      "width": 500,
+      "height": 447,
+      "bytes": 72796
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Galaga",
+      "source": "https://commons.wikimedia.org/wiki/File:Galaga.jpg",
+      "reason": "Only 207x338 original; below visual quality gate."
+    }
+  ],
+  "publisher_conditional": []
+}

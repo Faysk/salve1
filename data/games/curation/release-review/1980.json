@@ -44,7 +44,7 @@
       "flags": [
         "imprecise_date"
       ],
-      "preview_media": false,
+      "preview_media": true,
       "production_approved": false
     },
     {
@@ -65,7 +65,7 @@
       "flags": [
         "imprecise_date"
       ],
-      "preview_media": false,
+      "preview_media": true,
       "production_approved": false
     },
     {

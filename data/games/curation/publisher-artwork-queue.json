@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-11",
-  "fixed_targets": 241,
-  "with_historical_publisher": 232,
+  "fixed_targets": 238,
+  "with_historical_publisher": 229,
   "without_historical_publisher": [
     "Q286205",
     "M1503",
@@ -772,54 +772,6 @@
       "status": "research_lead"
     },
     {
-      "publisher_id": "Q13409231",
-      "publisher": "Atari, Inc.",
-      "titles": [
-        {
-          "id": "Q1192794",
-          "year": 1980,
-          "title": "Missile Command"
-        },
-        {
-          "id": "Q379915",
-          "year": 1980,
-          "title": "Adventure"
-        },
-        {
-          "id": "Q55616",
-          "year": 1980,
-          "title": "Battlezone"
-        },
-        {
-          "id": "Q1340846",
-          "year": 1981,
-          "title": "Tempest"
-        },
-        {
-          "id": "Q1341807",
-          "year": 1974,
-          "title": "Gran Trak 10"
-        },
-        {
-          "id": "Q177491",
-          "year": 1976,
-          "title": "Breakout"
-        },
-        {
-          "id": "Q55641905",
-          "year": 1978,
-          "title": "Super Breakout"
-        },
-        {
-          "id": "Q2590391",
-          "year": 1979,
-          "title": "Lunar Lander"
-        }
-      ],
-      "count": 8,
-      "status": "research_lead"
-    },
-    {
       "publisher_id": "Q193559",
       "publisher": "Valve Corporation",
       "titles": [
@@ -959,6 +911,44 @@
       "status": "research_lead"
     },
     {
+      "publisher_id": "Q13409231",
+      "publisher": "Atari, Inc.",
+      "titles": [
+        {
+          "id": "Q379915",
+          "year": 1980,
+          "title": "Adventure"
+        },
+        {
+          "id": "Q1340846",
+          "year": 1981,
+          "title": "Tempest"
+        },
+        {
+          "id": "Q1341807",
+          "year": 1974,
+          "title": "Gran Trak 10"
+        },
+        {
+          "id": "Q177491",
+          "year": 1976,
+          "title": "Breakout"
+        },
+        {
+          "id": "Q55641905",
+          "year": 1978,
+          "title": "Super Breakout"
+        },
+        {
+          "id": "Q2590391",
+          "year": 1979,
+          "title": "Lunar Lander"
+        }
+      ],
+      "count": 6,
+      "status": "research_lead"
+    },
+    {
       "publisher_id": "Q178824",
       "publisher": "Blizzard Entertainment",
       "titles": [
@@ -991,44 +981,6 @@
           "id": "Q18515944",
           "year": 2016,
           "title": "Overwatch"
-        }
-      ],
-      "count": 6,
-      "status": "research_lead"
-    },
-    {
-      "publisher_id": "Q122741",
-      "publisher": "Sega",
-      "titles": [
-        {
-          "id": "Q37123",
-          "year": 1991,
-          "title": "Sonic the Hedgehog (Sega Genesis/Mega Drive)"
-        },
-        {
-          "id": "Q35627",
-          "year": 1992,
-          "title": "Sonic the Hedgehog 2"
-        },
-        {
-          "id": "Q189784",
-          "year": 1993,
-          "title": "Doom"
-        },
-        {
-          "id": "Q217423",
-          "year": 1996,
-          "title": "Quake"
-        },
-        {
-          "id": "Q1142287",
-          "year": 1986,
-          "title": "Out Run"
-        },
-        {
-          "id": "Q1592239",
-          "year": 1979,
-          "title": "Head On"
         }
       ],
       "count": 6,
@@ -1171,6 +1123,39 @@
           "id": "Q204105",
           "year": 1982,
           "title": "Dig Dug"
+        }
+      ],
+      "count": 5,
+      "status": "research_lead"
+    },
+    {
+      "publisher_id": "Q122741",
+      "publisher": "Sega",
+      "titles": [
+        {
+          "id": "Q37123",
+          "year": 1991,
+          "title": "Sonic the Hedgehog (Sega Genesis/Mega Drive)"
+        },
+        {
+          "id": "Q35627",
+          "year": 1992,
+          "title": "Sonic the Hedgehog 2"
+        },
+        {
+          "id": "Q189784",
+          "year": 1993,
+          "title": "Doom"
+        },
+        {
+          "id": "Q217423",
+          "year": 1996,
+          "title": "Quake"
+        },
+        {
+          "id": "Q1592239",
+          "year": 1979,
+          "title": "Head On"
         }
       ],
       "count": 5,
@@ -5184,21 +5169,6 @@
       "rights_status": "needs_current_rightsholder"
     },
     {
-      "id": "Q1192794",
-      "year": 1980,
-      "title": "Missile Command",
-      "current_visual": "none",
-      "igdb": "https://www.igdb.com/games/missile-command",
-      "steam": "",
-      "historical_publishers": [
-        {
-          "id": "Q13409231",
-          "name": "Atari, Inc."
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
       "id": "Q173626",
       "year": 1980,
       "title": "Pac-Man",
@@ -5223,21 +5193,6 @@
       "title": "Adventure",
       "current_visual": "none",
       "igdb": "https://www.igdb.com/games/adventure",
-      "steam": "",
-      "historical_publishers": [
-        {
-          "id": "Q13409231",
-          "name": "Atari, Inc."
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
-      "id": "Q55616",
-      "year": 1980,
-      "title": "Battlezone",
-      "current_visual": "none",
-      "igdb": "https://www.igdb.com/games/battlezone--1",
       "steam": "",
       "historical_publishers": [
         {
@@ -5613,21 +5568,6 @@
         {
           "id": "Q45700",
           "name": "Konami"
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
-      "id": "Q1142287",
-      "year": 1986,
-      "title": "Out Run",
-      "current_visual": "none",
-      "igdb": "https://www.igdb.com/games/outrun",
-      "steam": "",
-      "historical_publishers": [
-        {
-          "id": "Q122741",
-          "name": "Sega"
         }
       ],
       "rights_status": "needs_current_rightsholder"
