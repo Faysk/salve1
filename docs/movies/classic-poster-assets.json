@@ -1,0 +1,50 @@
+{
+  "reviewedAt": "2026-12-11",
+  "records": [
+    {
+      "localId": "film-1921-the-kid",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Kid_(1921)_poster.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/The_Kid_%281921%29_poster.jpg",
+      "sha1": "a01fba7b5ec302a8b7e528fa3a02c56d715dbfcc",
+      "credit": "First National / Wikimedia Commons (digitalização Heritage Auctions)",
+      "basis": "Cartaz publicado em 1921; Commons PD-scan e PD-US-expired. Autoria atribuída à distribuidora.",
+      "path": "/filmes/posters/film-1921-the-kid.webp",
+      "width": 260,
+      "height": 384,
+      "bytes": 15744,
+      "sha256": "718f69ecb8e32b9928e7289602028cf28e1c3cffba997e733493ff77550776b2",
+      "reviewStatus": "editorial_review_us_eu_br",
+      "territorialNote": "Commons documents US public domain; anonymous/corporate historical publication reviewed for EU/BR. No guarantee for every jurisdiction."
+    },
+    {
+      "localId": "film-1921-orphans",
+      "source": "https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_1921_poster.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Orphans_of_the_Storm_1921_poster.jpg",
+      "sha1": "475f7bbcdb80805c1752cbf0d1eccdeba19ccd23",
+      "credit": "D.W. Griffith Productions / Wikimedia Commons",
+      "basis": "Cartaz americano de 1921–1922, atribuído à produtora; Commons PD-US.",
+      "path": "/filmes/posters/film-1921-orphans.webp",
+      "width": 260,
+      "height": 358,
+      "bytes": 14206,
+      "sha256": "081c8d7a711fca892af7e93bb907262d560976bfb53e602c688c3fb02a7ad05e",
+      "reviewStatus": "editorial_review_us_eu_br",
+      "territorialNote": "Commons documents US public domain; anonymous/corporate historical publication reviewed for EU/BR. No guarantee for every jurisdiction."
+    },
+    {
+      "localId": "film-1921-tolable-david",
+      "source": "https://commons.wikimedia.org/wiki/File:Tol%27able_David-Poster.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Tol%27able_David-Poster.JPG",
+      "sha1": "78a0bb8ef5c97c4bdeae6fd8ce43f6b0f2af4f60",
+      "credit": "Autor desconhecido / Inspiration Pictures / Wikimedia Commons",
+      "basis": "Cartaz americano de 1921, autor desconhecido; Commons PD-Art / PD-US.",
+      "path": "/filmes/posters/film-1921-tolable-david.webp",
+      "width": 260,
+      "height": 387,
+      "bytes": 21558,
+      "sha256": "dc23764cd42d5e18a7c1a383a53063954aa780d8796d2a08263203b9fe0ff989",
+      "reviewStatus": "editorial_review_us_eu_br",
+      "territorialNote": "Commons documents US public domain; anonymous/corporate historical publication reviewed for EU/BR. No guarantee for every jurisdiction."
+    }
+  ]
+}
