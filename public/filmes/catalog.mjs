@@ -1,4 +1,4 @@
-// Editorial preview; not a measured popularity ranking. Stable local IDs; individual external crosswalk pending.
+// Editorial preview; not a measured popularity ranking. Stable local IDs; individual premiere and rights review pending.
 export const catalog = {
   "1921": {
     "sources": [
@@ -154,6 +154,190 @@ export const catalog = {
         "title": "Vitória Amarga",
         "original": "Dark Victory",
         "genre": "Drama",
+        "fixed": false
+      }
+    ]
+  },
+  "1957": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/1958/T",
+      "https://en.wikipedia.org/wiki/List_of_years_in_film"
+    ],
+    "films": [
+      {
+        "id": "film-1957-kwai",
+        "title": "A Ponte do Rio Kwai",
+        "original": "The Bridge on the River Kwai",
+        "genre": "Guerra",
+        "fixed": true
+      },
+      {
+        "id": "film-1957-12-angry-men",
+        "title": "12 Homens e uma Sentença",
+        "original": "12 Angry Men",
+        "genre": "Drama",
+        "fixed": true
+      },
+      {
+        "id": "film-1957-seventh-seal",
+        "title": "O Sétimo Selo",
+        "original": "Det sjunde inseglet",
+        "genre": "Drama",
+        "fixed": true
+      },
+      {
+        "id": "film-1957-paths-glory",
+        "title": "Glória Feita de Sangue",
+        "original": "Paths of Glory",
+        "genre": "Guerra",
+        "fixed": true
+      },
+      {
+        "id": "film-1957-wild-strawberries",
+        "title": "Morangos Silvestres",
+        "original": "Smultronstället",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1957-funny-face",
+        "title": "Cinderela em Paris",
+        "original": "Funny Face",
+        "genre": "Musical",
+        "fixed": false
+      },
+      {
+        "id": "film-1957-jailhouse-rock",
+        "title": "O Prisioneiro do Rock and Roll",
+        "original": "Jailhouse Rock",
+        "genre": "Musical",
+        "fixed": false
+      },
+      {
+        "id": "film-1957-ok-corral",
+        "title": "Sem Lei e Sem Alma",
+        "original": "Gunfight at the O.K. Corral",
+        "genre": "Faroeste",
+        "fixed": false
+      },
+      {
+        "id": "film-1957-mother-india",
+        "title": "Mother India",
+        "original": "Mother India",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1957-sweet-smell",
+        "title": "A Embriaguez do Sucesso",
+        "original": "Sweet Smell of Success",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1957-throne-blood",
+        "title": "Trono Manchado de Sangue",
+        "original": "Kumonosu-jō",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1957-old-yeller",
+        "title": "Meu Melhor Companheiro",
+        "original": "Old Yeller",
+        "genre": "Aventura",
+        "fixed": false
+      }
+    ]
+  },
+  "1968": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/1969/R",
+      "https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-8/cinema-novo/"
+    ],
+    "films": [
+      {
+        "id": "film-1968-space-odyssey",
+        "title": "2001: Uma Odisseia no Espaço",
+        "original": "2001: A Space Odyssey",
+        "genre": "Ficção científica",
+        "fixed": true
+      },
+      {
+        "id": "film-1968-planet-apes",
+        "title": "O Planeta dos Macacos",
+        "original": "Planet of the Apes",
+        "genre": "Ficção científica",
+        "fixed": true
+      },
+      {
+        "id": "film-1968-rosemary",
+        "title": "O Bebê de Rosemary",
+        "original": "Rosemary's Baby",
+        "genre": "Terror",
+        "fixed": true
+      },
+      {
+        "id": "film-1968-west",
+        "title": "Era Uma Vez no Oeste",
+        "original": "Once Upon a Time in the West",
+        "genre": "Faroeste",
+        "fixed": true
+      },
+      {
+        "id": "film-1968-night-living-dead",
+        "title": "A Noite dos Mortos-Vivos",
+        "original": "Night of the Living Dead",
+        "genre": "Terror",
+        "fixed": false
+      },
+      {
+        "id": "film-1968-oliver",
+        "title": "Oliver!",
+        "original": "Oliver!",
+        "genre": "Musical",
+        "fixed": false
+      },
+      {
+        "id": "film-1968-bullitt",
+        "title": "Bullitt",
+        "original": "Bullitt",
+        "genre": "Ação",
+        "fixed": false
+      },
+      {
+        "id": "film-1968-yellow-submarine",
+        "title": "Submarino Amarelo",
+        "original": "Yellow Submarine",
+        "genre": "Animação",
+        "fixed": false
+      },
+      {
+        "id": "film-1968-chitty",
+        "title": "O Calhambeque Mágico",
+        "original": "Chitty Chitty Bang Bang",
+        "genre": "Musical",
+        "fixed": false
+      },
+      {
+        "id": "film-1968-romeo-juliet",
+        "title": "Romeu e Julieta",
+        "original": "Romeo and Juliet",
+        "genre": "Romance",
+        "fixed": false
+      },
+      {
+        "id": "film-1968-lion-winter",
+        "title": "O Leão no Inverno",
+        "original": "The Lion in Winter",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1968-bravo-guerreiro",
+        "title": "O Bravo Guerreiro",
+        "original": "O Bravo Guerreiro",
+        "genre": "Drama • Brasil",
         "fixed": false
       }
     ]
@@ -341,6 +525,98 @@ export const catalog = {
         "title": "A Hora da Estrela",
         "original": "A Hora da Estrela",
         "genre": "Drama • Brasil",
+        "fixed": false
+      }
+    ]
+  },
+  "1993": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/1994/P?qt-honorees=1",
+      "https://en.wikipedia.org/wiki/1993_in_film"
+    ],
+    "films": [
+      {
+        "id": "film-1993-jurassic-park",
+        "title": "Jurassic Park: O Parque dos Dinossauros",
+        "original": "Jurassic Park",
+        "genre": "Aventura",
+        "fixed": true
+      },
+      {
+        "id": "film-1993-schindler",
+        "title": "A Lista de Schindler",
+        "original": "Schindler's List",
+        "genre": "Drama",
+        "fixed": true
+      },
+      {
+        "id": "film-1993-groundhog",
+        "title": "Feitiço do Tempo",
+        "original": "Groundhog Day",
+        "genre": "Comédia",
+        "fixed": true
+      },
+      {
+        "id": "film-1993-fugitive",
+        "title": "O Fugitivo",
+        "original": "The Fugitive",
+        "genre": "Suspense",
+        "fixed": true
+      },
+      {
+        "id": "film-1993-philadelphia",
+        "title": "Filadélfia",
+        "original": "Philadelphia",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1993-nightmare-christmas",
+        "title": "O Estranho Mundo de Jack",
+        "original": "The Nightmare Before Christmas",
+        "genre": "Animação",
+        "fixed": false
+      },
+      {
+        "id": "film-1993-piano",
+        "title": "O Piano",
+        "original": "The Piano",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1993-mrs-doubtfire",
+        "title": "Uma Babá Quase Perfeita",
+        "original": "Mrs. Doubtfire",
+        "genre": "Comédia",
+        "fixed": false
+      },
+      {
+        "id": "film-1993-free-willy",
+        "title": "Free Willy",
+        "original": "Free Willy",
+        "genre": "Aventura",
+        "fixed": false
+      },
+      {
+        "id": "film-1993-demolition-man",
+        "title": "O Demolidor",
+        "original": "Demolition Man",
+        "genre": "Ação",
+        "fixed": false
+      },
+      {
+        "id": "film-1993-father",
+        "title": "Em Nome do Pai",
+        "original": "In the Name of the Father",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1993-last-action-hero",
+        "title": "O Último Grande Herói",
+        "original": "Last Action Hero",
+        "genre": "Ação",
         "fixed": false
       }
     ]
@@ -621,6 +897,98 @@ export const catalog = {
         "title": "A Identidade Bourne",
         "original": "The Bourne Identity",
         "genre": "Ação",
+        "fixed": false
+      }
+    ]
+  },
+  "2010": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/embed/2011",
+      "https://www.gov.br/ancine/pt-br/oca/dados-abertos"
+    ],
+    "films": [
+      {
+        "id": "film-2010-inception",
+        "title": "A Origem",
+        "original": "Inception",
+        "genre": "Ficção científica",
+        "fixed": true
+      },
+      {
+        "id": "film-2010-toy-story-3",
+        "title": "Toy Story 3",
+        "original": "Toy Story 3",
+        "genre": "Animação",
+        "fixed": true
+      },
+      {
+        "id": "film-2010-social-network",
+        "title": "A Rede Social",
+        "original": "The Social Network",
+        "genre": "Drama",
+        "fixed": true
+      },
+      {
+        "id": "film-2010-elite-squad-2",
+        "title": "Tropa de Elite 2: O Inimigo Agora É Outro",
+        "original": "Tropa de Elite 2: O Inimigo Agora É Outro",
+        "genre": "Ação • Brasil",
+        "fixed": true
+      },
+      {
+        "id": "film-2010-black-swan",
+        "title": "Cisne Negro",
+        "original": "Black Swan",
+        "genre": "Suspense",
+        "fixed": false
+      },
+      {
+        "id": "film-2010-dragon",
+        "title": "Como Treinar o Seu Dragão",
+        "original": "How to Train Your Dragon",
+        "genre": "Animação",
+        "fixed": false
+      },
+      {
+        "id": "film-2010-kings-speech",
+        "title": "O Discurso do Rei",
+        "original": "The King's Speech",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2010-shutter-island",
+        "title": "Ilha do Medo",
+        "original": "Shutter Island",
+        "genre": "Suspense",
+        "fixed": false
+      },
+      {
+        "id": "film-2010-tangled",
+        "title": "Enrolados",
+        "original": "Tangled",
+        "genre": "Animação",
+        "fixed": false
+      },
+      {
+        "id": "film-2010-despicable-me",
+        "title": "Meu Malvado Favorito",
+        "original": "Despicable Me",
+        "genre": "Animação",
+        "fixed": false
+      },
+      {
+        "id": "film-2010-harry-potter-7",
+        "title": "Harry Potter e as Relíquias da Morte: Parte 1",
+        "original": "Harry Potter and the Deathly Hallows – Part 1",
+        "genre": "Fantasia",
+        "fixed": false
+      },
+      {
+        "id": "film-2010-alice",
+        "title": "Alice no País das Maravilhas",
+        "original": "Alice in Wonderland",
+        "genre": "Fantasia",
         "fixed": false
       }
     ]
