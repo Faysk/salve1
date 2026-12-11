@@ -30,3 +30,34 @@ export async function makeCollectionPoster(groups,format){
  const footer=H-(story?250:42);x.strokeStyle='#7d694d';x.lineWidth=2;x.beginPath();x.moveTo(64,footer-49);x.lineTo(1016,footer-49);x.stroke();text(x,'salve1.faysk.dev',64,footer,31,'#f3cd77',750);x.textAlign='right';text(x,'UMA ESCOLHA POR ANO',1016,footer,22,'#d7d4e0',650,425);x.textAlign='left';
  return c;
 }
+
+/** Retrospective card: counts and current available slots, not consumption history. */
+export async function makeRetroPoster(s,format){
+ const story=format==='story',W=1080,H=story?1920:1350,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+ const bg=x.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#26202e');bg.addColorStop(.55,'#11131e');bg.addColorStop(1,'#251e2b');x.fillStyle=bg;x.fillRect(0,0,W,H);
+ const hero=await image('/home/panorama.webp');x.save();x.globalAlpha=.42;crop(x,hero,0,0,W,story?450:330);x.restore();
+ const shade=x.createLinearGradient(0,0,0,story?470:350);shade.addColorStop(0,'#17152080');shade.addColorStop(1,'#191824');x.fillStyle=shade;x.fillRect(0,0,W,story?470:350);
+ const top=story?176:54;const margin=64;
+ text(x,'salve1.',margin,top+42,52,'#f3cd77',900);
+ text(x,'MINHA RETROSPECTIVA',margin,top+104,44,'#ffffff',800);
+ text(x,String(s.total),margin,top+220,112,'#ffffff',900,270);
+ text(x,'escolhas salvas',350,top+174,38,'#f3cd77',750,640);
+ text(x,s.distinctYears+' anos distintos · '+(s.first===null?'—':s.first===s.last?s.first:s.first+'–'+s.last),350,top+218,31,'#e4e0ea',600,640);
+ text(x,'Mais escolhas: '+(s.leaders.length?s.leaders.map(d=>String(d)).join(' · '):'—'),margin,top+270,30,'#f8f6f1',650,952);
+ const chartTop=story?535:365,footer=H-(story?250:48),chartBottom=footer-(story?250:170);
+ text(x,'ESCOLHAS POR DÉCADA',margin,chartTop-22,28,'#f3cd77',750);
+ const step=(chartBottom-chartTop)/Math.max(1,s.decades.length);
+ for(let i=0;i<s.decades.length;i++){
+  const d=s.decades[i],y=chartTop+i*step,by=y+26,bw=675;
+  text(x,String(d.year),margin,y+48,33,'#f8f6f1',750,130);
+  x.fillStyle='#41404e';round(x,205,by,bw,20,10);x.fill();
+  x.save();round(x,205,by,bw,20,10);x.clip();let offset=0;
+  for(const g of s.categories){const w=bw*(d.by[g.id]||0)/d.capacity;if(w>0){x.fillStyle=colors[g.id]||'#f3cd77';x.fillRect(205+offset,by,w,20);offset+=w}}
+  x.restore();x.textAlign='right';text(x,d.count+'/'+d.capacity,1016,y+44,27,'#f8f6f1',650,120);x.textAlign='left';
+ }
+ const ly=chartBottom+38,cell=952/s.categories.length;
+ for(let i=0;i<s.categories.length;i++){const g=s.categories[i],left=margin+i*cell; x.fillStyle=colors[g.id]||'#f3cd77';round(x,left,ly-17,14,14,5);x.fill();text(x,g.name,left+25,ly,28,'#f8f6f1',700,cell-30);text(x,g.count+' / '+g.capacity,left+25,ly+36,29,'#d7d4e0',550,cell-30)}
+ text(x,'Anos de lançamento das obras',margin,footer-70,25,'#d7d4e0',500,952);
+ x.strokeStyle='#7d694d';x.lineWidth=2;x.beginPath();x.moveTo(margin,footer-49);x.lineTo(1016,footer-49);x.stroke();
+ text(x,'salve1.faysk.dev',margin,footer,31,'#f3cd77',750);x.textAlign='right';text(x,'UMA ESCOLHA POR ANO',1016,footer,22,'#d7d4e0',650,425);x.textAlign='left';return c;
+}
