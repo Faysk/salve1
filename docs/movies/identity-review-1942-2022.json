@@ -1,0 +1,563 @@
+{
+  "status": "review_only",
+  "source": "Wikidata",
+  "retrieval": "2026-12-11",
+  "count": 24,
+  "responseSHA256": [
+    "f59f7dfe9e1bcf9e24096840f0bd7b1b7c560dbac256a90bb85f77fb79b6e210",
+    "906762d9afc006113ba546ed80c49f51a00b6c8d6f987fbe57244af0d40122e6",
+    "4db35dc2388f8ba054df49f85f214f884db8c6375d19ad48acdf6160dbe2dfc1"
+  ],
+  "records": [
+    {
+      "localId": "film-1942-ambersons",
+      "expectedYear": 1942,
+      "article": "The Magnificent Ambersons (film)",
+      "site": "enwiki",
+      "qid": "Q628664",
+      "revision": 2576444684,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0035015"
+      ],
+      "tmdbIds": [
+        "965"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1942-bambi",
+      "expectedYear": 1942,
+      "article": "Bambi",
+      "site": "enwiki",
+      "qid": "Q43051",
+      "revision": 2577784111,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942,
+        1943,
+        1950
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0034492"
+      ],
+      "tmdbIds": [
+        "3170"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1942-casablanca",
+      "expectedYear": 1942,
+      "article": "Casablanca (film)",
+      "site": "enwiki",
+      "qid": "Q132689",
+      "revision": 2577872106,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942,
+        1943,
+        1947
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0034583"
+      ],
+      "tmdbIds": [
+        "289"
+      ],
+      "posterCandidates": [
+        "CasablancaPoster-Gold.jpg"
+      ]
+    },
+    {
+      "localId": "film-1942-cat-people",
+      "expectedYear": 1942,
+      "article": "Cat People (1942 film)",
+      "site": "enwiki",
+      "qid": "Q1542184",
+      "revision": 2577987043,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0034587"
+      ],
+      "tmdbIds": [
+        "25508"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1942-gun-hire",
+      "expectedYear": 1942,
+      "article": "This Gun for Hire",
+      "site": "enwiki",
+      "qid": "Q1215110",
+      "revision": 2563539538,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0035432"
+      ],
+      "tmdbIds": [
+        "16703"
+      ],
+      "posterCandidates": [
+        "This Gun for Hire (1942) poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1942-mrs-miniver",
+      "expectedYear": 1942,
+      "article": "Mrs. Miniver",
+      "site": "enwiki",
+      "qid": "Q478371",
+      "revision": 2574663274,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0035093"
+      ],
+      "tmdbIds": [
+        "27367"
+      ],
+      "posterCandidates": [
+        "Mrs. Miniver (1942 poster - Style C).jpg"
+      ]
+    },
+    {
+      "localId": "film-1942-now-voyager",
+      "expectedYear": 1942,
+      "article": "Now, Voyager",
+      "site": "enwiki",
+      "qid": "Q1346566",
+      "revision": 2576458547,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0035140"
+      ],
+      "tmdbIds": [
+        "32847"
+      ],
+      "posterCandidates": [
+        "Now, Voyager (1942 poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1942-pride-yankees",
+      "expectedYear": 1942,
+      "article": "The Pride of the Yankees",
+      "site": "enwiki",
+      "qid": "Q1198860",
+      "revision": 2561132614,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0035211"
+      ],
+      "tmdbIds": [
+        "19140"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1942-random-harvest",
+      "expectedYear": 1942,
+      "article": "Random Harvest (film)",
+      "site": "enwiki",
+      "qid": "Q339425",
+      "revision": 2576442680,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0035238"
+      ],
+      "tmdbIds": [
+        "22387"
+      ],
+      "posterCandidates": [
+        "Random Harvest (1942) Poster.jpg",
+        "Tadeusz Trepkowski Zagubione dni.jpg"
+      ]
+    },
+    {
+      "localId": "film-1942-saboteur",
+      "expectedYear": 1942,
+      "article": "Saboteur (film)",
+      "site": "enwiki",
+      "qid": "Q502091",
+      "revision": 2568010153,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0035279"
+      ],
+      "tmdbIds": [
+        "31997"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1942-to-be",
+      "expectedYear": 1942,
+      "article": "To Be or Not to Be (1942 film)",
+      "site": "enwiki",
+      "qid": "Q704972",
+      "revision": 2576446688,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942,
+        1960
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0035446"
+      ],
+      "tmdbIds": [
+        "198"
+      ],
+      "posterCandidates": [
+        "To Be or Not to Be (1942 film poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1942-yankee-doodle",
+      "expectedYear": 1942,
+      "article": "Yankee Doodle Dandy",
+      "site": "enwiki",
+      "qid": "Q1321622",
+      "revision": 2578738586,
+      "status": "candidate_review",
+      "releaseYears": [
+        1942
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0035575"
+      ],
+      "tmdbIds": [
+        "3087"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-all-quiet",
+      "expectedYear": 2022,
+      "article": "All Quiet on the Western Front (2022 film)",
+      "site": "enwiki",
+      "qid": "Q108837349",
+      "revision": 2576211713,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1016150"
+      ],
+      "tmdbIds": [
+        "49046"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-avatar-water",
+      "expectedYear": 2022,
+      "article": "Avatar: The Way of Water",
+      "site": "enwiki",
+      "qid": "Q3604746",
+      "revision": 2574878102,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022,
+        2025
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1630029"
+      ],
+      "tmdbIds": [
+        "76600"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-banshees",
+      "expectedYear": 2022,
+      "article": "The Banshees of Inisherin",
+      "site": "enwiki",
+      "qid": "Q108314506",
+      "revision": 2576176461,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022,
+        2023
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt11813216"
+      ],
+      "tmdbIds": [
+        "674324"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-batman",
+      "expectedYear": 2022,
+      "article": "The Batman (film)",
+      "site": "enwiki",
+      "qid": "Q61117344",
+      "revision": 2568125974,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1877830"
+      ],
+      "tmdbIds": [
+        "414906"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-elvis",
+      "expectedYear": 2022,
+      "article": "Elvis (2022 film)",
+      "site": "enwiki",
+      "qid": "Q84362533",
+      "revision": 2576247443,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt3704428"
+      ],
+      "tmdbIds": [
+        "614934"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-everything",
+      "expectedYear": 2022,
+      "article": "Everything Everywhere All at Once",
+      "site": "enwiki",
+      "qid": "Q83808444",
+      "revision": 2576031064,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt6710474"
+      ],
+      "tmdbIds": [
+        "545611"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-nope",
+      "expectedYear": 2022,
+      "article": "Nope (film)",
+      "site": "enwiki",
+      "qid": "Q107176162",
+      "revision": 2578001925,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt10954984"
+      ],
+      "tmdbIds": [
+        "762504"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-puss-boots",
+      "expectedYear": 2022,
+      "article": "Puss in Boots: The Last Wish",
+      "site": "enwiki",
+      "qid": "Q31271384",
+      "revision": 2577275055,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022,
+        2023
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt3915174"
+      ],
+      "tmdbIds": [
+        "315162"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-rrr",
+      "expectedYear": 2022,
+      "article": "RRR",
+      "site": "enwiki",
+      "qid": "Q60424165",
+      "revision": 2577881413,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt8178634"
+      ],
+      "tmdbIds": [
+        "579974"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-top-gun",
+      "expectedYear": 2022,
+      "article": "Top Gun: Maverick",
+      "site": "enwiki",
+      "qid": "Q31202708",
+      "revision": 2571030253,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1745960"
+      ],
+      "tmdbIds": [
+        "361743"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-wakanda",
+      "expectedYear": 2022,
+      "article": "Black Panther: Wakanda Forever",
+      "site": "enwiki",
+      "qid": "Q54860489",
+      "revision": 2577272675,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt9114286"
+      ],
+      "tmdbIds": [
+        "505642"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2022-whale",
+      "expectedYear": 2022,
+      "article": "The Whale (2022 film)",
+      "site": "enwiki",
+      "qid": "Q105883400",
+      "revision": 2566804684,
+      "status": "candidate_review",
+      "releaseYears": [
+        2022,
+        2023
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt13833688"
+      ],
+      "tmdbIds": [
+        "785084"
+      ],
+      "posterCandidates": []
+    }
+  ]
+}

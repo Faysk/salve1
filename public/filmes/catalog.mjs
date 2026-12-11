@@ -158,6 +158,98 @@ export const catalog = {
       }
     ]
   },
+  "1942": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/1943",
+      "https://www.oscars.org/oscars/ceremonies/1944"
+    ],
+    "films": [
+      {
+        "id": "film-1942-casablanca",
+        "title": "Casablanca",
+        "original": "Casablanca",
+        "genre": "Romance / drama",
+        "fixed": true
+      },
+      {
+        "id": "film-1942-bambi",
+        "title": "Bambi",
+        "original": "Bambi",
+        "genre": "Animação",
+        "fixed": true
+      },
+      {
+        "id": "film-1942-mrs-miniver",
+        "title": "Rosa de Esperança",
+        "original": "Mrs. Miniver",
+        "genre": "Drama / guerra",
+        "fixed": true
+      },
+      {
+        "id": "film-1942-to-be",
+        "title": "Ser ou Não Ser",
+        "original": "To Be or Not to Be",
+        "genre": "Comédia",
+        "fixed": true
+      },
+      {
+        "id": "film-1942-ambersons",
+        "title": "Soberba",
+        "original": "The Magnificent Ambersons",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1942-pride-yankees",
+        "title": "Ídolo, Amante e Herói",
+        "original": "The Pride of the Yankees",
+        "genre": "Drama / esporte",
+        "fixed": false
+      },
+      {
+        "id": "film-1942-now-voyager",
+        "title": "A Estranha Passageira",
+        "original": "Now, Voyager",
+        "genre": "Romance",
+        "fixed": false
+      },
+      {
+        "id": "film-1942-saboteur",
+        "title": "Sabotador",
+        "original": "Saboteur",
+        "genre": "Suspense",
+        "fixed": false
+      },
+      {
+        "id": "film-1942-cat-people",
+        "title": "Sangue de Pantera",
+        "original": "Cat People",
+        "genre": "Terror",
+        "fixed": false
+      },
+      {
+        "id": "film-1942-gun-hire",
+        "title": "Alma Torturada",
+        "original": "This Gun for Hire",
+        "genre": "Crime",
+        "fixed": false
+      },
+      {
+        "id": "film-1942-yankee-doodle",
+        "title": "A Canção da Vitória",
+        "original": "Yankee Doodle Dandy",
+        "genre": "Musical",
+        "fixed": false
+      },
+      {
+        "id": "film-1942-random-harvest",
+        "title": "Na Noite do Passado",
+        "original": "Random Harvest",
+        "genre": "Romance",
+        "fixed": false
+      }
+    ]
+  },
   "1957": {
     "sources": [
       "https://www.oscars.org/oscars/ceremonies/1958/T",
@@ -1082,6 +1174,98 @@ export const catalog = {
         "title": "Adoráveis Mulheres",
         "original": "Little Women",
         "genre": "Drama",
+        "fixed": false
+      }
+    ]
+  },
+  "2022": {
+    "sources": [
+      "https://www.oscars.org/oscars/ceremonies/2023",
+      "https://www.boxofficemojo.com/year/world/2022/?grossesOption=totalGrosses"
+    ],
+    "films": [
+      {
+        "id": "film-2022-top-gun",
+        "title": "Top Gun: Maverick",
+        "original": "Top Gun: Maverick",
+        "genre": "Ação",
+        "fixed": true
+      },
+      {
+        "id": "film-2022-avatar-water",
+        "title": "Avatar: O Caminho da Água",
+        "original": "Avatar: The Way of Water",
+        "genre": "Ficção científica",
+        "fixed": true
+      },
+      {
+        "id": "film-2022-everything",
+        "title": "Tudo em Todo o Lugar ao Mesmo Tempo",
+        "original": "Everything Everywhere All at Once",
+        "genre": "Ficção científica",
+        "fixed": true
+      },
+      {
+        "id": "film-2022-batman",
+        "title": "Batman",
+        "original": "The Batman",
+        "genre": "Crime / ação",
+        "fixed": true
+      },
+      {
+        "id": "film-2022-puss-boots",
+        "title": "Gato de Botas 2: O Último Pedido",
+        "original": "Puss in Boots: The Last Wish",
+        "genre": "Animação",
+        "fixed": false
+      },
+      {
+        "id": "film-2022-wakanda",
+        "title": "Pantera Negra: Wakanda para Sempre",
+        "original": "Black Panther: Wakanda Forever",
+        "genre": "Ação",
+        "fixed": false
+      },
+      {
+        "id": "film-2022-elvis",
+        "title": "Elvis",
+        "original": "Elvis",
+        "genre": "Musical / drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2022-banshees",
+        "title": "Os Banshees de Inisherin",
+        "original": "The Banshees of Inisherin",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2022-all-quiet",
+        "title": "Nada de Novo no Front",
+        "original": "Im Westen nichts Neues",
+        "genre": "Guerra",
+        "fixed": false
+      },
+      {
+        "id": "film-2022-whale",
+        "title": "A Baleia",
+        "original": "The Whale",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2022-nope",
+        "title": "Não! Não Olhe!",
+        "original": "Nope",
+        "genre": "Terror",
+        "fixed": false
+      },
+      {
+        "id": "film-2022-rrr",
+        "title": "RRR: Revolta, Rebelião, Revolução",
+        "original": "RRR",
+        "genre": "Ação",
         "fixed": false
       }
     ]

@@ -1,0 +1,242 @@
+[
+  {
+    "localId": "film-1942-casablanca",
+    "year": 1942,
+    "article": "Casablanca (film)",
+    "site": "enwiki",
+    "title": "Casablanca",
+    "original": "Casablanca",
+    "genre": "Romance / drama",
+    "fixed": true
+  },
+  {
+    "localId": "film-1942-bambi",
+    "year": 1942,
+    "article": "Bambi",
+    "site": "enwiki",
+    "title": "Bambi",
+    "original": "Bambi",
+    "genre": "Animação",
+    "fixed": true
+  },
+  {
+    "localId": "film-1942-mrs-miniver",
+    "year": 1942,
+    "article": "Mrs. Miniver (film)",
+    "site": "enwiki",
+    "title": "Rosa de Esperança",
+    "original": "Mrs. Miniver",
+    "genre": "Drama / guerra",
+    "fixed": true
+  },
+  {
+    "localId": "film-1942-to-be",
+    "year": 1942,
+    "article": "To Be or Not to Be (1942 film)",
+    "site": "enwiki",
+    "title": "Ser ou Não Ser",
+    "original": "To Be or Not to Be",
+    "genre": "Comédia",
+    "fixed": true
+  },
+  {
+    "localId": "film-1942-ambersons",
+    "year": 1942,
+    "article": "The Magnificent Ambersons (film)",
+    "site": "enwiki",
+    "title": "Soberba",
+    "original": "The Magnificent Ambersons",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1942-pride-yankees",
+    "year": 1942,
+    "article": "The Pride of the Yankees",
+    "site": "enwiki",
+    "title": "Ídolo, Amante e Herói",
+    "original": "The Pride of the Yankees",
+    "genre": "Drama / esporte",
+    "fixed": false
+  },
+  {
+    "localId": "film-1942-now-voyager",
+    "year": 1942,
+    "article": "Now, Voyager",
+    "site": "enwiki",
+    "title": "A Estranha Passageira",
+    "original": "Now, Voyager",
+    "genre": "Romance",
+    "fixed": false
+  },
+  {
+    "localId": "film-1942-saboteur",
+    "year": 1942,
+    "article": "Saboteur (film)",
+    "site": "enwiki",
+    "title": "Sabotador",
+    "original": "Saboteur",
+    "genre": "Suspense",
+    "fixed": false
+  },
+  {
+    "localId": "film-1942-cat-people",
+    "year": 1942,
+    "article": "Cat People (1942 film)",
+    "site": "enwiki",
+    "title": "Sangue de Pantera",
+    "original": "Cat People",
+    "genre": "Terror",
+    "fixed": false
+  },
+  {
+    "localId": "film-1942-gun-hire",
+    "year": 1942,
+    "article": "This Gun for Hire",
+    "site": "enwiki",
+    "title": "Alma Torturada",
+    "original": "This Gun for Hire",
+    "genre": "Crime",
+    "fixed": false
+  },
+  {
+    "localId": "film-1942-yankee-doodle",
+    "year": 1942,
+    "article": "Yankee Doodle Dandy",
+    "site": "enwiki",
+    "title": "A Canção da Vitória",
+    "original": "Yankee Doodle Dandy",
+    "genre": "Musical",
+    "fixed": false
+  },
+  {
+    "localId": "film-1942-random-harvest",
+    "year": 1942,
+    "article": "Random Harvest (film)",
+    "site": "enwiki",
+    "title": "Na Noite do Passado",
+    "original": "Random Harvest",
+    "genre": "Romance",
+    "fixed": false
+  },
+  {
+    "localId": "film-2022-top-gun",
+    "year": 2022,
+    "article": "Top Gun: Maverick",
+    "site": "enwiki",
+    "title": "Top Gun: Maverick",
+    "original": "Top Gun: Maverick",
+    "genre": "Ação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2022-avatar-water",
+    "year": 2022,
+    "article": "Avatar: The Way of Water",
+    "site": "enwiki",
+    "title": "Avatar: O Caminho da Água",
+    "original": "Avatar: The Way of Water",
+    "genre": "Ficção científica",
+    "fixed": true
+  },
+  {
+    "localId": "film-2022-everything",
+    "year": 2022,
+    "article": "Everything Everywhere All at Once",
+    "site": "enwiki",
+    "title": "Tudo em Todo o Lugar ao Mesmo Tempo",
+    "original": "Everything Everywhere All at Once",
+    "genre": "Ficção científica",
+    "fixed": true
+  },
+  {
+    "localId": "film-2022-batman",
+    "year": 2022,
+    "article": "The Batman (film)",
+    "site": "enwiki",
+    "title": "Batman",
+    "original": "The Batman",
+    "genre": "Crime / ação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2022-puss-boots",
+    "year": 2022,
+    "article": "Puss in Boots: The Last Wish",
+    "site": "enwiki",
+    "title": "Gato de Botas 2: O Último Pedido",
+    "original": "Puss in Boots: The Last Wish",
+    "genre": "Animação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2022-wakanda",
+    "year": 2022,
+    "article": "Black Panther: Wakanda Forever",
+    "site": "enwiki",
+    "title": "Pantera Negra: Wakanda para Sempre",
+    "original": "Black Panther: Wakanda Forever",
+    "genre": "Ação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2022-elvis",
+    "year": 2022,
+    "article": "Elvis (2022 film)",
+    "site": "enwiki",
+    "title": "Elvis",
+    "original": "Elvis",
+    "genre": "Musical / drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2022-banshees",
+    "year": 2022,
+    "article": "The Banshees of Inisherin",
+    "site": "enwiki",
+    "title": "Os Banshees de Inisherin",
+    "original": "The Banshees of Inisherin",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2022-all-quiet",
+    "year": 2022,
+    "article": "All Quiet on the Western Front (2022 film)",
+    "site": "enwiki",
+    "title": "Nada de Novo no Front",
+    "original": "Im Westen nichts Neues",
+    "genre": "Guerra",
+    "fixed": false
+  },
+  {
+    "localId": "film-2022-whale",
+    "year": 2022,
+    "article": "The Whale (2022 film)",
+    "site": "enwiki",
+    "title": "A Baleia",
+    "original": "The Whale",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2022-nope",
+    "year": 2022,
+    "article": "Nope (film)",
+    "site": "enwiki",
+    "title": "Não! Não Olhe!",
+    "original": "Nope",
+    "genre": "Terror",
+    "fixed": false
+  },
+  {
+    "localId": "film-2022-rrr",
+    "year": 2022,
+    "article": "RRR",
+    "site": "enwiki",
+    "title": "RRR: Revolta, Rebelião, Revolução",
+    "original": "RRR",
+    "genre": "Ação",
+    "fixed": false
+  }
+]
