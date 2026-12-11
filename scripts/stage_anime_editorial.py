@@ -36,7 +36,12 @@ def stage(baseline,out):
  battle={str(y):[[r['storageId'],r['title'],'Filme' if r['format']=='film' else 'Série de TV'] for r in catalog['items'] if r['year']==y] for y in catalog['years']}
  previous=load(old/'battle/anime-catalog.json')
  for year,rows in previous.items():
-  assert all(any(new[0]==r[0] and new[1]==r[1] for new in battle[year]) for r in rows),year
+  for r in rows:
+   match=next((new for new in battle[year] if new[0]==r[0]),None)
+   assert match,('missing legacy identity',year,r[0])
+   # Old generated battle JSON contains known CP850-decoded UTF-8 strings.
+   if match[1]!=r[1]:
+    assert r[1].encode('cp850').decode('utf-8')==match[1],('unexpected title change',year,r[0])
  write(p/'battle/anime-catalog.json',battle)
  changed.add('battle/anime-catalog.json')
  for name in changed:portal['files'][name]=digest((p/name).read_bytes())
