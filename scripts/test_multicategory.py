@@ -75,8 +75,8 @@ try:
    page.locator("a.anime").click();page.wait_for_url("**/animes/")
    assert page.locator(".salve-nav a[aria-current=page]").get_attribute("href")=="/animes/"
    assert page.locator(".card").count()==7 and page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-   page.locator(".card").first.click();assert page.locator("#count").inner_text()=="1 / 35";page.reload();assert page.locator(".card").first.get_attribute("aria-pressed")=="true"
-   page.locator("#next").click();assert page.locator("#round").inner_text()=="1987";page.locator(".card").first.click();page.locator("#undo").click();assert page.locator("#count").inner_text()=="1 / 35"
+   page.locator(".card .save").first.click();assert page.locator("#count").inner_text()=="1 / 35";page.reload();assert page.locator(".card .save").first.get_attribute("aria-pressed")=="true"
+   page.locator("#next").click();assert page.locator("#round").inner_text()=="1987";page.locator(".card .save").first.click();page.locator("#undo").click();assert page.locator("#count").inner_text()=="1 / 35"
    assert before==page.evaluate("()=>[localStorage.getItem('salve1:v2'),localStorage.getItem('salve1:games:v1')]")
    page.goto(base+"/#mix=1950%3Aabcdefghijk");page.wait_for_url("**/musicas/#mix=*")
    for kind in ('escolha','trilha'):
