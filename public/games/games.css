@@ -178,3 +178,63 @@ footer{padding-block:10px;margin-top:8px}
 }
 @media(max-width:350px){.year-row h1{font-size:33px}#round .prompt{font-size:12px}#round .actions button{padding-inline:6px}#round .fallback span{font-size:11px}}
 
+
+/* V18: shared round anatomy, original gamer era treatments. */
+#round{display:block}
+#round .round-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0}
+#round .year-row{justify-content:flex-start;margin:0;gap:6px}
+#round .year-row>div{display:block}
+#round .year-tools{display:flex;align-items:center;gap:5px}
+#round .year-tools select{margin:0}
+#round .round-position{font-size:11px;color:var(--muted);white-space:nowrap}
+#round .round-banner{display:grid;grid-template-columns: minmax(100px,auto) minmax(0,1fr) auto;align-items:center;gap:13px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--panel);background-image:var(--era-pattern);position:relative;overflow:hidden}
+#round .round-era{border-right:1px solid var(--line);padding-right:13px;min-width:100px}
+#round .era-label{display:block;font-size:9px;margin:0 0 3px;letter-spacing:.11em}
+#round .round-era h1{font-size:clamp(29px,3vw,44px);line-height:1;margin:0;letter-spacing:-.05em}
+#round .prompt{font-size:clamp(15px,2vw,24px);margin:0;text-align:left}
+#round #status{text-align:left;margin:3px 0 0;min-height:0;font-size:11px}
+#round .actions{justify-content:flex-end;gap:5px}
+#round .actions button{min-height:34px;padding:5px 9px}
+#round #cards{max-width:min(100%,1440px,calc((100svh - 350px)*1.875 + 40px));margin-top:8px}
+#round .game{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:5px;gap:4px;box-shadow:0 3px 8px #0002}
+#round .cover{border-radius:7px;box-shadow:none}
+#round .caption{min-height:29px;font-weight:700;font-size:12px}
+#round .game-controls{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+#round .game-controls button{min-height:34px;padding:4px 3px;font-size:11px;font-weight:750;border-radius:6px;white-space:nowrap}
+#round .game-controls .save-game{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+#round .game-controls .listen-game:disabled{opacity:1;color:var(--muted);font-weight:500;cursor:default}
+.soundtrack-dialog{width:min(560px,calc(100% - 24px))}
+.soundtrack-dialog iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px}
+.soundtrack-note,.soundtrack-info{font-size:13px;color:var(--muted)}
+.soundtrack-dialog .actions{margin-top:12px;align-items:center}
+.soundtrack-dialog .actions a{padding:9px;font-size:13px}
+:root[data-era="1970"]{--era-pattern:repeating-linear-gradient(0deg,transparent 0 5px,rgba(var(--era-rgb),.05) 5px 6px)}
+:root[data-era="1980"]{--era-pattern:linear-gradient(90deg,rgba(var(--era-rgb),.09),transparent),repeating-linear-gradient(90deg,transparent 0 20px,rgba(var(--era-rgb),.07) 20px 21px)}
+:root[data-era="1990"]{--era-pattern:repeating-linear-gradient(135deg,rgba(var(--era-rgb),.07) 0 9px,transparent 9px 18px)}
+:root[data-era="2000"]{--era-pattern:linear-gradient(125deg,rgba(var(--era-rgb),.16),transparent 40%,rgba(var(--era-rgb),.06))}
+:root[data-era="2010"]{--era-pattern:radial-gradient(ellipse at 10% 100%,rgba(var(--era-rgb),.16),transparent 60%)}
+:root[data-era="2020"]{--era-pattern:radial-gradient(ellipse at 85% 0%,rgba(var(--era-rgb),.18),transparent 60%)}
+#round .round-banner{animation:era-arrive .25s ease both}
+@keyframes era-arrive{from{opacity:.7;transform:translateY(-2px)}to{opacity:1;transform:none}}
+@media(max-width:850px){#round #cards{max-width:100%}#round .round-banner{grid-template-columns:auto minmax(0,1fr);gap:7px;padding:7px 8px}#round .round-banner>.actions{grid-column:1/-1;justify-content:flex-end}#round .round-era{min-width:80px;padding-right:8px}#round .era-label{font-size:8px}#round .round-position{font-size:10px}}
+@media(max-width:350px){#round .game-controls button{font-size:10px}#round .round-banner .prompt{font-size:15px}}
+@media(prefers-reduced-motion:reduce){#round .round-banner{animation:none}}
+
+
+:root[data-era="1970"] #round .round-banner{border-radius:4px;animation-name:era-terminal}
+:root[data-era="1980"] #round .round-banner{border-radius:5px;animation-name:era-neon}
+:root[data-era="1990"] #round .round-banner{border-radius:8px;animation-name:era-pixel}
+:root[data-era="2000"] #round .round-banner{border-radius:14px;animation-name:era-console}
+:root[data-era="2010"] #round .round-banner{border-radius:10px;animation-name:era-cinema}
+:root[data-era="2020"] #round .round-banner{border-radius:16px;animation-name:era-modern}
+@keyframes era-terminal{from{opacity:.55}to{opacity:1}}
+@keyframes era-neon{from{box-shadow:inset 0 0 14px rgba(var(--era-rgb),.24)}to{box-shadow:inset 0 0 0 transparent}}
+@keyframes era-pixel{from{transform:translateX(-3px);opacity:.7}to{transform:none;opacity:1}}
+@keyframes era-console{from{transform:translateY(-3px);opacity:.7}to{transform:none;opacity:1}}
+@keyframes era-cinema{from{opacity:.6;filter:brightness(.85)}to{opacity:1;filter:none}}
+@keyframes era-modern{from{transform:scale(.99);opacity:.75}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){:root[data-era] #round .round-banner{animation:none}}
+
+/* Full-width round grid on desktop; image wells follow available viewport height. */
+@media(min-width:851px){#round #cards{max-width:min(100%,1440px)}#round .cover{aspect-ratio:auto;height:clamp(135px,calc((100svh - 390px)/2),370px)}#round .caption{font-size:13px}#round .game-controls button{font-size:12px}}
+
