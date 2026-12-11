@@ -2729,6 +2729,70 @@
         "status": "unreviewed",
         "url": null
       }
+    },
+    {
+      "id": "anime:Q311940",
+      "qid": "Q311940",
+      "year": 2002,
+      "title": "Digimon Frontier",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q311940",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/digimon_4th/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q920370",
+      "qid": "Q920370",
+      "year": 2002,
+      "title": "Overman King Gainer",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q920370",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=38",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "title and initial broadcast year"
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
     }
   ]
 }
