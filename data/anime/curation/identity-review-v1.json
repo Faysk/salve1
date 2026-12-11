@@ -4105,6 +4105,1062 @@
         "status": "unreviewed",
         "url": null
       }
+    },
+    {
+      "id": "anime:Q632755",
+      "qid": "Q632755",
+      "year": 1966,
+      "title": "Sally, a Bruxinha",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q632755",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/sally/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q17228303",
+      "qid": "Q17228303",
+      "year": 1968,
+      "title": "Star of the Giants",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q17228303",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/global/alltitles/1960s/005101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q11491677",
+      "qid": "Q11491677",
+      "year": 1968,
+      "title": "Kaibutsu-kun",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q11491677",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/alltitles/era/1960s/004101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q98915343",
+      "qid": "Q98915343",
+      "year": 1969,
+      "title": "Attack No. 1",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q98915343",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/alltitles/era/1960s/006101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2337351",
+      "qid": "Q2337351",
+      "year": 1969,
+      "title": "Moomin (1969)",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2337351",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/alltitles/era/1960s/008101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3483722",
+      "qid": "Q3483722",
+      "year": 1983,
+      "title": "Cat's Eye",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3483722",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/global/alltitles/1980s/045101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q3006142",
+      "qid": "Q3006142",
+      "year": 1987,
+      "title": "City Hunter",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q3006142",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=80",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1905968",
+      "qid": "Q1905968",
+      "year": 1988,
+      "title": "Akira",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1905968",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/alltitles/1980s/059301.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q662",
+      "qid": "Q662",
+      "year": 1995,
+      "title": "Neon Genesis Evangelion",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q662",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/news/latest/2022/10/19/nova-edio-de-neon-genesis-evangelion-ganha-detalhes-pela-jbc",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q735669",
+      "qid": "Q735669",
+      "year": 1996,
+      "title": "Dragon Ball GT",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q735669",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/dragonGT/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q11281548",
+      "qid": "Q11281548",
+      "year": 1996,
+      "title": "Samurai X (Rurouni Kenshin)",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q11281548",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/news/latest/2017/8/1/mang-de-rurouni-kenshin-inicia-novo-arco-em-setembro",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q29972136",
+      "qid": "Q29972136",
+      "year": 1998,
+      "title": "Sakura Card Captors",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q29972136",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/news/latest/2025/2/17/cardcaptor-sakura-future-boy-conan-tv-cultura-naisu",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q715731",
+      "qid": "Q715731",
+      "year": 2000,
+      "title": "Digimon Adventure 02",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q715731",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/digimon02/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q30921668",
+      "qid": "Q30921668",
+      "year": 2000,
+      "title": "Hamtaro",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q30921668",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/global/alltitles/2000s/593101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q21587460",
+      "qid": "Q21587460",
+      "year": 2000,
+      "title": "Inuyasha",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q21587460",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/series/G6DKW52DR/inuyasha",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q696346",
+      "qid": "Q696346",
+      "year": 2001,
+      "title": "Digimon Tamers",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q696346",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/digimon_t/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q100868587",
+      "qid": "Q100868587",
+      "year": 2001,
+      "title": "Shaman King (2001)",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q100868587",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/news/latest/2024/12/2/shaman-king-yard-anuncio",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q711257",
+      "qid": "Q711257",
+      "year": 2003,
+      "title": "Fullmetal Alchemist (2003)",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q711257",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/series/G5PHNM91W/fullmetal-alchemist-2003",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q709716",
+      "qid": "Q709716",
+      "year": 2006,
+      "title": "Gintama",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q709716",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/watch/GRWEXZWJR/you-guys-do-you-even-have-a-gintama-part-1",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q18553975",
+      "qid": "Q18553975",
+      "year": 2008,
+      "title": "Soul Eater",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q18553975",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/series/GYX0ZW80R/soul-eater",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q61400349",
+      "qid": "Q61400349",
+      "year": 2008,
+      "title": "Toradora!",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q61400349",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/news/latest/2022/1/13/toradora-ganha-ilustrao-especial-pelo-ilustrador-das-light-novels-para-comemorar-seu-aniversrio-de-15-anos",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q50696474",
+      "qid": "Q50696474",
+      "year": 2009,
+      "title": "Beyblade: Metal Fusion",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q50696474",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pl/news/latest/2016/3/2/tv-anime-beyblade-burst-gets-marina-inoue-as-its-lead-voice",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q20590069",
+      "qid": "Q20590069",
+      "year": 2011,
+      "title": "Steins;Gate",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q20590069",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/watch/GR09N5K9R/prologue-to-the-beginning-and-end",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q63348493",
+      "qid": "Q63348493",
+      "year": 2012,
+      "title": "Sword Art Online",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q63348493",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/watch/GRJQKQWVY/the-world-of-swords",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q22341674",
+      "qid": "Q22341674",
+      "year": 2015,
+      "title": "One-Punch Man",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q22341674",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/news/latest/2019/12/16/novo-ttulo-no-catlogo-one-punch-man-primeira-temporada",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q66313196",
+      "qid": "Q66313196",
+      "year": 2016,
+      "title": "Mob Psycho 100",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q66313196",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/news/latest/2017/10/16/mob-psycho-100-ganha-adaptao-em-srie-live-action",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q61853333",
+      "qid": "Q61853333",
+      "year": 2017,
+      "title": "Made in Abyss",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q61853333",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/hi/news/latest/2017/5/26/made-in-abyss-dives-into-adventure-on-japanese-tv-in-july",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q48835532",
+      "qid": "Q48835532",
+      "year": 2018,
+      "title": "Steins;Gate 0",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q48835532",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/series/GYW4D15K6/steinsgate-0",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q63350570",
+      "qid": "Q63350570",
+      "year": 2019,
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q63350570",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news/latest/2019/6/9/junichi-suwabe-voices-drum-demon-kyogai-in-tv-anime-demon-slayer-kimetsu-no-yaiba",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q64063188",
+      "qid": "Q64063188",
+      "year": 2019,
+      "title": "Vinland Saga",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q64063188",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/news/latest/2021/1/14/panini-retorna-com-a-publicao-de-black-butler-e-da-verso-original-de-vinland-saga-em-maro",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q100868588",
+      "qid": "Q100868588",
+      "year": 2021,
+      "title": "Shaman King (2021)",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q100868588",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/news/latest/2022/3/4/a-batalha-final-se-aproxima-anime-de-shaman-king-chega-ao-seu-clmax-com-nova-arte-e-trailer",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q133443442",
+      "qid": "Q133443442",
+      "year": 2025,
+      "title": "Digimon Beatbreak",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q133443442",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/watch/GE00364380JAJP/the-beat-of-emotions",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q134875991",
+      "qid": "Q134875991",
+      "year": 2026,
+      "title": "Yoroi-Shinden Samurai Troopers",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q134875991",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/watch/GE00367519JAJP/prologue",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor reference for work and release year; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
     }
   ]
 }

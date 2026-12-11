@@ -1,5 +1,5 @@
 import {animeRound} from './engine.mjs';
-import {themes,stills} from './themes.mjs?v=3';
+import {themes,stills} from './themes.mjs?v=4';
 const catalog=window.SALVE_ANIME_CATALOG;
 if(!catalog||catalog.version!=='editorial-pilot-1')throw Error('Missing anime catalog');
 const {items,years}=catalog, key='salve1:animes:preview:v1', rotationKey='salve1:animes:rotation:v1';
@@ -21,7 +21,7 @@ function makeRound(rotate=false){
  round=out.items;rotation[activeYear]={seen:out.nextSeenIds,items:round.map(r=>r.id)};write(rotationKey,rotation);
 }
 const eras={1960:'MANGÁ E TV CLÁSSICA',1970:'ERA DOS GRANDES ROBÔS',1980:'ERA SHŌNEN CLÁSSICA',1990:'ERA VHS E NOSTALGIA',2000:'ERA DIGITAL',2010:'ERA CINEMATOGRÁFICA',2020:'NOVA GERAÇÃO'};
-const search=(r,platform)=>{const t=themes[r.id],q=t?t.title+' '+t.artist:r.title+' '+(r.format==='film'?'trilha sonora':'abertura anime');return platform==='spotify'?'https://open.spotify.com/search/'+encodeURIComponent(q):'https://www.youtube.com/results?search_query='+encodeURIComponent(q)};
+const search=(r,platform)=>{const t=themes[r.id],q=t?t.title+' '+t.artist+(t.language==='pt-BR'?' '+r.title+' Brasil':''):r.title+' '+(r.format==='film'?'trilha sonora':'abertura anime');return platform==='spotify'?'https://open.spotify.com/search/'+encodeURIComponent(q):'https://www.youtube.com/results?search_query='+encodeURIComponent(q)};
 function external(label,url){const a=make('a','',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
 function stopPlayer(){ $('player-slot').replaceChildren() }
 function listen(r){
@@ -42,7 +42,7 @@ function render(){
   const art=make('div','cover');art.style.setProperty('--tone',['#bd6350','#a76e91','#527c83','#897949','#79619c','#477b75'][i%6]);art.setAttribute('aria-hidden','true');
   art.append(make('span','cover-mark',r.format==='film'?'映画':'アニメ'),make('span','cover-year',String(r.year)),make('span','cover-tag'+(chosen?' saved':''),chosen?'✓ SALVO':'ARTE EDITORIAL'));
   if(still){const img=make('img','official-still');img.src='/animes/'+still.file;img.alt='';img.loading='lazy';img.decoding='async';img.addEventListener('load',()=>art.classList.add('has-still'),{once:true});img.addEventListener('error',()=>img.remove(),{once:true});art.prepend(img)}
-  const cap=make('div','caption');cap.append(make('strong','',r.title),make('small','',r.format==='film'?'Filme':'Série de TV'));if(t)cap.append(make('small','',t.title+' · '+t.artist));
+  const cap=make('div','caption');cap.append(make('strong','',r.title),make('small','',r.format==='film'?'Filme':'Série de TV'));if(t?.language==='pt-BR')cap.append(make('small','theme-language',t.version));if(t)cap.append(make('small','',t.title+' · '+t.artist));
   const actions=make('div','card-actions');
   if(t?.video){const sound=make('button','listen','▶ Ouvir tema');sound.type='button';sound.setAttribute('aria-label','Ouvir '+t.title+' — '+r.title);sound.onclick=()=>listen(r);actions.append(sound)}
   else{const sound=external('↗ Buscar '+(r.format==='film'?'trilha':'abertura'),search(r,'youtube'));actions.append(sound)}
