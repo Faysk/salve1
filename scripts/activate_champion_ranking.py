@@ -39,6 +39,9 @@ def main():
   def db(query=None,path=None):
    args=cmd+['d1','execute','salve1-votes','--remote','--json']
    args+=['--command',query] if query else ['--file',str(path),'--yes']
+   if path is not None:
+    subprocess.run(args,cwd=stage,env=env,check=True)
+    return None # Wrangler file mode is not consistently JSON; verify schema afterwards.
    result=json.loads(subprocess.check_output(args,cwd=stage,env=env,encoding='utf-8'))
    assert all(r['success'] for r in result),result
    return result
