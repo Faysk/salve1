@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-11",
+  "status": "candidate_sources_only",
+  "policy": {
+    "announcement": "https://www.ghibli.jp/info/013344/",
+    "extension": "https://www.ghibli.jp/info/013409/",
+    "scope": "Studio Ghibli's work-still section only, within the bounds of common sense; not a blanket license for posters, trademarks, derived merchandise, cropping or commercial reuse. Preserve attribution and review individual images and context before public integration.",
+    "publicAssetsApproved": 0
+  },
+  "sources": [
+    {
+      "id": "anime:Q8885676",
+      "workPage": "https://www.ghibli.jp/works/nausicaa/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q498577",
+      "workPage": "https://www.ghibli.jp/works/laputa/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q39571",
+      "workPage": "https://www.ghibli.jp/works/totoro/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q196602",
+      "workPage": "https://www.ghibli.jp/works/majo/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q167206",
+      "workPage": "https://www.ghibli.jp/works/tanuki/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q186572",
+      "workPage": "https://www.ghibli.jp/works/mononoke/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q155653",
+      "workPage": "https://www.ghibli.jp/works/chihiro/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q51543",
+      "workPage": "https://www.ghibli.jp/works/baron/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q236728",
+      "workPage": "https://www.ghibli.jp/works/ponyo/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q888131",
+      "workPage": "https://www.ghibli.jp/works/kazetachinu/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    },
+    {
+      "id": "anime:Q888136",
+      "workPage": "https://www.ghibli.jp/works/kaguyahime/",
+      "assetUrl": null,
+      "credit": null,
+      "visualReview": "pending",
+      "rightsReview": "conditional_source_requires_asset_review",
+      "publish": false
+    }
+  ]
+}
