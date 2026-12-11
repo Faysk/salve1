@@ -15,9 +15,9 @@ def stage(baseline,out):
   previous=subprocess.check_output(["git","show","44dfd3e:public/games/"+name])
   assert previous.replace(b"\r\n",b"\n")==(p/"games"/name).read_bytes().replace(b"\r\n",b"\n"),name+" runtime changed"
  cfg=load(baseline/"wrangler.json")
- assert cfg["name"]=="salve1" and cfg["vars"]=={"GAMES_PUBLIC_PREVIEW":"1","GAMES_RANKING_ENABLED":"0","GAMES_ANALYTICS_ENABLED":"0","GAMES_ANALYTICS_RETENTION_ENABLED":"0"} and not cfg.get("triggers")
+ assert cfg["name"]=="salve1" and cfg["vars"]=={"GAMES_PUBLIC_PREVIEW":"1","GAMES_RANKING_ENABLED":"0","GAMES_ANALYTICS_ENABLED":"0","GAMES_ANALYTICS_RETENTION_ENABLED":"0","CHAMPION_RANKING_ENABLED":"1"} and not cfg.get("triggers")
  out.mkdir(parents=True)
- for name in ("worker.js","games-ranking.mjs","games-analytics.mjs","wrangler.json"):shutil.copy2(baseline/name,out/name)
+ for name in ("worker.js","games-ranking.mjs","games-analytics.mjs","champion-ranking.mjs","wrangler.json"):shutil.copy2(baseline/name,out/name)
  dst=out/"public";shutil.copytree(p,dst)
  target=dst/"games"
  for name in CHANGED:shutil.copy2(g/name,target/name)
