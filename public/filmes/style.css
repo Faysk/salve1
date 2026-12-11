@@ -34,3 +34,13 @@ body[data-era='1920']{--accent:#ead9af;--panel:#26231e;--line:#62594a;--bg:#1716
 }
 
 body[data-era='1940']{--accent:#e7d8c2;--panel:#28282b;--line:#5d5a58;--bg:#181719;--glow:#50494b}body[data-era='1940'] .art{filter:grayscale(.7)}body[data-era='2020']{--accent:#a7eaff;--panel:#202637;--line:#485979;--bg:#131522;--glow:#433b73}
+
+/* Landscape card with uncropped historical poster and legible title. */
+.historical-poster{display:none;position:absolute;inset:0 auto 0 0;width:42%;height:100%;object-fit:contain;background:#120f12;filter:none}
+.art[data-poster-ready=true]{padding-left:calc(42% + 10px);filter:none!important}
+.art[data-poster-ready=true] .historical-poster{display:block}
+.art[data-poster-ready=true] .genre-motif{opacity:.08}
+.art[data-poster-ready=true] strong{font-size:clamp(.82rem,1.3vw,1.12rem)}
+.art[data-poster-ready=true] small{font-size:.52rem}
+.poster-credit{align-self:flex-start;color:var(--accent);font-size:.66rem;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.art[data-poster-ready=true] strong{font-size:.86rem}.art[data-poster-ready=true]{padding-left:calc(42% + 6px);padding-right:5px}}
