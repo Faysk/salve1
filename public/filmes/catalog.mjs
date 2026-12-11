@@ -528,6 +528,99 @@ export const catalog = {
       }
     ]
   },
+  "1982": {
+    "sources": [
+      "https://www.boxofficemojo.com/year/1982/",
+      "https://www.the-numbers.com/market/1982/top-grossing-movies",
+      "https://www.phi-phenomenon.org/year/1980-1983.htm"
+    ],
+    "films": [
+      {
+        "id": "film-1982-et",
+        "title": "E.T. – O Extraterrestre",
+        "original": "E.T. the Extra-Terrestrial",
+        "genre": "Ficção científica",
+        "fixed": true
+      },
+      {
+        "id": "film-1982-blade-runner",
+        "title": "Blade Runner: O Caçador de Androides",
+        "original": "Blade Runner",
+        "genre": "Ficção científica",
+        "fixed": true
+      },
+      {
+        "id": "film-1982-first-blood",
+        "title": "Rambo: Programado para Matar",
+        "original": "First Blood",
+        "genre": "Ação",
+        "fixed": true
+      },
+      {
+        "id": "film-1982-thing",
+        "title": "O Enigma de Outro Mundo",
+        "original": "The Thing",
+        "genre": "Terror",
+        "fixed": true
+      },
+      {
+        "id": "film-1982-rocky-iii",
+        "title": "Rocky III: O Desafio Supremo",
+        "original": "Rocky III",
+        "genre": "Drama / esporte",
+        "fixed": false
+      },
+      {
+        "id": "film-1982-poltergeist",
+        "title": "Poltergeist: O Fenômeno",
+        "original": "Poltergeist",
+        "genre": "Terror",
+        "fixed": false
+      },
+      {
+        "id": "film-1982-tron",
+        "title": "Tron: Uma Odisseia Eletrônica",
+        "original": "Tron",
+        "genre": "Ficção científica",
+        "fixed": false
+      },
+      {
+        "id": "film-1982-gandhi",
+        "title": "Gandhi",
+        "original": "Gandhi",
+        "genre": "Drama histórico",
+        "fixed": false
+      },
+      {
+        "id": "film-1982-conan",
+        "title": "Conan, o Bárbaro",
+        "original": "Conan the Barbarian",
+        "genre": "Fantasia",
+        "fixed": false
+      },
+      {
+        "id": "film-1982-dark-crystal",
+        "title": "O Cristal Encantado",
+        "original": "The Dark Crystal",
+        "genre": "Fantasia",
+        "fixed": false
+      },
+      {
+        "id": "film-1982-sophie",
+        "title": "A Escolha de Sofia",
+        "original": "Sophie's Choice",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-1982-star-trek-ii",
+        "title": "Jornada nas Estrelas II: A Ira de Khan",
+        "original": "Star Trek II: The Wrath of Khan",
+        "genre": "Ficção científica",
+        "fixed": false
+      }
+    ]
+  },
   "1985": {
     "sources": [
       "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-1985",
@@ -989,6 +1082,98 @@ export const catalog = {
         "title": "A Identidade Bourne",
         "original": "The Bourne Identity",
         "genre": "Ação",
+        "fixed": false
+      }
+    ]
+  },
+  "2008": {
+    "sources": [
+      "https://www.boxofficemojo.com/year/world/2008/",
+      "https://en.wikipedia.org/wiki/2008_in_film"
+    ],
+    "films": [
+      {
+        "id": "film-2008-dark-knight",
+        "title": "Batman: O Cavaleiro das Trevas",
+        "original": "The Dark Knight",
+        "genre": "Ação",
+        "fixed": true
+      },
+      {
+        "id": "film-2008-wall-e",
+        "title": "WALL-E",
+        "original": "WALL-E",
+        "genre": "Animação",
+        "fixed": true
+      },
+      {
+        "id": "film-2008-iron-man",
+        "title": "Homem de Ferro",
+        "original": "Iron Man",
+        "genre": "Ação",
+        "fixed": true
+      },
+      {
+        "id": "film-2008-slumdog",
+        "title": "Quem Quer Ser um Milionário?",
+        "original": "Slumdog Millionaire",
+        "genre": "Drama",
+        "fixed": true
+      },
+      {
+        "id": "film-2008-kung-fu-panda",
+        "title": "Kung Fu Panda",
+        "original": "Kung Fu Panda",
+        "genre": "Animação",
+        "fixed": false
+      },
+      {
+        "id": "film-2008-twilight",
+        "title": "Crepúsculo",
+        "original": "Twilight",
+        "genre": "Romance / fantasia",
+        "fixed": false
+      },
+      {
+        "id": "film-2008-mamma-mia",
+        "title": "Mamma Mia!",
+        "original": "Mamma Mia!",
+        "genre": "Musical",
+        "fixed": false
+      },
+      {
+        "id": "film-2008-benjamin-button",
+        "title": "O Curioso Caso de Benjamin Button",
+        "original": "The Curious Case of Benjamin Button",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2008-taken",
+        "title": "Busca Implacável",
+        "original": "Taken",
+        "genre": "Ação",
+        "fixed": false
+      },
+      {
+        "id": "film-2008-gran-torino",
+        "title": "Gran Torino",
+        "original": "Gran Torino",
+        "genre": "Drama",
+        "fixed": false
+      },
+      {
+        "id": "film-2008-incredible-hulk",
+        "title": "O Incrível Hulk",
+        "original": "The Incredible Hulk",
+        "genre": "Ação",
+        "fixed": false
+      },
+      {
+        "id": "film-2008-madagascar-2",
+        "title": "Madagascar 2: A Grande Escapada",
+        "original": "Madagascar: Escape 2 Africa",
+        "genre": "Animação",
         "fixed": false
       }
     ]
