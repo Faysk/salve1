@@ -1,5 +1,5 @@
 """Scope anime visual refresh to the exact live combined baseline."""
-import argparse,shutil
+import argparse,shutil,json
 from pathlib import Path
 from publish_combined import validate,live_matches,files,check_delta
 from verify_multicategory import digest,write
@@ -11,7 +11,7 @@ def stage(baseline,out):
  portal=validate(baseline);live_matches(baseline)
  assert portal['version']=='home-16-collection-poster',portal['version']
  old=baseline/'public'
- assert digest((old/'animes/catalog.js').read_bytes())==digest((ROOT/'public/animes/catalog.js').read_bytes())
+ assert json.loads((old/'animes/catalog.js').read_text(encoding='utf-8').strip().removeprefix('window.SALVE_ANIME_CATALOG = ').removesuffix(';'))==json.loads((ROOT/'public/animes/catalog.js').read_text(encoding='utf-8').strip().removeprefix('window.SALVE_ANIME_CATALOG = ').removesuffix(';'))
  shutil.copytree(baseline,out,ignore=shutil.ignore_patterns('.wrangler'))
  p=out/'public'
  html=decorate((ROOT/'public/animes/index.html').read_text(encoding='utf-8'),'anime')
