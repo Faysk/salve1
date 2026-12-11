@@ -16,6 +16,8 @@ const eras={
  '2010':['Cinema contemporâneo','Grandes universos e histórias de todo o mundo.']
 };
 const tracks={
+ 'film-2002-two-towers':{title:'The Riders of Rohan',artist:'Howard Shore',id:'ZNx5uPWbBIc'},
+ 'film-2019-endgame':{title:'Portals',artist:'Alan Silvestri',id:'5zfu8C-Cmpo'},
  'film-1993-jurassic-park':{title:'Theme From Jurassic Park',artist:'John Williams',id:'lDlU08RU7Tk'},
  'film-1985-back-future':{title:'Back To The Future',artist:'Alan Silvestri · The Outatime Orchestra',id:'AG4Za5MOcgw'},
  'film-1994-lion-king':{title:'Circle of Life',artist:'Carmen Twillie · Lebo M.',id:'XuQoLC3iDj4'},
@@ -64,7 +66,7 @@ function render(){
   const info=el('div');info.className='info';const meta=el('p',f.original);meta.title=f.original;info.append(meta);const actions=el('div');actions.className='card-actions';
   const b=el('button',f.id===chosen?.id?'✓ Salvo':'Salvar');b.type='button';b.setAttribute('aria-label','Salvar '+f.title);b.setAttribute('aria-pressed',String(f.id===chosen?.id));
   b.addEventListener('click',()=>{select(catalog,year,f.id,state);persist();render();const buttons=[...$('films').querySelectorAll('button')];buttons.find(x=>x.getAttribute('aria-label')==='Salvar '+f.title)?.focus()});
-  actions.append(b);if(tracks[f.id]){const sound=el('button','♫');sound.type='button';sound.className='sound-button';sound.setAttribute('aria-label','Ouvir trilha de '+f.title);sound.title='Ouvir trilha sonora';sound.onclick=()=>openSound(f,sound);actions.append(sound)}info.append(actions);card.append(art,info);$('films').append(card)
+  actions.append(b);if(tracks[f.id]){const sound=el('button','♫ Trilha');sound.type='button';sound.className='sound-button';sound.setAttribute('aria-label','Ouvir trilha de '+f.title);sound.title='Ouvir trilha sonora';sound.onclick=()=>openSound(f,sound);actions.append(sound)}info.append(actions);card.append(art,info);$('films').append(card)
  });
  $('sources').replaceChildren(...catalog[year].sources.map(url=>{const li=el('li'),a=el('a',new URL(url).hostname);a.href=url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);return li}));
 }
