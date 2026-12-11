@@ -1,0 +1,44 @@
+[
+  {
+    "localId": "film-1957-12-angry-men",
+    "year": 1957,
+    "article": "12 Homens e uma Sentença",
+    "site": "ptwiki"
+  },
+  {
+    "localId": "film-1957-funny-face",
+    "year": 1957,
+    "article": "Funny Face",
+    "site": "enwiki"
+  },
+  {
+    "localId": "film-1968-space-odyssey",
+    "year": 1968,
+    "article": "2001: A Space Odyssey",
+    "site": "enwiki"
+  },
+  {
+    "localId": "film-1968-chitty",
+    "year": 1968,
+    "article": "Chitty Chitty Bang Bang",
+    "site": "enwiki"
+  },
+  {
+    "localId": "film-1993-jurassic-park",
+    "year": 1993,
+    "article": "Jurassic Park",
+    "site": "enwiki"
+  },
+  {
+    "localId": "film-1993-father",
+    "year": 1993,
+    "article": "In the Name of the Father",
+    "site": "enwiki"
+  },
+  {
+    "localId": "film-2010-dragon",
+    "year": 2010,
+    "article": "How to Train Your Dragon (2010 film)",
+    "site": "enwiki"
+  }
+]
