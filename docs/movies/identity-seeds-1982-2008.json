@@ -1,0 +1,242 @@
+[
+  {
+    "localId": "film-1982-et",
+    "year": 1982,
+    "article": "E.T. the Extra-Terrestrial",
+    "site": "enwiki",
+    "title": "E.T. – O Extraterrestre",
+    "original": "E.T. the Extra-Terrestrial",
+    "genre": "Ficção científica",
+    "fixed": true
+  },
+  {
+    "localId": "film-1982-blade-runner",
+    "year": 1982,
+    "article": "Blade Runner",
+    "site": "enwiki",
+    "title": "Blade Runner: O Caçador de Androides",
+    "original": "Blade Runner",
+    "genre": "Ficção científica",
+    "fixed": true
+  },
+  {
+    "localId": "film-1982-first-blood",
+    "year": 1982,
+    "article": "First Blood",
+    "site": "enwiki",
+    "title": "Rambo: Programado para Matar",
+    "original": "First Blood",
+    "genre": "Ação",
+    "fixed": true
+  },
+  {
+    "localId": "film-1982-thing",
+    "year": 1982,
+    "article": "The Thing (1982 film)",
+    "site": "enwiki",
+    "title": "O Enigma de Outro Mundo",
+    "original": "The Thing",
+    "genre": "Terror",
+    "fixed": true
+  },
+  {
+    "localId": "film-1982-rocky-iii",
+    "year": 1982,
+    "article": "Rocky III",
+    "site": "enwiki",
+    "title": "Rocky III: O Desafio Supremo",
+    "original": "Rocky III",
+    "genre": "Drama / esporte",
+    "fixed": false
+  },
+  {
+    "localId": "film-1982-poltergeist",
+    "year": 1982,
+    "article": "Poltergeist (1982 film)",
+    "site": "enwiki",
+    "title": "Poltergeist: O Fenômeno",
+    "original": "Poltergeist",
+    "genre": "Terror",
+    "fixed": false
+  },
+  {
+    "localId": "film-1982-tron",
+    "year": 1982,
+    "article": "Tron",
+    "site": "enwiki",
+    "title": "Tron: Uma Odisseia Eletrônica",
+    "original": "Tron",
+    "genre": "Ficção científica",
+    "fixed": false
+  },
+  {
+    "localId": "film-1982-gandhi",
+    "year": 1982,
+    "article": "Gandhi (film)",
+    "site": "enwiki",
+    "title": "Gandhi",
+    "original": "Gandhi",
+    "genre": "Drama histórico",
+    "fixed": false
+  },
+  {
+    "localId": "film-1982-conan",
+    "year": 1982,
+    "article": "Conan the Barbarian (1982 film)",
+    "site": "enwiki",
+    "title": "Conan, o Bárbaro",
+    "original": "Conan the Barbarian",
+    "genre": "Fantasia",
+    "fixed": false
+  },
+  {
+    "localId": "film-1982-dark-crystal",
+    "year": 1982,
+    "article": "The Dark Crystal",
+    "site": "enwiki",
+    "title": "O Cristal Encantado",
+    "original": "The Dark Crystal",
+    "genre": "Fantasia",
+    "fixed": false
+  },
+  {
+    "localId": "film-1982-sophie",
+    "year": 1982,
+    "article": "Sophie's Choice (film)",
+    "site": "enwiki",
+    "title": "A Escolha de Sofia",
+    "original": "Sophie's Choice",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1982-star-trek-ii",
+    "year": 1982,
+    "article": "Star Trek II: The Wrath of Khan",
+    "site": "enwiki",
+    "title": "Jornada nas Estrelas II: A Ira de Khan",
+    "original": "Star Trek II: The Wrath of Khan",
+    "genre": "Ficção científica",
+    "fixed": false
+  },
+  {
+    "localId": "film-2008-dark-knight",
+    "year": 2008,
+    "article": "The Dark Knight (film)",
+    "site": "enwiki",
+    "title": "Batman: O Cavaleiro das Trevas",
+    "original": "The Dark Knight",
+    "genre": "Ação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2008-wall-e",
+    "year": 2008,
+    "article": "WALL-E",
+    "site": "enwiki",
+    "title": "WALL-E",
+    "original": "WALL-E",
+    "genre": "Animação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2008-iron-man",
+    "year": 2008,
+    "article": "Iron Man (2008 film)",
+    "site": "enwiki",
+    "title": "Homem de Ferro",
+    "original": "Iron Man",
+    "genre": "Ação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2008-slumdog",
+    "year": 2008,
+    "article": "Slumdog Millionaire",
+    "site": "enwiki",
+    "title": "Quem Quer Ser um Milionário?",
+    "original": "Slumdog Millionaire",
+    "genre": "Drama",
+    "fixed": true
+  },
+  {
+    "localId": "film-2008-kung-fu-panda",
+    "year": 2008,
+    "article": "Kung Fu Panda (film)",
+    "site": "enwiki",
+    "title": "Kung Fu Panda",
+    "original": "Kung Fu Panda",
+    "genre": "Animação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2008-twilight",
+    "year": 2008,
+    "article": "Twilight (2008 film)",
+    "site": "enwiki",
+    "title": "Crepúsculo",
+    "original": "Twilight",
+    "genre": "Romance / fantasia",
+    "fixed": false
+  },
+  {
+    "localId": "film-2008-mamma-mia",
+    "year": 2008,
+    "article": "Mamma Mia! (film)",
+    "site": "enwiki",
+    "title": "Mamma Mia!",
+    "original": "Mamma Mia!",
+    "genre": "Musical",
+    "fixed": false
+  },
+  {
+    "localId": "film-2008-benjamin-button",
+    "year": 2008,
+    "article": "The Curious Case of Benjamin Button (film)",
+    "site": "enwiki",
+    "title": "O Curioso Caso de Benjamin Button",
+    "original": "The Curious Case of Benjamin Button",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2008-taken",
+    "year": 2008,
+    "article": "Taken (film)",
+    "site": "enwiki",
+    "title": "Busca Implacável",
+    "original": "Taken",
+    "genre": "Ação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2008-gran-torino",
+    "year": 2008,
+    "article": "Gran Torino",
+    "site": "enwiki",
+    "title": "Gran Torino",
+    "original": "Gran Torino",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2008-incredible-hulk",
+    "year": 2008,
+    "article": "The Incredible Hulk (film)",
+    "site": "enwiki",
+    "title": "O Incrível Hulk",
+    "original": "The Incredible Hulk",
+    "genre": "Ação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2008-madagascar-2",
+    "year": 2008,
+    "article": "Madagascar: Escape 2 Africa",
+    "site": "enwiki",
+    "title": "Madagascar 2: A Grande Escapada",
+    "original": "Madagascar: Escape 2 Africa",
+    "genre": "Animação",
+    "fixed": false
+  }
+]
