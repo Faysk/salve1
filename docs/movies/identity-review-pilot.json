@@ -1,0 +1,2137 @@
+{
+  "status": "review_only",
+  "source": "Wikidata",
+  "retrieval": "2026-12-11",
+  "count": 92,
+  "uniqueQids": 92,
+  "statusGroups": [
+    {
+      "Name": "candidate_review",
+      "Count": 92
+    }
+  ],
+  "responseSHA256": [
+    "d26e55d26766d260e6bc6a38d6367ddd31d5b6a36d3b37858e897a15d4028191",
+    "7bb2524b6a3297ce3a8e43edd6198400de60ee3abbdcef29bb169f091051e10f",
+    "67562ecec345f08fd326fa845cb5a82cd961d258fcd5ca5446d99ffb2ac6f0c3",
+    "86e9ad212c5a433959f17000ddd36e9c730f64e8ab902a6c44ab3ad9f26656e5",
+    "61b3fbf2819af7fb5ba543128129ed552aa04ae15b30e91aac6b3a3de020d594",
+    "417b7966da464f91911bf08c4c16179efc55ee54b02764adcca9a0505df14a7c",
+    "0928eea5806b1b6a1809cac76cb913edc7e0d05dbdd2b6e8d0a6086d1080717e",
+    "0e86e78ffc97b8d6a0d835f871045efc147260081823b4b9d9201356feafdc81",
+    "012f3dc053eae06faadcccf43900af2ae21cd05558c1179468f065c98eafc790",
+    "90d5d98d8335efe8c4ddf2bbf309f99706618eabc199347fcbb7e811eb6596e9",
+    "cb4ea732e1fd31a03e025f3c2fb5dfa3132962188aabc43dea31f07e0953da48",
+    "25b09525baba2dbafcf299a211abb3ea2552ecaaa7c2d38ddbe17dab8fba4561"
+  ],
+  "records": [
+    {
+      "localId": "film-1921-destiny",
+      "expectedYear": 1921,
+      "article": "Destiny (1921 film)",
+      "site": null,
+      "qid": "Q1199484",
+      "revision": 2570949407,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0012494"
+      ],
+      "tmdbIds": [
+        "29267"
+      ],
+      "posterCandidates": [
+        "Les Trois Lumières - 1922 poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-four-horsemen",
+      "expectedYear": 1921,
+      "article": "The Four Horsemen of the Apocalypse (1921 film)",
+      "site": null,
+      "qid": "Q1219825",
+      "revision": 2577922935,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0012190"
+      ],
+      "tmdbIds": [
+        "31432"
+      ],
+      "posterCandidates": [
+        "Four Horsemen of the Apocalypse Poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-orphans",
+      "expectedYear": 1921,
+      "article": "Orphans of the Storm",
+      "site": null,
+      "qid": "Q232133",
+      "revision": 2577939635,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0012532"
+      ],
+      "tmdbIds": [
+        "42511"
+      ],
+      "posterCandidates": [
+        "Orphans of the Storm 1921 poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-phantom-carriage",
+      "expectedYear": 1921,
+      "article": "The Phantom Carriage",
+      "site": null,
+      "qid": "Q1193655",
+      "revision": 2576441580,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921,
+        1922
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0012364"
+      ],
+      "tmdbIds": [
+        "58129"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1921-sheik",
+      "expectedYear": 1921,
+      "article": "The Sheik (film)",
+      "site": null,
+      "qid": "Q1196670",
+      "revision": 2578037444,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0012675"
+      ],
+      "tmdbIds": [
+        "36841"
+      ],
+      "posterCandidates": [
+        "The Sheik Poster 1921.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-the-kid",
+      "expectedYear": 1921,
+      "article": "The Kid (1921 film)",
+      "site": null,
+      "qid": "Q374172",
+      "revision": 2575597030,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0012349"
+      ],
+      "tmdbIds": [
+        "10098"
+      ],
+      "posterCandidates": [
+        "The Kid (1921) poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1921-three-musketeers",
+      "expectedYear": 1921,
+      "article": "The Three Musketeers (1921 film)",
+      "site": null,
+      "qid": "Q1218112",
+      "revision": 2575606614,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0012752"
+      ],
+      "tmdbIds": [
+        "82731"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1921-tolable-david",
+      "expectedYear": 1921,
+      "article": "Tol'able David",
+      "site": null,
+      "qid": "Q3019070",
+      "revision": 2578043075,
+      "status": "candidate_review",
+      "releaseYears": [
+        1921
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0012763"
+      ],
+      "tmdbIds": [
+        "71436"
+      ],
+      "posterCandidates": [
+        "Tol'able David-Poster.JPG"
+      ]
+    },
+    {
+      "localId": "film-1939-dark-victory",
+      "expectedYear": 1939,
+      "article": "Dark Victory",
+      "site": null,
+      "qid": "Q771927",
+      "revision": 2560997838,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0031210"
+      ],
+      "tmdbIds": [
+        "27972"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1939-gone-with-wind",
+      "expectedYear": 1939,
+      "article": "Gone with the Wind (film)",
+      "site": null,
+      "qid": "Q2875",
+      "revision": 2577875553,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939,
+        1940,
+        1941,
+        1950,
+        1953
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0031381"
+      ],
+      "tmdbIds": [
+        "770"
+      ],
+      "posterCandidates": [
+        "Poster - Gone With the Wind 01.jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-gunga-din",
+      "expectedYear": 1939,
+      "article": "Gunga Din (film)",
+      "site": null,
+      "qid": "Q760012",
+      "revision": 2576438196,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0031398"
+      ],
+      "tmdbIds": [
+        "24965"
+      ],
+      "posterCandidates": [
+        "Gunga Din (1938 poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-hunchback",
+      "expectedYear": 1939,
+      "article": "The Hunchback of Notre Dame (1939 film)",
+      "site": null,
+      "qid": "Q1193924",
+      "revision": 2571115732,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0031455"
+      ],
+      "tmdbIds": [
+        "31685"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1939-mr-smith",
+      "expectedYear": 1939,
+      "article": "Mr. Smith Goes to Washington",
+      "site": null,
+      "qid": "Q866120",
+      "revision": 2576438578,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0031679"
+      ],
+      "tmdbIds": [
+        "3083"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1939-ninotchka",
+      "expectedYear": 1939,
+      "article": "Ninotchka",
+      "site": null,
+      "qid": "Q589894",
+      "revision": 2576434812,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0031725"
+      ],
+      "tmdbIds": [
+        "1859"
+      ],
+      "posterCandidates": [
+        "Ninotchka (1939 poster - Style D).jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-of-mice-men",
+      "expectedYear": 1939,
+      "article": "Of Mice and Men (1939 film)",
+      "site": null,
+      "qid": "Q1620093",
+      "revision": 2577997043,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0031742"
+      ],
+      "tmdbIds": [
+        "51802"
+      ],
+      "posterCandidates": [
+        "Of Mice and Men poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-rules-game",
+      "expectedYear": 1939,
+      "article": "The Rules of the Game",
+      "site": null,
+      "qid": "Q748599",
+      "revision": 2576438133,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0031885"
+      ],
+      "tmdbIds": [
+        "776"
+      ],
+      "posterCandidates": [
+        "Rules of the Game (1939) - US rerelease poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-stagecoach",
+      "expectedYear": 1939,
+      "article": "Stagecoach (1939 film)",
+      "site": null,
+      "qid": "Q50714",
+      "revision": 2576426611,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0031971"
+      ],
+      "tmdbIds": [
+        "995"
+      ],
+      "posterCandidates": [
+        "Stagecoach (1939 poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-the-women",
+      "expectedYear": 1939,
+      "article": "The Women (1939 film)",
+      "site": null,
+      "qid": "Q348678",
+      "revision": 2573218605,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0032143"
+      ],
+      "tmdbIds": [
+        "22490"
+      ],
+      "posterCandidates": [
+        "Poster - Women, The 01.jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-wizard-oz",
+      "expectedYear": 1939,
+      "article": "The Wizard of Oz",
+      "site": null,
+      "qid": "Q193695",
+      "revision": 2577920569,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0032138"
+      ],
+      "tmdbIds": [
+        "630"
+      ],
+      "posterCandidates": [
+        "WIZARD OF OZ ORIGINAL POSTER 1939.jpg"
+      ]
+    },
+    {
+      "localId": "film-1939-wuthering",
+      "expectedYear": 1939,
+      "article": "Wuthering Heights (1939 film)",
+      "site": null,
+      "qid": "Q1140611",
+      "revision": 2573953693,
+      "status": "candidate_review",
+      "releaseYears": [
+        1939
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0032145"
+      ],
+      "tmdbIds": [
+        "3084"
+      ],
+      "posterCandidates": [
+        "Wuthering Heights (1939 poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1977-annie-hall",
+      "expectedYear": 1977,
+      "article": "Annie Hall",
+      "site": null,
+      "qid": "Q233464",
+      "revision": 2579083616,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977,
+        1978,
+        1980
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0075686"
+      ],
+      "tmdbIds": [
+        "703"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-close-encounters",
+      "expectedYear": 1977,
+      "article": "Close Encounters of the Third Kind",
+      "site": null,
+      "qid": "Q320588",
+      "revision": 2579084719,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977,
+        1978
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0075860"
+      ],
+      "tmdbIds": [
+        "840"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-eraserhead",
+      "expectedYear": 1977,
+      "article": "Eraserhead",
+      "site": null,
+      "qid": "Q11618",
+      "revision": 2579080432,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977,
+        1978,
+        1979,
+        1980
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0074486"
+      ],
+      "tmdbIds": [
+        "985"
+      ],
+      "posterCandidates": [
+        "Eraserhead - Filmex '77 poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1977-lucio-flavio",
+      "expectedYear": 1977,
+      "article": "Lúcio Flávio, o Passageiro da Agonia",
+      "site": "ptwiki",
+      "qid": "Q3427499",
+      "revision": 2563385689,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0077878"
+      ],
+      "tmdbIds": [
+        "178032"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-mar-rosas",
+      "expectedYear": 1977,
+      "article": "Mar de Rosas",
+      "site": null,
+      "qid": "Q25336868",
+      "revision": 2563385408,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0179964"
+      ],
+      "tmdbIds": [
+        "236310"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-rescuers",
+      "expectedYear": 1977,
+      "article": "The Rescuers",
+      "site": null,
+      "qid": "Q39722",
+      "revision": 2578297168,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977,
+        1978
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0076618"
+      ],
+      "tmdbIds": [
+        "11319"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-saturday-night",
+      "expectedYear": 1977,
+      "article": "Saturday Night Fever",
+      "site": null,
+      "qid": "Q47654",
+      "revision": 2579086348,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977,
+        1978
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0076666"
+      ],
+      "tmdbIds": [
+        "11009"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-smokey",
+      "expectedYear": 1977,
+      "article": "Smokey and the Bandit",
+      "site": null,
+      "qid": "Q521948",
+      "revision": 2579086463,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977,
+        1978
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0076729"
+      ],
+      "tmdbIds": [
+        "11006"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-spy-loved-me",
+      "expectedYear": 1977,
+      "article": "The Spy Who Loved Me (film)",
+      "site": null,
+      "qid": "Q320423",
+      "revision": 2578038472,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0076752"
+      ],
+      "tmdbIds": [
+        "691"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-star-wars",
+      "expectedYear": 1977,
+      "article": "Star Wars (film)",
+      "site": null,
+      "qid": "Q17738",
+      "revision": 2579082947,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977,
+        1978
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0076759"
+      ],
+      "tmdbIds": [
+        "11"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-suspiria",
+      "expectedYear": 1977,
+      "article": "Suspiria",
+      "site": null,
+      "qid": "Q546900",
+      "revision": 2576442452,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0076786"
+      ],
+      "tmdbIds": [
+        "11906"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1977-trawler",
+      "expectedYear": 1977,
+      "article": "O Trapalhão nas Minas do Rei Salomão",
+      "site": "ptwiki",
+      "qid": "Q10339891",
+      "revision": 2538412329,
+      "status": "candidate_review",
+      "releaseYears": [
+        1977
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0139655"
+      ],
+      "tmdbIds": [
+        "143550"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-back-future",
+      "expectedYear": 1985,
+      "article": "Back to the Future",
+      "site": null,
+      "qid": "Q91540",
+      "revision": 2579105865,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0088763"
+      ],
+      "tmdbIds": [
+        "105"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-brazil",
+      "expectedYear": 1985,
+      "article": "Brazil (1985 film)",
+      "site": null,
+      "qid": "Q25057",
+      "revision": 2576425896,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985,
+        1986
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0088846"
+      ],
+      "tmdbIds": [
+        "68"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-breakfast-club",
+      "expectedYear": 1985,
+      "article": "The Breakfast Club",
+      "site": null,
+      "qid": "Q499152",
+      "revision": 2579100338,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0088847"
+      ],
+      "tmdbIds": [
+        "2108"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-color-purple",
+      "expectedYear": 1985,
+      "article": "The Color Purple (1985 film)",
+      "site": null,
+      "qid": "Q223299",
+      "revision": 2579095869,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985,
+        1986
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0088939"
+      ],
+      "tmdbIds": [
+        "873"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-commando",
+      "expectedYear": 1985,
+      "article": "Commando (1985 film)",
+      "site": null,
+      "qid": "Q744551",
+      "revision": 2579103403,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985,
+        1986
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0088944"
+      ],
+      "tmdbIds": [
+        "10999"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-goonies",
+      "expectedYear": 1985,
+      "article": "The Goonies",
+      "site": null,
+      "qid": "Q636043",
+      "revision": 2578686043,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985,
+        1986,
+        1990,
+        2011,
+        2015,
+        2019,
+        2021
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0089218"
+      ],
+      "tmdbIds": [
+        "9340"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-hora-estrela",
+      "expectedYear": 1985,
+      "article": "A Hora da Estrela (filme)",
+      "site": "ptwiki",
+      "qid": "Q3283192",
+      "revision": 2563197587,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0089297"
+      ],
+      "tmdbIds": [
+        "42031"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-mad-max",
+      "expectedYear": 1985,
+      "article": "Mad Max Beyond Thunderdome",
+      "site": null,
+      "qid": "Q426663",
+      "revision": 2576440387,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0089530"
+      ],
+      "tmdbIds": [
+        "9355"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-marvada-carne",
+      "expectedYear": 1985,
+      "article": "A Marvada Carne",
+      "site": null,
+      "qid": "Q17168862",
+      "revision": 2535098514,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0138596"
+      ],
+      "tmdbIds": [
+        "129709"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-rambo-ii",
+      "expectedYear": 1985,
+      "article": "Rambo: First Blood Part II",
+      "site": null,
+      "qid": "Q319783",
+      "revision": 2579097629,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0089880"
+      ],
+      "tmdbIds": [
+        "1369"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-ran",
+      "expectedYear": 1985,
+      "article": "Ran (film)",
+      "site": null,
+      "qid": "Q565231",
+      "revision": 2578293160,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985,
+        1986
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0089881"
+      ],
+      "tmdbIds": [
+        "11645"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1985-rocky-iv",
+      "expectedYear": 1985,
+      "article": "Rocky IV",
+      "site": null,
+      "qid": "Q387638",
+      "revision": 2579098743,
+      "status": "candidate_review",
+      "releaseYears": [
+        1985,
+        1986
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0089927"
+      ],
+      "tmdbIds": [
+        "1374"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-ace-ventura",
+      "expectedYear": 1994,
+      "article": "Ace Ventura: Pet Detective",
+      "site": null,
+      "qid": "Q340138",
+      "revision": 2579129133,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0109040"
+      ],
+      "tmdbIds": [
+        "3049"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-forrest-gump",
+      "expectedYear": 1994,
+      "article": "Forrest Gump",
+      "site": null,
+      "qid": "Q134773",
+      "revision": 2579123054,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0109830"
+      ],
+      "tmdbIds": [
+        "13"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-lamarca",
+      "expectedYear": 1994,
+      "article": "Lamarca",
+      "site": "ptwiki",
+      "qid": "Q10316109",
+      "revision": 2309779534,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0110298"
+      ],
+      "tmdbIds": [
+        "260987"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-leon",
+      "expectedYear": 1994,
+      "article": "Léon: The Professional",
+      "site": null,
+      "qid": "Q484675",
+      "revision": 2572040609,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994,
+        1995,
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0110413"
+      ],
+      "tmdbIds": [
+        "101"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-lion-king",
+      "expectedYear": 1994,
+      "article": "The Lion King",
+      "site": null,
+      "qid": "Q36479",
+      "revision": 2578296311,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994,
+        1995
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0110357"
+      ],
+      "tmdbIds": [
+        "8587"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-mask",
+      "expectedYear": 1994,
+      "article": "The Mask (1994 film)",
+      "site": null,
+      "qid": "Q219421",
+      "revision": 2579126132,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0110475"
+      ],
+      "tmdbIds": [
+        "854"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-pulp-fiction",
+      "expectedYear": 1994,
+      "article": "Pulp Fiction",
+      "site": null,
+      "qid": "Q104123",
+      "revision": 2579120040,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0110912"
+      ],
+      "tmdbIds": [
+        "680"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-shawshank",
+      "expectedYear": 1994,
+      "article": "The Shawshank Redemption",
+      "site": null,
+      "qid": "Q172241",
+      "revision": 2579124899,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994,
+        1995
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0111161"
+      ],
+      "tmdbIds": [
+        "278"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-speed",
+      "expectedYear": 1994,
+      "article": "Speed (1994 film)",
+      "site": null,
+      "qid": "Q108006",
+      "revision": 2579120397,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0111257"
+      ],
+      "tmdbIds": [
+        "1637"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-stargate",
+      "expectedYear": 1994,
+      "article": "Stargate (film)",
+      "site": null,
+      "qid": "Q105801",
+      "revision": 2579120235,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994,
+        1995
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0111282"
+      ],
+      "tmdbIds": [
+        "2164"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-true-lies",
+      "expectedYear": 1994,
+      "article": "True Lies",
+      "site": null,
+      "qid": "Q110397",
+      "revision": 2579120745,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0111503"
+      ],
+      "tmdbIds": [
+        "36955"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1994-vampire",
+      "expectedYear": 1994,
+      "article": "Interview with the Vampire (film)",
+      "site": null,
+      "qid": "Q318910",
+      "revision": 2579128358,
+      "status": "candidate_review",
+      "releaseYears": [
+        1994
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0110148"
+      ],
+      "tmdbIds": [
+        "628"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-american-beauty",
+      "expectedYear": 1999,
+      "article": "American Beauty (1999 film)",
+      "site": null,
+      "qid": "Q25139",
+      "revision": 2578700663,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999,
+        2000
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0169547"
+      ],
+      "tmdbIds": [
+        "14"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-american-pie",
+      "expectedYear": 1999,
+      "article": "American Pie (film)",
+      "site": null,
+      "qid": "Q220713",
+      "revision": 2578700303,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999,
+        2000
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0163651"
+      ],
+      "tmdbIds": [
+        "2105"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-bicentennial",
+      "expectedYear": 1999,
+      "article": "Bicentennial Man (film)",
+      "site": null,
+      "qid": "Q170250",
+      "revision": 2578697739,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999,
+        2000
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0182789"
+      ],
+      "tmdbIds": [
+        "2277"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-fight-club",
+      "expectedYear": 1999,
+      "article": "Fight Club",
+      "site": null,
+      "qid": "Q190050",
+      "revision": 2579143633,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0137523"
+      ],
+      "tmdbIds": [
+        "550"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-green-mile",
+      "expectedYear": 1999,
+      "article": "The Green Mile (film)",
+      "site": null,
+      "qid": "Q208263",
+      "revision": 2578699838,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999,
+        2000
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0120689"
+      ],
+      "tmdbIds": [
+        "497"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-matrix",
+      "expectedYear": 1999,
+      "article": "The Matrix",
+      "site": null,
+      "qid": "Q83495",
+      "revision": 2573922910,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0133093"
+      ],
+      "tmdbIds": [
+        "603"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-mummy",
+      "expectedYear": 1999,
+      "article": "The Mummy (1999 film)",
+      "site": null,
+      "qid": "Q202508",
+      "revision": 2579143760,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0120616"
+      ],
+      "tmdbIds": [
+        "564"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-orfeu",
+      "expectedYear": 1999,
+      "article": "Orfeu (filme)",
+      "site": "ptwiki",
+      "qid": "Q2698127",
+      "revision": 2575000628,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0183613"
+      ],
+      "tmdbIds": [
+        "77291"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-phantom-menace",
+      "expectedYear": 1999,
+      "article": "Star Wars: Episode I – The Phantom Menace",
+      "site": null,
+      "qid": "Q165713",
+      "revision": 2578697222,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999,
+        2000,
+        2001
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0120915"
+      ],
+      "tmdbIds": [
+        "1893"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-sixth-sense",
+      "expectedYear": 1999,
+      "article": "The Sixth Sense",
+      "site": null,
+      "qid": "Q183063",
+      "revision": 2578699339,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999,
+        2000
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0167404"
+      ],
+      "tmdbIds": [
+        "745"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-tarzan",
+      "expectedYear": 1999,
+      "article": "Tarzan (1999 film)",
+      "site": null,
+      "qid": "Q208696",
+      "revision": 2571284816,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0120855"
+      ],
+      "tmdbIds": [
+        "37135"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1999-toy-story-2",
+      "expectedYear": 1999,
+      "article": "Toy Story 2",
+      "site": null,
+      "qid": "Q187266",
+      "revision": 2577773209,
+      "status": "candidate_review",
+      "releaseYears": [
+        1999,
+        2000
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0120363"
+      ],
+      "tmdbIds": [
+        "863"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-bourne",
+      "expectedYear": 2002,
+      "article": "The Bourne Identity (2002 film)",
+      "site": null,
+      "qid": "Q105624",
+      "revision": 2578692573,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0258463"
+      ],
+      "tmdbIds": [
+        "2501"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-catch-me",
+      "expectedYear": 2002,
+      "article": "Catch Me If You Can",
+      "site": null,
+      "qid": "Q208108",
+      "revision": 2579561058,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002,
+        2003
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0264464"
+      ],
+      "tmdbIds": [
+        "640"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-chamber-secrets",
+      "expectedYear": 2002,
+      "article": "Harry Potter and the Chamber of Secrets (film)",
+      "site": null,
+      "qid": "Q102244",
+      "revision": 2578628391,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002,
+        2003
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0295297"
+      ],
+      "tmdbIds": [
+        "672"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-chicago",
+      "expectedYear": 2002,
+      "article": "Chicago (2002 film)",
+      "site": null,
+      "qid": "Q189889",
+      "revision": 2578698817,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002,
+        2003
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0299658"
+      ],
+      "tmdbIds": [
+        "1574"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-city-god",
+      "expectedYear": 2002,
+      "article": "City of God (2002 film)",
+      "site": null,
+      "qid": "Q220741",
+      "revision": 2576435469,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002,
+        2003,
+        2024
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0317248"
+      ],
+      "tmdbIds": [
+        "598"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-ice-age",
+      "expectedYear": 2002,
+      "article": "Ice Age (2002 film)",
+      "site": null,
+      "qid": "Q305250",
+      "revision": 2574229869,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002,
+        2008
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0268380"
+      ],
+      "tmdbIds": [
+        "425"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-lilo-stitch",
+      "expectedYear": 2002,
+      "article": "Lilo & Stitch",
+      "site": null,
+      "qid": "Q36092",
+      "revision": 2578301640,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0275847"
+      ],
+      "tmdbIds": [
+        "11544"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-madame-sata",
+      "expectedYear": 2002,
+      "article": "Madame Satã (film)",
+      "site": null,
+      "qid": "Q3102024",
+      "revision": 2577988533,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0317887"
+      ],
+      "tmdbIds": [
+        "46993"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-minority-report",
+      "expectedYear": 2002,
+      "article": "Minority Report",
+      "site": "enwiki",
+      "qid": "Q244604",
+      "revision": 2579552813,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0181689"
+      ],
+      "tmdbIds": [
+        "180"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-pianist",
+      "expectedYear": 2002,
+      "article": "The Pianist (2002 film)",
+      "site": null,
+      "qid": "Q150804",
+      "revision": 2573715049,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0253474"
+      ],
+      "tmdbIds": [
+        "423"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-spider-man",
+      "expectedYear": 2002,
+      "article": "Spider-Man (2002 film)",
+      "site": null,
+      "qid": "Q484442",
+      "revision": 2579513510,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0145487"
+      ],
+      "tmdbIds": [
+        "557"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2002-two-towers",
+      "expectedYear": 2002,
+      "article": "The Lord of the Rings: The Two Towers",
+      "site": null,
+      "qid": "Q164963",
+      "revision": 2578697715,
+      "status": "candidate_review",
+      "releaseYears": [
+        2002,
+        2003
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0167261"
+      ],
+      "tmdbIds": [
+        "121"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-1917",
+      "expectedYear": 2019,
+      "article": "1917 (2019 film)",
+      "site": null,
+      "qid": "Q62721520",
+      "revision": 2577728352,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019,
+        2020
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt8579674"
+      ],
+      "tmdbIds": [
+        "530915"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-aladdin",
+      "expectedYear": 2019,
+      "article": "Aladdin (2019 film)",
+      "site": null,
+      "qid": "Q27188178",
+      "revision": 2577486718,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt6139732"
+      ],
+      "tmdbIds": [
+        "420817"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-bacurau",
+      "expectedYear": 2019,
+      "article": "Bacurau",
+      "site": null,
+      "qid": "Q63246555",
+      "revision": 2568987590,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019,
+        2020
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt2762506"
+      ],
+      "tmdbIds": [
+        "446159"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-endgame",
+      "expectedYear": 2019,
+      "article": "Avengers: Endgame",
+      "site": null,
+      "qid": "Q23781155",
+      "revision": 2580426270,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019,
+        2026
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt4154796"
+      ],
+      "tmdbIds": [
+        "299534"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-ford-ferrari",
+      "expectedYear": 2019,
+      "article": "Ford v Ferrari",
+      "site": null,
+      "qid": "Q55081822",
+      "revision": 2571030201,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1950186"
+      ],
+      "tmdbIds": [
+        "359724"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-frozen-2",
+      "expectedYear": 2019,
+      "article": "Frozen 2",
+      "site": "enwiki",
+      "qid": "Q24733929",
+      "revision": 2574116801,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt4520988"
+      ],
+      "tmdbIds": [
+        "330457"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-hollywood",
+      "expectedYear": 2019,
+      "article": "Once Upon a Time in Hollywood",
+      "site": null,
+      "qid": "Q47300912",
+      "revision": 2578711287,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt7131622"
+      ],
+      "tmdbIds": [
+        "466272"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-joker",
+      "expectedYear": 2019,
+      "article": "Joker (2019 film)",
+      "site": null,
+      "qid": "Q42759035",
+      "revision": 2576499517,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt7286456"
+      ],
+      "tmdbIds": [
+        "475557"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-knives-out",
+      "expectedYear": 2019,
+      "article": "Knives Out",
+      "site": null,
+      "qid": "Q57982486",
+      "revision": 2570981303,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019,
+        2020
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt8946378"
+      ],
+      "tmdbIds": [
+        "546554"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-little-women",
+      "expectedYear": 2019,
+      "article": "Little Women (2019 film)",
+      "site": null,
+      "qid": "Q56881140",
+      "revision": 2572877086,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019,
+        2020
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt3281548"
+      ],
+      "tmdbIds": [
+        "331482"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-parasite",
+      "expectedYear": 2019,
+      "article": "Parasite (2019 film)",
+      "site": null,
+      "qid": "Q61448040",
+      "revision": 2579252957,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019,
+        2020
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt6751668"
+      ],
+      "tmdbIds": [
+        "496243"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2019-toy-story-4",
+      "expectedYear": 2019,
+      "article": "Toy Story 4",
+      "site": null,
+      "qid": "Q18517638",
+      "revision": 2576837198,
+      "status": "candidate_review",
+      "releaseYears": [
+        2019
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt1979376"
+      ],
+      "tmdbIds": [
+        "301528"
+      ],
+      "posterCandidates": []
+    }
+  ]
+}

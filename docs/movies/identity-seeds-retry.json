@@ -1,0 +1,44 @@
+[
+  {
+    "localId": "film-1977-trawler",
+    "year": 1977,
+    "article": "O Trapalhão nas Minas do Rei Salomão",
+    "site": "ptwiki"
+  },
+  {
+    "localId": "film-1977-lucio-flavio",
+    "year": 1977,
+    "article": "Lúcio Flávio, o Passageiro da Agonia",
+    "site": "ptwiki"
+  },
+  {
+    "localId": "film-1985-hora-estrela",
+    "year": 1985,
+    "article": "A Hora da Estrela (filme)",
+    "site": "ptwiki"
+  },
+  {
+    "localId": "film-1994-lamarca",
+    "year": 1994,
+    "article": "Lamarca (filme)",
+    "site": "ptwiki"
+  },
+  {
+    "localId": "film-1999-orfeu",
+    "year": 1999,
+    "article": "Orfeu (filme)",
+    "site": "ptwiki"
+  },
+  {
+    "localId": "film-2002-minority-report",
+    "year": 2002,
+    "article": "Minority Report",
+    "site": "enwiki"
+  },
+  {
+    "localId": "film-2019-frozen-2",
+    "year": 2019,
+    "article": "Frozen 2",
+    "site": "enwiki"
+  }
+]

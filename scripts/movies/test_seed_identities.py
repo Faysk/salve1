@@ -24,6 +24,8 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(r["releaseYears"],[1999])
     def test_wrong_year(self):
         self.assertEqual(review(self.seed,entity([(1998,11,"normal")]))["status"],"year_conflict")
+    def test_animated_film_class(self):
+        self.assertEqual(review(self.seed,entity([(1999,11,"normal")],("Q202866",)))["status"],"candidate_review")
     def test_nonfilm_class(self):
         self.assertEqual(review(self.seed,entity([(1999,11,"normal")],("Q5",)))["status"],"class_review")
     def test_absent_claim(self):

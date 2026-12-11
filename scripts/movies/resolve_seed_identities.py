@@ -32,38 +32,40 @@ def review(seed,entity):
     dates=values(entity,"P577")
     years=sorted({int(d["time"][1:5]) for d in dates if isinstance(d,dict) and d.get("precision",0)>=9 and re.match(r"^\+\d{4}-",d.get("time",""))})
     classes=[v.get("id") for v in values(entity,"P31") if isinstance(v,dict)]
-    film_class="Q11424" in classes
+    film_class=bool({"Q11424","Q202866"} & set(classes))
     ids=values(entity,"P345")
     status="candidate_review"
     if not film_class: status="class_review"
     elif year not in years: status="year_conflict"
     elif years and min(years)!=year: status="earlier_date_review"
-    return {"localId":seed["localId"],"expectedYear":year,"article":seed["article"],"qid":entity["id"],
+    return {"localId":seed["localId"],"expectedYear":year,"article":seed["article"],"site":seed.get("site","enwiki"),"qid":entity["id"],
             "revision":entity.get("lastrevid"),"status":status,"releaseYears":years,"classIds":classes,
             "imdbIds":ids,"tmdbIds":values(entity,"P4947"),"posterCandidates":values(entity,"P3383"),
             "durationClaims":values(entity,"P2047"),"dateClaims":entity.get("claims",{}).get("P577",[]),
             "posterStatus":"not_reviewed"}
 
 def resolve(seeds):
-    if len({s["localId"] for s in seeds})!=len(seeds) or len({s["article"] for s in seeds})!=len(seeds):
+    if len({s["localId"] for s in seeds})!=len(seeds) or len({(s.get("site","enwiki"),s["article"]) for s in seeds})!=len(seeds):
         raise ValueError("duplicate seed")
     results=[]; batches=[]
-    for i in range(0,len(seeds),12):
-        batch=seeds[i:i+12]
+    sites=sorted({s.get("site","enwiki") for s in seeds})
+    if not set(sites)<={"enwiki","ptwiki"}: raise ValueError("unsupported site")
+    chunks=[(site,group[i:i+12]) for site in sites for group in [[s for s in seeds if s.get("site","enwiki")==site]] for i in range(0,len(group),12)]
+    for index,(site,batch) in enumerate(chunks):
         titles=[s["article"] for s in batch]
-        data,sha=fetch({"action":"wbgetentities","sites":"enwiki","titles":"|".join(titles),
-                        "props":"claims|sitelinks|info","sitefilter":"enwiki","format":"json","maxlag":"5"})
+        data,sha=fetch({"action":"wbgetentities","sites":site,"titles":"|".join(titles),
+                        "props":"claims|sitelinks|info","sitefilter":site,"format":"json","maxlag":"5"})
         lookup={}
         for q,e in data.get("entities",{}).items():
             if QID.fullmatch(q) and "missing" not in e:
-                title=e.get("sitelinks",{}).get("enwiki",{}).get("title")
+                title=e.get("sitelinks",{}).get(site,{}).get("title")
                 if title: lookup.setdefault(title,[]).append(e)
         for s in batch:
             matches=lookup.get(s["article"],[])
             if len(matches)==1: results.append(review(s,matches[0]))
-            else: results.append({"localId":s["localId"],"expectedYear":s["year"],"article":s["article"],"status":"unresolved_article","qid":None,"posterStatus":"not_reviewed"})
-        batches.append({"articles":titles,"responseSHA256":sha})
-        if i+12<len(seeds): time.sleep(1)
+            else: results.append({"localId":s["localId"],"expectedYear":s["year"],"article":s["article"],"site":site,"status":"unresolved_article","qid":None,"posterStatus":"not_reviewed"})
+        batches.append({"site":site,"articles":titles,"responseSHA256":sha})
+        if index+1<len(chunks): time.sleep(1)
     return {"retrievedAt":dt.datetime.now(dt.timezone.utc).isoformat(),"batches":batches,"records":results}
 
 def main():
