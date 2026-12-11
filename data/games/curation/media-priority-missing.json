@@ -2830,21 +2830,6 @@
   },
   {
     "year": 1979,
-    "id": "Q1192514",
-    "title": "Galaxian",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/galaxian",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q1192514",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Midway_(USA)_Galaxian_arcade_machine.jpg",
-      "https://commons.wikimedia.org/wiki/File:Galaxian_logo.svg"
-    ]
-  },
-  {
-    "year": 1979,
     "id": "Q1592239",
     "title": "Head On",
     "role": "fixed",
@@ -7252,20 +7237,6 @@
     "steam": "",
     "reference": "https://www.wikidata.org/wiki/Q1049570",
     "commons_pages": []
-  },
-  {
-    "year": 1981,
-    "id": "Q1053648",
-    "title": "Centipede",
-    "role": "shortlist",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/centipede",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q1053648",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Centipede_Cabaret_Arcade_Game.jpg"
-    ]
   },
   {
     "year": 1981,

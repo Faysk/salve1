@@ -1,0 +1,12 @@
+# Games V16 ÔÇö fixed-game media and publisher rights queue
+
+2026-12-11. Public-preview media intake: Galaxian (1979, Q1192514, fixed) and Centipede (1981, Q1053648, rotating). Visually inspected actual cabinet photographs; matched exact catalog IDs, live Commons metadata, source revision, licence and photographer. HTTP GET, image dimensions, Pillow verification and SHA256 passed. Galaxian photograph AtariAndre CC BY-SA 4.0, Centipede joho345 CC BY-SA 3.0. No claim that photograph licence covers all depicted cabinet artwork; identification only, no poster export, final approval separate. PacManArcadeSanJuan.jpg rejected after visual inspection showed Pixel Bash compilation rather than original 1980 release.
+
+Verified publisher-specific candidate Final Fantasy VII Rebirth (2024, fixed): official vertical-ish mobile promotional art, 496x516, 116645 bytes, source and SHA256 recorded in publisher-media-candidates.json. Square Enix guidelines name official site materials and require legal notices and noncommercial conditions. Cross-publisher comparison portal and all display surfaces require scope/attribution review before activation. Not an open licence, not approved for public use, not compiled, not counted in 71. NieR and EA terms have restrictions on combining other content/products/brands. No blanket permission inferred.
+
+Publisher-artwork-queue.json groups 241 fixed games still needing non-logo artwork: 232 with historical publisher metadata, 9 without, 106 distinct publisher groups. Largest groups Nintendo 35, Sony Interactive Entertainment 20, Capcom 15, Konami 13, Electronic Arts 12, Activision 11, Rockstar Games 11, Bethesda 10, Square Enix 10. Groups overlap; publisher is research lead, not current rights holder. Nine official policy references recorded with scope; no outreach sent. IGDB/RAWG credentials still absent.
+
+Totals: 2100 candidates, 71 reviewed preview visuals (34 covers/key art, 7 screenshots, 11 historical photos, 19 logos), 37 years with media, 30/252 fixed with any visual, 11/252 fixed with non-logo art, 36/811 shortlist with visual. Gap to minimum eligible kind planning target 509, not production approvals. No candidate or fixed-tier changes.
+
+QA: exact deterministic compiler, all 71 images availability/decode/dimensions and applicable checksum, 55 annual rounds in mobile and desktop, backup/retry/fallback, synthetic final release gate. No new paid service. No real device testing.
+

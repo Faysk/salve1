@@ -1,10 +1,10 @@
 {
   "total": 2100,
   "lanes": {
-    "approved": 69,
+    "approved": 71,
     "igdb": 1334,
     "manual": 109,
-    "commons_image": 132,
+    "commons_image": 130,
     "commons_logo": 410,
     "commons_cover": 9,
     "steam": 37
@@ -57,11 +57,11 @@
       "manual": 13
     },
     "1979": {
-      "approved": 1,
-      "commons_image": 8,
+      "approved": 2,
       "igdb": 57,
       "commons_logo": 2,
-      "manual": 24
+      "manual": 24,
+      "commons_image": 7
     },
     "1980": {
       "commons_image": 5,
@@ -70,8 +70,8 @@
       "approved": 1
     },
     "1981": {
-      "approved": 3,
-      "commons_image": 5,
+      "approved": 4,
+      "commons_image": 4,
       "commons_logo": 1,
       "igdb": 12
     },
@@ -389,10 +389,12 @@
   },
   "years_with_approved_media": 37,
   "approved_ids": [
+    "Q1053648",
     "Q1114596",
     "Q11168",
     "Q112118122",
     "Q1182593",
+    "Q1192514",
     "Q1192945",
     "Q12384",
     "Q1269114",

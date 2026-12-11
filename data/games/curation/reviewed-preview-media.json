@@ -1312,5 +1312,43 @@
     "validated_bytes": 180945,
     "validated_sha256": "e41cb4a20d083bf138afd20fdcc0513da328af7d64b9ab22e0bfeb97b4287a8d",
     "source_revision": 775753469
+  },
+  "Q1192514": {
+    "status": "approved",
+    "kind": "historical_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Original_Namco_%28Japan%29_Galaxian_and_very_early_Midway_%28USA%29_Galaxian_arcade_machines.jpg/500px-Original_Namco_%28Japan%29_Galaxian_and_very_early_Midway_%28USA%29_Galaxian_arcade_machines.jpg",
+    "width": 500,
+    "height": 597,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Original_Namco_(Japan)_Galaxian_and_very_early_Midway_(USA)_Galaxian_arcade_machines.jpg",
+    "rights_evidence": "https://commons.wikimedia.org/wiki/File:Original_Namco_(Japan)_Galaxian_and_very_early_Midway_(USA)_Galaxian_arcade_machines.jpg#Licensing",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "AtariAndre / Wikimedia Commons",
+    "reviewed_at": "2026-12-11",
+    "display_allowed": true,
+    "share_allowed": false,
+    "note": "Original Namco and early Midway cabinets. Photograph license recorded; depicted cabinet artwork may have separate rights. Identification only, not a retail cover; no poster export; final review separate.",
+    "validated_bytes": 111169,
+    "validated_sha256": "a5bb9f308f3098ff1e11011c9bcb1cb316141f50cd794c130e7e37c025070451",
+    "source_revision": 1206693774
+  },
+  "Q1053648": {
+    "status": "approved",
+    "kind": "historical_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Centipede_Arcade_Automat.jpg/500px-Centipede_Arcade_Automat.jpg",
+    "width": 500,
+    "height": 667,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Centipede_Arcade_Automat.jpg",
+    "rights_evidence": "https://commons.wikimedia.org/wiki/File:Centipede_Arcade_Automat.jpg#Licensing",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "joho345 / Wikimedia Commons",
+    "reviewed_at": "2026-12-11",
+    "display_allowed": true,
+    "share_allowed": false,
+    "note": "Photograph of original-style Centipede arcade cabinet. Photograph license recorded; depicted cabinet artwork may have separate rights. Identification only, not a retail cover; no poster export; final review separate.",
+    "validated_bytes": 74455,
+    "validated_sha256": "d89d958f35b5d1a564ea3c9aba194c53c64e5f569d0dce424818f49a1c7eb70e",
+    "source_revision": 852517936
   }
 }

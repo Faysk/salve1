@@ -109,6 +109,25 @@
     "status": "approved_preview"
   },
   {
+    "year": 1979,
+    "id": "Q1192514",
+    "title": "Galaxian",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1192514",
+    "igdb": "https://www.igdb.com/games/galaxian",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Midway_(USA)_Galaxian_arcade_machine.jpg",
+      "https://commons.wikimedia.org/wiki/File:Galaxian_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Original_Namco_(Japan)_Galaxian_and_very_early_Midway_(USA)_Galaxian_arcade_machines.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 1981,
     "id": "Q12384",
     "title": "Donkey Kong",
@@ -124,6 +143,24 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_Arcadeautomat.PNG",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1981,
+    "id": "Q1053648",
+    "title": "Centipede",
+    "priority": "P0",
+    "nomination_order": 6,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1053648",
+    "igdb": "https://www.igdb.com/games/centipede",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Centipede_Cabaret_Arcade_Game.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Centipede_Arcade_Automat.jpg",
     "status": "approved_preview"
   },
   {
@@ -789,25 +826,6 @@
     "status": "review_required"
   },
   {
-    "year": 1979,
-    "id": "Q1192514",
-    "title": "Galaxian",
-    "priority": "P0",
-    "nomination_order": 1,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1192514",
-    "igdb": "https://www.igdb.com/games/galaxian",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Midway_(USA)_Galaxian_arcade_machine.jpg",
-      "https://commons.wikimedia.org/wiki/File:Galaxian_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
     "year": 1980,
     "id": "Q173626",
     "title": "Pac-Man",
@@ -931,24 +949,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Wizardy1.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1981,
-    "id": "Q1053648",
-    "title": "Centipede",
-    "priority": "P0",
-    "nomination_order": 6,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1053648",
-    "igdb": "https://www.igdb.com/games/centipede",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Centipede_Cabaret_Arcade_Game.jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,

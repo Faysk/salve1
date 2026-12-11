@@ -1,0 +1,34 @@
+{
+  "approved": [
+    {
+      "id": "Q1192514",
+      "year": 1979,
+      "title": "Galaxian",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Original_Namco_(Japan)_Galaxian_and_very_early_Midway_(USA)_Galaxian_arcade_machines.jpg",
+      "width": 500,
+      "height": 597,
+      "bytes": 111169
+    },
+    {
+      "id": "Q1053648",
+      "year": 1981,
+      "title": "Centipede",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Centipede_Arcade_Automat.jpg",
+      "width": 500,
+      "height": 667,
+      "bytes": 74455
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Pac-Man",
+      "source": "https://commons.wikimedia.org/wiki/File:PacManArcadeSanJuan.jpg",
+      "reason": "Visual inspection confirms Pixel Bash compilation cabinet, not original Pac-Man release."
+    }
+  ],
+  "publisher_conditional": [
+    "Q112617712"
+  ]
+}

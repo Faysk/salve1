@@ -1,17 +1,17 @@
 {
-  "catalog": "v15-review",
+  "catalog": "v16-review",
   "totals": {
     "candidates": 2100,
     "fixed": 252,
-    "fixed_with_media": 29,
-    "media": 69,
+    "fixed_with_media": 30,
+    "media": 71,
     "covers_or_key_art": 34,
     "screenshots": 7,
-    "photos": 9,
+    "photos": 11,
     "logos": 19,
-    "fixed_with_nonlogo": 10,
+    "fixed_with_nonlogo": 11,
     "shortlist": 811,
-    "shortlist_with_media": 34
+    "shortlist_with_media": 36
   },
   "years": [
     {
@@ -116,15 +116,15 @@
       "year": 1979,
       "candidates": 92,
       "fixed": 4,
-      "fixed_with_media": 1,
-      "media": 1,
+      "fixed_with_media": 2,
+      "media": 2,
       "covers_or_key_art": 0,
       "screenshots": 0,
-      "photos": 1,
+      "photos": 2,
       "logos": 0,
-      "fixed_with_nonlogo": 1,
+      "fixed_with_nonlogo": 2,
       "shortlist": 15,
-      "shortlist_with_media": 1
+      "shortlist_with_media": 2
     },
     {
       "year": 1980,
@@ -145,14 +145,14 @@
       "candidates": 21,
       "fixed": 5,
       "fixed_with_media": 1,
-      "media": 3,
+      "media": 4,
       "covers_or_key_art": 1,
       "screenshots": 0,
-      "photos": 2,
+      "photos": 3,
       "logos": 0,
       "fixed_with_nonlogo": 1,
       "shortlist": 15,
-      "shortlist_with_media": 2
+      "shortlist_with_media": 3
     },
     {
       "year": 1982,
@@ -786,8 +786,8 @@
     }
   ],
   "needs_nonlogo_by_role": {
-    "fixed": 242,
-    "shortlist": 558,
+    "fixed": 241,
+    "shortlist": 557,
     "other": 1250
   },
   "years_with_media": 37,

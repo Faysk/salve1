@@ -1,9 +1,18 @@
 {
   "checked_at": "2026-12-10",
-  "total": 69,
-  "ok": 69,
+  "total": 71,
+  "ok": 71,
   "requires_review": 0,
   "results": [
+    {
+      "id": "Q1053648",
+      "kind": "historical_image",
+      "status": "ok",
+      "bytes": 74455,
+      "sha256": "d89d958f35b5d1a564ea3c9aba194c53c64e5f569d0dce424818f49a1c7eb70e",
+      "width": 500,
+      "height": 667
+    },
     {
       "id": "Q1114596",
       "kind": "cover",
@@ -39,6 +48,15 @@
       "sha256": "7fbdc313bf0abe78d0f4c1227425d74ba7c92512f7806c6b8364834563857913",
       "width": 500,
       "height": 708
+    },
+    {
+      "id": "Q1192514",
+      "kind": "historical_image",
+      "status": "ok",
+      "bytes": 111169,
+      "sha256": "a5bb9f308f3098ff1e11011c9bcb1cb316141f50cd794c130e7e37c025070451",
+      "width": 500,
+      "height": 597
     },
     {
       "id": "Q1192945",

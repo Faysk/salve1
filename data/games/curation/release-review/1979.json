@@ -43,7 +43,7 @@
         "multiple_release_years",
         "imprecise_date"
       ],
-      "preview_media": false,
+      "preview_media": true,
       "production_approved": false
     },
     {
