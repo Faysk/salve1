@@ -16,6 +16,9 @@ const eras={
  '2010':['Cinema contemporâneo','Grandes universos e histórias de todo o mundo.']
 };
 const tracks={
+ 'film-1939-wizard-oz':{title:'Over the Rainbow',artist:'Judy Garland',id:'XW5nIlIfR5s'},
+ 'film-1977-saturday-night':{title:"Stayin' Alive",artist:'Bee Gees',id:'fNFzfwLM72c'},
+ 'film-1968-west':{title:'Once Upon a Time in the West (álbum oficial)',artist:'Ennio Morricone',id:'QLnW6IBGINI'},
  'film-2002-two-towers':{title:'The Riders of Rohan',artist:'Howard Shore',id:'ZNx5uPWbBIc'},
  'film-2019-endgame':{title:'Portals',artist:'Alan Silvestri',id:'5zfu8C-Cmpo'},
  'film-1993-jurassic-park':{title:'Theme From Jurassic Park',artist:'John Williams',id:'lDlU08RU7Tk'},
@@ -25,13 +28,14 @@ const tracks={
 };
 const decades=[...new Set(years.map(y=>String(Math.floor(+y/10)*10)))];
 let soundTrigger=null;
+function genreStyle(genre){const g=genre.toLowerCase();return g.includes('ficção')?'scifi':g.includes('terror')||g.includes('suspense')?'thriller':g.includes('animação')?'animation':g.includes('faroeste')?'western':g.includes('musical')||g.includes('música')?'music':g.includes('guerra')?'war':g.includes('ação')||g.includes('aventura')?'action':g.includes('fantasia')?'fantasy':g.includes('comédia')?'comedy':'drama'}
 function openSound(f,trigger){
  const track=tracks[f.id];if(!track||!/^[-_A-Za-z0-9]{11}$/.test(track.id))return;
  soundTrigger=trigger;
  $('trackTitle').textContent=track.title;$('trackArtist').textContent=f.title+' · '+track.artist;
  $('trackSource').href='https://www.youtube.com/watch?v='+track.id;
  const frame=el('iframe');frame.title='Player oficial: '+track.title;frame.src='https://www.youtube-nocookie.com/embed/'+track.id;
- frame.allow='encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
+ frame.allow='encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.loading='eager';frame.referrerPolicy='strict-origin-when-cross-origin';
  $('soundFrame').replaceChildren(frame);$('soundDialog').showModal();$('closeSound').focus()
 }
 $('closeSound').onclick=()=>$('soundDialog').close();
@@ -47,6 +51,7 @@ function renderRail(){
  const era=eras[decade]||['Cinema','Uma escolha por ano.'];
  $('eraLabel').textContent=decade+'s · '+era[0];$('eraCaption').textContent=era[1];
  $('yearCount').textContent=catalog[year].films.length+' filmes no acervo · '+round(catalog,year,state).length+' nesta sessão';
+ $('soundCount').textContent=catalog[year].films.filter(f=>tracks[f.id]).length+' trilhas no acervo deste ano';
 }
 
 function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));storageOK=true}catch{storageOK=false}}
@@ -61,8 +66,8 @@ function render(){
  $('films').replaceChildren();
  round(catalog,year,state).forEach(f=>{
   const card=el('article');card.className='movie';card.dataset.selected=String(f.id===chosen?.id);
-  const art=el('div');art.className='art';art.dataset.tone=String([...f.id].reduce((a,c)=>a+c.charCodeAt(0),0)%4);
-  art.append(el('small',year+' / SALVE 1'),el('strong',f.title),el('span',f.genre));
+  const art=el('div');art.className='art';art.dataset.genre=genreStyle(f.genre);art.dataset.tone=String([...f.id].reduce((a,c)=>a+c.charCodeAt(0),0)%4);
+  const motif=el('i');motif.className='genre-motif';motif.setAttribute('aria-hidden','true');art.append(motif,el('small',year+' / SALVE 1'),el('strong',f.title),el('span',f.genre));
   const info=el('div');info.className='info';const meta=el('p',f.original);meta.title=f.original;info.append(meta);const actions=el('div');actions.className='card-actions';
   const b=el('button',f.id===chosen?.id?'✓ Salvo':'Salvar');b.type='button';b.setAttribute('aria-label','Salvar '+f.title);b.setAttribute('aria-pressed',String(f.id===chosen?.id));
   b.addEventListener('click',()=>{select(catalog,year,f.id,state);persist();render();const buttons=[...$('films').querySelectorAll('button')];buttons.find(x=>x.getAttribute('aria-label')==='Salvar '+f.title)?.focus()});
