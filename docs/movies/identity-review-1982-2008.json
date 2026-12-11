@@ -1,0 +1,557 @@
+{
+  "retrieval": "2026-12-11",
+  "status": "review_only",
+  "source": "Wikidata",
+  "count": 24,
+  "previousCount": 164,
+  "responseSHA256": [
+    "c90e08e3896d35782af4e9129eeb63151e6eee3e6eccf9612de1c3a335f5bfa6",
+    "b36498fc5bdcc31f8645f8ededcc0bbf4b10c023738a039945eda75096d72e28",
+    "f6a6d6b248b708b3e52a19ae7eab8ed819fdcb05125a9882540d5854bdfe3290"
+  ],
+  "records": [
+    {
+      "localId": "film-1982-blade-runner",
+      "expectedYear": 1982,
+      "article": "Blade Runner",
+      "site": "enwiki",
+      "qid": "Q184843",
+      "revision": 2579095326,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0083658"
+      ],
+      "tmdbIds": [
+        "78"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-conan",
+      "expectedYear": 1982,
+      "article": "Conan the Barbarian (1982 film)",
+      "site": "enwiki",
+      "qid": "Q309003",
+      "revision": 2579097605,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0082198"
+      ],
+      "tmdbIds": [
+        "9387"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-dark-crystal",
+      "expectedYear": 1982,
+      "article": "The Dark Crystal",
+      "site": "enwiki",
+      "qid": "Q1198483",
+      "revision": 2579091636,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982,
+        1983
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0083791"
+      ],
+      "tmdbIds": [
+        "11639"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-et",
+      "expectedYear": 1982,
+      "article": "E.T. the Extra-Terrestrial",
+      "site": "enwiki",
+      "qid": "Q11621",
+      "revision": 2580157883,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982,
+        1983,
+        1985
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0083866"
+      ],
+      "tmdbIds": [
+        "601"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-first-blood",
+      "expectedYear": 1982,
+      "article": "First Blood",
+      "site": "enwiki",
+      "qid": "Q244963",
+      "revision": 2579096685,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982,
+        1983
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0083944"
+      ],
+      "tmdbIds": [
+        "1368"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-gandhi",
+      "expectedYear": 1982,
+      "article": "Gandhi (film)",
+      "site": "enwiki",
+      "qid": "Q202211",
+      "revision": 2576433537,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982,
+        1983
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0083987"
+      ],
+      "tmdbIds": [
+        "783"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-poltergeist",
+      "expectedYear": 1982,
+      "article": "Poltergeist (1982 film)",
+      "site": "enwiki",
+      "qid": "Q497622",
+      "revision": 2579100326,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0084516"
+      ],
+      "tmdbIds": [
+        "609"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-rocky-iii",
+      "expectedYear": 1982,
+      "article": "Rocky III",
+      "site": "enwiki",
+      "qid": "Q241504",
+      "revision": 2579096425,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0084602"
+      ],
+      "tmdbIds": [
+        "1371"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-sophie",
+      "expectedYear": 1982,
+      "article": "Sophie's Choice (film)",
+      "site": "enwiki",
+      "qid": "Q165627",
+      "revision": 2579094475,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982,
+        1983
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0084707"
+      ],
+      "tmdbIds": [
+        "15764"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-star-trek-ii",
+      "expectedYear": 1982,
+      "article": "Star Trek II: The Wrath of Khan",
+      "site": "enwiki",
+      "qid": "Q465478",
+      "revision": 2579099827,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982,
+        1983
+      ],
+      "classIds": [
+        "Q11424",
+        "Q61283808"
+      ],
+      "imdbIds": [
+        "tt0084726"
+      ],
+      "tmdbIds": [
+        "154"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-thing",
+      "expectedYear": 1982,
+      "article": "The Thing (1982 film)",
+      "site": "enwiki",
+      "qid": "Q210756",
+      "revision": 2579095743,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0084787"
+      ],
+      "tmdbIds": [
+        "1091"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1982-tron",
+      "expectedYear": 1982,
+      "article": "Tron",
+      "site": "enwiki",
+      "qid": "Q626483",
+      "revision": 2579102152,
+      "status": "candidate_review",
+      "releaseYears": [
+        1982
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0084827"
+      ],
+      "tmdbIds": [
+        "97"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-benjamin-button",
+      "expectedYear": 2008,
+      "article": "The Curious Case of Benjamin Button (film)",
+      "site": "enwiki",
+      "qid": "Q183239",
+      "revision": 2580520760,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008,
+        2009
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0421715"
+      ],
+      "tmdbIds": [
+        "4922"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-dark-knight",
+      "expectedYear": 2008,
+      "article": "The Dark Knight",
+      "site": "enwiki",
+      "qid": "Q163872",
+      "revision": 2580291911,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008,
+        2022
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0468569"
+      ],
+      "tmdbIds": [
+        "155"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-gran-torino",
+      "expectedYear": 2008,
+      "article": "Gran Torino",
+      "site": "enwiki",
+      "qid": "Q126699",
+      "revision": 2578719291,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008,
+        2009
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1205489"
+      ],
+      "tmdbIds": [
+        "13223"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-incredible-hulk",
+      "expectedYear": 2008,
+      "article": "The Incredible Hulk (film)",
+      "site": "enwiki",
+      "qid": "Q466611",
+      "revision": 2578727358,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0800080"
+      ],
+      "tmdbIds": [
+        "1724"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-iron-man",
+      "expectedYear": 2008,
+      "article": "Iron Man (2008 film)",
+      "site": "enwiki",
+      "qid": "Q192724",
+      "revision": 2578721899,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0371746"
+      ],
+      "tmdbIds": [
+        "1726"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-kung-fu-panda",
+      "expectedYear": 2008,
+      "article": "Kung Fu Panda (film)",
+      "site": "enwiki",
+      "qid": "Q129193",
+      "revision": 2577274318,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0441773"
+      ],
+      "tmdbIds": [
+        "9502"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-madagascar-2",
+      "expectedYear": 2008,
+      "article": "Madagascar: Escape 2 Africa",
+      "site": "enwiki",
+      "qid": "Q188474",
+      "revision": 2577274497,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0479952"
+      ],
+      "tmdbIds": [
+        "10527"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-mamma-mia",
+      "expectedYear": 2008,
+      "article": "Mamma Mia! (film)",
+      "site": "enwiki",
+      "qid": "Q188850",
+      "revision": 2579412938,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008,
+        2009
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0795421"
+      ],
+      "tmdbIds": [
+        "11631"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-slumdog",
+      "expectedYear": 2008,
+      "article": "Slumdog Millionaire",
+      "site": "enwiki",
+      "qid": "Q125076",
+      "revision": 2574677656,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008,
+        2009
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1010048"
+      ],
+      "tmdbIds": [
+        "12405"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-taken",
+      "expectedYear": 2008,
+      "article": "Taken (film)",
+      "site": "enwiki",
+      "qid": "Q277080",
+      "revision": 2578724221,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008,
+        2009
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0936501"
+      ],
+      "tmdbIds": [
+        "8681"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-twilight",
+      "expectedYear": 2008,
+      "article": "Twilight (2008 film)",
+      "site": "enwiki",
+      "qid": "Q160071",
+      "revision": 2578720972,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008,
+        2009
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1099212"
+      ],
+      "tmdbIds": [
+        "8966"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2008-wall-e",
+      "expectedYear": 2008,
+      "article": "WALL-E",
+      "site": "enwiki",
+      "qid": "Q104905",
+      "revision": 2578566316,
+      "status": "candidate_review",
+      "releaseYears": [
+        2008
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0910970"
+      ],
+      "tmdbIds": [
+        "10681"
+      ],
+      "posterCandidates": []
+    }
+  ]
+}
