@@ -31,6 +31,22 @@ def main():
                 page.goto(url)
                 page.locator(".movie").first.wait_for()
                 assert page.locator(".movie").count()==8
+                assert page.locator(".historical-poster").count()==3
+                for image in page.locator(".historical-poster").all():
+                    image.scroll_into_view_if_needed()
+                    image.wait_for(state="visible")
+                    assert image.evaluate("el=>el.complete && el.naturalWidth===260")
+                    assert image.evaluate("el=>getComputedStyle(el).objectFit==='contain'")
+                assert page.locator(".poster-credit").count()==3
+                page.route("**/filmes/posters/*.webp",lambda r:r.abort())
+                page.reload()
+                page.locator(".movie").first.wait_for()
+                page.wait_for_function("document.querySelectorAll('.historical-poster').length===0")
+                assert page.locator(".movie .art strong").count()==8
+                page.unroute("**/filmes/posters/*.webp")
+                page.reload()
+                page.locator(".movie").first.wait_for()
+                assert page.locator(".historical-poster").count()==3
                 assert page.locator("#shuffle").is_disabled()
                 page.locator("#yearSelect").select_option("1994")
                 assert page.locator(".movie").count()==10
@@ -90,7 +106,7 @@ def main():
                     page.locator("#soundFrame iframe").wait_for(state="detached")
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert not errs,errs
-                results.append({"viewport":f"{width}x{height}","yearsTested":len(years),"cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"newSoundtracks":3,"genreArt":True,"pageErrors":errs})
+                results.append({"viewport":f"{width}x{height}","yearsTested":len(years),"historicalPosters":3,"posterFallback":True,"cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"newSoundtracks":3,"genreArt":True,"pageErrors":errs})
                 page.close()
             browser.close()
     finally: server.shutdown()
