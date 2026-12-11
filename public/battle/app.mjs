@@ -1,3 +1,4 @@
+import {bindChampionRanking} from './ranking.mjs';
 import {create,replay,choose,undo,key} from './engine.mjs';
 import {makePoster} from './poster.mjs';
 const $=id=>document.getElementById(id);
@@ -5,7 +6,7 @@ const requested=new URLSearchParams(location.search).get('edition');
 const games=requested==='games',anime=requested==='anime';
 const edition=games?'games':anime?'anime':'music',sourceKey=games?'salve1:games:v1':anime?'salve1:animes:preview:v1':'salve1:v2',battleKey='salve1:battle:v1:'+edition;
 $('edition').textContent=games?'GAMES':anime?'ANIMES':'M\u00daSICAS';$('back').href=games?'/games/':anime?'/animes/':'/musicas/';document.querySelector('.salve-edition-nav a[href="'+(games?'/battle/?edition=games':anime?'/battle/?edition=anime':'/battle/')+'"]').setAttribute('aria-current','page');
-let state=null,available=[],records=new Map(),playing=null;
+let state=null,available=[],records=new Map(),playing=null,musicData=null;
 const el=(tag,text='',cls='')=>{const x=document.createElement(tag);x.textContent=text;if(cls)x.className=cls;return x};
 async function json(url){const r=await fetch(url);if(!r.ok)throw Error('fetch');return r.json()}
 function read(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch{return null}}
@@ -22,7 +23,7 @@ async function resolve(refs){
   // Sequential requests avoid loading more than the saved years.
   for(const year of years){const rows=await json('/games/catalog/'+idx.version+'/'+year+'.json');for(const r of refs.filter(r=>r.year===year)){const row=rows.find(x=>x.id===r.id);if(row){const image=/^https:\/\/(?:upload|thumb)\.wikimedia\.org\//.test(row.cover?.url||'')?row.cover.url:null;records.set(key(r),{...r,title:row.title,sub:'',image,video:null})}}}
  }else{
-  const [base,pool,over,status]=await Promise.all(['/catalog.json','/pool.json','/media-overrides.json','/pool-media-status.json'].map(json));
+  const [base,pool,over,status]=musicData??=await Promise.all(['/catalog.json','/pool.json','/media-overrides.json','/pool-media-status.json'].map(json));
   for(const r of refs){const row=[...(base[r.year]||[]),...(pool[r.year]||[])].find(x=>x[2]===r.id);if(!row)continue;const p=over[r.year]?.[r.id]||{},raw=Object.hasOwn(p,'video')?p.video:(row[4]?.video===null?null:row[4]?.video||r.id),st=status[r.year]?.[r.id];const video=/^[A-Za-z0-9_-]{11}$/.test(raw||'')&&!['review','unconfirmed','no_recording'].includes(st)?raw:null;
    records.set(key(r),{...r,title:p.title||row[0],sub:p.artist||row[1],video,image:video?'https://i.ytimg.com/vi/'+video+'/hqdefault.jpg':null});
   }
@@ -56,4 +57,5 @@ async function init(){
  intro();if(stale)$('status').textContent+=' Batalha anterior cont\u00e9m escolhas indispon\u00edveis; inicie outra.';
  }catch{$('status').textContent='N\u00e3o foi poss\u00edvel carregar o cat\u00e1logo. Recarregue a p\u00e1gina. Seu progresso foi preservado.'}
 }
+if(edition==='music')bindChampionRanking({winner:()=>state?replay(state).winner:null,resolve,display});
 init();

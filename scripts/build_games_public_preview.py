@@ -47,7 +47,7 @@ def build(out):
  page=target/"index.html";html=page.read_text(encoding="utf-8")
  assert '<meta name="robots" content="noindex">' in html
  assert "Pr\u00e9via p\u00fablica" in html
- for name in ("worker.js","games-ranking.mjs","games-analytics.mjs"):shutil.copy2(root/name,out/name)
+ for name in ("worker.js","games-ranking.mjs","games-analytics.mjs","champion-ranking.mjs"):shutil.copy2(root/name,out/name)
  cfg=load(root/"wrangler.json");assert cfg["name"]=="salve1" and cfg["routes"]==[{"pattern":"salve1.faysk.dev","custom_domain":True}]
  assert not cfg.get("triggers")
  cfg["vars"]={**cfg.get("vars",{}),"GAMES_PUBLIC_PREVIEW":"1","GAMES_RANKING_ENABLED":"0","GAMES_ANALYTICS_ENABLED":"0","GAMES_ANALYTICS_RETENTION_ENABLED":"0"}
