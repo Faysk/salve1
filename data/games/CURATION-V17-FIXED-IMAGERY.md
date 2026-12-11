@@ -9,3 +9,4 @@ Totals: 2100 candidates, 74 preview visuals (34 covers/key art, 7 screenshots, 1
 
 QA: deterministic compiler, all 74 media files accessible and decoded with dimensions and applicable checksum, both mobile and desktop all 55 annual rounds, backup/retry/fallback, synthetic final release gate, fixed discovery tests. No physical device testing, no paid services or database changes. Public preview remains in effect.
 
+Deployment: catalog-only stage on verified home-13-anime-editorial baseline, all unrelated files preserved. Combined browser checks passed 320, 390, 1280 and 1440 widths; Wrangler dry-run and deploy passed. Worker 0df2c3b1-cf4c-45e0-8e94-7e071b5e61a3, five assets uploaded. Live verification passed 123 hashes, routes, APIs and v17-review/74 media manifest. Stage TEMP salve1-games-v17-home13. No migrations or additional services.
