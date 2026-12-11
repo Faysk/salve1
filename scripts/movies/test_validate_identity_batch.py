@@ -27,6 +27,9 @@ class BatchTests(unittest.TestCase):
     def test_wrong_year(self):
         r=row();r["releaseYears"]=[1983]
         with self.assertRaises(ValueError):validate(self.seeds,[report(r)],self.previous)
+    def test_anime_film_class(self):
+        r=row();r["classIds"]=["Q20650540"]
+        self.assertEqual(validate(self.seeds,[report(r)],self.previous)["count"],1)
     def test_nonfilm_class(self):
         r=row();r["classIds"]=["Q5"]
         with self.assertRaises(ValueError):validate(self.seeds,[report(r)],self.previous)
