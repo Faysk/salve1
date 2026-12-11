@@ -36,8 +36,8 @@ try:
    page.evaluate("localStorage.setItem('salve1:v2',JSON.stringify({1950:'abcdefghijk'}));localStorage.setItem('salve1:games:v1',JSON.stringify({2004:'Q123'}))");page.reload()
    assert page.locator("#music-progress").inner_text()=="1 de 77 anos salvos"
    assert page.locator("#games-progress").inner_text()=="1 de 55 anos salvos"
-   assert page.locator("#universal-total").inner_text()=="2 de 153 escolhas possíveis"
-   assert page.locator("#overall-percent").inner_text()=="1,3%"
+   assert page.locator("#universal-total").inner_text()=="2 de 167 escolhas possíveis"
+   assert page.locator("#overall-percent").inner_text()=="1,2%"
    assert page.locator("#started-count").inner_text()=="2 de 3 universos iniciados"
    music_row=json.loads((p/"catalog.json").read_text(encoding="utf-8"))["1950"][0]
    game_index=json.loads((p/"games/catalog-index.json").read_text(encoding="utf-8"))
@@ -74,9 +74,9 @@ try:
    page.locator("a.brand").click();page.wait_for_url(base+"/")
    page.locator("a.anime").click();page.wait_for_url("**/animes/")
    assert page.locator(".salve-nav a[aria-current=page]").get_attribute("href")=="/animes/"
-   assert page.locator(".card").count()==4 and page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-   page.locator(".card").first.click();assert page.locator("#count").inner_text()=="1 / 21";page.reload();assert page.locator(".card").first.get_attribute("aria-pressed")=="true"
-   page.locator("#next").click();assert page.locator("#round").inner_text()=="1988";page.locator(".card").first.click();page.locator("#undo").click();assert page.locator("#count").inner_text()=="1 / 21"
+   assert page.locator(".card").count()==7 and page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+   page.locator(".card").first.click();assert page.locator("#count").inner_text()=="1 / 35";page.reload();assert page.locator(".card").first.get_attribute("aria-pressed")=="true"
+   page.locator("#next").click();assert page.locator("#round").inner_text()=="1987";page.locator(".card").first.click();page.locator("#undo").click();assert page.locator("#count").inner_text()=="1 / 35"
    assert before==page.evaluate("()=>[localStorage.getItem('salve1:v2'),localStorage.getItem('salve1:games:v1')]")
    page.goto(base+"/#mix=1950%3Aabcdefghijk");page.wait_for_url("**/musicas/#mix=*")
    for kind in ('escolha','trilha'):
