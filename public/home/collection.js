@@ -72,6 +72,19 @@
  }
  retroButton.addEventListener('click',()=>{retroDialog.showModal();renderRetro()});
  retroDialog.addEventListener('close',()=>{retroTicket++;(retroFocus||retroButton).focus();retroFocus=null});
+const achievementButton=root.querySelector('#collection-achievements'),achievementDialog=root.querySelector('#achievement-dialog'),achievementFilter=root.querySelector('#achievement-filter'),achievementStatus=root.querySelector('#achievement-status'),achievementTotal=root.querySelector('#achievement-total'),achievementGrid=root.querySelector('#achievement-grid'),achievementRefresh=root.querySelector('#achievement-refresh');
+ let achievementTicket=0,achievementData=null,achievementModule=null;
+ function showAchievements(){if(!achievementData||!achievementModule)return;achievementModule.renderAchievements(achievementGrid,achievementData,achievementFilter.value);achievementTotal.textContent=achievementData.rows.filter(r=>r.earned).length+' / '+achievementData.rows.length+' trof\u00e9us'}
+ async function refreshAchievements(){
+  const ticket=++achievementTicket;achievementData=null;achievementGrid.replaceChildren();achievementTotal.textContent='';achievementStatus.textContent='Conferindo suas escolhas e batalhas\u2026';achievementRefresh.disabled=true;
+  try{const mod=await import('/home/achievements.mjs?v=1'),result=await mod.collectAchievements(snapshot(),resolve,localStorage);if(ticket!==achievementTicket||!achievementDialog.open)return;achievementModule=mod;achievementData=result;showAchievements();achievementStatus.textContent=result.missing?result.missing+' registros n\u00e3o confirmados; os trof\u00e9us correspondentes podem estar incompletos. Tente atualizar.':'Progresso confirmado no cat\u00e1logo atual.'}
+  catch{if(ticket===achievementTicket&&achievementDialog.open)achievementStatus.textContent='N\u00e3o foi poss\u00edvel conferir os trof\u00e9us. Tente novamente.'}
+  finally{if(ticket===achievementTicket)achievementRefresh.disabled=false}
+ }
+ achievementButton.addEventListener('click',()=>{achievementFilter.value='all';achievementDialog.showModal();refreshAchievements()});
+ achievementFilter.addEventListener('change',showAchievements);achievementRefresh.addEventListener('click',refreshAchievements);
+ achievementDialog.addEventListener('close',()=>{achievementTicket++;achievementData=null;achievementGrid.replaceChildren();achievementButton.focus()});
+ window.addEventListener('storage',e=>{if(achievementDialog.open&&(e.key===null||categories.some(c=>c.key===e.key||'salve1:battle:v1:'+c.id===e.key)))refreshAchievements()});
  let shareGeneration=0;
  exportButton.addEventListener('click',()=>{
   const selected=snapshot();if(!selected.some(x=>x.rows.length))return;
