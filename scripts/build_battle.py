@@ -34,7 +34,7 @@ def apply(p):
   else:
    marker='<div class="collection-actions">';assert marker in s
    s=s.replace(marker,marker+'<a class="battle-entry" href="/battle/">Batalha Final &#8599;</a>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/battle/entry.css?v=1"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/battle/entry.css?v=2"></head>',1)
   write(path,s)
  gp=p/'games/release.json';g=json.loads(gp.read_bytes());g['files']['index.html']=sha(p/'games/index.html');write(gp,json.dumps(g,indent=2)+'\n')
  pp=p/'portal-release.json';m=json.loads(pp.read_bytes());m['version']='home-9-battle'
