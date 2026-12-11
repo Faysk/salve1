@@ -5,7 +5,7 @@ const read=p=>JSON.parse(readFileSync(new URL('../data/anime/'+p,import.meta.url
 const records=read('curation/identity-review-v1.json').items, raw=read('candidates.json');
 const pilot=buildPilot(records,raw);
 assert.equal(pilot.items.length,records.length);
-assert.equal(pilot.items.filter(r=>r.storageId!==r.id).length,12);
+assert.equal(pilot.items.filter(r=>!/^Q[1-9]\d*$/.test(r.storageId)).length,12);
 assert.equal(pilot.ranking,false);
 assert.ok(pilot.items.every(r=>r.score===1&&r.scoreStatus==='unranked_editorial_pilot'&&r.media===null));
 for(const year of pilot.years){
