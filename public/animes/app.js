@@ -1,5 +1,5 @@
 import {animeRound} from './engine.mjs';
-import {themes} from './themes.mjs';
+import {themes,stills} from './themes.mjs';
 const catalog=window.SALVE_ANIME_CATALOG;
 if(!catalog||catalog.version!=='editorial-pilot-1')throw Error('Missing anime catalog');
 const {items,years}=catalog, key='salve1:animes:preview:v1', rotationKey='salve1:animes:rotation:v1';
@@ -37,16 +37,18 @@ function render(){
  $('year-position').textContent='Ano '+(years.indexOf(y)+1)+' de '+years.length;$('timeline').max=years.length;$('timeline').value=years.indexOf(y)+1;
  $('cards').replaceChildren();
  round.forEach((r,i)=>{
-  const chosen=selected?.id===r.id,t=themes[r.id];
+  const chosen=selected?.id===r.id,t=themes[r.id],still=stills[r.id];
   const b=make('article','card'+(chosen?' selected':''));b.dataset.id=r.storageId;
   const art=make('div','cover');art.style.setProperty('--tone',['#bd6350','#a76e91','#527c83','#897949','#79619c','#477b75'][i%6]);art.setAttribute('aria-hidden','true');
   art.append(make('span','cover-mark',r.format==='film'?'映画':'アニメ'),make('span','cover-year',String(r.year)),make('span','cover-tag'+(chosen?' saved':''),chosen?'✓ SALVO':'ARTE EDITORIAL'));
+  if(still){const img=make('img','official-still');img.src='/animes/'+still.file;img.alt='';img.loading='lazy';img.decoding='async';img.addEventListener('load',()=>art.classList.add('has-still'),{once:true});img.addEventListener('error',()=>img.remove(),{once:true});art.prepend(img)}
   const cap=make('div','caption');cap.append(make('strong','',r.title),make('small','',r.format==='film'?'Filme':'Série de TV'));if(t)cap.append(make('small','',t.title+' · '+t.artist));
   const actions=make('div','card-actions');
   if(t?.video){const sound=make('button','listen','▶ Ouvir tema');sound.type='button';sound.setAttribute('aria-label','Ouvir '+t.title+' — '+r.title);sound.onclick=()=>listen(r);actions.append(sound)}
   else{const sound=external('↗ Buscar '+(r.format==='film'?'trilha':'abertura'),search(r,'youtube'));actions.append(sound)}
   const save=make('button','save',chosen?'✓ Anime salvo':'Salvar este');save.type='button';save.setAttribute('aria-pressed',String(chosen));save.setAttribute('aria-label',(chosen?'Anime salvo: ':'Salvar ')+r.title);save.onclick=()=>{raw={...raw,[y]:r.storageId};write(key,raw);render();$('cards').querySelector('[data-id="'+r.storageId+'"] .save').focus()};actions.append(save);
   const links=make('div','card-links');links.append(external(t?.video?'YouTube ↗':'Buscar YouTube ↗',t?.video?'https://www.youtube.com/watch?v='+t.video:search(r,'youtube')),external('Spotify · busca ↗',search(r,'spotify')));
+  if(still){const credit=external(still.credit,still.source);credit.className='image-credit';credit.title='Imagem de cena disponibilizada pelo estúdio';cap.append(credit)}
   b.append(art,cap,actions,links);$('cards').append(b)
  });
  $('status').textContent=(selected?'Você salvou: '+selected.title+'. Pode mudar de ideia.':'Escolha um anime deste ano.')+(storageOK?'':' Armazenamento indisponível: alterações temporárias.');
