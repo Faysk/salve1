@@ -34,7 +34,7 @@ def main():
                 assert page.locator(".historical-poster").count()==3
                 for image in page.locator(".historical-poster").all():
                     image.scroll_into_view_if_needed()
-                    image.wait_for(state="visible")
+                    page.wait_for_function("src => document.querySelector(\'img[src=\\\"\'+src+\'\\\"]\')?.parentElement.dataset.posterReady===\'true\'",arg=image.get_attribute("src"))
                     assert image.evaluate("el=>el.complete && el.naturalWidth===260")
                     assert image.evaluate("el=>getComputedStyle(el).objectFit==='contain'")
                 assert page.locator(".poster-credit").count()==3
