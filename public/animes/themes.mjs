@@ -66,3 +66,82 @@ export const stills = {
     "credit": "© 1984 Hayao Miyazaki/Studio Ghibli, H"
   }
 };
+
+Object.assign(stills, {
+  "anime:Q167206": {
+    "file": "tanuki.webp",
+    "source": "https://www.ghibli.jp/works/tanuki/",
+    "original": "https://www.ghibli.jp/gallery/tanuki001.jpg",
+    "credit": "© 1994 Isao Takahata/Studio Ghibli, NH"
+  },
+  "anime:Q186572": {
+    "file": "mononoke.webp",
+    "source": "https://www.ghibli.jp/works/mononoke/",
+    "original": "https://www.ghibli.jp/gallery/mononoke001.jpg",
+    "credit": "© 1997 Hayao Miyazaki/Studio Ghibli, ND"
+  },
+  "anime:Q155653": {
+    "file": "chihiro.webp",
+    "source": "https://www.ghibli.jp/works/chihiro/",
+    "original": "https://www.ghibli.jp/gallery/chihiro001.jpg",
+    "credit": "© 2001 Hayao Miyazaki/Studio Ghibli, NDDTM"
+  },
+  "anime:Q51543": {
+    "file": "baron.webp",
+    "source": "https://www.ghibli.jp/works/baron/",
+    "original": "https://www.ghibli.jp/gallery/baron001.jpg",
+    "credit": "© 2002 Aoi Hiiragi/Reiko Yoshida/Studio Ghibli, NDHMT"
+  },
+  "anime:Q236728": {
+    "file": "ponyo.webp",
+    "source": "https://www.ghibli.jp/works/ponyo/",
+    "original": "https://www.ghibli.jp/gallery/ponyo001.jpg",
+    "credit": "© 2008 Hayao Miyazaki/Studio Ghibli, NDHDMT"
+  },
+  "anime:Q888131": {
+    "file": "kazetachinu.webp",
+    "source": "https://www.ghibli.jp/works/kazetachinu/",
+    "original": "https://www.ghibli.jp/gallery/kazetachinu001.jpg",
+    "credit": "© 2013 Hayao Miyazaki/Studio Ghibli, NDHDMTK"
+  },
+  "anime:Q888136": {
+    "file": "kaguyahime.webp",
+    "source": "https://www.ghibli.jp/works/kaguyahime/",
+    "original": "https://www.ghibli.jp/gallery/kaguyahime001.jpg",
+    "credit": "© 2013 Isao Takahata, Riko Sakaguchi/Studio Ghibli, NDHDMTK"
+  }
+});
+Object.assign(themes, {
+  "anime:Q155653": {
+    "title": "One Summer’s Day",
+    "artist": "Joe Hisaishi",
+    "version": "Vídeo oficial do compositor",
+    "video": "TK1Ij_-mank",
+    "publisher": "Joe Hisaishi Official",
+    "source": "https://www.youtube.com/watch?v=TK1Ij_-mank"
+  },
+  "anime:Q5389984": {
+    "title": "Lupin III Theme I",
+    "artist": "Charlie Kosei",
+    "version": "Primeira abertura original (busca)",
+    "source": "https://www.tms-e.co.jp/alltitles/lupin/010101.html"
+  },
+  "anime:Q124358953": {
+    "title": "Mazinger Z",
+    "artist": "Ichiro Mizuki",
+    "version": "Abertura original (busca)",
+    "source": "https://lineup.toei-anim.co.jp/ja/tv/mazingerz/song/"
+  },
+  "anime:Q2478381": {
+    "title": "Getter Robo!",
+    "artist": "Isao Sasaki",
+    "version": "Abertura original (busca)",
+    "source": "https://lineup.toei-anim.co.jp/ja/tv/getter/song/"
+  },
+  "anime:Q700424": {
+    "title": "Tobe! Grendizer",
+    "artist": "Isao Sasaki",
+    "version": "Abertura original (busca)",
+    "source": "https://lineup.toei-anim.co.jp/ja/tv/grendaizer/song/"
+  }
+});

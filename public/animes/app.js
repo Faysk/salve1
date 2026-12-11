@@ -1,5 +1,5 @@
 import {animeRound} from './engine.mjs';
-import {themes,stills} from './themes.mjs';
+import {themes,stills} from './themes.mjs?v=2';
 const catalog=window.SALVE_ANIME_CATALOG;
 if(!catalog||catalog.version!=='editorial-pilot-1')throw Error('Missing anime catalog');
 const {items,years}=catalog, key='salve1:animes:preview:v1', rotationKey='salve1:animes:rotation:v1';
