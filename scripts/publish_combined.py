@@ -45,6 +45,7 @@ def validate(stage):
   require(n in portal['files'],'Missing portal asset: '+n)
  for manifest,prefix,skip in ((portal,'',()),(music,'',('index.html','escolha.html','trilha.html')),(games,'games/',())):
   for n,h in manifest['files'].items():
+   if n in skip:continue
    rel=Path(n);require(not rel.is_absolute() and '..' not in rel.parts and '\\' not in n,'Unsafe manifest path')
    require(digest((p/(prefix+n)).read_bytes())==h,'Manifest mismatch: '+prefix+n)
  return portal

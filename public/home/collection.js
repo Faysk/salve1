@@ -10,9 +10,27 @@
  const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e};
  function picks(c){try{const raw=JSON.parse(localStorage.getItem(c.key)||'{}');if(!raw||Array.isArray(raw)||typeof raw!=='object')return [];return Object.entries(raw).filter(([y,id])=>/^\d{4}$/.test(y)&&c.years.includes(+y)&&typeof id==='string'&&c.valid(y,id)).sort((a,b)=>+a[0]-+b[0])}catch{return []}}
  const cache=new Map();
- function request(url){if(!cache.has(url)){const p=fetch(url).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).catch(e=>{cache.delete(url);throw e});cache.set(url,p)}return cache.get(url)}
+ function request(url){if(!cache.has(url)){const p=fetch(url,{signal:AbortSignal.timeout(10000)}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).catch(e=>{cache.delete(url);throw e});cache.set(url,p)}return cache.get(url)}
  const total=root.querySelector('#universal-total'),groups=root.querySelector('#universal-groups'),percent=root.querySelector('#overall-percent'),started=root.querySelector('#started-count'),overall=root.querySelector('.overall-meter');
  const categoryFilter=root.querySelector('#collection-category'),decadeFilter=root.querySelector('#collection-decade'),reset=root.querySelector('#collection-reset'),filterStatus=root.querySelector('#collection-filter-status');
+  const shareButton=root.querySelector('#collection-share'),exportButton=root.querySelector('#collection-export'),exportStatus=root.querySelector('#collection-export-status');
+ const dialog=root.querySelector('#collection-share-dialog'),shareText=root.querySelector('#collection-share-text'),copy=root.querySelector('#collection-copy'),shareStatus=root.querySelector('#collection-share-status');
+ const snapshot=()=>categories.map(c=>({c,rows:picks(c)}));
+ let shareGeneration=0;
+ exportButton.addEventListener('click',()=>{
+  const selected=snapshot();if(!selected.some(x=>x.rows.length))return;
+  const data={format:'salve1.collection',version:1,exportedAt:new Date().toISOString(),categories:Object.fromEntries(selected.map(({c,rows})=>[c.id,{storageKey:c.key,choices:Object.fromEntries(rows)}]))};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'}));const a=el('a');a.href=url;a.download='salve1-colecao-'+data.exportedAt.slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);exportStatus.textContent='Exportação gerada. Importação ainda não disponível.';
+ });
+ shareButton.addEventListener('click',async()=>{
+  const selected=snapshot().filter(x=>x.rows.length);if(!selected.length)return;const ticket=++shareGeneration;
+  shareText.value='';shareStatus.textContent='Carregando títulos…';copy.disabled=true;dialog.showModal();
+  const sections=await Promise.all(selected.map(async({c,rows})=>{let names=new Map();try{names=await resolve(c,rows)}catch{}return c.name+' ('+rows.length+'/'+c.years.length+')\n'+rows.map(([y,id])=>{const r=names.get(y);return y+' — '+(r?.title||'Título indisponível')+(r?.sub?' · '+r.sub:'')}).join('\n')}));
+  if(ticket!==shareGeneration||!dialog.open)return;
+  shareText.value='Minha coleção no Salve 1\n'+selected.reduce((sum,x)=>sum+x.rows.length,0)+' escolhas salvas\n\n'+sections.join('\n\n')+'\n\nhttps://salve1.faysk.dev/';shareStatus.textContent='Confira o texto antes de compartilhar.';copy.disabled=false;
+ });
+ dialog.addEventListener('close',()=>{shareGeneration++;shareButton.focus()});
+ copy.addEventListener('click',async()=>{if(!shareText.value)return;try{await navigator.clipboard.writeText(shareText.value);shareStatus.textContent='Texto copiado.'}catch{shareText.focus();shareText.select();shareStatus.textContent='Seleção pronta. Use Ctrl+C ou a opção Copiar do dispositivo.'}});
  const fmt=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:1})+'%';
  const max=categories.reduce((s,c)=>s+c.years.length,0);
  let generation=0;
@@ -38,7 +56,7 @@
     detail.addEventListener('toggle',load);if(filtered){detail.open=true;load()}
    }else if(filtered)section.append(el('p','Nenhuma escolha neste filtro.','collection-empty'));
    section.append(link);groups.append(section)
-  }total.textContent=n+' de '+max+' escolhas possíveis';percent.textContent=fmt(100*n/max);started.textContent=active+' de '+categories.length+' universos iniciados';filterStatus.textContent=filtered?shown+' '+(shown===1?'escolha encontrada':'escolhas encontradas'):'';reset.hidden=!filtered;
+  }total.textContent=n+' de '+max+' escolhas possíveis';percent.textContent=fmt(100*n/max);started.textContent=active+' de '+categories.length+' universos iniciados';filterStatus.textContent=filtered?shown+' '+(shown===1?'escolha encontrada':'escolhas encontradas'):'';reset.hidden=!filtered;shareButton.disabled=exportButton.disabled=!n;
   const anime=picks(categories[2]).length;document.getElementById('anime-progress').textContent=anime?anime+' de '+categories[2].years.length+' anos salvos':categories[2].years.length+' anos na prévia';const meter=document.getElementById('anime-meter');meter.hidden=!anime;meter.firstElementChild.style.width=(100*anime/categories[2].years.length)+'%';
  }
  categoryFilter.addEventListener('change',render);decadeFilter.addEventListener('change',render);reset.addEventListener('click',()=>{categoryFilter.value='all';decadeFilter.value='all';render();categoryFilter.focus()});
