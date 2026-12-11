@@ -1,4 +1,4 @@
-"""Stage the V18 Games runtime update on an exact live portal snapshot.
+"""Stage the V19 Games runtime update on an exact live portal snapshot.
 Catalog and unrelated files stay byte-identical.
 """
 import argparse,json,shutil,subprocess
@@ -10,9 +10,9 @@ def stage(baseline,out):
  p=baseline/"public";g=Path("public/games")
  music,portal,old=baseline_check(p)
  assert old["catalog"]=="v17-review" and old["reviewed_media"]==74
- assert old["files"].get("soundtrack.mjs") is None
- for name in CHANGED[:2]:
-  previous=subprocess.check_output(["git","show","a022c85:public/games/"+name])
+ assert old.get("ui_version")=="v18-soundtrack" and old.get("soundtrack_tracks")==7
+ for name in CHANGED:
+  previous=subprocess.check_output(["git","show","44dfd3e:public/games/"+name])
   assert previous.replace(b"\r\n",b"\n")==(p/"games"/name).read_bytes().replace(b"\r\n",b"\n"),name+" runtime changed"
  cfg=load(baseline/"wrangler.json")
  assert cfg["name"]=="salve1" and cfg["vars"]=={"GAMES_PUBLIC_PREVIEW":"1","GAMES_RANKING_ENABLED":"0","GAMES_ANALYTICS_ENABLED":"0","GAMES_ANALYTICS_RETENTION_ENABLED":"0"} and not cfg.get("triggers")
@@ -22,7 +22,7 @@ def stage(baseline,out):
  target=dst/"games"
  for name in CHANGED:shutil.copy2(g/name,target/name)
  files=local_files(target);files.pop("release.json")
- release={**old,"source_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"ui_version":"v18-soundtrack","soundtrack_tracks":7,"files":files}
+ release={**old,"source_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"ui_version":"v19-soundtrack","soundtrack_tracks":12,"files":files}
  write(target/"release.json",release)
  portal["files"]["games/release.json"]=sha((target/"release.json").read_bytes())
  for name in CHANGED:

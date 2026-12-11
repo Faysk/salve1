@@ -43,6 +43,27 @@ with sync_playwright() as p:
   dialog.get_by_role("button",name="Reproduzir no player").click()
   page.wait_for_function("document.querySelector('.soundtrack-slot iframe')!==null")
   dialog.get_by_role("button",name="Fechar trilha sonora").click();page.locator("iframe").wait_for(state="detached")
+  page.locator("#yearSelect").select_option("2015")
+  page.get_by_role("button",name="Ouvir tema de The Witcher 3: Wild Hunt",exact=True).click()
+  assert dialog.locator("h2").inner_text()=="The Trail"
+  assert dialog.get_by_role("link",name="Ouvir no Spotify").get_attribute("href")=="https://open.spotify.com/track/3PTnvifdJ0MAjFNJXghuTY"
+  assert dialog.get_by_role("button",name="Reproduzir no player").count()==0
+  assert page.locator("iframe").count()==0
+  page.keyboard.press("Escape")
+  page.locator("#yearSelect").select_option("2016")
+  page.get_by_role("button",name="Ouvir tema de Doom",exact=True).click()
+  assert dialog.locator("h2").inner_text()=="BFG Division"
+  assert dialog.get_by_role("link",name="Ouvir no Spotify").count()==0
+  dialog.get_by_role("button",name="Reproduzir no player").click()
+  assert "start=1988" in dialog.locator("iframe").get_attribute("src")
+  assert "end=2494" in dialog.locator("iframe").get_attribute("src")
+  page.keyboard.press("Escape")
+  page.locator("iframe").wait_for(state="detached")
+  page.locator("#yearSelect").select_option("2001")
+  page.get_by_role("button",name="Ouvir tema de Halo: Combat Evolved",exact=True).click()
+  assert dialog.get_by_role("link",name="Abrir album no Spotify").get_attribute("href").endswith("/2Zatj8FPmof2YCaUeSrYDt")
+  page.keyboard.press("Escape")
+  page.locator("#yearSelect").select_option("2011")
   page.get_by_role("button",name="Salvar este jogo: Minecraft",exact=True).click()
   page.wait_for_function("document.getElementById('year').textContent==='2012'")
   assert json.loads(page.evaluate("localStorage.getItem('salve1:games:v1')"))["2011"]=="Q49740"

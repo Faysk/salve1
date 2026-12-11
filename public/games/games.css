@@ -238,3 +238,27 @@ footer{padding-block:10px;margin-top:8px}
 /* Full-width round grid on desktop; image wells follow available viewport height. */
 @media(min-width:851px){#round #cards{max-width:min(100%,1440px)}#round .cover{aspect-ratio:auto;height:clamp(135px,calc((100svh - 390px)/2),370px)}#round .caption{font-size:13px}#round .game-controls button{font-size:12px}}
 
+
+/* V19 mobile: same year controls and accessible actions, without a second action row. */
+@media(max-width:850px){
+ #round .round-banner{grid-template-columns:auto minmax(0,1fr) auto;gap:6px;padding:7px}
+ #round .round-banner>.actions{grid-column:3;grid-row:1;flex-direction:column;justify-content:center;gap:4px}
+ #round #shuffle{width:36px;min-height:36px;padding:5px}
+ #round #shuffle span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ #round #undo,#round #gamesRankButton{font-size:10px;padding:4px;max-width:65px;white-space:normal;min-height:30px}
+ #round .round-era{min-width:65px;padding-right:6px}
+ #round .round-era h1{font-size:30px}
+ #round .round-banner .prompt{font-size:15px;line-height:1.15}
+ #round .round-toolbar{margin:4px 0}
+ #round .year-row button,#round .year-tools #yearSelect,#round .year-tools #timelineButton{height:36px;min-height:36px}
+ #round .game{padding:4px;gap:3px}
+ #round .caption{min-height:26px}
+ #round .game-controls button{min-height:32px}
+}
+@media(max-width:440px){
+ header.salve-nav-header.salve-nav-header .salve-nav a{min-height:38px;flex-direction:row;gap:3px;font-size:10px;padding:4px 2px}
+ header.salve-nav-header.salve-nav-header .salve-nav svg{width:13px;height:13px}
+ #round .cover{aspect-ratio:3/4}
+ .demo{font-size:10px;margin-bottom:3px}
+}
+@media(max-width:350px){header.salve-nav-header.salve-nav-header .salve-nav a{font-size:10px;flex-direction:column;gap:2px}}
