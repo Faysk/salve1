@@ -33,7 +33,7 @@ def validate(seeds,reports,previous):
         if (lid in old_ids or r["status"]!="candidate_review" or not QID.fullmatch(qid or "")
             or qid in qids or qid in old_qids):
             raise ValueError("Unresolved or duplicate identity: "+lid)
-        if expected[lid] not in r.get("releaseYears",[]) or not {"Q11424","Q202866"}.intersection(r.get("classIds",[])):
+        if expected[lid] not in r.get("releaseYears",[]) or not {"Q11424","Q202866","Q20650540"}.intersection(r.get("classIds",[])):
             raise ValueError("Incompatible evidence: "+lid)
         qids.add(qid)
     fields=("localId","expectedYear","article","site","qid","revision","status","releaseYears","classIds","imdbIds","tmdbIds","posterCandidates")
