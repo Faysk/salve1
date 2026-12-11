@@ -51,7 +51,8 @@ function renderRail(){
  const era=eras[decade]||['Cinema','Uma escolha por ano.'];
  $('eraLabel').textContent=decade+'s · '+era[0];$('eraCaption').textContent=era[1];
  $('yearCount').textContent=catalog[year].films.length+' filmes no acervo · '+round(catalog,year,state).length+' nesta sessão';
- $('soundCount').textContent=catalog[year].films.filter(f=>tracks[f.id]).length+' trilhas no acervo deste ano';
+ const soundtrackCount=catalog[year].films.filter(f=>tracks[f.id]).length;
+ $('soundCount').textContent=soundtrackCount===1?'1 trilha no acervo deste ano':soundtrackCount+' trilhas no acervo deste ano';
 }
 
 function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));storageOK=true}catch{storageOK=false}}
