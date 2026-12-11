@@ -3337,6 +3337,742 @@
         "status": "unreviewed",
         "url": null
       }
+    },
+    {
+      "id": "anime:Q2737216",
+      "qid": "Q2737216",
+      "year": 1964,
+      "title": "Samurai Kid",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2737216",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/fujimaru/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q135925963",
+      "qid": "Q135925963",
+      "year": 1964,
+      "title": "Big X",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q135925963",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/alltitles/1960s/001101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q105336024",
+      "qid": "Q105336024",
+      "year": 1966,
+      "title": "Cyborg 009 (filme)",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q105336024",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/movie/movie_cyborg009/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q107102320",
+      "qid": "Q107102320",
+      "year": 1968,
+      "title": "Cyborg 009 (1968)",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q107102320",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/009/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q141748218",
+      "qid": "Q141748218",
+      "year": 1969,
+      "title": "Tiger Mask",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q141748218",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/tigermask/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2981166",
+      "qid": "Q2981166",
+      "year": 1982,
+      "title": "Space Adventure Cobra",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2981166",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.tms-e.co.jp/global/alltitles/1980s/041101.html",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q2478116",
+      "qid": "Q2478116",
+      "year": 1985,
+      "title": "Ninja Senshi Tobikage",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q2478116",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q984139",
+      "qid": "Q984139",
+      "year": 1990,
+      "title": "Dragon Ball Z: O Homem Mais Forte do Mundo",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q984139",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/movie/movie_dragonballz_konoyodeitiban/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q1255003",
+      "qid": "Q1255003",
+      "year": 1991,
+      "title": "Dragon Ball Z: Uma Vingança para Freeza",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1255003",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/movie/movie_dragonballz_saikyou/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q93246592",
+      "qid": "Q93246592",
+      "year": 1991,
+      "title": "Ore wa Chokkaku",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q93246592",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://en.pierrot.jp/archive/word_list/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q100910749",
+      "qid": "Q100910749",
+      "year": 1993,
+      "title": "Slam Dunk",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q100910749",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/movie_slumdunk/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q16510277",
+      "qid": "Q16510277",
+      "year": 2009,
+      "title": "Fairy Tail",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q16510277",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-pt/watch/GY5VKKD5Y/fairy-tail",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q275676",
+      "qid": "Q275676",
+      "year": 2010,
+      "title": "Digimon Fusion",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q275676",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/digimon_xw/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q19839121",
+      "qid": "Q19839121",
+      "year": 2015,
+      "title": "Dragon Ball Super",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q19839121",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/tv/dragon_super/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q48781975",
+      "qid": "Q48781975",
+      "year": 2018,
+      "title": "Dragon Ball Super: Broly",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q48781975",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/en/movie/dbmovie-20th/",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q61041618",
+      "qid": "Q61041618",
+      "year": 2019,
+      "title": "Dr. Stone",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q61041618",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news/latest/2019/5/29/dr-stone-anime-coming-to-crunchyroll-this-summer",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q109333365",
+      "qid": "Q109333365",
+      "year": 2022,
+      "title": "Spy × Family",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q109333365",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news/latest/2022/4/7/heres-the-exact-time-spy-x-family-begins",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q104211858",
+      "qid": "Q104211858",
+      "year": 2022,
+      "title": "Chainsaw Man",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q104211858",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/pt-br/news/announcements/2022/10/7/confira-a-data-e-horrio-exato-da-estreia-de-chainsaw-man-na-crunchyroll",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q108059214",
+      "qid": "Q108059214",
+      "year": 2022,
+      "title": "Blue Lock",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q108059214",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news/latest/2022/8/11/soccer-anime-bluelock-sets-october-8-kickoff-with-new-visual-and-trailer",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q112898063",
+      "qid": "Q112898063",
+      "year": 2024,
+      "title": "Solo Leveling",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q112898063",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news/announcements/2024/1/5/solo-leveling-anime-release-date",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q123564285",
+      "qid": "Q123564285",
+      "year": 2024,
+      "title": "Dan Da Dan",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q123564285",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/series/GG5H5XQ0D/dan-da-dan",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q131534559",
+      "qid": "Q131534559",
+      "year": 2025,
+      "title": "My Hero Academia: Vigilantes",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q131534559",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news/latest/2025/3/10/my-hero-academia-vigilantes-anime-stream-crunchyroll-new-main-trailer",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
+    },
+    {
+      "id": "anime:Q133442440",
+      "qid": "Q133442440",
+      "year": 2026,
+      "title": "Trigun Stargaze",
+      "format": "TV",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q133442440",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news/announcements/2026/1/22/trigun-stargaze-anime-english-dub-release-date-cast-crew",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Studio or licensed distributor release-year reference; ranking and image rights separate."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
     }
   ]
 }
