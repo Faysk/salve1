@@ -23,15 +23,15 @@ def smoke(root):
                 page=ctx.new_page();errs=[];page.on("pageerror",lambda e:errs.append(str(e)))
                 assert page.goto(base+"/").status==200
                 section=page.locator(".collection-group.movies");section.wait_for()
-                capacity=page.evaluate("window.SALVE_ANIME_CATALOG.years.length")+132+14
+                capacity=page.evaluate("window.SALVE_ANIME_CATALOG.years.length")+132+16
                 assert page.locator("#universal-total").inner_text()==f"0 de {capacity} escolhas possíveis"
                 page.locator('a.tile.movies').click();page.wait_for_url("**/filmes/")
-                assert page.locator("#yearSelect option").count()==14
+                assert page.locator("#yearSelect option").count()==16
                 page.locator(".movie button").first.click()
                 page.locator("#yearSelect").select_option("1994");page.locator(".movie button").first.click()
-                assert page.locator("#count").inner_text()=="2/14"
+                assert page.locator("#count").inner_text()=="2/16"
                 page.goto(base+"/");section.wait_for()
-                assert section.locator(".collection-count").inner_text().startswith("2 / 14")
+                assert section.locator(".collection-count").inner_text().startswith("2 / 16")
                 page.locator("#collection-category").select_option("movies")
                 page.locator("#collection-decade").select_option("1920")
                 section.get_by_text("O Garoto",exact=True).wait_for()
@@ -60,7 +60,7 @@ def smoke(root):
                 page.locator("#status").wait_for()
                 assert page.locator("nav a[href='/battle/?edition=games']").count()==1
                 assert not errs,errs
-                results.append({"viewport":f"{w}x{h}","totalCapacity":capacity,"filmCapacity":14,"collectionFilters":True,"categories":4,"battleRoute":True,"shareExport":share_ok,"errors":errs})
+                results.append({"viewport":f"{w}x{h}","totalCapacity":capacity,"filmCapacity":16,"collectionFilters":True,"categories":4,"battleRoute":True,"shareExport":share_ok,"errors":errs})
                 ctx.close()
             b.close()
     finally:server.shutdown()
