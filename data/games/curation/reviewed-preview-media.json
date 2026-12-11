@@ -1447,5 +1447,43 @@
     "validated_sha256": "a51157d15f37c4a2851631f54112d488ad3432285309181bdc5f555984812774",
     "source_revision": 1288208448,
     "parent_revision": 1288209801
+  },
+  "Q379904": {
+    "status": "approved",
+    "kind": "historical_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Colossal_Cave_Adventure_on_VT100_terminal.jpg/500px-Colossal_Cave_Adventure_on_VT100_terminal.jpg",
+    "width": 500,
+    "height": 375,
+    "source_page": "https://commons.wikimedia.org/wiki/File:Colossal_Cave_Adventure_on_VT100_terminal.jpg",
+    "rights_evidence": "https://commons.wikimedia.org/wiki/File:Colossal_Cave_Adventure_on_VT100_terminal.jpg#Licensing",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "Autopilot / Wikimedia Commons",
+    "reviewed_at": "2026-12-11",
+    "display_allowed": true,
+    "share_allowed": false,
+    "note": "Historical PDP-11/34 with VT100 terminal displaying the game. Photograph license recorded; depicted screen or cabinet artwork may have separate rights. Identification only, not a retail cover; no poster export; final review separate.",
+    "validated_bytes": 50671,
+    "validated_sha256": "412a9b3b98e36c18500e79ac75ad15d2fe684fcde3c84bb8a7b97a93f83563a0",
+    "source_revision": 1130180449
+  },
+  "Q1565343": {
+    "status": "approved",
+    "kind": "historical_image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/PinChurch_Feb2016_QBert.jpg/500px-PinChurch_Feb2016_QBert.jpg",
+    "width": 500,
+    "height": 667,
+    "source_page": "https://commons.wikimedia.org/wiki/File:PinChurch_Feb2016_QBert.jpg",
+    "rights_evidence": "https://commons.wikimedia.org/wiki/File:PinChurch_Feb2016_QBert.jpg#Licensing",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "credit": "Infrogmation of New Orleans / Wikimedia Commons",
+    "reviewed_at": "2026-12-11",
+    "display_allowed": true,
+    "share_allowed": false,
+    "note": "Q*bert arcade cabinet at PinChurch, Louisiana; Flickr licence reviewed 2019-12-31. Photograph license recorded; depicted screen or cabinet artwork may have separate rights. Identification only, not a retail cover; no poster export; final review separate.",
+    "validated_bytes": 95538,
+    "validated_sha256": "2ccb511dadde57303ff621bf875f27e318c376d3a2d27463608406ebbc0ae73a",
+    "source_revision": 890792313
   }
 }

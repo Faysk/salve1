@@ -1,0 +1,32 @@
+{
+  "approved": [
+    {
+      "id": "Q379904",
+      "year": 1976,
+      "title": "Colossal Cave Adventure",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Colossal_Cave_Adventure_on_VT100_terminal.jpg",
+      "width": 500,
+      "height": 375,
+      "bytes": 50671
+    },
+    {
+      "id": "Q1565343",
+      "year": 1982,
+      "title": "Q*bert",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:PinChurch_Feb2016_QBert.jpg",
+      "width": 500,
+      "height": 667,
+      "bytes": 95538
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Super Mario Kart",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Mario_Kart.jpg",
+      "reason": "Unrelated children's sports photo, not video game."
+    }
+  ],
+  "publisher_conditional": []
+}

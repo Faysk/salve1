@@ -2095,20 +2095,6 @@
   },
   {
     "year": 1982,
-    "id": "Q1565343",
-    "title": "Q*bert",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/q-bert",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q1565343",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Commodore_64_at_Video_Game_Museum_in_Berlin_(45946155851).jpg"
-    ]
-  },
-  {
-    "year": 1982,
     "id": "Q1567550",
     "title": "Joust",
     "role": "fixed",
@@ -2654,20 +2640,6 @@
     "reference": "https://www.wikidata.org/wiki/Q177491",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Screenshot-LBreakout2.jpg"
-    ]
-  },
-  {
-    "year": 1976,
-    "id": "Q379904",
-    "title": "Colossal Cave Adventure",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/colossal-cave-adventure",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q379904",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:You_are_standing.jpg"
     ]
   },
   {

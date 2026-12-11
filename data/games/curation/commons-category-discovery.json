@@ -1,0 +1,3600 @@
+{
+  "status": "discovery_only",
+  "updated_at": "2026-12-11T01:33:59.252560+00:00",
+  "targets": 232,
+  "with_category": 157,
+  "files_checked": 83,
+  "distinct_files": 51,
+  "records": [
+    {
+      "id": "Q1198491",
+      "year": 1990,
+      "title": "F-Zero",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q150146",
+      "year": 1990,
+      "title": "Fire Emblem: Shadow Dragon and the Blade of Light",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q179247",
+      "year": 1990,
+      "title": "The Secret of Monkey Island",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q2014874",
+      "year": 1990,
+      "title": "Mega Man 3",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q853143",
+      "year": 1990,
+      "title": "Super Mario World",
+      "categories": [
+        {
+          "category": "Category:Super Mario World",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1133204",
+      "year": 1991,
+      "title": "Street Fighter II",
+      "categories": [
+        {
+          "category": "Category:Street Fighter II",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q257469",
+      "year": 1991,
+      "title": "Another World",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q370055",
+      "year": 1991,
+      "title": "The Legend of Zelda: A Link to the Past",
+      "categories": [
+        {
+          "category": "Category:The Legend of Zelda: A Link to the Past",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q37123",
+      "year": 1991,
+      "title": "Sonic the Hedgehog (Sega Genesis/Mega Drive)",
+      "categories": [
+        {
+          "category": "Category:Sonic the Hedgehog (1991 video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q864177",
+      "year": 1991,
+      "title": "Lemmings",
+      "categories": [
+        {
+          "category": "Category:Lemmings (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1061560",
+      "year": 1992,
+      "title": "Super Mario Kart",
+      "categories": [
+        {
+          "category": "Category:Super Mario Kart",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q150294",
+      "year": 1992,
+      "title": "Mortal Kombat",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q18940",
+      "year": 1992,
+      "title": "Wolfenstein 3D",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q35627",
+      "year": 1992,
+      "title": "Sonic the Hedgehog 2",
+      "categories": [
+        {
+          "category": "Category:Sonic the Hedgehog 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q596631",
+      "year": 1992,
+      "title": "Dune II",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1060323",
+      "year": 1993,
+      "title": "The Legend of Zelda: Link's Awakening",
+      "categories": [
+        {
+          "category": "Category:The Legend of Zelda: Link's Awakening",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1326889",
+      "year": 1993,
+      "title": "Star Fox",
+      "categories": [
+        {
+          "category": "Category:Star Fox",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q189784",
+      "year": 1993,
+      "title": "Doom",
+      "categories": [
+        {
+          "category": "Category:Doom (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q6497116",
+      "year": 1993,
+      "title": "Myst",
+      "categories": [
+        {
+          "category": "Category:Myst",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q843486",
+      "year": 1993,
+      "title": "Mortal Kombat II",
+      "categories": [
+        {
+          "category": "Category:Mortal Kombat II",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1142893",
+      "year": 1994,
+      "title": "Tekken",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1194825",
+      "year": 1994,
+      "title": "Super Metroid",
+      "categories": [
+        {
+          "category": "Category:Super Metroid",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q518987",
+      "year": 1994,
+      "title": "Donkey Kong Country",
+      "categories": [
+        {
+          "category": "Category:Donkey Kong Country",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q535940",
+      "year": 1994,
+      "title": "Final Fantasy VI",
+      "categories": [
+        {
+          "category": "Category:Final Fantasy VI",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q755186",
+      "year": 1994,
+      "title": "Doom II",
+      "categories": [
+        {
+          "category": "Category:Doom II",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1045765",
+      "year": 1995,
+      "title": "Super Mario World 2: Yoshi's Island",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q13219473",
+      "year": 1995,
+      "title": "Rayman",
+      "categories": [
+        {
+          "category": "Category:Rayman (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q286205",
+      "year": 1995,
+      "title": "Wipeout",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q761815",
+      "year": 1995,
+      "title": "Chrono Trigger",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q868523",
+      "year": 1995,
+      "title": "Command & Conquer",
+      "categories": [
+        {
+          "category": "Category:Command & Conquer",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1248594",
+      "year": 1996,
+      "title": "Resident Evil",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q216995",
+      "year": 1996,
+      "title": "Super Mario 64",
+      "categories": [
+        {
+          "category": "Category:Super Mario 64",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q217423",
+      "year": 1996,
+      "title": "Quake",
+      "categories": [
+        {
+          "category": "Category:Quake",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q25536523",
+      "year": 1996,
+      "title": "Pokémon Red",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q317620",
+      "year": 1996,
+      "title": "Tomb Raider",
+      "categories": [
+        {
+          "category": "Category:Tomb Raider",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q2007022",
+      "year": 1997,
+      "title": "Castlevania: Symphony of the Night",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q214232",
+      "year": 1997,
+      "title": "Final Fantasy VII",
+      "categories": [
+        {
+          "category": "Category:Final Fantasy VII",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q220767",
+      "year": 1997,
+      "title": "Age of Empires",
+      "categories": [
+        {
+          "category": "Category:Age of Empires",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q369086",
+      "year": 1997,
+      "title": "GoldenEye 007",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q94501",
+      "year": 1997,
+      "title": "Grand Theft Auto",
+      "categories": [
+        {
+          "category": "Category:Grand Theft Auto",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q165929",
+      "year": 1998,
+      "title": "StarCraft",
+      "categories": [
+        {
+          "category": "Category:StarCraft",
+          "relationship": "P373"
+        },
+        {
+          "category": "Category:StarCraft (video game)",
+          "relationship": "commonswiki"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q213911",
+      "year": 1998,
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "categories": [
+        {
+          "category": "Category:The Legend of Zelda: Ocarina of Time",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q279744",
+      "year": 1998,
+      "title": "Half-Life",
+      "categories": [
+        {
+          "category": "Category:Half-Life",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q6582527",
+      "year": 1998,
+      "title": "Metal Gear Solid",
+      "categories": [
+        {
+          "category": "Category:Metal Gear Solid",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q733992",
+      "year": 1998,
+      "title": "Resident Evil 2",
+      "categories": [
+        {
+          "category": "Category:Resident Evil 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1371495",
+      "year": 1999,
+      "title": "System Shock 2",
+      "categories": [
+        {
+          "category": "Category:System Shock 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q2264782",
+      "year": 1999,
+      "title": "Tony Hawk's Pro Skater",
+      "categories": [
+        {
+          "category": "Category:Tony Hawk's Pro Skater",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q34852",
+      "year": 1999,
+      "title": "Age of Empires II: The Age of Kings",
+      "categories": [
+        {
+          "category": "Category:Age of Empires II: The Age of Kings",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q627877",
+      "year": 1999,
+      "title": "Unreal Tournament",
+      "categories": [
+        {
+          "category": "Category:Unreal Tournament",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q753164",
+      "year": 1999,
+      "title": "Silent Hill",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q163628",
+      "year": 2000,
+      "title": "Counter-Strike",
+      "categories": [
+        {
+          "category": "Category:Counter-Strike",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q184816",
+      "year": 2000,
+      "title": "The Sims",
+      "categories": [
+        {
+          "category": "Category:The Sims",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q244033",
+      "year": 2000,
+      "title": "Diablo II",
+      "categories": [
+        {
+          "category": "Category:Diablo II",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q474573",
+      "year": 2000,
+      "title": "Final Fantasy IX",
+      "categories": [
+        {
+          "category": "Category:Final Fantasy IX",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q644793",
+      "year": 2000,
+      "title": "Deus Ex",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1175156",
+      "year": 2001,
+      "title": "Max Payne",
+      "categories": [
+        {
+          "category": "Category:Max Payne",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q149106",
+      "year": 2001,
+      "title": "Grand Theft Auto III",
+      "categories": [
+        {
+          "category": "Category:Grand Theft Auto III",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q276217",
+      "year": 2001,
+      "title": "Halo: Combat Evolved",
+      "categories": [
+        {
+          "category": "Category:Halo: Combat Evolved",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q752835",
+      "year": 2001,
+      "title": "Silent Hill 2",
+      "categories": [
+        {
+          "category": "Category:Silent Hill 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q907226",
+      "year": 2001,
+      "title": "Metal Gear Solid 2: Sons of Liberty",
+      "categories": [
+        {
+          "category": "Category:Metal Gear Solid 2: Sons of Liberty",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1765733",
+      "year": 2002,
+      "title": "Metroid Prime",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q207948",
+      "year": 2002,
+      "title": "Warcraft III: Reign of Chaos",
+      "categories": [
+        {
+          "category": "Category:Warcraft III: Reign of Chaos",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q225912",
+      "year": 2002,
+      "title": "Kingdom Hearts",
+      "categories": [
+        {
+          "category": "Category:Kingdom Hearts",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q718448",
+      "year": 2002,
+      "title": "The Elder Scrolls III: Morrowind",
+      "categories": [
+        {
+          "category": "Category:The Elder Scrolls III: Morrowind",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q94671",
+      "year": 2002,
+      "title": "Grand Theft Auto: Vice City",
+      "categories": [
+        {
+          "category": "Category:Grand Theft Auto: Vice City",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q211096",
+      "year": 2003,
+      "title": "Call of Duty",
+      "categories": [
+        {
+          "category": "Category:Call of Duty",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q247210",
+      "year": 2003,
+      "title": "Need for Speed: Underground",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q715292",
+      "year": 2003,
+      "title": "Prince of Persia: The Sands of Time",
+      "categories": [
+        {
+          "category": "Category:Prince of Persia: The Sands of Time",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q725902",
+      "year": 2003,
+      "title": "Star Wars: Knights of the Old Republic",
+      "categories": [
+        {
+          "category": "Category:Star Wars: Knights of the Old Republic",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q946795",
+      "year": 2003,
+      "title": "Max Payne 2: The Fall of Max Payne",
+      "categories": [
+        {
+          "category": "Category:Max Payne 2: The Fall of Max Payne",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q131007",
+      "year": 2004,
+      "title": "World of Warcraft",
+      "categories": [
+        {
+          "category": "Category:World of Warcraft",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q193581",
+      "year": 2004,
+      "title": "Half-Life 2",
+      "categories": [
+        {
+          "category": "Category:Half-Life 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q252804",
+      "year": 2004,
+      "title": "Halo 2",
+      "categories": [
+        {
+          "category": "Category:Halo 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q726190",
+      "year": 2004,
+      "title": "Need for Speed: Underground 2",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q83265",
+      "year": 2004,
+      "title": "Grand Theft Auto: San Andreas",
+      "categories": [
+        {
+          "category": "Category:Grand Theft Auto: San Andreas",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q116578",
+      "year": 2005,
+      "title": "Guitar Hero",
+      "categories": [
+        {
+          "category": "Category:Guitar Hero (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q220365",
+      "year": 2005,
+      "title": "Need for Speed: Most Wanted",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q275950",
+      "year": 2005,
+      "title": "Resident Evil 4",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q817369",
+      "year": 2005,
+      "title": "God of War",
+      "categories": [
+        {
+          "category": "Category:God of War",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q846051",
+      "year": 2005,
+      "title": "Shadow of the Colossus",
+      "categories": [
+        {
+          "category": "Category:Shadow of the Colossus",
+          "relationship": "commonswiki"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q327594",
+      "year": 2006,
+      "title": "Final Fantasy XII",
+      "categories": [
+        {
+          "category": "Category:Final Fantasy XII",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q49607",
+      "year": 2006,
+      "title": "The Elder Scrolls IV: Oblivion",
+      "categories": [
+        {
+          "category": "Category:The Elder Scrolls IV: Oblivion",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q636219",
+      "year": 2006,
+      "title": "Gears of War",
+      "categories": [
+        {
+          "category": "Category:Gears of War (video game series)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q735613",
+      "year": 2006,
+      "title": "The Legend of Zelda: Twilight Princess",
+      "categories": [
+        {
+          "category": "Category:The Legend of Zelda: Twilight Princess",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q822849",
+      "year": 2006,
+      "title": "Bully",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q170489",
+      "year": 2007,
+      "title": "Super Mario Galaxy",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q274897",
+      "year": 2007,
+      "title": "Portal",
+      "categories": [
+        {
+          "category": "Category:Portal (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q275960",
+      "year": 2007,
+      "title": "Mass Effect",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q57270",
+      "year": 2007,
+      "title": "BioShock",
+      "categories": [
+        {
+          "category": "Category:BioShock",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q76255",
+      "year": 2007,
+      "title": "Call of Duty 4: Modern Warfare",
+      "categories": [
+        {
+          "category": "Category:Call of Duty 4: Modern Warfare",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q221164",
+      "year": 2008,
+      "title": "Fallout 3",
+      "categories": [
+        {
+          "category": "Category:Fallout 3",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q323981",
+      "year": 2008,
+      "title": "Left 4 Dead",
+      "categories": [
+        {
+          "category": "Category:Left 4 Dead",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q729074",
+      "year": 2008,
+      "title": "Dead Space",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q846167",
+      "year": 2008,
+      "title": "Metal Gear Solid 4: Guns of the Patriots",
+      "categories": [
+        {
+          "category": "Category:Metal Gear Solid 4: Guns of the Patriots",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q94797",
+      "year": 2008,
+      "title": "Grand Theft Auto IV",
+      "categories": [
+        {
+          "category": "Category:Grand Theft Auto IV",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q17146",
+      "year": 2009,
+      "title": "Uncharted 2: Among Thieves",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q211735",
+      "year": 2009,
+      "title": "Assassin's Creed II",
+      "categories": [
+        {
+          "category": "Category:Assassin's Creed II",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q472909",
+      "year": 2009,
+      "title": "Left 4 Dead 2",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q486351",
+      "year": 2009,
+      "title": "Call of Duty: Modern Warfare 2",
+      "categories": [
+        {
+          "category": "Category:Call of Duty: Modern Warfare 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q746228",
+      "year": 2009,
+      "title": "Batman: Arkham Asylum",
+      "categories": [
+        {
+          "category": "Category:Batman: Arkham Asylum",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1129452",
+      "year": 2010,
+      "title": "God of War III",
+      "categories": [
+        {
+          "category": "Category:God of War III",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q239288",
+      "year": 2010,
+      "title": "StarCraft II: Wings of Liberty",
+      "categories": [
+        {
+          "category": "Category:StarCraft II",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q548203",
+      "year": 2010,
+      "title": "Red Dead Redemption",
+      "categories": [
+        {
+          "category": "Category:Red Dead Redemption",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q725057",
+      "year": 2010,
+      "title": "Mass Effect 2",
+      "categories": [
+        {
+          "category": "Category:Mass Effect 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q854487",
+      "year": 2010,
+      "title": "Super Mario Galaxy 2",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1166232",
+      "year": 2011,
+      "title": "Dark Souls",
+      "categories": [
+        {
+          "category": "Category:Dark Souls",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q279446",
+      "year": 2011,
+      "title": "Portal 2",
+      "categories": [
+        {
+          "category": "Category:Portal 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q288811",
+      "year": 2011,
+      "title": "Batman: Arkham City",
+      "categories": [
+        {
+          "category": "Category:Batman: Arkham City",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q323862",
+      "year": 2011,
+      "title": "The Elder Scrolls V: Skyrim",
+      "categories": [
+        {
+          "category": "Category:The Elder Scrolls V: Skyrim",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q49740",
+      "year": 2011,
+      "title": "Minecraft",
+      "categories": [
+        {
+          "category": "Category:Minecraft",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q323264",
+      "year": 2012,
+      "title": "Dishonored",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q677274",
+      "year": 2012,
+      "title": "Journey",
+      "categories": [
+        {
+          "category": "Category:Journey (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q753511",
+      "year": 2012,
+      "title": "Mass Effect 3",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q796529",
+      "year": 2012,
+      "title": "Far Cry 3",
+      "categories": [
+        {
+          "category": "Category:Far Cry 3",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q893422",
+      "year": 2012,
+      "title": "Borderlands 2",
+      "categories": [
+        {
+          "category": "Category:Borderlands 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q17452",
+      "year": 2013,
+      "title": "Grand Theft Auto V",
+      "categories": [
+        {
+          "category": "Category:Grand Theft Auto V",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1757876",
+      "year": 2013,
+      "title": "Tomb Raider",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1986744",
+      "year": 2013,
+      "title": "The Last of Us",
+      "categories": [
+        {
+          "category": "Category:The Last of Us",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q2074746",
+      "year": 2013,
+      "title": "BioShock Infinite",
+      "categories": [
+        {
+          "category": "Category:BioShock Infinite",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q6052688",
+      "year": 2013,
+      "title": "Assassin's Creed IV: Black Flag",
+      "categories": [
+        {
+          "category": "Category:Assassin's Creed IV: Black Flag",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q13427106",
+      "year": 2014,
+      "title": "Mario Kart 8",
+      "categories": [
+        {
+          "category": "Category:Mario Kart 8",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q15709637",
+      "year": 2014,
+      "title": "Middle-earth: Shadow of Mordor",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q210275",
+      "year": 2014,
+      "title": "Destiny",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q3702740",
+      "year": 2014,
+      "title": "Dark Souls II",
+      "categories": [
+        {
+          "category": "Category:Dark Souls II",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q4037583",
+      "year": 2014,
+      "title": "Dragon Age: Inquisition",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q10493813",
+      "year": 2015,
+      "title": "Fallout 4",
+      "categories": [
+        {
+          "category": "Category:Fallout 4",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q17154554",
+      "year": 2015,
+      "title": "Bloodborne",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q21039924",
+      "year": 2015,
+      "title": "Undertale",
+      "categories": [
+        {
+          "category": "Category:Undertale",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q4267401",
+      "year": 2015,
+      "title": "The Witcher 3: Wild Hunt",
+      "categories": [
+        {
+          "category": "Category:The Witcher 3: Wild Hunt",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q717600",
+      "year": 2015,
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "categories": [
+        {
+          "category": "Category:Metal Gear Solid V: The Phantom Pain",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q16681843",
+      "year": 2016,
+      "title": "Uncharted 4: A Thief's End",
+      "categories": [
+        {
+          "category": "Category:Uncharted 4: A Thief's End",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q18515944",
+      "year": 2016,
+      "title": "Overwatch",
+      "categories": [
+        {
+          "category": "Category:Overwatch (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q20112508",
+      "year": 2016,
+      "title": "Dark Souls III",
+      "categories": [
+        {
+          "category": "Category:Dark Souls III",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q23013817",
+      "year": 2016,
+      "title": "Stardew Valley",
+      "categories": [
+        {
+          "category": "Category:Stardew Valley",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q513867",
+      "year": 2016,
+      "title": "Doom",
+      "categories": [
+        {
+          "category": "Category:Doom 2016",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q17185964",
+      "year": 2017,
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "categories": [
+        {
+          "category": "Category:The Legend of Zelda: Breath of the Wild",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q18149495",
+      "year": 2017,
+      "title": "Cuphead",
+      "categories": [
+        {
+          "category": "Category:Cuphead",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q20155528",
+      "year": 2017,
+      "title": "Horizon Zero Dawn",
+      "categories": [
+        {
+          "category": "Category:Horizon Zero Dawn",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q21078985",
+      "year": 2017,
+      "title": "NieR: Automata",
+      "categories": [
+        {
+          "category": "Category:NieR: Automata",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q28234671",
+      "year": 2017,
+      "title": "Super Mario Odyssey",
+      "categories": [
+        {
+          "category": "Category:Super Mario Odyssey",
+          "relationship": "commonswiki"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q18345138",
+      "year": 2018,
+      "title": "God of War",
+      "categories": [
+        {
+          "category": "Category:God of War (2018 video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q25340029",
+      "year": 2018,
+      "title": "Spider-Man",
+      "categories": [
+        {
+          "category": "Category:Marvel's Spider-Man",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q27438121",
+      "year": 2018,
+      "title": "Red Dead Redemption 2",
+      "categories": [
+        {
+          "category": "Category:Red Dead Redemption 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q30252256",
+      "year": 2018,
+      "title": "Monster Hunter: World",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q24666782",
+      "year": 2019,
+      "title": "Death Stranding",
+      "categories": [
+        {
+          "category": "Category:Death Stranding",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q54906424",
+      "year": 2019,
+      "title": "Sekiro: Shadows Die Twice",
+      "categories": [
+        {
+          "category": "Category:Sekiro: Shadows Die Twice",
+          "relationship": "commonswiki"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q54920200",
+      "year": 2019,
+      "title": "Resident Evil 2",
+      "categories": [
+        {
+          "category": "Category:Resident Evil 2 (2019)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q54935655",
+      "year": 2019,
+      "title": "Control",
+      "categories": [
+        {
+          "category": "Category:Control (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q71693825",
+      "year": 2019,
+      "title": "Disco Elysium",
+      "categories": [
+        {
+          "category": "Category:Disco Elysium",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q379915",
+      "year": 1980,
+      "title": "Adventure",
+      "categories": [
+        {
+          "category": "Category:Adventure (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Adventure Easteregg TEXT version.PNG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Adventure_Easteregg_TEXT_version.PNG",
+          "license": "Public domain",
+          "artist": "",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1284218221,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            384
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Adventure_Easteregg_TEXT_version.PNG/500px-Adventure_Easteregg_TEXT_version.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Adventure Easteregg.PNG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Adventure_Easteregg.PNG",
+          "license": "Public domain",
+          "artist": "Warren Robinett",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1307239202,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            384
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Adventure_Easteregg.PNG/500px-Adventure_Easteregg.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Atari Adventure Easter Egg on Atari (Jakks Pacific) Port.jpg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Easter_Egg_on_Atari_(Jakks_Pacific)_Port.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Scott Canoni",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1067753456,
+          "category_truncated": false,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Atari_Adventure_Easter_Egg_on_Atari_%28Jakks_Pacific%29_Port.jpg/500px-Atari_Adventure_Easter_Egg_on_Atari_%28Jakks_Pacific%29_Port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Atari Adventure Protagonist - Correct Sword.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Protagonist_-_Correct_Sword.png",
+          "license": "CC0",
+          "artist": "RockosModernLifeFan848",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1067753459,
+          "category_truncated": false,
+          "dimensions": [
+            682,
+            366
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Atari_Adventure_Protagonist_-_Correct_Sword.png/500px-Atari_Adventure_Protagonist_-_Correct_Sword.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Atari Adventure Protagonist - Incorrect Sword.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Adventure_Protagonist_-_Incorrect_Sword.png",
+          "license": "CC0",
+          "artist": "RockosModernLifeFan848",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1067753472,
+          "category_truncated": false,
+          "dimensions": [
+            668,
+            373
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Atari_Adventure_Protagonist_-_Incorrect_Sword.png/500px-Atari_Adventure_Protagonist_-_Incorrect_Sword.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Atari Plug and Play TV Game.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Atari_Plug_and_Play_TV_Game.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Scott Canoni",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1067753792,
+          "category_truncated": false,
+          "dimensions": [
+            490,
+            492
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/52/Atari_Plug_and_Play_TV_Game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Classic Game Postmortem- Adventure (16119757653).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Classic_Game_Postmortem-_Adventure_(16119757653).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Official GDC",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 944949258,
+          "category_truncated": false,
+          "dimensions": [
+            2592,
+            1728
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Classic_Game_Postmortem-_Adventure_%2816119757653%29.jpg/500px-Classic_Game_Postmortem-_Adventure_%2816119757653%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Classic Game Postmortem- Adventure (16739702045).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Classic_Game_Postmortem-_Adventure_(16739702045).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Official GDC",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1126652569,
+          "category_truncated": false,
+          "dimensions": [
+            2592,
+            1728
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Classic_Game_Postmortem-_Adventure_%2816739702045%29.jpg/500px-Classic_Game_Postmortem-_Adventure_%2816739702045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "id": "Q1043534",
+      "year": 1981,
+      "title": "Galaga",
+      "categories": [
+        {
+          "category": "Category:Galaga",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": true,
+      "results": [
+        {
+          "file": "\"Game On\" at Pacific Science Center (5559659293).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:%22Game_On%22_at_Pacific_Science_Center_(5559659293).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "InSapphoWeTrust from Los Angeles, California, USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1180667116,
+          "category_truncated": false,
+          "dimensions": [
+            1000,
+            750
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/%22Game_On%22_at_Pacific_Science_Center_%285559659293%29.jpg/500px-%22Game_On%22_at_Pacific_Science_Center_%285559659293%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Boss Galaga's tractor beam.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Boss_Galaga%27s_tractor_beam.png",
+          "license": "CC BY 3.0",
+          "artist": "Bandai Namco Entertainment America",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free Bandai Namco works",
+            "Category:License review needed"
+          ],
+          "revision": 1288204347,
+          "category_truncated": false,
+          "dimensions": [
+            442,
+            720
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Boss_Galaga%27s_tractor_beam.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Del Tilt al Byte - 15.jpeg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Del_Tilt_al_Byte_-_15.jpeg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Coentor",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1234070774,
+          "category_truncated": false,
+          "dimensions": [
+            2448,
+            3264
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Del_Tilt_al_Byte_-_15.jpeg/500px-Del_Tilt_al_Byte_-_15.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Galaga 1.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Galaga_1.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Charalambos2002",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1179093475,
+          "category_truncated": false,
+          "dimensions": [
+            2048,
+            2635
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Galaga_1.jpg/500px-Galaga_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Galaga Alien Fly Galaxians Enemy.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Galaga_Alien_Fly_Galaxians_Enemy.png",
+          "license": "CC BY 3.0",
+          "artist": "Unknown author Unknown author",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free Bandai Namco works"
+          ],
+          "revision": 1288206899,
+          "category_truncated": false,
+          "dimensions": [
+            313,
+            187
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Galaga_Alien_Fly_Galaxians_Enemy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Galaga arcade gameplay.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Galaga_arcade_gameplay.png",
+          "license": "CC BY 3.0",
+          "artist": "Bandai Namco Entertainment America",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free Bandai Namco works",
+            "Category:License review needed"
+          ],
+          "revision": 1288206909,
+          "category_truncated": false,
+          "dimensions": [
+            365,
+            450
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/58/Galaga_arcade_gameplay.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Galaga my2.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Galaga_my2.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Charismila",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1233539695,
+          "category_truncated": false,
+          "dimensions": [
+            2569,
+            3305
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Galaga_my2.jpg/500px-Galaga_my2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Galaga video game.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Galaga_video_game.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Charalambos2002",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1179093442,
+          "category_truncated": false,
+          "dimensions": [
+            2048,
+            2595
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Galaga_video_game.jpg/500px-Galaga_video_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Galaga.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Galaga.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "George Hotelling from Plymouth, MI, United States",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 972313637,
+          "category_truncated": false,
+          "dimensions": [
+            207,
+            338
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Galaga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "LeetUp - vintage arcade games (6805239098).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:LeetUp_-_vintage_arcade_games_(6805239098).jpg",
+          "license": "CC BY 2.0",
+          "artist": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1309180294,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/LeetUp_-_vintage_arcade_games_%286805239098%29.jpg/500px-LeetUp_-_vintage_arcade_games_%286805239098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "LeetUp - vintage arcade games (6951353539).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:LeetUp_-_vintage_arcade_games_(6951353539).jpg",
+          "license": "CC BY 2.0",
+          "artist": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1309180241,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/LeetUp_-_vintage_arcade_games_%286951353539%29.jpg/500px-LeetUp_-_vintage_arcade_games_%286951353539%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Need 2 Be Made With 3D Pen.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Need_2_Be_Made_With_3D_Pen.png",
+          "license": "CC BY 4.0",
+          "artist": "Deluxe Pacman",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 943961640,
+          "category_truncated": false,
+          "dimensions": [
+            318,
+            216
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/03/Need_2_Be_Made_With_3D_Pen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Tilt al byte - 15.jpeg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Tilt_al_byte_-_15.jpeg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Coentor",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1305464520,
+          "category_truncated": false,
+          "dimensions": [
+            2448,
+            3264
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tilt_al_byte_-_15.jpeg/500px-Tilt_al_byte_-_15.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Καμπίνα βιντεοπαιχνιδιού.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%B1%CE%BC%CF%80%CE%AF%CE%BD%CE%B1_%CE%B2%CE%B9%CE%BD%CF%84%CE%B5%CE%BF%CF%80%CE%B1%CE%B9%CF%87%CE%BD%CE%B9%CE%B4%CE%B9%CE%BF%CF%8D.png",
+          "license": "CC BY-SA 4.0",
+          "artist": "Charismila",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1179093461,
+          "category_truncated": false,
+          "dimensions": [
+            3024,
+            4032
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%CE%9A%CE%B1%CE%BC%CF%80%CE%AF%CE%BD%CE%B1_%CE%B2%CE%B9%CE%BD%CF%84%CE%B5%CE%BF%CF%80%CE%B1%CE%B9%CF%87%CE%BD%CE%B9%CE%B4%CE%B9%CE%BF%CF%8D.png/500px-%CE%9A%CE%B1%CE%BC%CF%80%CE%AF%CE%BD%CE%B1_%CE%B2%CE%B9%CE%BD%CF%84%CE%B5%CE%BF%CF%80%CE%B1%CE%B9%CF%87%CE%BD%CE%B9%CE%B4%CE%B9%CE%BF%CF%8D.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Παλιά κονσόλα με το Galaga arcade.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B1%CE%BB%CE%B9%CE%AC_%CE%BA%CE%BF%CE%BD%CF%83%CF%8C%CE%BB%CE%B1_%CE%BC%CE%B5_%CF%84%CE%BF_Galaga_arcade.png",
+          "license": "CC BY-SA 4.0",
+          "artist": "Charismila",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1179093449,
+          "category_truncated": false,
+          "dimensions": [
+            2569,
+            3305
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%CE%A0%CE%B1%CE%BB%CE%B9%CE%AC_%CE%BA%CE%BF%CE%BD%CF%83%CF%8C%CE%BB%CE%B1_%CE%BC%CE%B5_%CF%84%CE%BF_Galaga_arcade.png/500px-%CE%A0%CE%B1%CE%BB%CE%B9%CE%AC_%CE%BA%CE%BF%CE%BD%CF%83%CF%8C%CE%BB%CE%B1_%CE%BC%CE%B5_%CF%84%CE%BF_Galaga_arcade.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "id": "Q1340846",
+      "year": 1981,
+      "title": "Tempest",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1886140",
+      "year": 1981,
+      "title": "Wizardry: Proving Grounds of the Mad Overlord",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q524267",
+      "year": 1981,
+      "title": "Frogger",
+      "categories": [
+        {
+          "category": "Category:Frogger",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Diskette SEGA Frogger.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Diskette_SEGA_Frogger.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "S.J. de Waard",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 925118401,
+          "category_truncated": false,
+          "dimensions": [
+            1076,
+            1100
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Diskette_SEGA_Frogger.jpg/500px-Diskette_SEGA_Frogger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Frogger at Video Games Live.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Frogger_at_Video_Games_Live.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "_e.t",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 936639716,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Frogger_at_Video_Games_Live.jpg/500px-Frogger_at_Video_Games_Live.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Frogger-logo.svg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Frogger-logo.svg",
+          "license": "Public domain",
+          "artist": "Frogger",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1115280461,
+          "category_truncated": false,
+          "dimensions": [
+            233,
+            144
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Frogger-logo.svg/500px-Frogger-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Ravager Rush 1983 Arcade edition by Melnact19.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Ravager_Rush_1983_Arcade_edition_by_Melnact19.png",
+          "license": "CC BY 4.0",
+          "artist": "Melnact19",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1163145012,
+          "category_truncated": false,
+          "dimensions": [
+            1536,
+            1536
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ravager_Rush_1983_Arcade_edition_by_Melnact19.png/500px-Ravager_Rush_1983_Arcade_edition_by_Melnact19.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Sega - Gremlin - Frogger - December 1st 1981 Play Meter advert.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg",
+          "license": "Public domain",
+          "artist": "Sega/Gremlin",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1177167276,
+          "category_truncated": false,
+          "dimensions": [
+            4939,
+            6520
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg/500px-Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Seinfeld The Apartment (19194810075).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Seinfeld_The_Apartment_(19194810075).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Arturo Pardavila III from Hoboken, NJ, USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1311753324,
+          "category_truncated": false,
+          "dimensions": [
+            3024,
+            5110
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Seinfeld_The_Apartment_%2819194810075%29.jpg/500px-Seinfeld_The_Apartment_%2819194810075%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Vglfrogger.jpg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Vglfrogger.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Ian Muttoo from Mississauga, Canada",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1253845809,
+          "category_truncated": false,
+          "dimensions": [
+            2816,
+            2112
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Vglfrogger.jpg/500px-Vglfrogger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "id": "Q1567550",
+      "year": 1982,
+      "title": "Joust",
+      "categories": [
+        {
+          "category": "Category:Joust (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Cineteca Bologna, Biblioteca Renzo Renzi - Atari 2600 (1986).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Cineteca_Bologna,_Biblioteca_Renzo_Renzi_-_Atari_2600_(1986).jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "SunOfErat",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1149001535,
+          "category_truncated": false,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Cineteca_Bologna%2C_Biblioteca_Renzo_Renzi_-_Atari_2600_%281986%29.jpg/500px-Cineteca_Bologna%2C_Biblioteca_Renzo_Renzi_-_Atari_2600_%281986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Joust logo.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Joust_logo.svg",
+          "license": "Public domain",
+          "artist": "atari / vectorlib.free.fr",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1138362058,
+          "category_truncated": false,
+          "dimensions": [
+            649,
+            258
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Joust_logo.svg/500px-Joust_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "id": "Q1573878",
+      "year": 1982,
+      "title": "Pitfall!",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q204105",
+      "year": 1982,
+      "title": "Dig Dug",
+      "categories": [
+        {
+          "category": "Category:Dig Dug",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Dig Dug (Taizo Hori) and Pooka characters.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Dig_Dug_(Taizo_Hori)_and_Pooka_characters.png",
+          "license": "CC BY 3.0",
+          "artist": "Unknown author Unknown author",
+          "status": "blocked_review",
+          "flags": [
+            "Category:Free depictions of non-free Bandai Namco works"
+          ],
+          "revision": 1288204520,
+          "category_truncated": false,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Dig_Dug_%28Taizo_Hori%29_and_Pooka_characters.png/500px-Dig_Dug_%28Taizo_Hori%29_and_Pooka_characters.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Dig Dug-Logo-o.svg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Dig_Dug-Logo-o.svg",
+          "license": "Public domain",
+          "artist": "atari",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1302242177,
+          "category_truncated": false,
+          "dimensions": [
+            1072,
+            478
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Dig_Dug-Logo-o.svg/500px-Dig_Dug-Logo-o.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Musée Mécanique 183.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_183.JPG",
+          "license": "CC BY-SA 3.0",
+          "artist": "User:Piotrus",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1235875695,
+          "category_truncated": false,
+          "dimensions": [
+            2448,
+            3264
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mus%C3%A9e_M%C3%A9canique_183.JPG/500px-Mus%C3%A9e_M%C3%A9canique_183.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Vmult.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Vmult.JPG",
+          "license": "Public domain",
+          "artist": "Antonio Pedreira",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1018661243,
+          "category_truncated": false,
+          "dimensions": [
+            1482,
+            726
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Vmult.JPG/500px-Vmult.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "id": "Q1630875",
+      "year": 1983,
+      "title": "Track & Field",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1788165",
+      "year": 1983,
+      "title": "Spy Hunter",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q6437814",
+      "year": 1983,
+      "title": "Game & Watch: Mario Bros.",
+      "categories": [
+        {
+          "category": "Category:Mario Bros. (Game & Watch)",
+          "relationship": "commonswiki"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q923826",
+      "year": 1983,
+      "title": "Bomber Man",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q146124",
+      "year": 1984,
+      "title": "Excitebike",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q55815",
+      "year": 1984,
+      "title": "Elite",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q71910",
+      "year": 1984,
+      "title": "Tetris",
+      "categories": [
+        {
+          "category": "Category:Tetris",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q764069",
+      "year": 1984,
+      "title": "Duck Hunt",
+      "categories": [
+        {
+          "category": "Category:Duck Hunt (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1115150",
+      "year": 1985,
+      "title": "Commando",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q11168",
+      "year": 1985,
+      "title": "Super Mario Bros.",
+      "categories": [
+        {
+          "category": "Category:Super Mario Bros.",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1324646",
+      "year": 1985,
+      "title": "Gradius",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q734758",
+      "year": 1985,
+      "title": "Gauntlet",
+      "categories": [
+        {
+          "category": "Category:Gauntlet (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q956303",
+      "year": 1985,
+      "title": "Ghosts 'n Goblins",
+      "categories": [
+        {
+          "category": "Category:Ghosts 'n Goblins",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1043375",
+      "year": 1986,
+      "title": "Castlevania",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q12395",
+      "year": 1986,
+      "title": "The Legend of Zelda",
+      "categories": [
+        {
+          "category": "Category:The Legend of Zelda (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q2530723",
+      "year": 1986,
+      "title": "Metroid",
+      "categories": [
+        {
+          "category": "Category:Metroid (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q88759",
+      "year": 1986,
+      "title": "Bubble Bobble",
+      "categories": [
+        {
+          "category": "Category:Bubble Bobble",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1415970",
+      "year": 1987,
+      "title": "Final Fantasy",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1503511",
+      "year": 1987,
+      "title": "Street Fighter",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q6586317",
+      "year": 1987,
+      "title": "Mega Man",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q698705",
+      "year": 1987,
+      "title": "Double Dragon",
+      "categories": [
+        {
+          "category": "Category:Double Dragon (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q849328",
+      "year": 1987,
+      "title": "Contra",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1355850",
+      "year": 1988,
+      "title": "Altered Beast",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q2014882",
+      "year": 1988,
+      "title": "Mega Man 2",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q2658381",
+      "year": 1988,
+      "title": "Ninja Gaiden",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q639619",
+      "year": 1988,
+      "title": "Super Mario Bros. 3",
+      "categories": [
+        {
+          "category": "Category:Super Mario Bros. 3",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q1046574",
+      "year": 1989,
+      "title": "Golden Axe",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1141946",
+      "year": 1989,
+      "title": "Final Fight",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q647249",
+      "year": 1989,
+      "title": "Super Mario Land",
+      "categories": [
+        {
+          "category": "Category:Super Mario Land",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q7798922",
+      "year": 1989,
+      "title": "SimCity",
+      "categories": [
+        {
+          "category": "Category:SimCity Classic",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q2006880",
+      "year": 1973,
+      "title": "Space Race",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1341807",
+      "year": 1974,
+      "title": "Gran Trak 10",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1387759",
+      "year": 1974,
+      "title": "Maze War",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1431857",
+      "year": 1974,
+      "title": "Tank",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1432978",
+      "year": 1975,
+      "title": "Gun Fight",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q287985",
+      "year": 1975,
+      "title": "dnd",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q177491",
+      "year": 1976,
+      "title": "Breakout",
+      "categories": [
+        {
+          "category": "Category:Breakout clones",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Alleyway GB.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Alleyway_GB.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Artistosteles",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1154315583,
+          "category_truncated": false,
+          "dimensions": [
+            666,
+            567
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Alleyway_GB.jpg/500px-Alleyway_GB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Arcapp, blocks breaker.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Arcapp,_blocks_breaker.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Manuel.Frutos",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 800704889,
+          "category_truncated": false,
+          "dimensions": [
+            288,
+            512
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Arcapp%2C_blocks_breaker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Briquolo.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Briquolo.png",
+          "license": "GPL",
+          "artist": "Rafax",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1098581792,
+          "category_truncated": false,
+          "dimensions": [
+            1024,
+            768
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Briquolo.png/500px-Briquolo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Creative coding breakout modification.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Creative_coding_breakout_modification.png",
+          "license": "CC BY-SA 3.0",
+          "artist": "Setuputrecht",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 870795785,
+          "category_truncated": false,
+          "dimensions": [
+            359,
+            489
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Creative_coding_breakout_modification.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Lbreakout.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lbreakout.jpg",
+          "license": "Public domain",
+          "artist": "Michael Speck",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1254078409,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Lbreakout.jpg/500px-Lbreakout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Microvision - Block Buster (1979) - Gameplay screenshot.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Microvision_-_Block_Buster_(1979)_-_Gameplay_screenshot.svg",
+          "license": "Public domain",
+          "artist": "Milton Bradley Company",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1144413878,
+          "category_truncated": false,
+          "dimensions": [
+            501,
+            501
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Microvision_-_Block_Buster_%281979%29_-_Gameplay_screenshot.svg/500px-Microvision_-_Block_Buster_%281979%29_-_Gameplay_screenshot.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Screenshot-LBreakout2.jpg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Screenshot-LBreakout2.jpg",
+          "license": "GPL",
+          "artist": "Original uploader was Wilinckx",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1173134076,
+          "category_truncated": false,
+          "dimensions": [
+            643,
+            479
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Screenshot-LBreakout2.jpg/500px-Screenshot-LBreakout2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "SDL-Ball-0.15SVN.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:SDL-Ball-0.15SVN.png",
+          "license": "CC BY-SA 3.0",
+          "artist": "",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 651635585,
+          "category_truncated": false,
+          "dimensions": [
+            1034,
+            797
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/SDL-Ball-0.15SVN.png/500px-SDL-Ball-0.15SVN.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "SDL-Ball-title0.15SVN.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:SDL-Ball-title0.15SVN.png",
+          "license": "CC BY-SA 3.0",
+          "artist": "",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1074419071,
+          "category_truncated": false,
+          "dimensions": [
+            1032,
+            793
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/SDL-Ball-title0.15SVN.png/500px-SDL-Ball-title0.15SVN.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Tecnoballz.jpeg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Tecnoballz.jpeg",
+          "license": "Public domain",
+          "artist": "TLK Games",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1005626137,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tecnoballz.jpeg/500px-Tecnoballz.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Xboing01.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Xboing01.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Nevit Dilmen",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1290757064,
+          "category_truncated": false,
+          "dimensions": [
+            350,
+            450
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Xboing01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Xboing02.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Xboing02.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Nevit Dilmen",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1266214418,
+          "category_truncated": false,
+          "dimensions": [
+            350,
+            450
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Xboing02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Yakanoid2.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Yakanoid2.png",
+          "license": "CC0",
+          "artist": "kastor team",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 979337715,
+          "category_truncated": false,
+          "dimensions": [
+            650,
+            426
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Yakanoid2.png/500px-Yakanoid2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "id": "Q182251",
+      "year": 1977,
+      "title": "Air-Sea Battle",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q2588960",
+      "year": 1977,
+      "title": "Combat",
+      "categories": [
+        {
+          "category": "Category:Combat (1977 video game)",
+          "relationship": "commonswiki"
+        }
+      ],
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Combat.svg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Combat.svg",
+          "license": "Public domain",
+          "artist": "Atari",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1149169199,
+          "category_truncated": true,
+          "dimensions": [
+            1254,
+            801
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Combat.svg/500px-Combat.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "id": "Q3492613",
+      "year": 1977,
+      "title": "Space Wars",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q3627872",
+      "year": 1978,
+      "title": "Atari Football",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q379981",
+      "year": 1978,
+      "title": "Adventureland",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q55641905",
+      "year": 1978,
+      "title": "Super Breakout",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q1592239",
+      "year": 1979,
+      "title": "Head On",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q2590391",
+      "year": 1979,
+      "title": "Lunar Lander",
+      "categories": [
+        {
+          "category": "Category:Lunar Lander (1979 video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Lunar Lander (1979 video game) Interface (French).png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lunar_Lander_(1979_video_game)_Interface_(French).png",
+          "license": "CC BY-SA 4.0",
+          "artist": "FR",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 901770167,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Lunar_Lander_%281979_video_game%29_Interface_%28French%29.png/500px-Lunar_Lander_%281979_video_game%29_Interface_%28French%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "id": "Q27950674",
+      "year": 2020,
+      "title": "The Last of Us Part II",
+      "categories": [
+        {
+          "category": "Category:The Last of Us Part II",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q3182559",
+      "year": 2020,
+      "title": "Cyberpunk 2077",
+      "categories": [
+        {
+          "category": "Category:Cyberpunk 2077",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q42564798",
+      "year": 2020,
+      "title": "Ghost of Tsushima",
+      "categories": [
+        {
+          "category": "Category:Ghost of Tsushima",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q59756366",
+      "year": 2020,
+      "title": "Hades",
+      "categories": [
+        {
+          "category": "Category:Hades (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q64566657",
+      "year": 2020,
+      "title": "Animal Crossing: New Horizons",
+      "categories": [
+        {
+          "category": "Category:Animal Crossing: New Horizons",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q105038239",
+      "year": 2021,
+      "title": "It Takes Two",
+      "categories": [
+        {
+          "category": "Category:It Takes Two (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q107214683",
+      "year": 2021,
+      "title": "Forza Horizon 5",
+      "categories": [
+        {
+          "category": "Category:Forza Horizon 5",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q17006956",
+      "year": 2021,
+      "title": "Metroid Dread",
+      "categories": [
+        {
+          "category": "Category:Metroid Dread",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q22019734",
+      "year": 2021,
+      "title": "Psychonauts 2",
+      "categories": [
+        {
+          "category": "Category:Psychonauts 2",
+          "relationship": "commonswiki"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q96216515",
+      "year": 2021,
+      "title": "Resident Evil Village",
+      "categories": [
+        {
+          "category": "Category:Resident Evil Village",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q110726215",
+      "year": 2022,
+      "title": "Vampire Survivors",
+      "categories": [
+        {
+          "category": "Category:Vampire Survivors",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q64826862",
+      "year": 2022,
+      "title": "Elden Ring",
+      "categories": [
+        {
+          "category": "Category:Elden Ring",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q96216443",
+      "year": 2022,
+      "title": "Horizon Forbidden West",
+      "categories": [
+        {
+          "category": "Category:Horizon Forbidden West",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q96247255",
+      "year": 2022,
+      "title": "Stray",
+      "categories": [
+        {
+          "category": "Category:Stray (video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q99397916",
+      "year": 2022,
+      "title": "God of War Ragnarök",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q108417001",
+      "year": 2023,
+      "title": "Alan Wake 2",
+      "categories": [
+        {
+          "category": "Category:Alan Wake II",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q112231148",
+      "year": 2023,
+      "title": "Resident Evil 4",
+      "categories": [
+        {
+          "category": "Category:Resident Evil 4 (2023 video game)",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q119819453",
+      "year": 2023,
+      "title": "Super Mario Bros. Wonder",
+      "categories": [
+        {
+          "category": "Category:Super Mario Bros. Wonder",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q64441774",
+      "year": 2023,
+      "title": "Baldur's Gate 3",
+      "categories": [
+        {
+          "category": "Category:Baldur's Gate 3",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q64577191",
+      "year": 2023,
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "categories": [
+        {
+          "category": "Category:The Legend of Zelda: Tears of the Kingdom",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q112617712",
+      "year": 2024,
+      "title": "Final Fantasy VII Rebirth",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q118645527",
+      "year": 2024,
+      "title": "Helldivers 2",
+      "categories": [
+        {
+          "category": "Category:Helldivers 2",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q124357469",
+      "year": 2024,
+      "title": "Balatro",
+      "categories": [
+        {
+          "category": "Category:Balatro",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q126199700",
+      "year": 2024,
+      "title": "Astro Bot",
+      "categories": [
+        {
+          "category": "Category:Astro Bot",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q98582386",
+      "year": 2024,
+      "title": "Black Myth: Wukong",
+      "categories": [
+        {
+          "category": "Category:Black Myth: Wukong",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q115641709",
+      "year": 2025,
+      "title": "Death Stranding 2: On the Beach",
+      "categories": [
+        {
+          "category": "Category:Death Stranding 2 - On the Beach",
+          "relationship": "P373"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q123699158",
+      "year": 2025,
+      "title": "Monster Hunter Wilds",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q125430996",
+      "year": 2025,
+      "title": "Kingdom Come: Deliverance II",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    },
+    {
+      "id": "Q126462072",
+      "year": 2025,
+      "title": "Clair Obscur: Expedition 33",
+      "categories": [
+        {
+          "category": "Category:Clair Obscur: Expedition 33",
+          "relationship": "commonswiki"
+        }
+      ],
+      "files_checked": false,
+      "results": []
+    },
+    {
+      "id": "Q63294487",
+      "year": 2025,
+      "title": "Hollow Knight: Silksong",
+      "categories": [],
+      "files_checked": true,
+      "results": []
+    }
+  ],
+  "note": "Exact ID category links reduce filename ambiguity but do not establish artwork identity, edition, licence or approval. No assets published from this report automatically."
+}

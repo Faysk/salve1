@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-11T01:20:36.544105+00:00",
-  "total": 76,
-  "ok": 76,
+  "checked_at": "2026-12-11T01:34:29.119970+00:00",
+  "total": 78,
+  "ok": 78,
   "requires_review": 0,
   "results": [
     {
@@ -138,6 +138,15 @@
       "sha256": "ef19c1f0d7aee67395a67be79c7e661f3726857450489159d123ce794575a1e5",
       "width": 500,
       "height": 628
+    },
+    {
+      "id": "Q1565343",
+      "kind": "historical_image",
+      "status": "ok",
+      "bytes": 95538,
+      "sha256": "2ccb511dadde57303ff621bf875f27e318c376d3a2d27463608406ebbc0ae73a",
+      "width": 500,
+      "height": 667
     },
     {
       "id": "Q15916871",
@@ -435,6 +444,15 @@
       "sha256": "c808c38f1c638ba0556d748d9fc2d47aa3385cb243c28bc2013ea975ffa0b36d",
       "width": 500,
       "height": 766
+    },
+    {
+      "id": "Q379904",
+      "kind": "historical_image",
+      "status": "ok",
+      "bytes": 50671,
+      "sha256": "412a9b3b98e36c18500e79ac75ad15d2fe684fcde3c84bb8a7b97a93f83563a0",
+      "width": 500,
+      "height": 375
     },
     {
       "id": "Q3965803",

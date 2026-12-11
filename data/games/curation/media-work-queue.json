@@ -70,6 +70,24 @@
     "status": "approved_preview"
   },
   {
+    "year": 1976,
+    "id": "Q379904",
+    "title": "Colossal Cave Adventure",
+    "priority": "P0",
+    "nomination_order": 3,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q379904",
+    "igdb": "https://www.igdb.com/games/colossal-cave-adventure",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:You_are_standing.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Colossal_Cave_Adventure_on_VT100_terminal.jpg",
+    "status": "approved_preview"
+  },
+  {
     "year": 1978,
     "id": "Q220665",
     "title": "Space Invaders",
@@ -234,6 +252,24 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Williams_Defender_Arcade_Video_Game.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1982,
+    "id": "Q1565343",
+    "title": "Q*bert",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q1565343",
+    "igdb": "https://www.igdb.com/games/q-bert",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Commodore_64_at_Video_Game_Museum_in_Berlin_(45946155851).jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:PinChurch_Feb2016_QBert.jpg",
     "status": "approved_preview"
   },
   {
@@ -899,24 +935,6 @@
     "status": "review_required"
   },
   {
-    "year": 1976,
-    "id": "Q379904",
-    "title": "Colossal Cave Adventure",
-    "priority": "P0",
-    "nomination_order": 3,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q379904",
-    "igdb": "https://www.igdb.com/games/colossal-cave-adventure",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:You_are_standing.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
     "year": 1980,
     "id": "Q379915",
     "title": "Adventure",
@@ -985,24 +1003,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Wizardy1.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1982,
-    "id": "Q1565343",
-    "title": "Q*bert",
-    "priority": "P0",
-    "nomination_order": 1,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q1565343",
-    "igdb": "https://www.igdb.com/games/q-bert",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Commodore_64_at_Video_Game_Museum_in_Berlin_(45946155851).jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,
