@@ -10,3 +10,4 @@ Totals: 2100 candidates, 71 reviewed preview visuals (34 covers/key art, 7 scree
 
 QA: exact deterministic compiler, all 71 images availability/decode/dimensions and applicable checksum, 55 annual rounds in mobile and desktop, backup/retry/fallback, synthetic final release gate. No new paid service. No real device testing.
 
+Deployment: catalogue-only staging on exact live home-11-battle-collection, all unrelated asset bytes preserved. Matching combined browser suite passed 320, 390, 1280 and 1440 widths; Wrangler dry-run and deploy passed. Worker 636443b8-ccc2-49ae-b22c-e92677a13825, five uploaded assets. Verified 121 live hashes, routes, APIs and v16-review/71 media. Stage TEMP salve1-games-v16-home11. No migrations or additional services.
