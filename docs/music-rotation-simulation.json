@@ -1,0 +1,1184 @@
+{
+  "schema": 1,
+  "kind": "simulation_not_player_data",
+  "policy": "baseline",
+  "effectiveSamplerHash": "c4ab5917f5b06f8da0565fffb60c871302560f7313cdefc164c55182a6017d21",
+  "seed": 20261211,
+  "roundsPerYear": 250,
+  "release": "home-22-anime-complete-years",
+  "musicVersion": "0.36",
+  "hashes": {
+    "rotation.js": "c4ab5917f5b06f8da0565fffb60c871302560f7313cdefc164c55182a6017d21",
+    "catalog.json": "103a5c823b4e29ba543986cd42c332cbb691af580afb1a0f456069fe55847bcd",
+    "pool.json": "5621678d204ef0a321738e693de8798a261158418e876042fdcdab664acafab1",
+    "pool-media-status.json": "48ec0cd5b094600a44a13bcecb7b652748e631f1f1ed72ffba0bf36c6f96395f",
+    "media-overrides.json": "00303363414574690afcd44b93e620ec1e6f233b251dee6ead30bee293978dfb",
+    "pool-evidence.json": "87870f718da64181656652f209f030e11a9f1b883424509a5056f27b6fe42979"
+  },
+  "scenarios": {
+    "continuous": {
+      "rounds": 19250,
+      "slots": 192500,
+      "eligible": 7059,
+      "covered": 7059,
+      "excluded": 159,
+      "repeatSlots": 1245,
+      "rotatingSlots": 96250,
+      "groups": {
+        "fixed": {
+          "entries": 385,
+          "presentations": 96250,
+          "meanRate": 1
+        },
+        "priority": {
+          "entries": 1134,
+          "presentations": 38000,
+          "meanRate": 0.13403880070546736
+        },
+        "exploration": {
+          "entries": 5920,
+          "presentations": 57000,
+          "meanRate": 0.038513513513513516
+        },
+        "exploration_evidence": {
+          "entries": 3206,
+          "presentations": 31159,
+          "meanRate": 0.03887585776668746
+        },
+        "exploration_other": {
+          "entries": 2714,
+          "presentations": 25841,
+          "meanRate": 0.03808548268238762
+        },
+        "complete": {
+          "entries": 5,
+          "presentations": 1250,
+          "meanRate": 1
+        }
+      },
+      "years": [
+        {
+          "year": 1950,
+          "eligible": 89,
+          "covered": 89,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1951,
+          "eligible": 84,
+          "covered": 84,
+          "min": 10,
+          "max": 35
+        },
+        {
+          "year": 1952,
+          "eligible": 90,
+          "covered": 90,
+          "min": 9,
+          "max": 36
+        },
+        {
+          "year": 1953,
+          "eligible": 87,
+          "covered": 87,
+          "min": 10,
+          "max": 35
+        },
+        {
+          "year": 1954,
+          "eligible": 88,
+          "covered": 88,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1955,
+          "eligible": 87,
+          "covered": 87,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1956,
+          "eligible": 89,
+          "covered": 89,
+          "min": 9,
+          "max": 36
+        },
+        {
+          "year": 1957,
+          "eligible": 88,
+          "covered": 88,
+          "min": 9,
+          "max": 35
+        },
+        {
+          "year": 1958,
+          "eligible": 87,
+          "covered": 87,
+          "min": 10,
+          "max": 36
+        },
+        {
+          "year": 1959,
+          "eligible": 89,
+          "covered": 89,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1960,
+          "eligible": 83,
+          "covered": 83,
+          "min": 10,
+          "max": 36
+        },
+        {
+          "year": 1961,
+          "eligible": 82,
+          "covered": 82,
+          "min": 10,
+          "max": 36
+        },
+        {
+          "year": 1962,
+          "eligible": 83,
+          "covered": 83,
+          "min": 10,
+          "max": 36
+        },
+        {
+          "year": 1963,
+          "eligible": 91,
+          "covered": 91,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1964,
+          "eligible": 90,
+          "covered": 90,
+          "min": 10,
+          "max": 36
+        },
+        {
+          "year": 1965,
+          "eligible": 93,
+          "covered": 93,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 1966,
+          "eligible": 92,
+          "covered": 92,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1967,
+          "eligible": 91,
+          "covered": 91,
+          "min": 9,
+          "max": 36
+        },
+        {
+          "year": 1968,
+          "eligible": 92,
+          "covered": 92,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1969,
+          "eligible": 92,
+          "covered": 92,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1970,
+          "eligible": 93,
+          "covered": 93,
+          "min": 9,
+          "max": 35
+        },
+        {
+          "year": 1971,
+          "eligible": 93,
+          "covered": 93,
+          "min": 9,
+          "max": 36
+        },
+        {
+          "year": 1972,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1973,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1974,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 1975,
+          "eligible": 93,
+          "covered": 93,
+          "min": 9,
+          "max": 36
+        },
+        {
+          "year": 1976,
+          "eligible": 94,
+          "covered": 94,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 1977,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1978,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1979,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1980,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 35
+        },
+        {
+          "year": 1981,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 1982,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1983,
+          "eligible": 92,
+          "covered": 92,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1984,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1985,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1986,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 1987,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1988,
+          "eligible": 93,
+          "covered": 93,
+          "min": 9,
+          "max": 36
+        },
+        {
+          "year": 1989,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 1990,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1991,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1992,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1993,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1994,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 1995,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 35
+        },
+        {
+          "year": 1996,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 1997,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1998,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 1999,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 2000,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 2001,
+          "eligible": 93,
+          "covered": 93,
+          "min": 9,
+          "max": 36
+        },
+        {
+          "year": 2002,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 2003,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2004,
+          "eligible": 93,
+          "covered": 93,
+          "min": 9,
+          "max": 36
+        },
+        {
+          "year": 2005,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 2006,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 2007,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2008,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 35
+        },
+        {
+          "year": 2009,
+          "eligible": 93,
+          "covered": 93,
+          "min": 9,
+          "max": 35
+        },
+        {
+          "year": 2010,
+          "eligible": 92,
+          "covered": 92,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2011,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2012,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 35
+        },
+        {
+          "year": 2013,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2014,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 35
+        },
+        {
+          "year": 2015,
+          "eligible": 94,
+          "covered": 94,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2016,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2017,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 2018,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 2019,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2020,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 2021,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 35
+        },
+        {
+          "year": 2022,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2023,
+          "eligible": 93,
+          "covered": 93,
+          "min": 9,
+          "max": 36
+        },
+        {
+          "year": 2024,
+          "eligible": 95,
+          "covered": 95,
+          "min": 7,
+          "max": 36
+        },
+        {
+          "year": 2025,
+          "eligible": 95,
+          "covered": 95,
+          "min": 8,
+          "max": 36
+        },
+        {
+          "year": 2026,
+          "eligible": 5,
+          "covered": 5,
+          "min": 250,
+          "max": 250
+        }
+      ]
+    },
+    "fresh": {
+      "rounds": 19250,
+      "slots": 192500,
+      "eligible": 7059,
+      "covered": 7059,
+      "excluded": 159,
+      "repeatSlots": 0,
+      "rotatingSlots": 96250,
+      "groups": {
+        "fixed": {
+          "entries": 385,
+          "presentations": 96250,
+          "meanRate": 1
+        },
+        "priority": {
+          "entries": 1134,
+          "presentations": 38000,
+          "meanRate": 0.13403880070546736
+        },
+        "exploration": {
+          "entries": 5920,
+          "presentations": 57000,
+          "meanRate": 0.038513513513513516
+        },
+        "exploration_evidence": {
+          "entries": 3206,
+          "presentations": 32272,
+          "meanRate": 0.040264504054897066
+        },
+        "exploration_other": {
+          "entries": 2714,
+          "presentations": 24728,
+          "meanRate": 0.036445099484156224
+        },
+        "complete": {
+          "entries": 5,
+          "presentations": 1250,
+          "meanRate": 1
+        }
+      },
+      "years": [
+        {
+          "year": 1950,
+          "eligible": 89,
+          "covered": 89,
+          "min": 3,
+          "max": 39
+        },
+        {
+          "year": 1951,
+          "eligible": 84,
+          "covered": 84,
+          "min": 5,
+          "max": 45
+        },
+        {
+          "year": 1952,
+          "eligible": 90,
+          "covered": 90,
+          "min": 2,
+          "max": 45
+        },
+        {
+          "year": 1953,
+          "eligible": 87,
+          "covered": 87,
+          "min": 5,
+          "max": 41
+        },
+        {
+          "year": 1954,
+          "eligible": 88,
+          "covered": 88,
+          "min": 3,
+          "max": 38
+        },
+        {
+          "year": 1955,
+          "eligible": 87,
+          "covered": 87,
+          "min": 4,
+          "max": 41
+        },
+        {
+          "year": 1956,
+          "eligible": 89,
+          "covered": 89,
+          "min": 2,
+          "max": 42
+        },
+        {
+          "year": 1957,
+          "eligible": 88,
+          "covered": 88,
+          "min": 6,
+          "max": 42
+        },
+        {
+          "year": 1958,
+          "eligible": 87,
+          "covered": 87,
+          "min": 4,
+          "max": 43
+        },
+        {
+          "year": 1959,
+          "eligible": 89,
+          "covered": 89,
+          "min": 4,
+          "max": 41
+        },
+        {
+          "year": 1960,
+          "eligible": 83,
+          "covered": 83,
+          "min": 3,
+          "max": 49
+        },
+        {
+          "year": 1961,
+          "eligible": 82,
+          "covered": 82,
+          "min": 2,
+          "max": 41
+        },
+        {
+          "year": 1962,
+          "eligible": 83,
+          "covered": 83,
+          "min": 3,
+          "max": 51
+        },
+        {
+          "year": 1963,
+          "eligible": 91,
+          "covered": 91,
+          "min": 4,
+          "max": 49
+        },
+        {
+          "year": 1964,
+          "eligible": 90,
+          "covered": 90,
+          "min": 3,
+          "max": 43
+        },
+        {
+          "year": 1965,
+          "eligible": 93,
+          "covered": 93,
+          "min": 3,
+          "max": 50
+        },
+        {
+          "year": 1966,
+          "eligible": 92,
+          "covered": 92,
+          "min": 4,
+          "max": 43
+        },
+        {
+          "year": 1967,
+          "eligible": 91,
+          "covered": 91,
+          "min": 4,
+          "max": 43
+        },
+        {
+          "year": 1968,
+          "eligible": 92,
+          "covered": 92,
+          "min": 5,
+          "max": 49
+        },
+        {
+          "year": 1969,
+          "eligible": 92,
+          "covered": 92,
+          "min": 3,
+          "max": 46
+        },
+        {
+          "year": 1970,
+          "eligible": 93,
+          "covered": 93,
+          "min": 1,
+          "max": 45
+        },
+        {
+          "year": 1971,
+          "eligible": 93,
+          "covered": 93,
+          "min": 2,
+          "max": 42
+        },
+        {
+          "year": 1972,
+          "eligible": 94,
+          "covered": 94,
+          "min": 2,
+          "max": 42
+        },
+        {
+          "year": 1973,
+          "eligible": 94,
+          "covered": 94,
+          "min": 4,
+          "max": 41
+        },
+        {
+          "year": 1974,
+          "eligible": 95,
+          "covered": 95,
+          "min": 4,
+          "max": 42
+        },
+        {
+          "year": 1975,
+          "eligible": 93,
+          "covered": 93,
+          "min": 3,
+          "max": 43
+        },
+        {
+          "year": 1976,
+          "eligible": 94,
+          "covered": 94,
+          "min": 3,
+          "max": 40
+        },
+        {
+          "year": 1977,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 49
+        },
+        {
+          "year": 1978,
+          "eligible": 94,
+          "covered": 94,
+          "min": 3,
+          "max": 43
+        },
+        {
+          "year": 1979,
+          "eligible": 94,
+          "covered": 94,
+          "min": 4,
+          "max": 44
+        },
+        {
+          "year": 1980,
+          "eligible": 95,
+          "covered": 95,
+          "min": 4,
+          "max": 46
+        },
+        {
+          "year": 1981,
+          "eligible": 95,
+          "covered": 95,
+          "min": 1,
+          "max": 50
+        },
+        {
+          "year": 1982,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 48
+        },
+        {
+          "year": 1983,
+          "eligible": 92,
+          "covered": 92,
+          "min": 4,
+          "max": 42
+        },
+        {
+          "year": 1984,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 46
+        },
+        {
+          "year": 1985,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 41
+        },
+        {
+          "year": 1986,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 43
+        },
+        {
+          "year": 1987,
+          "eligible": 94,
+          "covered": 94,
+          "min": 4,
+          "max": 41
+        },
+        {
+          "year": 1988,
+          "eligible": 93,
+          "covered": 93,
+          "min": 3,
+          "max": 43
+        },
+        {
+          "year": 1989,
+          "eligible": 95,
+          "covered": 95,
+          "min": 1,
+          "max": 40
+        },
+        {
+          "year": 1990,
+          "eligible": 95,
+          "covered": 95,
+          "min": 4,
+          "max": 44
+        },
+        {
+          "year": 1991,
+          "eligible": 94,
+          "covered": 94,
+          "min": 3,
+          "max": 44
+        },
+        {
+          "year": 1992,
+          "eligible": 95,
+          "covered": 95,
+          "min": 4,
+          "max": 42
+        },
+        {
+          "year": 1993,
+          "eligible": 94,
+          "covered": 94,
+          "min": 2,
+          "max": 46
+        },
+        {
+          "year": 1994,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 43
+        },
+        {
+          "year": 1995,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 40
+        },
+        {
+          "year": 1996,
+          "eligible": 95,
+          "covered": 95,
+          "min": 4,
+          "max": 45
+        },
+        {
+          "year": 1997,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 40
+        },
+        {
+          "year": 1998,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 42
+        },
+        {
+          "year": 1999,
+          "eligible": 94,
+          "covered": 94,
+          "min": 4,
+          "max": 42
+        },
+        {
+          "year": 2000,
+          "eligible": 95,
+          "covered": 95,
+          "min": 1,
+          "max": 41
+        },
+        {
+          "year": 2001,
+          "eligible": 93,
+          "covered": 93,
+          "min": 3,
+          "max": 45
+        },
+        {
+          "year": 2002,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 42
+        },
+        {
+          "year": 2003,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 42
+        },
+        {
+          "year": 2004,
+          "eligible": 93,
+          "covered": 93,
+          "min": 3,
+          "max": 44
+        },
+        {
+          "year": 2005,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 40
+        },
+        {
+          "year": 2006,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 39
+        },
+        {
+          "year": 2007,
+          "eligible": 95,
+          "covered": 95,
+          "min": 4,
+          "max": 46
+        },
+        {
+          "year": 2008,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 49
+        },
+        {
+          "year": 2009,
+          "eligible": 93,
+          "covered": 93,
+          "min": 3,
+          "max": 45
+        },
+        {
+          "year": 2010,
+          "eligible": 92,
+          "covered": 92,
+          "min": 4,
+          "max": 43
+        },
+        {
+          "year": 2011,
+          "eligible": 94,
+          "covered": 94,
+          "min": 3,
+          "max": 42
+        },
+        {
+          "year": 2012,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 39
+        },
+        {
+          "year": 2013,
+          "eligible": 95,
+          "covered": 95,
+          "min": 4,
+          "max": 48
+        },
+        {
+          "year": 2014,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 48
+        },
+        {
+          "year": 2015,
+          "eligible": 94,
+          "covered": 94,
+          "min": 4,
+          "max": 40
+        },
+        {
+          "year": 2016,
+          "eligible": 95,
+          "covered": 95,
+          "min": 4,
+          "max": 43
+        },
+        {
+          "year": 2017,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 46
+        },
+        {
+          "year": 2018,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 43
+        },
+        {
+          "year": 2019,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 39
+        },
+        {
+          "year": 2020,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 44
+        },
+        {
+          "year": 2021,
+          "eligible": 95,
+          "covered": 95,
+          "min": 2,
+          "max": 42
+        },
+        {
+          "year": 2022,
+          "eligible": 95,
+          "covered": 95,
+          "min": 1,
+          "max": 44
+        },
+        {
+          "year": 2023,
+          "eligible": 93,
+          "covered": 93,
+          "min": 4,
+          "max": 40
+        },
+        {
+          "year": 2024,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 41
+        },
+        {
+          "year": 2025,
+          "eligible": 95,
+          "covered": 95,
+          "min": 3,
+          "max": 41
+        },
+        {
+          "year": 2026,
+          "eligible": 5,
+          "covered": 5,
+          "min": 250,
+          "max": 250
+        }
+      ]
+    }
+  }
+}
