@@ -28,7 +28,7 @@ try:
    page.wait_for_function("document.querySelector(\'.hero-artwork img\').complete && document.querySelector(\'.hero-artwork img\').naturalWidth>0")
    assert page.locator(".hero-artwork img").evaluate("i=>i.currentSrc").endswith("panorama-small.webp" if width<=720 else "panorama.webp")
    assert page.locator(".number").count()==0
-   assert page.locator(".home-tools a").get_attribute("href")=="#universal-collection"
+   assert page.locator('.home-tools a[href="#universal-collection"]').count()==1
    if width>=1440:assert page.locator(".collection-groups").bounding_box()["y"]+page.locator(".collection-groups").bounding_box()["height"]<=height
    page.wait_for_function("Array.from(document.querySelectorAll(\'.art img\')).every(i=>i.complete&&i.naturalWidth>0)")
    assert page.evaluate("getComputedStyle(document.querySelector(\'.tile\')).animationName")=="none"
