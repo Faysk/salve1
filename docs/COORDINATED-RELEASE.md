@@ -12,7 +12,7 @@ including from the Games, Anime and Movies workstreams.
 4. Run the publisher in check-only mode first; then use --publish with the same
    explicit --allow list, installed Wrangler JS CLI path and release message.
 5. The OS file lock is held for validation, dry-run, deploy and remote verification.
-   Record the deployed Worker version, source, stage and QA evidence.
+   Record the deployed Worker version, source, stage and QA evidence. A failed remote hash check may be retried twice only while all candidate manifests match live; no repeat deployment or acceptance of persistent mismatch.
 6. If lock acquisition fails, another publisher is active. Recheck production
    and rebuild on the new baseline. Never overwrite the lock file.
 7. If remote verification fails, inspect the live release first. Do not blindly

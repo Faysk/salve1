@@ -2,7 +2,7 @@
 Run from the canonical home worktree; all publishers on this PC must use it.
 A direct Wrangler invocation or a different PC is NOT protected by this lock.
 """
-import argparse,contextlib,hashlib,json,os,subprocess,sys
+import argparse,contextlib,hashlib,json,os,subprocess,sys,time
 from pathlib import Path
 from verify_multicategory import fetch,load,digest,verify
 
@@ -56,6 +56,16 @@ def check_delta(before,after,allowed):
  require(set(before)<=set(after),'Release removes existing files; requires separate reviewed migration')
  require(changed==set(allowed),'Unexpected delta: '+repr(sorted(changed^set(allowed))))
  return changed
+def verify_after_deploy(stage,verify_fn=verify,match_fn=live_matches,sleep=time.sleep):
+ # A just-published edge asset may not yet match; retry only while manifests
+ # still identify the exact candidate. Never retry by deploying again.
+ for attempt in range(3):
+  try:verify_fn(stage/'public');return
+  except (AssertionError,OSError) as exc:
+   match_fn(stage)
+   if attempt==2:raise
+   print('Remote verification not yet consistent:',str(exc),'retry',attempt+1,flush=True)
+   sleep(2*(attempt+1))
 def main():
  a=argparse.ArgumentParser();a.add_argument('--baseline',required=True,type=Path);a.add_argument('--stage',required=True,type=Path);a.add_argument('--allow',action='append',default=[]);a.add_argument('--wrangler',type=Path);a.add_argument('--message',default='Salve 1 combined release');a.add_argument('--publish',action='store_true');args=a.parse_args()
  baseline=args.baseline.resolve();stage=args.stage.resolve();require(baseline!=stage,'Distinct stages required')
@@ -75,6 +85,6 @@ def main():
   live_matches(baseline)
   subprocess.run(cmd+['--message',args.message],cwd=stage,env=env,check=True)
   # Never rollback blindly: another uncoordinated publisher may have deployed.
-  verify(stage/'public')
+  verify_after_deploy(stage)
   print('PASS serialized publication and remote verification:',new['version'],flush=True)
 if __name__=='__main__':main()

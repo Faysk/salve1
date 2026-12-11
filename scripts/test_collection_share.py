@@ -32,7 +32,14 @@ try:
    text=page.locator('#collection-share-text').input_value()
    assert '3 escolhas salvas' in text and 'Dragon Ball' in text and g['title'] in text and '1950 — ' in text
    assert page.locator('#collection-share-dialog').evaluate('e=>e.getBoundingClientRect().width<=innerWidth')
+   page.evaluate("()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async t=>{window.__testCopied=t}}})")
+   page.locator('#collection-copy').click();page.wait_for_function("document.getElementById('collection-share-status').textContent==='Texto copiado.'")
+   assert page.evaluate('window.__testCopied')==text
+   page.evaluate("()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async()=>{throw Error('denied')}}})")
+   page.locator('#collection-copy').click();page.wait_for_function("document.getElementById('collection-share-status').textContent.includes('Ctrl+C')")
+   assert page.locator('#collection-share-text').evaluate('e=>e.selectionStart===0 && e.selectionEnd===e.value.length')
    page.keyboard.press('Escape');assert not page.locator('#collection-share-dialog').is_visible()
+   assert page.locator('#collection-share').evaluate('e=>document.activeElement===e')
    assert before==page.evaluate('keys=>keys.map(k=>localStorage.getItem(k))',keys)
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth') and not errors
    print('PASS collection export/share',w,h,flush=True);ctx.close()
