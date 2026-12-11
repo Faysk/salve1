@@ -1,0 +1,1960 @@
+// Cover crosswalk: https://github.com/manami-project/anime-offline-database
+// Music credits and playback links are provided per title.
+export const editionMedia = {
+  "anime:Q239506": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1887/92364.jpg",
+    "catalog": "https://myanimelist.net/anime/223",
+    "song": {
+      "title": "Makafushigi Adventure",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/dragon_ball/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/dragon_ball/OP1-DVD480"
+    }
+  },
+  "anime:Q3790110": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1180/133782.jpg",
+    "catalog": "https://myanimelist.net/anime/1254",
+    "song": {
+      "title": "Pegasus Gensou",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/saint_seiya/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/saint_seiya/OP1-DVD480"
+    }
+  },
+  "anime:Q498577": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/37799.jpg",
+    "catalog": "https://myanimelist.net/anime/513",
+    "song": {
+      "title": "Sora kara Futtekita Shoujo",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/tenkuu_no_shiro_laputa/OP1-BD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/tenkuu_no_shiro_laputa/OP1-BD1080"
+    }
+  },
+  "anime:Q16143145": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/17576.jpg",
+    "catalog": "https://myanimelist.net/anime/1453",
+    "song": {
+      "title": "Kanashimi yo Konnichiwa",
+      "artist": "Yuki Saito",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/1453",
+      "video": "_7biSR5EljE",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q710324": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1244/138851.jpg",
+    "catalog": "https://myanimelist.net/anime/21",
+    "song": {
+      "title": "We Are!",
+      "artist": "Hiroshi Kitadani",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/21",
+      "video": "2mXQ4rqzFSQ",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q689114": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1471/99249.jpg",
+    "catalog": "https://myanimelist.net/anime/552",
+    "song": {
+      "title": "Butter-Fly",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/digimon_adventure/OP1-BD1080Lyrics",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/digimon_adventure/OP1-BD1080Lyrics"
+    }
+  },
+  "anime:Q21232458": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1305/132237.jpg",
+    "catalog": "https://myanimelist.net/anime/136",
+    "song": {
+      "title": "Ohayou",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/hunter_x_hunter/OP1-NCBD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/hunter_x_hunter/OP1-NCBD"
+    }
+  },
+  "anime:Q120653495": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/11460.jpg",
+    "catalog": "https://myanimelist.net/anime/245",
+    "song": {
+      "title": "Driver's High",
+      "artist": "L'Arc-en-Ciel",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/245",
+      "video": "sTi-9tFG-6g",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q25929253": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1141/142503.jpg",
+    "catalog": "https://myanimelist.net/anime/20",
+    "song": {
+      "title": "Haruka Kanata",
+      "artist": "Asian Kung-fu Generation",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/20",
+      "service": "Spotify",
+      "url": "https://open.spotify.com/track/3syX92mkM9exDZngUEvNH1"
+    }
+  },
+  "anime:Q1776982": {
+    "cover": "https://cdn.myanimelist.net/images/anime/11/50857.jpg",
+    "catalog": "https://myanimelist.net/anime/467",
+    "song": {
+      "title": "Inner Universe",
+      "artist": "Origa",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/467",
+      "video": "dP4t_GGl3Es",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q100776005": {
+    "cover": "https://cdn.myanimelist.net/images/anime/4/24648.jpg",
+    "catalog": "https://myanimelist.net/anime/59",
+    "song": {
+      "title": "Let Me Be With You",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/chobits/OP1-NCBD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/chobits/OP1-NCBD"
+    }
+  },
+  "anime:Q1479392": {
+    "cover": "https://cdn.myanimelist.net/images/anime/9/13134.jpg",
+    "catalog": "https://myanimelist.net/anime/387",
+    "song": {
+      "title": "Free Bird",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/haibane_renmei/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/haibane_renmei/OP1-NCBD1080"
+    }
+  },
+  "anime:Q2868550": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/79582.jpg",
+    "catalog": "https://myanimelist.net/anime/2747",
+    "song": {
+      "title": "Tetsuwan Atom",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/tetsuwan_atom/OP1-DVD480Lyrics",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/tetsuwan_atom/OP1-DVD480Lyrics"
+    }
+  },
+  "anime:Q8885676": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/75914.jpg",
+    "catalog": "https://myanimelist.net/anime/572",
+    "song": {
+      "title": "The Legend of the Wind",
+      "artist": "Joe Hisaishi & Royal Philharmonic Orchestra",
+      "version": "Versão orquestral",
+      "source": "https://myanimelist.net/anime/572",
+      "video": "U0V5GdEGd-4",
+      "publisher": "Joe Hisaishi - Topic"
+    }
+  },
+  "anime:Q39571": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1110/147278.jpg",
+    "catalog": "https://myanimelist.net/anime/523",
+    "song": {
+      "title": "Sanpo",
+      "artist": "Azumi Inoue",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/523",
+      "service": "Deezer",
+      "url": "https://www.deezer.com/track/1579870842"
+    }
+  },
+  "anime:Q477916": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1277/142022.jpg",
+    "catalog": "https://myanimelist.net/anime/813",
+    "song": {
+      "title": "Cha-La Head-Cha-La",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/dragon_ball_z/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/dragon_ball_z/OP1-NCBD1080"
+    }
+  },
+  "anime:Q704353": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1440/92258.jpg",
+    "catalog": "https://myanimelist.net/anime/530",
+    "song": {
+      "title": "Moonlight Densetsu",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/bishoujo_senshi_sailor_moon/OP1-NCBD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/bishoujo_senshi_sailor_moon/OP1-NCBD"
+    }
+  },
+  "anime:Q286950": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1228/111372.jpg",
+    "catalog": "https://myanimelist.net/anime/392",
+    "song": {
+      "title": "Hohoemi no Bakudan",
+      "artist": "Matsuko Mawatari",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/392",
+      "video": "9ZbVCs3EJUA",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q186572": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1355/147277.jpg",
+    "catalog": "https://myanimelist.net/anime/164",
+    "song": {
+      "title": "Ashitaka Sekki",
+      "artist": "Joe Hisaishi",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/164",
+      "service": "Spotify",
+      "url": "https://open.spotify.com/track/3QQcmb87X6e10gdEXDx1ep"
+    }
+  },
+  "anime:Q155653": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/79597.jpg",
+    "catalog": "https://myanimelist.net/anime/199",
+    "song": {
+      "title": "Day of the River/Ano hi no kawa",
+      "artist": "Joe Hisaishi",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/199",
+      "service": "Spotify",
+      "url": "https://open.spotify.com/track/3PoeXl585o5ZcbtgDfn8r8"
+    }
+  },
+  "anime:Q5362638": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1541/147774.jpg",
+    "catalog": "https://myanimelist.net/anime/269",
+    "song": {
+      "title": "*Asterisk",
+      "artist": "Orange Range",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/269",
+      "service": "Spotify",
+      "url": "https://open.spotify.com/track/6MKOd8KDFzwpu8Vz6ccZU5"
+    }
+  },
+  "anime:Q6524368": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1615/134203.jpg",
+    "catalog": "https://myanimelist.net/anime/1572",
+    "song": {
+      "title": "Jungle Taitei no Theme",
+      "artist": "松尾喜一 & 松尾恵子",
+      "version": "Versão para voz e piano",
+      "source": "https://myanimelist.net/anime/1572",
+      "video": "MwPOtGirwMQ",
+      "publisher": "松尾喜一"
+    }
+  },
+  "anime:Q133186401": {
+    "cover": "https://cdn.myanimelist.net/images/anime/4/40191.jpg",
+    "catalog": "https://myanimelist.net/anime/1445",
+    "song": {
+      "title": "Mach GoGoGo",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/mach_gogogo/OP1-1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/mach_gogogo/OP1-1080"
+    }
+  },
+  "anime:Q101244908": {
+    "cover": "https://cdn.myanimelist.net/images/anime/4/19644.jpg",
+    "catalog": "https://myanimelist.net/anime/1",
+    "song": {
+      "title": "Tank!",
+      "artist": "The Seatbelts",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/1",
+      "service": "Spotify",
+      "url": "https://open.spotify.com/track/2VqRxxZFbC0uZaTJcZY36c"
+    }
+  },
+  "anime:Q718624": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1079/138100.jpg",
+    "catalog": "https://myanimelist.net/anime/1535",
+    "song": {
+      "title": "What's up, people?!",
+      "artist": "MAXIMUM THE HORMONE",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/1535",
+      "video": "muoWDA6zmsY",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q4384067": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1032/135088.jpg",
+    "catalog": "https://myanimelist.net/anime/1575",
+    "song": {
+      "title": "COLORS",
+      "artist": "FLOW",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/1575",
+      "video": "GrIEGraOuSQ",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q12500134": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1565/111305.jpg",
+    "catalog": "https://myanimelist.net/anime/1735",
+    "song": {
+      "title": "Hero's Come Back",
+      "artist": "nobodyknows+",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/1735",
+      "video": "o2Dw_lf3JMg",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q98836216": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1171/109222.jpg",
+    "catalog": "https://myanimelist.net/anime/40748",
+    "song": {
+      "title": "KAIKAIKITAN",
+      "artist": "Eve",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/40748",
+      "video": "isY3rtuSsK8",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q115792176": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1015/138006.jpg",
+    "catalog": "https://myanimelist.net/anime/52991",
+    "song": {
+      "title": "Yuusha",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/sousou_no_frieren/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/sousou_no_frieren/OP1"
+    }
+  },
+  "anime:Q196602": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1579/140483.jpg",
+    "catalog": "https://myanimelist.net/anime/512",
+    "song": {
+      "title": "Rouge no Dengon",
+      "artist": "Yumi Arai",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/512",
+      "video": "F9lYzWkz8Zs",
+      "publisher": "Yumi Matsutoya - Topic"
+    }
+  },
+  "anime:Q167206": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1962/138712.jpg",
+    "catalog": "https://myanimelist.net/anime/1030",
+    "song": {
+      "title": "Itsu demo Dare ka ga",
+      "artist": "Shang Shang Typhoon",
+      "version": "Encerramento",
+      "source": "https://myanimelist.net/anime/1030",
+      "video": "MZn5Z2uUPKs",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q51543": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1109/138719.jpg",
+    "catalog": "https://myanimelist.net/anime/597",
+    "song": {
+      "title": "Kaze ni naru",
+      "artist": "Ayano Tsuji",
+      "version": "Encerramento",
+      "source": "https://myanimelist.net/anime/597",
+      "video": "eQj3uvNP4Ew",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q236728": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1331/138727.jpg",
+    "catalog": "https://myanimelist.net/anime/2890",
+    "song": {
+      "title": "Gake no Ue no Ponyo",
+      "artist": "Fujioka Fujimaki and Nozomi Ōhashi",
+      "version": "Encerramento",
+      "source": "https://myanimelist.net/anime/2890",
+      "service": "Spotify",
+      "url": "https://open.spotify.com/track/631B0Vtr5oMc6GJJNXZLnp"
+    }
+  },
+  "anime:Q888131": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/52353.jpg",
+    "catalog": "https://myanimelist.net/anime/16662",
+    "song": {
+      "title": "Hikouki Gumo",
+      "artist": "",
+      "version": "Encerramento",
+      "source": "https://animethemes.moe/anime/kaze_tachinu/ED1-BD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/kaze_tachinu/ED1-BD"
+    }
+  },
+  "anime:Q888136": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1935/93606.jpg",
+    "catalog": "https://myanimelist.net/anime/16664",
+    "song": {
+      "title": "Inochi no Kioku",
+      "artist": "Kazumi Nikaidou (二階堂和美)",
+      "version": "Encerramento",
+      "source": "https://myanimelist.net/anime/16664",
+      "service": "Spotify",
+      "url": "https://open.spotify.com/track/1ZRscSkL9Kj4wsyIyAqh6t"
+    }
+  },
+  "anime:Q1072208": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1/2296.jpg",
+    "catalog": "https://myanimelist.net/anime/2151",
+    "song": {
+      "title": "Nils no Fushigi na Tabi",
+      "artist": "Katsumi Kahashi / SSAAB",
+      "version": "Gravação do tema",
+      "source": "https://myanimelist.net/anime/2151",
+      "video": "oU0fbClckiE",
+      "publisher": "Katsumi Kahashi preformed by SSAAB - Topic"
+    }
+  },
+  "anime:Q3216881": {
+    "cover": "https://cdn.myanimelist.net/images/anime/9/17573.jpg",
+    "catalog": "https://myanimelist.net/anime/1293",
+    "song": {
+      "title": "Lum no Love Song",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/urusei_yatsura/OP1-BD960",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/urusei_yatsura/OP1-BD960"
+    }
+  },
+  "anime:Q702501": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/50081.jpg",
+    "catalog": "https://myanimelist.net/anime/2044",
+    "song": {
+      "title": "Delicate ni Sukishite",
+      "artist": "Takako Ohta",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/2044",
+      "video": "OBWD4_anc-Y",
+      "publisher": "Takakko Ohta - Topic"
+    }
+  },
+  "anime:Q2253218": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/41447.jpg",
+    "catalog": "https://myanimelist.net/anime/2039",
+    "song": {
+      "title": "Mishiranu Kuni no Tripper",
+      "artist": "Maiko Okamoto",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/2039",
+      "video": "nud7Y7l8kmE",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q141514815": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1229/98998.jpg",
+    "catalog": "https://myanimelist.net/anime/16303",
+    "song": {
+      "title": "Sukishite Chikkun!!",
+      "artist": "Fumi Hirano",
+      "version": "Abertura · arquivo de fã",
+      "source": "https://myanimelist.net/anime/16303",
+      "video": "1eFEb7Sj5OY",
+      "publisher": "Mamiko"
+    }
+  },
+  "anime:Q1133370": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/43623.jpg",
+    "catalog": "https://myanimelist.net/anime/3660",
+    "song": {
+      "title": "Kin no Ribbon de Rock shite",
+      "artist": "Mariko Shiga",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/3660",
+      "service": "Deezer",
+      "url": "https://www.deezer.com/track/1931712917"
+    }
+  },
+  "anime:Q141514708": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1322/90364.jpg",
+    "catalog": "https://myanimelist.net/anime/3053",
+    "song": {
+      "title": "Kimi wa Nagareboshi",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/ganbare_kickers/OP1-BD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/ganbare_kickers/OP1-BD1080"
+    }
+  },
+  "anime:Q3302386": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1960/142715.jpg",
+    "catalog": "https://myanimelist.net/anime/1087",
+    "song": {
+      "title": "Night of summer side",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/kimagure_orangeroad/OP1-BD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/kimagure_orangeroad/OP1-BD1080"
+    }
+  },
+  "anime:Q6730998": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1867/123271.jpg",
+    "catalog": "https://myanimelist.net/anime/15915",
+    "song": {
+      "title": "Daijobu, Daiboken",
+      "artist": "Andrea",
+      "version": "Versão para piano",
+      "source": "https://myanimelist.net/anime/15915",
+      "video": "zpmEakMeafQ",
+      "publisher": "Andrea"
+    }
+  },
+  "anime:Q100827682": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1281/101838.jpg",
+    "catalog": "https://myanimelist.net/anime/123",
+    "song": {
+      "title": "Itooshii Hito no Tame ni",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/fushigi_yuugi/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/fushigi_yuugi/OP1-NCDVD480"
+    }
+  },
+  "anime:Q137801453": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1933/98140.jpg",
+    "catalog": "https://myanimelist.net/anime/912",
+    "song": {
+      "title": "Kagayaki wa Kimi no Naka ni",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/ninkuu/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/ninkuu/OP1-NCBD1080"
+    }
+  },
+  "anime:Q141712626": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1986/111232.jpg",
+    "catalog": "https://myanimelist.net/anime/3550",
+    "song": {
+      "title": "Hashire Makibao",
+      "artist": "嶋崎雄斗",
+      "version": "Versão para percussão",
+      "source": "https://myanimelist.net/anime/3550",
+      "video": "3z6FNTv9nUg",
+      "publisher": "嶋崎雄斗"
+    }
+  },
+  "anime:Q123579231": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1646/113504.jpg",
+    "catalog": "https://myanimelist.net/anime/238",
+    "song": {
+      "title": "Nanka Shiawase",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/rekka_no_honoo/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/rekka_no_honoo/OP1-NCDVD480"
+    }
+  },
+  "anime:Q124472694": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1401/119360.jpg",
+    "catalog": "https://myanimelist.net/anime/1180",
+    "song": {
+      "title": "That’s Hypertension!",
+      "artist": "libertin",
+      "version": "Arranjo MIDI",
+      "source": "https://myanimelist.net/anime/1180",
+      "video": "zYw8FEPDvYg",
+      "publisher": "libertin"
+    }
+  },
+  "anime:Q2418770": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1673/132849.jpg",
+    "catalog": "https://myanimelist.net/anime/604",
+    "song": {
+      "title": "La La La – Kuchibiru ni Negai wo Komete",
+      "artist": "Reiko Omori",
+      "version": "Abertura · arquivo de fã",
+      "source": "https://myanimelist.net/anime/604",
+      "video": "qKtzGWWYfq4",
+      "publisher": "深水弘一"
+    }
+  },
+  "anime:Q3909667": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1110/98247.jpg",
+    "catalog": "https://myanimelist.net/anime/163",
+    "song": {
+      "title": "Rise in My Heart",
+      "artist": "Aya & Chika from D&D",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/163",
+      "video": "nHXjCZDMdbA",
+      "publisher": "Aya & Chika from D&D - Topic"
+    }
+  },
+  "anime:Q123487838": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1287/134408.jpg",
+    "catalog": "https://myanimelist.net/anime/104",
+    "song": {
+      "title": "Scarlet",
+      "artist": "Junko Iwao",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/104",
+      "video": "RhylZypYWJ8",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q100606348": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/78317.jpg",
+    "catalog": "https://myanimelist.net/anime/135",
+    "song": {
+      "title": "Get Over",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/hikaru_no_go/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/hikaru_no_go/OP1-NCBD1080"
+    }
+  },
+  "anime:Q124654249": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/25047.jpg",
+    "catalog": "https://myanimelist.net/anime/1728",
+    "song": {
+      "title": "A-i-tsu",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/super_gals_kotobuki_ran/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/super_gals_kotobuki_ran/OP1-NCDVD480"
+    }
+  },
+  "anime:Q107349377": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/50859.jpg",
+    "catalog": "https://myanimelist.net/anime/153",
+    "song": {
+      "title": "Juuni Genmukyoku",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/juuni_kokuki/OP1-BD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/juuni_kokuki/OP1-BD1080"
+    }
+  },
+  "anime:Q113155235": {
+    "cover": "https://cdn.myanimelist.net/images/anime/4/89298.jpg",
+    "catalog": "https://myanimelist.net/anime/687",
+    "song": {
+      "title": "My Sweet Heart",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/tokyo_mew_mew/OP1-NCDVD476",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/tokyo_mew_mew/OP1-NCDVD476"
+    }
+  },
+  "anime:Q127272256": {
+    "cover": "https://cdn.myanimelist.net/images/anime/9/21036.jpg",
+    "catalog": "https://myanimelist.net/anime/175",
+    "song": {
+      "title": "Kakusei Toshi",
+      "artist": "Akino Arai",
+      "version": "Encerramento",
+      "source": "https://myanimelist.net/anime/175",
+      "service": "Deezer",
+      "url": "https://www.deezer.com/track/2116056297"
+    }
+  },
+  "anime:Q124570859": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1/407.jpg",
+    "catalog": "https://myanimelist.net/anime/407",
+    "song": {
+      "title": "MeiQ!?-Meikyuu-MAKE★YOU-",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/tantei_gakuen_q/OP1-NCDVD576",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/tantei_gakuen_q/OP1-NCDVD576"
+    }
+  },
+  "anime:Q3100830": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/24719.jpg",
+    "catalog": "https://myanimelist.net/anime/130",
+    "song": {
+      "title": "Wild Rock",
+      "artist": "BUZZLIP",
+      "version": "Gravação · arquivo de fã",
+      "source": "https://myanimelist.net/anime/130",
+      "video": "GXZQJiHv6Bw",
+      "publisher": "Richie Lee James Garcia"
+    }
+  },
+  "anime:Q127719119": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/56961.jpg",
+    "catalog": "https://myanimelist.net/anime/330",
+    "song": {
+      "title": "Sentimental",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/midori_no_hibi/OP1-NCDVD576",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/midori_no_hibi/OP1-NCDVD576"
+    }
+  },
+  "anime:Q3307774": {
+    "cover": "https://cdn.myanimelist.net/images/anime/9/3235.jpg",
+    "catalog": "https://myanimelist.net/anime/222",
+    "song": {
+      "title": "Suki Mami Mai Tai",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/mezzo_dsa/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/mezzo_dsa/OP1-NCDVD480"
+    }
+  },
+  "anime:Q3469323": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1348/134419.jpg",
+    "catalog": "https://myanimelist.net/anime/131",
+    "song": {
+      "title": "Don’t Look Back Again",
+      "artist": "WAG",
+      "version": "Abertura · arquivo de fã",
+      "source": "https://myanimelist.net/anime/131",
+      "video": "2ixHHlrTyvU",
+      "publisher": "Ozu"
+    }
+  },
+  "anime:Q106597679": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/80117.jpg",
+    "catalog": "https://myanimelist.net/anime/345",
+    "song": {
+      "title": "Silhouette of a Breeze",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/eikoku_koi_monogatari_emma/OP1-NCBD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/eikoku_koi_monogatari_emma/OP1-NCBD"
+    }
+  },
+  "anime:Q116979952": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/74728.jpg",
+    "catalog": "https://myanimelist.net/anime/1642",
+    "song": {
+      "title": "Chocolate ni Muchuu",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/sugar_sugar_rune/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/sugar_sugar_rune/OP1-NCDVD480"
+    }
+  },
+  "anime:Q2408681": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/20597.jpg",
+    "catalog": "https://myanimelist.net/anime/2142",
+    "song": {
+      "title": "FRIEND",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/blue_dragon/OP1-NCDVD384",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/blue_dragon/OP1-NCDVD384"
+    }
+  },
+  "anime:Q106567750": {
+    "cover": "https://cdn.myanimelist.net/images/anime/4/29668.jpg",
+    "catalog": "https://myanimelist.net/anime/9834",
+    "song": {
+      "title": "Cold Finger Girl",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/level_e/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/level_e/OP1-NCBD1080"
+    }
+  },
+  "anime:Q64514538": {
+    "cover": "https://cdn.myanimelist.net/images/anime/3/28013.jpg",
+    "catalog": "https://myanimelist.net/anime/9513",
+    "song": {
+      "title": "Dadada",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/beelzebub/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/beelzebub/OP1-NCBD1080"
+    }
+  },
+  "anime:Q103970675": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/39511.jpg",
+    "catalog": "https://myanimelist.net/anime/12031",
+    "song": {
+      "title": "Pride",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/kingdom/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/kingdom/OP1"
+    }
+  },
+  "anime:Q106595885": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/75649.jpg",
+    "catalog": "https://myanimelist.net/anime/12815",
+    "song": {
+      "title": "Boku ni Invitation",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/shirokuma_cafe/OP1-NCBD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/shirokuma_cafe/OP1-NCBD"
+    }
+  },
+  "anime:Q130376279": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/36475.jpg",
+    "catalog": "https://myanimelist.net/anime/12979",
+    "song": {
+      "title": "Give Lee Give Lee Rock Lee",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/naruto_sd_rock_lee_no_seishun_full_power_ninden/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/naruto_sd_rock_lee_no_seishun_full_power_ninden/OP1"
+    }
+  },
+  "anime:Q106581652": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/63361.jpg",
+    "catalog": "https://myanimelist.net/anime/21185",
+    "song": {
+      "title": "Believe in yourself",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/baby_steps/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/baby_steps/OP1"
+    }
+  },
+  "anime:Q40239998": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1498/134443.jpg",
+    "catalog": "https://myanimelist.net/anime/22319",
+    "song": {
+      "title": "unravel",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/tokyo_ghoul/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/tokyo_ghoul/OP1-NCBD1080"
+    }
+  },
+  "anime:Q91765288": {
+    "cover": "https://cdn.myanimelist.net/images/anime/9/64225.jpg",
+    "catalog": "https://myanimelist.net/anime/25013",
+    "song": {
+      "title": "Akatsuki no Yona",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/akatsuki_no_yona/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/akatsuki_no_yona/OP1-NCBD1080"
+    }
+  },
+  "anime:Q135263986": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/79556.jpg",
+    "catalog": "https://myanimelist.net/anime/32105",
+    "song": {
+      "title": "Valkyrie -Ikusa Otome-",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/sousei_no_onmyouji/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/sousei_no_onmyouji/OP1-NCBD1080"
+    }
+  },
+  "anime:Q70331950": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/88336.jpg",
+    "catalog": "https://myanimelist.net/anime/34572",
+    "song": {
+      "title": "Haruka Mirai",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/black_clover_tv/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/black_clover_tv/OP1-NCBD1080"
+    }
+  },
+  "anime:Q100774832": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1091/99847.jpg",
+    "catalog": "https://myanimelist.net/anime/34566",
+    "song": {
+      "title": "Baton Road",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/boruto_naruto_next_generations/OP1-BD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/boruto_naruto_next_generations/OP1-BD1080"
+    }
+  },
+  "anime:Q137040925": {
+    "cover": "https://cdn.myanimelist.net/images/anime/11/86675.jpg",
+    "catalog": "https://myanimelist.net/anime/33726",
+    "song": {
+      "title": "move on! Ibaramichi",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/saiyuuki_reload_blast/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/saiyuuki_reload_blast/OP1-NCBD1080"
+    }
+  },
+  "anime:Q3403478": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1806/150475.jpg",
+    "catalog": "https://myanimelist.net/anime/3024",
+    "song": {
+      "title": "Ribbon No Kishi",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/ribbon_no_kishi/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/ribbon_no_kishi/OP1-DVD480"
+    }
+  },
+  "anime:Q2556944": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1141/92862.jpg",
+    "catalog": "https://myanimelist.net/anime/2223",
+    "song": {
+      "title": "Maple Town Monogatari",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/maple_town_monogatari/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/maple_town_monogatari/OP1-DVD480"
+    }
+  },
+  "anime:Q1066948": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/82594.jpg",
+    "catalog": "https://myanimelist.net/anime/43",
+    "song": {
+      "title": "Reincarnation",
+      "artist": "",
+      "version": "Encerramento",
+      "source": "https://animethemes.moe/anime/ghost_in_the_shell/ED1-BD1004",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/ghost_in_the_shell/ED1-BD1004"
+    }
+  },
+  "anime:Q2470001": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1868/145122.jpg",
+    "catalog": "https://myanimelist.net/anime/400",
+    "song": {
+      "title": "Through the Night",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/seihou_bukyou_outlaw_star/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/seihou_bukyou_outlaw_star/OP1-NCBD1080"
+    }
+  },
+  "anime:Q917980": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/19969.jpg",
+    "catalog": "https://myanimelist.net/anime/7",
+    "song": {
+      "title": "Shell",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/witch_hunter_robin/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/witch_hunter_robin/OP1-NCDVD480"
+    }
+  },
+  "anime:Q696206": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1792/91081.jpg",
+    "catalog": "https://myanimelist.net/anime/93",
+    "song": {
+      "title": "INVOKE",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/mobile_suit_gundam_seed/OP1-NCDVD528",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/mobile_suit_gundam_seed/OP1-NCDVD528"
+    }
+  },
+  "anime:Q100944081": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/18793.jpg",
+    "catalog": "https://myanimelist.net/anime/19",
+    "song": {
+      "title": "GRAIN",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/monster/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/monster/OP1-NCDVD480"
+    }
+  },
+  "anime:Q58466723": {
+    "cover": "https://cdn.myanimelist.net/images/anime/3/21834.jpg",
+    "catalog": "https://myanimelist.net/anime/1818",
+    "song": {
+      "title": "Raison D'être",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/claymore/OP1-NCBD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/claymore/OP1-NCBD"
+    }
+  },
+  "anime:Q105293782": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1075/131925.jpg",
+    "catalog": "https://myanimelist.net/anime/46569",
+    "song": {
+      "title": "W●RK",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/jigokuraku/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/jigokuraku/OP1"
+    }
+  },
+  "anime:Q115614814": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1426/129194.jpg",
+    "catalog": "https://myanimelist.net/anime/52093",
+    "song": {
+      "title": "TOMBI",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/trigun_stampede/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/trigun_stampede/OP1"
+    }
+  },
+  "anime:Q311940": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1048/117727.jpg",
+    "catalog": "https://myanimelist.net/anime/1132",
+    "song": {
+      "title": "FIRE!!",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/digimon_frontier/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/digimon_frontier/OP1-NCDVD480"
+    }
+  },
+  "anime:Q920370": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/44135.jpg",
+    "catalog": "https://myanimelist.net/anime/1792",
+    "song": {
+      "title": "KING GAINER OVER!",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/overman_king_gainer/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/overman_king_gainer/OP1-NCBD1080"
+    }
+  },
+  "anime:Q10419637": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/64671.jpg",
+    "catalog": "https://myanimelist.net/anime/2402",
+    "song": {
+      "title": "Ashita no Joe",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/ashita_no_joe/OP1-DVD480Lyrics",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/ashita_no_joe/OP1-DVD480Lyrics"
+    }
+  },
+  "anime:Q1155809": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/6900.jpg",
+    "catalog": "https://myanimelist.net/anime/3858",
+    "song": {
+      "title": "Minashigo Hutch",
+      "artist": "Yuri Shimazaki",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/3858",
+      "service": "Deezer",
+      "url": "https://www.deezer.com/track/2576797052"
+    }
+  },
+  "anime:Q5389984": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/15625.jpg",
+    "catalog": "https://myanimelist.net/anime/1412",
+    "song": {
+      "title": "Lupin Sansei Sono 1",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/lupin_iii/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/lupin_iii/OP1-NCBD1080"
+    }
+  },
+  "anime:Q124358953": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1485/144735.jpg",
+    "catalog": "https://myanimelist.net/anime/2253",
+    "song": {
+      "title": "Mazinger Z",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/mazinger_z/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/mazinger_z/OP1-DVD480"
+    }
+  },
+  "anime:Q700127": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1542/144150.jpg",
+    "catalog": "https://myanimelist.net/anime/2389",
+    "song": {
+      "title": "Taosozu! Galactor",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/kagaku_ninja_tai_gatchaman/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/kagaku_ninja_tai_gatchaman/OP1-DVD480"
+    }
+  },
+  "anime:Q135215781": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1414/91264.jpg",
+    "catalog": "https://myanimelist.net/anime/311",
+    "song": {
+      "title": "Ace wo Nerae!",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/ace_wo_nerae/OP1-BD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/ace_wo_nerae/OP1-BD1080"
+    }
+  },
+  "anime:Q3699788": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/55427.jpg",
+    "catalog": "https://myanimelist.net/anime/1661",
+    "song": {
+      "title": "Yogiri no Honey",
+      "artist": "",
+      "version": "Encerramento",
+      "source": "https://animethemes.moe/anime/cutey_honey/ED1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/cutey_honey/ED1-DVD480"
+    }
+  },
+  "anime:Q2478381": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/6039.jpg",
+    "catalog": "https://myanimelist.net/anime/3579",
+    "song": {
+      "title": "Getter Robo!",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/getter_robo/OP1-DVD480Lyrics",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/getter_robo/OP1-DVD480Lyrics"
+    }
+  },
+  "anime:Q1161517": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/58399.jpg",
+    "catalog": "https://myanimelist.net/anime/4486",
+    "song": {
+      "title": "Getter Robo!",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/getter_robo_g/OP1-DVD480Lyrics",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/getter_robo_g/OP1-DVD480Lyrics"
+    }
+  },
+  "anime:Q700424": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1440/127558.jpg",
+    "catalog": "https://myanimelist.net/anime/1985",
+    "song": {
+      "title": "Tobe! Grendizer",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/ufo_robo_grendizer/OP1-DVD480Lyrics",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/ufo_robo_grendizer/OP1-DVD480Lyrics"
+    }
+  },
+  "anime:Q700044": {
+    "cover": "https://cdn.myanimelist.net/images/anime/9/80523.jpg",
+    "catalog": "https://myanimelist.net/anime/1663",
+    "song": {
+      "title": "Sougen no Marco",
+      "artist": "Kumiko Osugi & Koichi Sakata",
+      "version": "Abertura · versão de TV",
+      "source": "https://myanimelist.net/anime/1663",
+      "video": "Bn0fjcCykK8",
+      "publisher": "Kumiko Osugi - Topic"
+    }
+  },
+  "anime:Q4023763": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1946/131226.jpg",
+    "catalog": "https://myanimelist.net/anime/2200",
+    "song": {
+      "title": "Ike! Zambot 3",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/muteki_choujin_zanbot_3/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/muteki_choujin_zanbot_3/OP1-NCBD1080"
+    }
+  },
+  "anime:Q3700936": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1975/93952.jpg",
+    "catalog": "https://myanimelist.net/anime/3305",
+    "song": {
+      "title": "Come Here! Daitarn 3",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/muteki_koujin_daitarn_3/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/muteki_koujin_daitarn_3/OP1-NCBD1080"
+    }
+  },
+  "anime:Q117302589": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1362/90305.jpg",
+    "catalog": "https://myanimelist.net/anime/1000",
+    "song": {
+      "title": "Captain Harlock",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/uchuu_kaizoku_captain_harlock/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/uchuu_kaizoku_captain_harlock/OP1-DVD480"
+    }
+  },
+  "anime:Q697616": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/17529.jpg",
+    "catalog": "https://myanimelist.net/anime/302",
+    "song": {
+      "title": "Ima Chikyu ga Mezameru",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/mirai_shounen_conan/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/mirai_shounen_conan/OP1-NCBD1080"
+    }
+  },
+  "anime:Q1134906": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/88524.jpg",
+    "catalog": "https://myanimelist.net/anime/80",
+    "song": {
+      "title": "Tobe! Gundam (Fly! Gundam)",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/mobile_suit_gundam/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/mobile_suit_gundam/OP1-NCBD1080"
+    }
+  },
+  "anime:Q15058038": {
+    "cover": "https://cdn.myanimelist.net/images/anime/9/57043.jpg",
+    "catalog": "https://myanimelist.net/anime/338",
+    "song": {
+      "title": "Bara wa Utsukushiku Chiru",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/rose_of_versailles/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/rose_of_versailles/OP1-NCBD1080"
+    }
+  },
+  "anime:Q2737216": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/56385.jpg",
+    "catalog": "https://myanimelist.net/anime/13307",
+    "song": {
+      "title": "Shounen Ninja Kaze no Fujimaru",
+      "artist": "Nishirokugo Shounen Gasshoudan e Takashi Shikauchi",
+      "version": "Abertura e encerramento · arquivo de fã",
+      "source": "https://myanimelist.net/anime/13307",
+      "video": "BQb18DXlxF8",
+      "publisher": "Haburu"
+    }
+  },
+  "anime:Q135925963": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/82379.jpg",
+    "catalog": "https://myanimelist.net/anime/9613",
+    "song": {
+      "title": "Big X",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/big_x/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/big_x/OP1-DVD480"
+    }
+  },
+  "anime:Q105336024": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1651/152096.jpg",
+    "catalog": "https://myanimelist.net/anime/6872",
+    "song": {
+      "title": "Cyborg 009 no Uta",
+      "artist": "Tokyo Meister Zinger",
+      "version": "Apresentação de 2008",
+      "source": "https://lineup.toei-anim.co.jp/ja/movie/movie_cyborg009/song/",
+      "video": "5CJdmwfBclI",
+      "publisher": "Japan Anison"
+    }
+  },
+  "anime:Q107102320": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/22076.jpg",
+    "catalog": "https://myanimelist.net/anime/8394",
+    "song": {
+      "title": "Cyborg 009",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/cyborg_009/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/cyborg_009/OP1-DVD480"
+    }
+  },
+  "anime:Q141748218": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/71351.jpg",
+    "catalog": "https://myanimelist.net/anime/3009",
+    "song": {
+      "title": "Ike! Tiger Mask",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/tiger_mask/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/tiger_mask/OP1-NCDVD480"
+    }
+  },
+  "anime:Q2981166": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/41437.jpg",
+    "catalog": "https://myanimelist.net/anime/2451",
+    "song": {
+      "title": "Cobra",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/space_cobra/OP1-NCBD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/space_cobra/OP1-NCBD"
+    }
+  },
+  "anime:Q2478116": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/20897.jpg",
+    "catalog": "https://myanimelist.net/anime/3059",
+    "song": {
+      "title": "Love Survivor",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/ninja_senshi_tobikage/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/ninja_senshi_tobikage/OP1-DVD480"
+    }
+  },
+  "anime:Q984139": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1017/90344.jpg",
+    "catalog": "https://myanimelist.net/anime/895",
+    "song": {
+      "title": "CHA-LA HEAD-CHA-LA",
+      "artist": "Hironobu Kageyama",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/895",
+      "service": "Deezer",
+      "url": "https://www.deezer.com/track/4293125362"
+    }
+  },
+  "anime:Q1255003": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1113/121523.jpg",
+    "catalog": "https://myanimelist.net/anime/898",
+    "song": {
+      "title": "Cha-La Head Cha-La",
+      "artist": "Hironobu Kageyama",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/898",
+      "service": "Deezer",
+      "url": "https://www.deezer.com/track/4293125362"
+    }
+  },
+  "anime:Q93246592": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/52911.jpg",
+    "catalog": "https://myanimelist.net/anime/19831",
+    "song": {
+      "title": "Gakumon no Suzume",
+      "artist": "Tsurugaya",
+      "version": "Regravação do tema",
+      "source": "https://mediaarts-db.artmuseums.go.jp/id/C8688",
+      "video": "3MYRaZp8yA8",
+      "publisher": "鶴ヶ屋 / Tsurugaya"
+    }
+  },
+  "anime:Q100910749": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/86890.jpg",
+    "catalog": "https://myanimelist.net/anime/170",
+    "song": {
+      "title": "Kimi ga Suki da to Sakebitai",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/slam_dunk/OP1-BD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/slam_dunk/OP1-BD1080"
+    }
+  },
+  "anime:Q16510277": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/18179.jpg",
+    "catalog": "https://myanimelist.net/anime/6702",
+    "song": {
+      "title": "Snow Fairy",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/fairy_tail/OP1-NCBD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/fairy_tail/OP1-NCBD"
+    }
+  },
+  "anime:Q275676": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/24495.jpg",
+    "catalog": "https://myanimelist.net/anime/8624",
+    "song": {
+      "title": "Never Give Up!",
+      "artist": "Sonar Pocket",
+      "version": "Abertura",
+      "source": "https://myanimelist.net/anime/8624",
+      "video": "-Lh_WGaIdrI",
+      "publisher": "YouTube Music"
+    }
+  },
+  "anime:Q19839121": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/74606.jpg",
+    "catalog": "https://myanimelist.net/anime/30694",
+    "song": {
+      "title": "Chouzetsu☆Dynamic!",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/dragon_ball_super/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/dragon_ball_super/OP1-NCBD1080"
+    }
+  },
+  "anime:Q48781975": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1575/93498.jpg",
+    "catalog": "https://myanimelist.net/anime/36946",
+    "song": {
+      "title": "Blizzard",
+      "artist": "",
+      "version": "Encerramento",
+      "source": "https://animethemes.moe/anime/dragon_ball_super_movie_broly/ED1-BD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/dragon_ball_super_movie_broly/ED1-BD1080"
+    }
+  },
+  "anime:Q61041618": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1613/102576.jpg",
+    "catalog": "https://myanimelist.net/anime/38691",
+    "song": {
+      "title": "Good Morning World!",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/dr_stone/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/dr_stone/OP1-NCBD1080"
+    }
+  },
+  "anime:Q109333365": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1441/122795.jpg",
+    "catalog": "https://myanimelist.net/anime/50265",
+    "song": {
+      "title": "Mixed Nuts",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/spy_x_family/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/spy_x_family/OP1"
+    }
+  },
+  "anime:Q104211858": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1806/126216.jpg",
+    "catalog": "https://myanimelist.net/anime/44511",
+    "song": {
+      "title": "KICK BACK",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/chainsaw_man/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/chainsaw_man/OP1"
+    }
+  },
+  "anime:Q108059214": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1258/126929.jpg",
+    "catalog": "https://myanimelist.net/anime/49596",
+    "song": {
+      "title": "Chaos ga Kiwamaru",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/blue_lock/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/blue_lock/OP1"
+    }
+  },
+  "anime:Q112898063": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1801/142390.jpg",
+    "catalog": "https://myanimelist.net/anime/52299",
+    "song": {
+      "title": "LEveL",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/ore_dake_level_up_na_ken/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/ore_dake_level_up_na_ken/OP1"
+    }
+  },
+  "anime:Q123564285": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1584/143719.jpg",
+    "catalog": "https://myanimelist.net/anime/57334",
+    "song": {
+      "title": "Otonoke",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/dandadan/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/dandadan/OP1"
+    }
+  },
+  "anime:Q131534559": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1538/148604.jpg",
+    "catalog": "https://myanimelist.net/anime/60593",
+    "song": {
+      "title": "Kekka Oorai",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/vigilante_boku_no_hero_academia_illegals/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/vigilante_boku_no_hero_academia_illegals/OP1"
+    }
+  },
+  "anime:Q133442440": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1219/154541.jpg",
+    "catalog": "https://myanimelist.net/anime/54863",
+    "song": {
+      "title": "PICARESQUE HERO",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/trigun_stargaze/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/trigun_stargaze/OP1"
+    }
+  },
+  "anime:Q109914608": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1121/119044.jpg",
+    "catalog": "https://myanimelist.net/anime/48561",
+    "song": {
+      "title": "Greatest Strength",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/jujutsu_kaisen_0/OP1-BD804",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/jujutsu_kaisen_0/OP1-BD804"
+    }
+  },
+  "anime:Q632755": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/67001.jpg",
+    "catalog": "https://myanimelist.net/anime/3356",
+    "song": {
+      "title": "Mahoutsukai Sally no Uta",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/mahoutsukai_sally/OP1-DVD472Lyrics",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/mahoutsukai_sally/OP1-DVD472Lyrics"
+    }
+  },
+  "anime:Q17228303": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/59519.jpg",
+    "catalog": "https://myanimelist.net/anime/5834",
+    "song": {
+      "title": "Yuke Yuke Hyuma",
+      "artist": "Isao Sasaki & Korogi ’73",
+      "version": "Regravação do tema",
+      "source": "https://myanimelist.net/anime/5834",
+      "video": "HDTW3f0NzuA",
+      "publisher": "Isao Sasaki - Topic"
+    }
+  },
+  "anime:Q11491677": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/79850.jpg",
+    "catalog": "https://myanimelist.net/anime/3129",
+    "song": {
+      "title": "Ore wa Kaibutsu-kun da",
+      "artist": "Takeshi Terauchi & Blue Jeans",
+      "version": "Versão instrumental",
+      "source": "https://myanimelist.net/anime/3129",
+      "video": "cuLx3u2hrdY",
+      "publisher": "Takeshi Terauchi - Topic"
+    }
+  },
+  "anime:Q98915343": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1324/135450.jpg",
+    "catalog": "https://myanimelist.net/anime/1550",
+    "song": {
+      "title": "Attack No. 1",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/attack_no1/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/attack_no1/OP1-NCBD1080"
+    }
+  },
+  "anime:Q2337351": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1128/155737.jpg",
+    "catalog": "https://myanimelist.net/anime/8234",
+    "song": {
+      "title": "Moomin no Uta",
+      "artist": "Toshiko Fujita",
+      "version": "Tema",
+      "source": "https://myanimelist.net/anime/8234",
+      "video": "26rdFMK5hco",
+      "publisher": "Release - Topic"
+    }
+  },
+  "anime:Q3483722": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1864/96171.jpg",
+    "catalog": "https://myanimelist.net/anime/2043",
+    "song": {
+      "title": "Cat's Eye",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/cats_eye/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/cats_eye/OP1-NCBD1080"
+    }
+  },
+  "anime:Q3006142": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/20587.jpg",
+    "catalog": "https://myanimelist.net/anime/1470",
+    "song": {
+      "title": "Go Go Heaven",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/city_hunter/OP2-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/city_hunter/OP2-NCBD1080"
+    }
+  },
+  "anime:Q1905968": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1408/114012.jpg",
+    "catalog": "https://myanimelist.net/anime/47",
+    "song": {
+      "title": "Kaneda",
+      "artist": "Geinoh Yamashirogumi",
+      "version": "Remix de Makoto Kubota",
+      "source": "https://myanimelist.net/anime/47",
+      "video": "hPJdj5ZWEl8",
+      "publisher": "GEINOH YAMASHIROGUMI - Topic"
+    }
+  },
+  "anime:Q662": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1314/108941.jpg",
+    "catalog": "https://myanimelist.net/anime/30",
+    "song": {
+      "title": "Zankoku na Tenshi no Thesis",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/neon_genesis_evangelion/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/neon_genesis_evangelion/OP1-NCBD1080"
+    }
+  },
+  "anime:Q735669": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1262/93119.jpg",
+    "catalog": "https://myanimelist.net/anime/225",
+    "song": {
+      "title": "Hitori Ja Nai",
+      "artist": "",
+      "version": "Encerramento",
+      "source": "https://animethemes.moe/anime/dragon_ball_gt/ED1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/dragon_ball_gt/ED1-NCDVD480"
+    }
+  },
+  "anime:Q11281548": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1346/119505.jpg",
+    "catalog": "https://myanimelist.net/anime/45",
+    "song": {
+      "title": "Sobakasu",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/rurouni_kenshin_meiji_kenkaku_romantan/OP1-NCDVD576",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/rurouni_kenshin_meiji_kenkaku_romantan/OP1-NCDVD576"
+    }
+  },
+  "anime:Q29972136": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/60781.jpg",
+    "catalog": "https://myanimelist.net/anime/232",
+    "song": {
+      "title": "Catch You Catch Me",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/cardcaptor_sakura/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/cardcaptor_sakura/OP1-NCBD1080"
+    }
+  },
+  "anime:Q715731": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/20360.jpg",
+    "catalog": "https://myanimelist.net/anime/1313",
+    "song": {
+      "title": "Target ~Akai Shougeki~",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/digimon_adventure_02/OP1-DVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/digimon_adventure_02/OP1-DVD480"
+    }
+  },
+  "anime:Q30921668": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1645/152927.jpg",
+    "catalog": "https://myanimelist.net/anime/508",
+    "song": {
+      "title": "Hamtarou Tottoko Uta",
+      "artist": "Chiaki",
+      "version": "Versão Zenbu Haittemachu",
+      "source": "https://myanimelist.net/anime/508",
+      "video": "GMbiLzBhi-U",
+      "publisher": "Chiaki - Topic"
+    }
+  },
+  "anime:Q21587460": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1589/95329.jpg",
+    "catalog": "https://myanimelist.net/anime/249",
+    "song": {
+      "title": "Change the World",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/inuyasha/OP1-NCDVD576",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/inuyasha/OP1-NCDVD576"
+    }
+  },
+  "anime:Q696346": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/73696.jpg",
+    "catalog": "https://myanimelist.net/anime/874",
+    "song": {
+      "title": "The Biggest Dreamer",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/digimon_tamers/OP1-NCDVD480",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/digimon_tamers/OP1-NCDVD480"
+    }
+  },
+  "anime:Q100868587": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1722/99235.jpg",
+    "catalog": "https://myanimelist.net/anime/154",
+    "song": {
+      "title": "Over Soul",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/shaman_king/OP1-NCDVD576",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/shaman_king/OP1-NCDVD576"
+    }
+  },
+  "anime:Q711257": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/75815.jpg",
+    "catalog": "https://myanimelist.net/anime/121",
+    "song": {
+      "title": "Melissa",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/fullmetal_alchemist/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/fullmetal_alchemist/OP1-NCBD1080"
+    }
+  },
+  "anime:Q709716": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/73274.jpg",
+    "catalog": "https://myanimelist.net/anime/918",
+    "song": {
+      "title": "Pray",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/gintama/OP1-NCBD",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/gintama/OP1-NCBD"
+    }
+  },
+  "anime:Q18553975": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1071/149486.jpg",
+    "catalog": "https://myanimelist.net/anime/3588",
+    "song": {
+      "title": "Resonance",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/soul_eater/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/soul_eater/OP1-NCBD1080"
+    }
+  },
+  "anime:Q61400349": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/22128.jpg",
+    "catalog": "https://myanimelist.net/anime/4224",
+    "song": {
+      "title": "Pre-Parade",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/toradora/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/toradora/OP1-NCBD1080"
+    }
+  },
+  "anime:Q50696474": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/21387.jpg",
+    "catalog": "https://myanimelist.net/anime/5962",
+    "song": {
+      "title": "Boys ~hikari kagayaku ashita e~",
+      "artist": "MASH",
+      "version": "Encerramento",
+      "source": "https://myanimelist.net/anime/5962",
+      "service": "Spotify",
+      "url": "https://open.spotify.com/track/1yI9IQ5UDFV09td1s5R1xI"
+    }
+  },
+  "anime:Q20590069": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1935/127974.jpg",
+    "catalog": "https://myanimelist.net/anime/9253",
+    "song": {
+      "title": "Hacking to the Gate",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/steinsgate/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/steinsgate/OP1-NCBD1080"
+    }
+  },
+  "anime:Q63348493": {
+    "cover": "https://cdn.myanimelist.net/images/anime/11/39717.jpg",
+    "catalog": "https://myanimelist.net/anime/11757",
+    "song": {
+      "title": "crossing field",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/sword_art_online/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/sword_art_online/OP1-NCBD1080"
+    }
+  },
+  "anime:Q22341674": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/76049.jpg",
+    "catalog": "https://myanimelist.net/anime/30276",
+    "song": {
+      "title": "THE HERO !! ~Okoreru Kobushi ni Hi wo Tsukero~",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/one_punch_man/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/one_punch_man/OP1-NCBD1080"
+    }
+  },
+  "anime:Q66313196": {
+    "cover": "https://cdn.myanimelist.net/images/anime/8/80356.jpg",
+    "catalog": "https://myanimelist.net/anime/32182",
+    "song": {
+      "title": "99",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/mob_psycho_100/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/mob_psycho_100/OP1"
+    }
+  },
+  "anime:Q61853333": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/86733.jpg",
+    "catalog": "https://myanimelist.net/anime/34599",
+    "song": {
+      "title": "Underground River",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/made_in_abyss/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/made_in_abyss/OP1"
+    }
+  },
+  "anime:Q48835532": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1375/93521.jpg",
+    "catalog": "https://myanimelist.net/anime/30484",
+    "song": {
+      "title": "Fatima",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/steinsgate_0/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/steinsgate_0/OP1-NCBD1080"
+    }
+  },
+  "anime:Q63350570": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1286/99889.jpg",
+    "catalog": "https://myanimelist.net/anime/38000",
+    "song": {
+      "title": "Gurenge",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/kimetsu_no_yaiba/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/kimetsu_no_yaiba/OP1-NCBD1080"
+    }
+  },
+  "anime:Q64063188": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1500/103005.jpg",
+    "catalog": "https://myanimelist.net/anime/37521",
+    "song": {
+      "title": "MUKANJYO",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/vinland_saga/OP1-NCBD1080",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/vinland_saga/OP1-NCBD1080"
+    }
+  },
+  "anime:Q100868588": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1416/113270.jpg",
+    "catalog": "https://myanimelist.net/anime/42205",
+    "song": {
+      "title": "Soul salvation",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/shaman_king_2021/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/shaman_king_2021/OP1"
+    }
+  },
+  "anime:Q133443442": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1776/151242.jpg",
+    "catalog": "https://myanimelist.net/anime/61269",
+    "song": {
+      "title": "Mad Pulse",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/digimon_beatbreak/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/digimon_beatbreak/OP1"
+    }
+  },
+  "anime:Q134875991": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1289/153952.jpg",
+    "catalog": "https://myanimelist.net/anime/61830",
+    "song": {
+      "title": "YOAKE",
+      "artist": "",
+      "version": "Abertura",
+      "source": "https://animethemes.moe/anime/yoroi_shinden_samurai_troopers/OP1",
+      "service": "AnimeThemes",
+      "url": "https://animethemes.moe/anime/yoroi_shinden_samurai_troopers/OP1"
+    }
+  }
+};

@@ -1,3 +1,6 @@
+import {historicalPosters} from './historical-posters.mjs';
+import {relatedImages} from './related-images.mjs';
+import {albums} from './albums.mjs';
 import {catalog} from './catalog.mjs?v=6';
 import {STORAGE_KEY,sanitize,round,rotate,select,summary} from './engine.mjs';
 const $=id=>document.getElementById(id),years=Object.keys(catalog).sort();
@@ -61,13 +64,16 @@ const decades=[...new Set(years.map(y=>String(Math.floor(+y/10)*10)))];
 let soundTrigger=null;
 function genreStyle(genre){const g=genre.toLowerCase();return g.includes('ficção')?'scifi':g.includes('terror')||g.includes('suspense')?'thriller':g.includes('animação')?'animation':g.includes('faroeste')?'western':g.includes('musical')||g.includes('música')?'music':g.includes('guerra')?'war':g.includes('ação')||g.includes('aventura')?'action':g.includes('fantasia')?'fantasy':g.includes('comédia')?'comedy':'drama'}
 function openSound(f,trigger,kind='sound'){
- const track=(kind==='trailer'?trailers:tracks)[f.id];if(!track||!/^[-_A-Za-z0-9]{11}$/.test(track.id))return;
+ const track=kind==='trailer'?trailers[f.id]:tracks[f.id] || albums[f.id];
+ if(!track)return;
+ const album=track===albums[f.id];
  soundTrigger=trigger;
  $('mediaKind').textContent=kind==='trailer'?'TRAILER OFICIAL':'TRILHA SONORA';
  $('closeSound').setAttribute('aria-label',kind==='trailer'?'Fechar trailer':'Fechar trilha');
  $('trackTitle').textContent=track.title;$('trackArtist').textContent=f.title+' · '+track.artist;
- $('trackSource').href='https://www.youtube.com/watch?v='+track.id;
- const frame=el('iframe');frame.title='Player oficial: '+track.title;frame.src='https://www.youtube-nocookie.com/embed/'+track.id;
+ $('trackSource').href=album?track.url:'https://www.youtube.com/watch?v='+track.id;
+ $('trackSource').textContent='Abrir no '+(album?track.provider:'YouTube')+' ↗';
+ const frame=el('iframe');frame.title='Player oficial: '+track.title;frame.src=album?track.embed:'https://www.youtube-nocookie.com/embed/'+track.id;
  frame.allow='encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.loading='eager';frame.referrerPolicy='strict-origin-when-cross-origin';
  $('soundFrame').replaceChildren(frame);$('soundDialog').showModal();$('closeSound').focus()
 }
@@ -84,8 +90,8 @@ function renderRail(){
  const era=eras[decade]||['Cinema','Uma escolha por ano.'];
  $('eraLabel').textContent=decade+'s · '+era[0];$('eraCaption').textContent=era[1];
  $('yearCount').textContent=catalog[year].films.length+' filmes no acervo · '+round(catalog,year,state).length+' nesta sessão';
- const soundtrackCount=catalog[year].films.filter(f=>tracks[f.id]).length;
  const trailerCount=catalog[year].films.filter(f=>trailers[f.id]).length;
+ const soundtrackCount=catalog[year].films.filter(f=>tracks[f.id] || albums[f.id]).length;
  $('soundCount').textContent=soundtrackCount===1?'1 trilha no acervo deste ano':soundtrackCount+' trilhas no acervo deste ano';
  if(trailerCount)$('soundCount').textContent+=' · '+trailerCount+(trailerCount===1?' trailer':' trailers');
 }
@@ -104,20 +110,33 @@ function render(){
   const card=el('article');card.className='movie';card.dataset.selected=String(f.id===chosen?.id);
   const art=el('div');art.className='art';art.dataset.genre=genreStyle(f.genre);art.dataset.tone=String([...f.id].reduce((a,c)=>a+c.charCodeAt(0),0)%4);
   const motif=el('i');motif.className='genre-motif';motif.setAttribute('aria-hidden','true');art.append(motif,el('small',year+' / SALVE 1'),el('strong',f.title),el('span',f.genre));
-  const poster=posters[f.id];
-  if(poster){
-   const image=el('img');image.className='historical-poster';image.alt='Cartaz histórico de '+f.title;
-   image.width=poster.width;image.height=poster.height;image.loading='lazy';image.decoding='async';
+  const album=albums[f.id];
+  const museumPoster=posters[f.id] || historicalPosters[f.id];
+  const related=relatedImages[f.id];
+  const artwork=museumPoster || related || (album && {src:album.cover,source:album.url,credit:album.artist,width:250,height:250});
+  const label=museumPoster?'Cartaz histórico':related?.label || 'Capa da trilha';
+  if(artwork){
+   const image=el('img');image.className='historical-poster';image.alt=label+' · '+f.title;
+   if(related?.kind==='Logotipo' && !museumPoster)art.classList.add(related.darkMatte?'logo-art-dark':'logo-art');
+   image.width=artwork.width;image.height=artwork.height;image.loading='lazy';image.decoding='async';
    image.addEventListener('load',()=>{art.dataset.posterReady='true'},{once:true});
    image.addEventListener('error',()=>{image.remove();delete art.dataset.posterReady},{once:true});
-   art.prepend(image);image.src=poster.src;
+   art.prepend(image);image.src=artwork.src;
   }
   const info=el('div');info.className='info';const meta=el('p',f.original);meta.title=f.original;info.append(meta);
-  if(poster){const credit=el('a','Fonte do cartaz ↗');credit.className='poster-credit';credit.href=poster.source;credit.target='_blank';credit.rel='noopener noreferrer';credit.title=poster.credit;credit.setAttribute('aria-label','Fonte do cartaz de '+f.title+' · '+poster.credit);info.append(credit)}
+  if(artwork){
+   const credit=el('a',label+' ↗');credit.className='poster-credit';credit.href=artwork.source;credit.target='_blank';credit.rel='noopener noreferrer';
+   credit.title=artwork.credit;credit.setAttribute('aria-label',label+' · '+f.title+' · '+artwork.credit);info.append(credit);
+   if(related?.license && !museumPoster){
+    const details=el('details');details.className='art-attribution';details.append(el('summary','Créditos da imagem'));
+    const license=el('a',related.license);license.href=related.licenseUrl;license.target='_blank';license.rel='noopener noreferrer';
+    details.append(el('span',related.credit+' · '),license,el('small',' · Imagem redimensionada em WebP'));info.append(details);
+   }
+  }
   const actions=el('div');actions.className='card-actions';
   const b=el('button',f.id===chosen?.id?'✓ Salvo':'Salvar');b.type='button';b.setAttribute('aria-label','Salvar '+f.title);b.setAttribute('aria-pressed',String(f.id===chosen?.id));
   b.addEventListener('click',()=>{select(catalog,year,f.id,state);persist();render();const buttons=[...$('films').querySelectorAll('button')];buttons.find(x=>x.getAttribute('aria-label')==='Salvar '+f.title)?.focus()});
-  actions.append(b);if(tracks[f.id]){const sound=el('button','♫ Trilha');sound.type='button';sound.className='sound-button';sound.setAttribute('aria-label','Ouvir trilha de '+f.title);sound.title='Ouvir trilha sonora';sound.onclick=()=>openSound(f,sound);actions.append(sound)}if(trailers[f.id]){const trailer=el('button','▶ Trailer');trailer.type='button';trailer.className='trailer-button';trailer.setAttribute('aria-label','Ver trailer de '+f.title);trailer.onclick=()=>openSound(f,trailer,'trailer');actions.append(trailer)}info.append(actions);card.append(art,info);$('films').append(card)
+  actions.append(b);if(tracks[f.id] || albums[f.id]){const sound=el('button','♫ Trilha');sound.type='button';sound.className='sound-button';sound.setAttribute('aria-label','Ouvir trilha de '+f.title);sound.title='Ouvir trilha sonora';sound.onclick=()=>openSound(f,sound);actions.append(sound)}if(trailers[f.id]){const trailer=el('button','▶ Trailer');trailer.type='button';trailer.className='trailer-button';trailer.setAttribute('aria-label','Ver trailer de '+f.title);trailer.onclick=()=>openSound(f,trailer,'trailer');actions.append(trailer)}info.append(actions);card.append(art,info);$('films').append(card)
  });
  $('sources').replaceChildren(...catalog[year].sources.map(url=>{const li=el('li'),a=el('a',new URL(url).hostname);a.href=url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);return li}));
 }

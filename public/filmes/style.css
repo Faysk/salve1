@@ -45,4 +45,10 @@ body[data-era='1940']{--accent:#e7d8c2;--panel:#28282b;--line:#5d5a58;--bg:#1817
 .poster-credit{align-self:flex-start;color:var(--accent);font-size:.66rem;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:600px){.art[data-poster-ready=true] strong{font-size:.86rem}.art[data-poster-ready=true]{padding-left:calc(42% + 6px);padding-right:5px}}
 
+.art.logo-art .historical-poster{background:#dedcdb;padding:6px;box-sizing:border-box}
+.art-attribution{font-size:.72rem;color:inherit;overflow-wrap:anywhere}
+.art-attribution summary{cursor:pointer}
+
 .card-actions{flex-wrap:wrap}.card-actions .trailer-button{flex:0 0 auto;min-width:44px;font-size:.73rem;color:var(--accent);white-space:nowrap;padding-inline:7px}
+
+.art.logo-art-dark .historical-poster{background:#24232a;padding:6px;box-sizing:border-box}
