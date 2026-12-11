@@ -42,6 +42,17 @@ def smoke(root):
                 page.locator("#collection-reset").click()
                 assert page.locator(".collection-group").count()==4
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                share_ok=False
+                if page.locator("#collection-share").count():
+                    page.locator("#collection-share").click()
+                    page.wait_for_function("document.querySelector('#collection-share-text').value.includes('Forrest Gump')")
+                    assert "O Garoto" in page.locator("#collection-share-text").input_value()
+                    page.keyboard.press("Escape")
+                    with page.expect_download() as downloaded:
+                        page.locator("#collection-export").click()
+                    data=json.loads(Path(downloaded.value.path()).read_text(encoding="utf-8"))
+                    assert len(data["categories"]["movies"]["choices"])==2
+                    share_ok=True
                 for path in ["/musicas/","/games/","/animes/"]:
                     assert page.goto(base+path).status==200
                     assert page.locator("nav a[href='/filmes/']").count()==1
@@ -49,7 +60,7 @@ def smoke(root):
                 page.locator("#status").wait_for()
                 assert page.locator("nav a[href='/battle/?edition=games']").count()==1
                 assert not errs,errs
-                results.append({"viewport":f"{w}x{h}","totalCapacity":capacity,"filmCapacity":12,"collectionFilters":True,"categories":4,"battleRoute":True,"errors":errs})
+                results.append({"viewport":f"{w}x{h}","totalCapacity":capacity,"filmCapacity":12,"collectionFilters":True,"categories":4,"battleRoute":True,"shareExport":share_ok,"errors":errs})
                 ctx.close()
             b.close()
     finally:server.shutdown()
