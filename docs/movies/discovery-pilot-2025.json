@@ -1,0 +1,717 @@
+{
+  "source": "https://en.wikipedia.org/wiki/Category:2025_films",
+  "expectedYear": 2025,
+  "status": "partial_category",
+  "continuation": {
+    "gcmcontinue": "page|2a3e3e2a302a042a42422a5a3a043a3e3e2a302a042a2c2c2a5a3a0409920f53af04343a4042099401250701dcc0dcc0dcc0dc12|79684324",
+    "continue": "gcmcontinue||"
+  },
+  "responseSHA256": [
+    "4daff62e50189a41860be59b8014d3e3a85b7a51289bb33c5b46058a12691a1f",
+    "7dc1237deeadbff1832d3cb654e05eaff2d45e7d15f2cc36847f00a0f2ced656"
+  ],
+  "withoutQid": 0,
+  "records": [
+    {
+      "qid": "Q112054710",
+      "article": "1242: Gateway to the West",
+      "pageId": 74971654,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q115804585",
+      "article": "Absolute Dominion",
+      "pageId": 72091683,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q116498761",
+      "article": "The Actor (2025 film)",
+      "pageId": 72419197,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q118153248",
+      "article": "Aichaku",
+      "pageId": 79843682,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q124814444",
+      "article": "Afterburn (2025 film)",
+      "pageId": 56601372,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q124848369",
+      "article": "The Accountant 2",
+      "pageId": 75955699,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q125144809",
+      "article": "8 (2025 film)",
+      "pageId": 76442224,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q125392328",
+      "article": "28 Years Later",
+      "pageId": 75777799,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q125888131",
+      "article": "Adulthood (2025 film)",
+      "pageId": 76884274,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q126735613",
+      "article": "260 Days",
+      "pageId": 77187223,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q126855062",
+      "article": "Ace (film)",
+      "pageId": 77195874,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q127382372",
+      "article": "After the Hunt",
+      "pageId": 76449641,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q127447183",
+      "article": "45 (2025 film)",
+      "pageId": 77357818,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q130396864",
+      "article": "120 Bahadur",
+      "pageId": 78025318,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q130460114",
+      "article": "Aabeer Gulaal",
+      "pageId": 78063752,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q130979743",
+      "article": "2K Love Story",
+      "pageId": 78297187,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q131290709",
+      "article": "100 Nights of Hero",
+      "pageId": 77853859,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q131338272",
+      "article": "Ad Vitam (film)",
+      "pageId": 78886469,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q131521391",
+      "article": "The 4 Rascals",
+      "pageId": 79414389,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q131553188",
+      "article": "Aghathiyaa",
+      "pageId": 78073378,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q131764937",
+      "article": "Aadachayi",
+      "pageId": 78890307,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q131785610",
+      "article": "2000 Meters to Andriivka",
+      "pageId": 78942329,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q131842154",
+      "article": "After This Death",
+      "pageId": 79126297,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q132176818",
+      "article": "13 Days, 13 Nights",
+      "pageId": 80434164,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q132240257",
+      "article": "14 Days Girlfriend Intlo",
+      "pageId": 79125100,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q132733657",
+      "article": "The Age of Disclosure",
+      "pageId": 79392672,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q132816513",
+      "article": "Aarii",
+      "pageId": 79848179,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q133567032",
+      "article": "Abhilasham",
+      "pageId": 79536815,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q133567039",
+      "article": "1000 Waala",
+      "pageId": 79566432,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q133571443",
+      "article": "Ajey: The Untold Story of a Yogi",
+      "pageId": 79568907,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q133820358",
+      "article": "2020 Delhi",
+      "pageId": 79635484,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q133833412",
+      "article": "28 Degree Celsius",
+      "pageId": 79651465,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q133871354",
+      "article": "Adam's Interest",
+      "pageId": 79707119,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q133885794",
+      "article": "825 Forest Road",
+      "pageId": 79709542,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q133890493",
+      "article": "Aadrika",
+      "pageId": 79713460,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q133895414",
+      "article": "30 notti con il mio ex",
+      "pageId": 81339017,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134007355",
+      "article": "100 Meters (film)",
+      "pageId": 81082550,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134057711",
+      "article": "Aikatsu! x PriPara: The Movie – Miraculous Meeting",
+      "pageId": 84587356,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134089118",
+      "article": "Aachari Baa",
+      "pageId": 79795637,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134173814",
+      "article": "Akaal: The Unconquered",
+      "pageId": 79817839,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134238365",
+      "article": "Aamar Boss",
+      "pageId": 79628339,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134285393",
+      "article": "Agnyathavasi (2025 film)",
+      "pageId": 79835288,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134289401",
+      "article": "Adhipatra",
+      "pageId": 79841031,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134300787",
+      "article": "916 Kunjoottan",
+      "pageId": 79855793,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134300799",
+      "article": "Abadhah",
+      "pageId": 79356530,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134309015",
+      "article": "Agatha's Almanac",
+      "pageId": 79863370,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134360581",
+      "article": "Aisha's Story",
+      "pageId": 79885362,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134396289",
+      "article": "6 Journey",
+      "pageId": 79911187,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134456773",
+      "article": "Aisha Can't Fly Away",
+      "pageId": 80082492,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134479425",
+      "article": "23 Iravai Moodu",
+      "pageId": 79967009,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134511478",
+      "article": "Aabhyanthara Kuttavaali",
+      "pageId": 79690051,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134520410",
+      "article": "3BHK",
+      "pageId": 79143924,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134580068",
+      "article": "Aankhon Ki Gustaakhiyan",
+      "pageId": 79990037,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q134742325",
+      "article": "Aap Kaise Ho",
+      "pageId": 80167117,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135112481",
+      "article": "Aap Jaisa Koi (film)",
+      "pageId": 80306803,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135159636",
+      "article": "40 secondi",
+      "pageId": 80322837,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135221376",
+      "article": "Abraham's Boys (film)",
+      "pageId": 80418075,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135293772",
+      "article": "8 Vasantalu",
+      "pageId": 80445903,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135399423",
+      "article": "The Academy of Fine Arts (film)",
+      "pageId": 81527084,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135438436",
+      "article": "The 100 (film)",
+      "pageId": 80499076,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135443264",
+      "article": "Air Horse One",
+      "pageId": 80506962,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135458350",
+      "article": "After 30",
+      "pageId": 80523005,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135932603",
+      "article": "1982 (2025 film)",
+      "pageId": 81557066,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135934253",
+      "article": "After Dreaming",
+      "pageId": 80823485,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q135967762",
+      "article": "Aki (film)",
+      "pageId": 80820863,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136050770",
+      "article": "27 Nights",
+      "pageId": 80944314,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136076086",
+      "article": "100 Awit para kay Stella",
+      "pageId": 79563671,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136087544",
+      "article": "100 Sunset",
+      "pageId": 80925087,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136139173",
+      "article": "Aatli Baatmi Futli",
+      "pageId": 80994449,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136230962",
+      "article": "96 Minutes (2025 film)",
+      "pageId": 82725214,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136296180",
+      "article": "Agapito (film)",
+      "pageId": 81080882,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136325027",
+      "article": "1938: When Mexico Recovered Its Oil",
+      "pageId": 81110251,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136428307",
+      "article": "Affection Affection",
+      "pageId": 81235450,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136460494",
+      "article": "4 Tigers (film)",
+      "pageId": 81296146,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136487304",
+      "article": "3670",
+      "pageId": 82116731,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136514093",
+      "article": "Akhanda 2: Thaandavam",
+      "pageId": 78134502,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136514254",
+      "article": "1000 Women in Horror",
+      "pageId": 84954024,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136535648",
+      "article": "Akashi (film)",
+      "pageId": 81370226,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136545903",
+      "article": "12 Hours in October",
+      "pageId": 84583692,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136547120",
+      "article": "Aaryan (film)",
+      "pageId": 81075115,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136661865",
+      "article": "Aileen: Queen of the Serial Killers",
+      "pageId": 81454918,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136681367",
+      "article": "Aan Paavam Pollathathu",
+      "pageId": 81159734,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136700285",
+      "article": "Aaromaley",
+      "pageId": 81300815,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136706582",
+      "article": "Aarpar",
+      "pageId": 81510358,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136793304",
+      "article": "10Dance",
+      "pageId": 81581398,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136992570",
+      "article": "69 (2025 film)",
+      "pageId": 81684659,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q136992585",
+      "article": "12A Railway Colony",
+      "pageId": 81678514,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q137008746",
+      "article": "$10 Cowboy (film)",
+      "pageId": 81688173,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q137127209",
+      "article": "Agak Laen: Menyala Pantiku!",
+      "pageId": 81914220,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q137432261",
+      "article": "AI-4U Wired Together",
+      "pageId": 81860878,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q137554584",
+      "article": "About Astronauts and Ghosts",
+      "pageId": 81912900,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q137652512",
+      "article": "Ado (film)",
+      "pageId": 81996214,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q137766757",
+      "article": "Against All Odds (2025 film)",
+      "pageId": 82085326,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q139564888",
+      "article": "Agon (2025 film)",
+      "pageId": 83176217,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q139665828",
+      "article": "Abhanga Tukaram",
+      "pageId": 83089140,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q139782366",
+      "article": "Affection (2025 film)",
+      "pageId": 81387354,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q140676300",
+      "article": "After the Act (film)",
+      "pageId": 77181511,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q140700572",
+      "article": "32 Meters",
+      "pageId": 83790610,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q141455031",
+      "article": "1981 (2025 film)",
+      "pageId": 84228970,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q141986175",
+      "article": "Abode (film)",
+      "pageId": 84669042,
+      "expectedYear": 2025,
+      "status": "category_candidate"
+    }
+  ],
+  "retrievedAt": "2026-12-11T01:44:54.297558+00:00"
+}

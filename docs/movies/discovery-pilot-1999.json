@@ -1,0 +1,717 @@
+{
+  "source": "https://en.wikipedia.org/wiki/Category:1999_films",
+  "expectedYear": 1999,
+  "status": "partial_category",
+  "continuation": {
+    "gcmcontinue": "page|2a44504604562a4c06045038320306503832042a44504604562a4c011e01dcc2e0c2dcc3dcc3dcc2e006|64542205",
+    "continue": "gcmcontinue||"
+  },
+  "responseSHA256": [
+    "17b1c3173df8585f0c44e959452b3ea89b3dd0ebfaba45fb93b931216d6ec8c9",
+    "58bba16f09aaec7a8014bde32d78978cf412db6e779b6db8b850339222b2dbde"
+  ],
+  "withoutQid": 0,
+  "records": [
+    {
+      "qid": "Q10717086",
+      "article": "Adult Behavior",
+      "pageId": 53726148,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q10941939",
+      "article": "Afraid of Nothing, the Jobless King",
+      "pageId": 47600291,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q11284130",
+      "article": "Adrenaline Drive",
+      "pageId": 40972568,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q1141746",
+      "article": "Analyze This",
+      "pageId": 945029,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q1211143",
+      "article": "Angela's Ashes (film)",
+      "pageId": 3667955,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q1270632",
+      "article": "After Stonewall",
+      "pageId": 15455526,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q12913422",
+      "article": "Annan (film)",
+      "pageId": 46312547,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q12990261",
+      "article": "Anaganaga Oka Ammai",
+      "pageId": 70973815,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q12991302",
+      "article": "Aavide Syamala",
+      "pageId": 77773735,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q13110207",
+      "article": "Aakasha Ganga",
+      "pageId": 25915133,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q1491939",
+      "article": "6:3 Play It Again Tutti",
+      "pageId": 38909043,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q1497100",
+      "article": "Alien Arsenal",
+      "pageId": 5442467,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q16207750",
+      "article": "Aik Aur Love Story",
+      "pageId": 6672871,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q169082",
+      "article": "10 Things I Hate About You",
+      "pageId": 398934,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q18385207",
+      "article": "American Ammayi",
+      "pageId": 44099913,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q18602986",
+      "article": "Aayiram Meni",
+      "pageId": 44317679,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q18602987",
+      "article": "Agni Shikha",
+      "pageId": 44400485,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q1985267",
+      "article": "After the Truth",
+      "pageId": 4094105,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q19881875",
+      "article": "Alludugaaru Vachcharu",
+      "pageId": 44786235,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q20312479",
+      "article": "Alyas Pogi: Ang Pagbabalik",
+      "pageId": 46606946,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q2120928",
+      "article": "Annaluise & Anton",
+      "pageId": 53302715,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q21646054",
+      "article": "Agreed Not to Separate",
+      "pageId": 48546041,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q220713",
+      "article": "American Pie (film)",
+      "pageId": 2580403,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q22350705",
+      "article": "Advice from a Caterpillar",
+      "pageId": 49240080,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q2421745",
+      "article": "Aftershock: Earthquake in New York",
+      "pageId": 1436536,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q2448075",
+      "article": "An American Tail: The Mystery of the Night Monster",
+      "pageId": 2476119,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q24905890",
+      "article": "Annan Thangachi",
+      "pageId": 50696159,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q25139",
+      "article": "American Beauty (1999 film)",
+      "pageId": 44122,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q25207668",
+      "article": "Ammajan",
+      "pageId": 50484308,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q2542515",
+      "article": "Alien Adventure",
+      "pageId": 939519,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q265984",
+      "article": "Agnes Browne",
+      "pageId": 26443897,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q274973",
+      "article": "8mm (film)",
+      "pageId": 1364770,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q2840612",
+      "article": "Alvin and the Chipmunks Meet Frankenstein",
+      "pageId": 3222136,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q2851616",
+      "article": "Annie (1999 film)",
+      "pageId": 13407460,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q2859045",
+      "article": "After the Rain (film)",
+      "pageId": 6716962,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q2886086",
+      "article": "American Movie",
+      "pageId": 163388,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q29600",
+      "article": "Aimée & Jaguar",
+      "pageId": 451791,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q2979788",
+      "article": "Ambush (1999 film)",
+      "pageId": 7714392,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q31827451",
+      "article": "The Annihilation of Fish",
+      "pageId": 54459135,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q324694",
+      "article": "Anthropophagous 2000",
+      "pageId": 36552987,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q329805",
+      "article": "All About My Mother",
+      "pageId": 61664,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q332415",
+      "article": "Absolute Giganten",
+      "pageId": 11936738,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q3429529",
+      "article": "Anantha Poongatre",
+      "pageId": 9734319,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q344208",
+      "article": "Active Stealth",
+      "pageId": 54162276,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q3497583",
+      "article": "All My Loved Ones",
+      "pageId": 19032256,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q3603706",
+      "article": "Abilene (film)",
+      "pageId": 63907841,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q3614537",
+      "article": "Amore a prima vista",
+      "pageId": 80825700,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q36492633",
+      "article": "American Hollow",
+      "pageId": 54881382,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q3985630",
+      "article": "The All New Adventures of Laurel & Hardy in For Love or Mummy",
+      "pageId": 53783574,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4000808",
+      "article": "All the Moron's Men",
+      "pageId": 43197068,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4006754",
+      "article": "Adolescence of Utena",
+      "pageId": 43658871,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q40071",
+      "article": "200 Cigarettes",
+      "pageId": 677920,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4032645",
+      "article": "8 ½ $",
+      "pageId": 53832399,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4201279",
+      "article": "Alien Cargo",
+      "pageId": 20927886,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4369066",
+      "article": "The Admirer",
+      "pageId": 56189319,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4630542",
+      "article": "20 Dates",
+      "pageId": 20110420,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4633433",
+      "article": "2by4",
+      "pageId": 2364320,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4634479",
+      "article": "30 Days (1999 film)",
+      "pageId": 28790520,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4647409",
+      "article": "A.T.F.",
+      "pageId": 2793604,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4652124",
+      "article": "A. K. 47 (1999 film)",
+      "pageId": 27309237,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4661023",
+      "article": "Aa Ab Laut Chalen",
+      "pageId": 9022669,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4661051",
+      "article": "Aaag Hi Aag",
+      "pageId": 14853134,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4661268",
+      "article": "Aai Thor Tujhe Upkar",
+      "pageId": 38093107,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4661921",
+      "article": "Aaron Cohen's Debt",
+      "pageId": 12556841,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4662666",
+      "article": "Aarzoo",
+      "pageId": 6717398,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4662683",
+      "article": "Aasaiyil Oru Kaditham",
+      "pageId": 25156916,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4669781",
+      "article": "Absolute Hangover",
+      "pageId": 28353221,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4686909",
+      "article": "Adwa (film)",
+      "pageId": 24172757,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4693263",
+      "article": "Agnisakshi (1999 film)",
+      "pageId": 31868973,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4704895",
+      "article": "Al Tudi Tuhak",
+      "pageId": 7208482,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4724803",
+      "article": "Ali G, Innit",
+      "pageId": 13432810,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4726534",
+      "article": "Aliens in the Wild, Wild West",
+      "pageId": 8939529,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4730144",
+      "article": "All the King's Men (1999 film)",
+      "pageId": 11117698,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4732157",
+      "article": "Alles Bob!",
+      "pageId": 18545466,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4733580",
+      "article": "Alma mía",
+      "pageId": 8893302,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4740305",
+      "article": "Amarkkalam",
+      "pageId": 3415524,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4744164",
+      "article": "American Intellectuals",
+      "pageId": 34887360,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4744682",
+      "article": "American Pimp",
+      "pageId": 1838082,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4744806",
+      "article": "American Reel",
+      "pageId": 21889241,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4745344",
+      "article": "American Virgin (1999 film)",
+      "pageId": 13529547,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4751682",
+      "article": "Anarchy in Japansuke",
+      "pageId": 23694127,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4751711",
+      "article": "Anari No.1",
+      "pageId": 28067339,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4752520",
+      "article": "Anbulla Kadhalukku",
+      "pageId": 36046439,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4762017",
+      "article": "Angel's Dance",
+      "pageId": 5165272,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4763124",
+      "article": "Angene Oru Avadhikkalathu",
+      "pageId": 31153563,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q4764805",
+      "article": "Animal Farm (1999 film)",
+      "pageId": 8469182,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q563743",
+      "article": "Anna and the King",
+      "pageId": 473253,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q646429",
+      "article": "The 4th Floor (1999 film)",
+      "pageId": 8966172,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q65317746",
+      "article": "Ananta Bhalobasha",
+      "pageId": 73873209,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q65425190",
+      "article": "ABCD (1999 film)",
+      "pageId": 84871691,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q660237",
+      "article": "Alice in Wonderland (1999 film)",
+      "pageId": 2828905,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q700044",
+      "article": "3000 Leagues in Search of Mother",
+      "pageId": 3077282,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q735716",
+      "article": "The Adventures of Elmo in Grouchland",
+      "pageId": 217784,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q747685",
+      "article": "8½ Women",
+      "pageId": 2533907,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q748030",
+      "article": "The 13th Warrior",
+      "pageId": 89818,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q7711838",
+      "article": "The 24 Hour Woman",
+      "pageId": 25772548,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q7713282",
+      "article": "The Amateur (1999 film)",
+      "pageId": 8956466,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q8076788",
+      "article": "Ángel, la diva y yo",
+      "pageId": 8938448,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q893924",
+      "article": "Absence of the Good",
+      "pageId": 45417358,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    },
+    {
+      "qid": "Q918603",
+      "article": "Alone (1999 film)",
+      "pageId": 4094443,
+      "expectedYear": 1999,
+      "status": "category_candidate"
+    }
+  ],
+  "retrievedAt": "2026-12-11T01:44:52.264775+00:00"
+}

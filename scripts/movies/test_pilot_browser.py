@@ -105,8 +105,24 @@ def main():
                     page.keyboard.press("Escape")
                     page.locator("#soundFrame iframe").wait_for(state="detached")
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                for y,title,video in [
+                    ("2014","Interestelar","2LqzF5WauAw"),
+                    ("2022","Top Gun: Maverick","g4U4BQW9OEk"),
+                    ("2022","Avatar: O Caminho da Água","d9MyW72ELq0"),
+                    ("2022","Tudo em Todo o Lugar ao Mesmo Tempo","wxN1T1uxQ2g"),
+                ]:
+                    page.locator("#yearSelect").select_option(y)
+                    trigger=page.get_by_role("button",name="Ver trailer de "+title,exact=True)
+                    trigger.click()
+                    assert page.locator("#mediaKind").inner_text()=="TRAILER OFICIAL"
+                    assert page.locator("#soundFrame iframe").count()==1
+                    assert page.locator("#soundFrame iframe").get_attribute("src")=="https://www.youtube-nocookie.com/embed/"+video
+                    page.keyboard.press("Escape")
+                    page.locator("#soundFrame iframe").wait_for(state="detached")
+                    assert trigger.evaluate("e=>e===document.activeElement")
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert not errs,errs
-                results.append({"viewport":f"{width}x{height}","yearsTested":len(years),"historicalPosters":3,"posterFallback":True,"cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"newSoundtracks":3,"genreArt":True,"pageErrors":errs})
+                results.append({"viewport":f"{width}x{height}","yearsTested":len(years),"trailersTested":4,"historicalPosters":3,"posterFallback":True,"cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"newSoundtracks":3,"genreArt":True,"pageErrors":errs})
                 page.close()
             browser.close()
     finally: server.shutdown()

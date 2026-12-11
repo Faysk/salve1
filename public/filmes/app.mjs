@@ -51,12 +51,20 @@ const tracks={
  'film-1994-lion-king':{title:'Circle of Life',artist:'Carmen Twillie · Lebo M.',id:'XuQoLC3iDj4'},
  'film-2010-inception':{title:'Time (ao vivo)',artist:'Hans Zimmer · The Disruptive Collective',id:'qLMRTPr2gSo'}
 };
+const trailers={
+ 'film-2014-interstellar':{title:'Interestelar — trailer original',artist:'Interstellar Movie / Paramount Movies',id:'2LqzF5WauAw'},
+ 'film-2022-top-gun':{title:'Top Gun: Maverick — trailer oficial',artist:'Paramount Pictures',id:'g4U4BQW9OEk'},
+ 'film-2022-avatar-water':{title:'Avatar: O Caminho da Água — trailer oficial',artist:'Avatar / 20th Century Studios',id:'d9MyW72ELq0'},
+ 'film-2022-everything':{title:'Tudo em Todo o Lugar ao Mesmo Tempo — trailer oficial',artist:'A24',id:'wxN1T1uxQ2g'}
+};
 const decades=[...new Set(years.map(y=>String(Math.floor(+y/10)*10)))];
 let soundTrigger=null;
 function genreStyle(genre){const g=genre.toLowerCase();return g.includes('ficção')?'scifi':g.includes('terror')||g.includes('suspense')?'thriller':g.includes('animação')?'animation':g.includes('faroeste')?'western':g.includes('musical')||g.includes('música')?'music':g.includes('guerra')?'war':g.includes('ação')||g.includes('aventura')?'action':g.includes('fantasia')?'fantasy':g.includes('comédia')?'comedy':'drama'}
-function openSound(f,trigger){
- const track=tracks[f.id];if(!track||!/^[-_A-Za-z0-9]{11}$/.test(track.id))return;
+function openSound(f,trigger,kind='sound'){
+ const track=(kind==='trailer'?trailers:tracks)[f.id];if(!track||!/^[-_A-Za-z0-9]{11}$/.test(track.id))return;
  soundTrigger=trigger;
+ $('mediaKind').textContent=kind==='trailer'?'TRAILER OFICIAL':'TRILHA SONORA';
+ $('closeSound').setAttribute('aria-label',kind==='trailer'?'Fechar trailer':'Fechar trilha');
  $('trackTitle').textContent=track.title;$('trackArtist').textContent=f.title+' · '+track.artist;
  $('trackSource').href='https://www.youtube.com/watch?v='+track.id;
  const frame=el('iframe');frame.title='Player oficial: '+track.title;frame.src='https://www.youtube-nocookie.com/embed/'+track.id;
@@ -77,7 +85,9 @@ function renderRail(){
  $('eraLabel').textContent=decade+'s · '+era[0];$('eraCaption').textContent=era[1];
  $('yearCount').textContent=catalog[year].films.length+' filmes no acervo · '+round(catalog,year,state).length+' nesta sessão';
  const soundtrackCount=catalog[year].films.filter(f=>tracks[f.id]).length;
+ const trailerCount=catalog[year].films.filter(f=>trailers[f.id]).length;
  $('soundCount').textContent=soundtrackCount===1?'1 trilha no acervo deste ano':soundtrackCount+' trilhas no acervo deste ano';
+ if(trailerCount)$('soundCount').textContent+=' · '+trailerCount+(trailerCount===1?' trailer':' trailers');
 }
 
 function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));storageOK=true}catch{storageOK=false}}
@@ -107,7 +117,7 @@ function render(){
   const actions=el('div');actions.className='card-actions';
   const b=el('button',f.id===chosen?.id?'✓ Salvo':'Salvar');b.type='button';b.setAttribute('aria-label','Salvar '+f.title);b.setAttribute('aria-pressed',String(f.id===chosen?.id));
   b.addEventListener('click',()=>{select(catalog,year,f.id,state);persist();render();const buttons=[...$('films').querySelectorAll('button')];buttons.find(x=>x.getAttribute('aria-label')==='Salvar '+f.title)?.focus()});
-  actions.append(b);if(tracks[f.id]){const sound=el('button','♫ Trilha');sound.type='button';sound.className='sound-button';sound.setAttribute('aria-label','Ouvir trilha de '+f.title);sound.title='Ouvir trilha sonora';sound.onclick=()=>openSound(f,sound);actions.append(sound)}info.append(actions);card.append(art,info);$('films').append(card)
+  actions.append(b);if(tracks[f.id]){const sound=el('button','♫ Trilha');sound.type='button';sound.className='sound-button';sound.setAttribute('aria-label','Ouvir trilha de '+f.title);sound.title='Ouvir trilha sonora';sound.onclick=()=>openSound(f,sound);actions.append(sound)}if(trailers[f.id]){const trailer=el('button','▶ Trailer');trailer.type='button';trailer.className='trailer-button';trailer.setAttribute('aria-label','Ver trailer de '+f.title);trailer.onclick=()=>openSound(f,trailer,'trailer');actions.append(trailer)}info.append(actions);card.append(art,info);$('films').append(card)
  });
  $('sources').replaceChildren(...catalog[year].sources.map(url=>{const li=el('li'),a=el('a',new URL(url).hostname);a.href=url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);return li}));
 }
