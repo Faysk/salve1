@@ -16,6 +16,17 @@
   const shareButton=root.querySelector('#collection-share'),exportButton=root.querySelector('#collection-export'),exportStatus=root.querySelector('#collection-export-status');
  const dialog=root.querySelector('#collection-share-dialog'),shareText=root.querySelector('#collection-share-text'),copy=root.querySelector('#collection-copy'),shareStatus=root.querySelector('#collection-share-status');
  const snapshot=()=>categories.map(c=>({c,rows:picks(c)}));
+ const posterButton=root.querySelector('#collection-poster'),posterDialog=root.querySelector('#collection-poster-dialog'),posterFormat=root.querySelector('#collection-poster-format'),posterPreview=root.querySelector('#collection-poster-preview'),posterStatus=root.querySelector('#collection-poster-status'),posterSave=root.querySelector('#collection-poster-save');
+ let posterTicket=0,posterData=null,posterCanvas=null;
+ async function renderPoster(){const ticket=++posterTicket;posterCanvas=null;posterSave.disabled=true;posterPreview.replaceChildren();posterStatus.textContent='Preparando cartão…';const format=posterFormat.value;
+  try{const selected=posterData;const [{makeCollectionPoster},groups]=await Promise.all([import('/home/collection-poster.mjs?v=16'),Promise.all(selected.map(async({c,rows})=>{const last=rows.slice(-1);let feature=null;if(last.length){try{const names=await resolve(c,last);const [year]=last[0];feature={year,title:names.get(year)?.title||'Título indisponível'}}catch{feature={year:last[0][0],title:'Título indisponível'}}}return {id:c.id,name:c.name,count:rows.length,capacity:c.years.length,feature}}))]);if(ticket!==posterTicket||!posterDialog.open)return;
+   const canvas=await makeCollectionPoster(groups,format);if(ticket!==posterTicket||!posterDialog.open)return;posterCanvas=canvas;canvas.setAttribute('role','img');canvas.setAttribute('aria-label','Minha coleção: '+groups.map(g=>g.name+' '+g.count+' de '+g.capacity+(g.feature?', '+g.feature.year+' '+g.feature.title:'')).join('; '));posterPreview.append(canvas);posterStatus.textContent='Cartão pronto · '+canvas.width+' × '+canvas.height+' px';posterSave.disabled=false;
+  }catch{if(ticket===posterTicket&&posterDialog.open)posterStatus.textContent='Não foi possível gerar o cartão. Feche e tente novamente.'}
+ }
+ posterButton.addEventListener('click',()=>{posterData=snapshot();if(!posterData.some(g=>g.rows.length))return;posterDialog.showModal();renderPoster()});
+ posterFormat.addEventListener('change',()=>{if(posterDialog.open)renderPoster()});
+ posterDialog.addEventListener('close',()=>{posterTicket++;posterData=posterCanvas=null;posterPreview.replaceChildren();posterButton.focus()});
+ posterSave.addEventListener('click',()=>{const canvas=posterCanvas,ticket=posterTicket,format=posterFormat.value;if(!canvas)return;posterSave.disabled=true;canvas.toBlob(blob=>{if(ticket!==posterTicket||!posterDialog.open)return;if(!blob){posterStatus.textContent='Não foi possível salvar. Tente novamente.';posterSave.disabled=false;return}const url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='salve1-colecao-'+format+'.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);posterStatus.textContent='PNG gerado.';posterSave.disabled=false},'image/png')});
  let shareGeneration=0;
  exportButton.addEventListener('click',()=>{
   const selected=snapshot();if(!selected.some(x=>x.rows.length))return;
@@ -56,7 +67,7 @@
     detail.addEventListener('toggle',load);if(filtered){detail.open=true;load()}
    }else if(filtered)section.append(el('p','Nenhuma escolha neste filtro.','collection-empty'));
    section.append(link);groups.append(section)
-  }total.textContent=n+' de '+max+' escolhas possíveis';percent.textContent=fmt(100*n/max);started.textContent=active+' de '+categories.length+' universos iniciados';filterStatus.textContent=filtered?shown+' '+(shown===1?'escolha encontrada':'escolhas encontradas'):'';reset.hidden=!filtered;shareButton.disabled=exportButton.disabled=!n;
+  }total.textContent=n+' de '+max+' escolhas possíveis';percent.textContent=fmt(100*n/max);started.textContent=active+' de '+categories.length+' universos iniciados';filterStatus.textContent=filtered?shown+' '+(shown===1?'escolha encontrada':'escolhas encontradas'):'';reset.hidden=!filtered;posterButton.disabled=shareButton.disabled=exportButton.disabled=!n;
   const anime=picks(categories[2]).length;document.getElementById('anime-progress').textContent=anime?anime+' de '+categories[2].years.length+' anos salvos':categories[2].years.length+' anos na prévia';const meter=document.getElementById('anime-meter');meter.hidden=!anime;meter.firstElementChild.style.width=(100*anime/categories[2].years.length)+'%';
  }
  categoryFilter.addEventListener('change',render);decadeFilter.addEventListener('change',render);reset.addEventListener('click',()=>{categoryFilter.value='all';decadeFilter.value='all';render();categoryFilter.focus()});
