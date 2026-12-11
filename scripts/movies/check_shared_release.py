@@ -32,7 +32,7 @@ def check(stage):
     if (public/"filmes/catalog.mjs").is_file():
         try:
             years=module_years(public/"filmes/catalog.mjs")
-            if years<12:errors.append("Film catalogue coverage below released baseline")
+            if years<14:errors.append("Film catalogue coverage below released baseline")
         except Exception as e:errors.append(str(e))
     return {"ok":not errors,"years":years,"errors":errors}
 
