@@ -1,0 +1,1122 @@
+{
+  "retrieval": "2026-12-11",
+  "status": "review_only",
+  "source": "Wikidata",
+  "count": 48,
+  "previousCount": 188,
+  "responseSHA256": [
+    "7289b78372d0368311a9e6bb3f501f143047663abb5053f8def28645b2f3f637",
+    "843950384310fefa57969425273468596fdfd1587f61c69132ba3acca7f916ac",
+    "6b0d7fce81cc7f69c2461a0e33bca0fb36f0052ffdb269a4992ab9ad2627f19a",
+    "0b081760069379d514cee8388ad4eb8c5753eacaf734a065cf6655863ae5e53a",
+    "b3c27e94a753aa2dc34afb48fef06ad20a1d01b278f749bca14a428f2ccf1f72"
+  ],
+  "records": [
+    {
+      "localId": "film-1960-apartment",
+      "expectedYear": 1960,
+      "article": "The Apartment",
+      "site": "enwiki",
+      "qid": "Q270510",
+      "revision": 2579046755,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960,
+        1961
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0053604"
+      ],
+      "tmdbIds": [
+        "284"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1960-breathless",
+      "expectedYear": 1960,
+      "article": "Breathless (1960 film)",
+      "site": "enwiki",
+      "qid": "Q86427",
+      "revision": 2576426734,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0053472"
+      ],
+      "tmdbIds": [
+        "269"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1960-dolce-vita",
+      "expectedYear": 1960,
+      "article": "La Dolce Vita",
+      "site": "enwiki",
+      "qid": "Q18407",
+      "revision": 2576426294,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960,
+        1961
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0053779"
+      ],
+      "tmdbIds": [
+        "439"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1960-exodus",
+      "expectedYear": 1960,
+      "article": "Exodus (1960 film)",
+      "site": "enwiki",
+      "qid": "Q1355901",
+      "revision": 2579043563,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0053804"
+      ],
+      "tmdbIds": [
+        "1941"
+      ],
+      "posterCandidates": [
+        "Exodus poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1960-eyes-without-face",
+      "expectedYear": 1960,
+      "article": "Eyes Without a Face (film)",
+      "site": "enwiki",
+      "qid": "Q760244",
+      "revision": 2564731706,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960,
+        1962
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0053459"
+      ],
+      "tmdbIds": [
+        "31417"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1960-l-avventura",
+      "expectedYear": 1960,
+      "article": "L'Avventura",
+      "site": "enwiki",
+      "qid": "Q514531",
+      "revision": 2576837951,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960,
+        1961
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0053619"
+      ],
+      "tmdbIds": [
+        "5165"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1960-magnificent-seven",
+      "expectedYear": 1960,
+      "article": "The Magnificent Seven",
+      "site": "enwiki",
+      "qid": "Q19069",
+      "revision": 2579045689,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960,
+        1961
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0054047"
+      ],
+      "tmdbIds": [
+        "966"
+      ],
+      "posterCandidates": [
+        "The Magnificent Seven (1960 poster).jpg",
+        "The Magnificent Seven (1960 limited ed Saul Bass poster).jpg"
+      ]
+    },
+    {
+      "localId": "film-1960-peeping-tom",
+      "expectedYear": 1960,
+      "article": "Peeping Tom (1960 film)",
+      "site": "enwiki",
+      "qid": "Q478395",
+      "revision": 2576432518,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960,
+        1961
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0054167"
+      ],
+      "tmdbIds": [
+        "11167"
+      ],
+      "posterCandidates": [
+        "Peeping Tom (1960) - US Poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1960-psycho",
+      "expectedYear": 1960,
+      "article": "Psycho (1960 film)",
+      "site": "enwiki",
+      "qid": "Q163038",
+      "revision": 2579044144,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0054215"
+      ],
+      "tmdbIds": [
+        "539"
+      ],
+      "posterCandidates": [
+        "Psycho (1960) theatrical poster (retouched).jpg"
+      ]
+    },
+    {
+      "localId": "film-1960-spartacus",
+      "expectedYear": 1960,
+      "article": "Spartacus (film)",
+      "site": "enwiki",
+      "qid": "Q108297",
+      "revision": 2579041540,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960,
+        1962
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0054331"
+      ],
+      "tmdbIds": [
+        "967"
+      ],
+      "posterCandidates": [
+        "Spartacus - 1960 - poster.png"
+      ]
+    },
+    {
+      "localId": "film-1960-swiss-family",
+      "expectedYear": 1960,
+      "article": "Swiss Family Robinson (1960 film)",
+      "site": "enwiki",
+      "qid": "Q1367163",
+      "revision": 2579043585,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960,
+        1965
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0054357"
+      ],
+      "tmdbIds": [
+        "18444"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1960-time-machine",
+      "expectedYear": 1960,
+      "article": "The Time Machine (1960 film)",
+      "site": "enwiki",
+      "qid": "Q1217787",
+      "revision": 2579042721,
+      "status": "candidate_review",
+      "releaseYears": [
+        1960
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0054387"
+      ],
+      "tmdbIds": [
+        "2134"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-barry-lyndon",
+      "expectedYear": 1975,
+      "article": "Barry Lyndon",
+      "site": "enwiki",
+      "qid": "Q471716",
+      "revision": 2579072506,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975,
+        1976,
+        1977
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0072684"
+      ],
+      "tmdbIds": [
+        "3175"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-cuckoo",
+      "expectedYear": 1975,
+      "article": "One Flew Over the Cuckoo's Nest (film)",
+      "site": "enwiki",
+      "qid": "Q171669",
+      "revision": 2579066642,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975,
+        1976
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0073486"
+      ],
+      "tmdbIds": [
+        "510"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-dog-day",
+      "expectedYear": 1975,
+      "article": "Dog Day Afternoon",
+      "site": "enwiki",
+      "qid": "Q458656",
+      "revision": 2579072036,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975,
+        1976
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0072890"
+      ],
+      "tmdbIds": [
+        "968"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-holy-grail",
+      "expectedYear": 1975,
+      "article": "Monty Python and the Holy Grail",
+      "site": "enwiki",
+      "qid": "Q25043",
+      "revision": 2579630825,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975,
+        1976
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0071853"
+      ],
+      "tmdbIds": [
+        "762"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-jaws",
+      "expectedYear": 1975,
+      "article": "Jaws (film)",
+      "site": "enwiki",
+      "qid": "Q189505",
+      "revision": 2579067687,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975,
+        1976
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0073195"
+      ],
+      "tmdbIds": [
+        "578"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-man-who-king",
+      "expectedYear": 1975,
+      "article": "The Man Who Would Be King (film)",
+      "site": "enwiki",
+      "qid": "Q1042931",
+      "revision": 2579062792,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975,
+        1976,
+        1977
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0073341"
+      ],
+      "tmdbIds": [
+        "983"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-mirror",
+      "expectedYear": 1975,
+      "article": "Mirror (1975 film)",
+      "site": "enwiki",
+      "qid": "Q838149",
+      "revision": 2570466130,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0072443"
+      ],
+      "tmdbIds": [
+        "1396"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-nashville",
+      "expectedYear": 1975,
+      "article": "Nashville (film)",
+      "site": "enwiki",
+      "qid": "Q1424258",
+      "revision": 2579065597,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975,
+        1976,
+        1978
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0073440"
+      ],
+      "tmdbIds": [
+        "3121"
+      ],
+      "posterCandidates": [
+        "Nashville (1975) - One Sheet Poster.jpg"
+      ]
+    },
+    {
+      "localId": "film-1975-picnic",
+      "expectedYear": 1975,
+      "article": "Picnic at Hanging Rock (film)",
+      "site": "enwiki",
+      "qid": "Q1421747",
+      "revision": 2576443621,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975,
+        1976
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0073540"
+      ],
+      "tmdbIds": [
+        "11020"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-rocky-horror",
+      "expectedYear": 1975,
+      "article": "The Rocky Horror Picture Show",
+      "site": "enwiki",
+      "qid": "Q751921",
+      "revision": 2579076431,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975,
+        1977
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0073629"
+      ],
+      "tmdbIds": [
+        "36685"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-stepford",
+      "expectedYear": 1975,
+      "article": "The Stepford Wives (1975 film)",
+      "site": "enwiki",
+      "qid": "Q764639",
+      "revision": 2579076548,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0073747"
+      ],
+      "tmdbIds": [
+        "12223"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-1975-three-days",
+      "expectedYear": 1975,
+      "article": "Three Days of the Condor",
+      "site": "enwiki",
+      "qid": "Q458033",
+      "revision": 2579072028,
+      "status": "candidate_review",
+      "releaseYears": [
+        1975
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0073802"
+      ],
+      "tmdbIds": [
+        "11963"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-amelie",
+      "expectedYear": 2001,
+      "article": "Amélie",
+      "site": "enwiki",
+      "qid": "Q484048",
+      "revision": 2570980142,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001,
+        2002
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0211915"
+      ],
+      "tmdbIds": [
+        "194"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-beautiful-mind",
+      "expectedYear": 2001,
+      "article": "A Beautiful Mind",
+      "site": "enwiki",
+      "qid": "Q164103",
+      "revision": 2578697186,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0268978"
+      ],
+      "tmdbIds": [
+        "453"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-behind-sun",
+      "expectedYear": 2001,
+      "article": "Behind the Sun (film)",
+      "site": "enwiki",
+      "qid": "Q688570",
+      "revision": 2578059630,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001,
+        2002
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0291003"
+      ],
+      "tmdbIds": [
+        "36093"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-fast-furious",
+      "expectedYear": 2001,
+      "article": "The Fast and the Furious (2001 film)",
+      "site": "enwiki",
+      "qid": "Q155476",
+      "revision": 2578696721,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0232500"
+      ],
+      "tmdbIds": [
+        "9799"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-fellowship",
+      "expectedYear": 2001,
+      "article": "The Lord of the Rings: The Fellowship of the Ring",
+      "site": "enwiki",
+      "qid": "Q127367",
+      "revision": 2578695083,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001,
+        2002
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0120737"
+      ],
+      "tmdbIds": [
+        "120"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-harry-potter",
+      "expectedYear": 2001,
+      "article": "Harry Potter and the Philosopher's Stone (film)",
+      "site": "enwiki",
+      "qid": "Q102438",
+      "revision": 2578627318,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001,
+        2002,
+        2018
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0241527"
+      ],
+      "tmdbIds": [
+        "671"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-monsters",
+      "expectedYear": 2001,
+      "article": "Monsters, Inc.",
+      "site": "enwiki",
+      "qid": "Q187726",
+      "revision": 2577274595,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001,
+        2002
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0198781"
+      ],
+      "tmdbIds": [
+        "585"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-moulin-rouge",
+      "expectedYear": 2001,
+      "article": "Moulin Rouge!",
+      "site": "enwiki",
+      "qid": "Q193573",
+      "revision": 2578699351,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0203009"
+      ],
+      "tmdbIds": [
+        "824"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-ocean-eleven",
+      "expectedYear": 2001,
+      "article": "Ocean's Eleven",
+      "site": "enwiki",
+      "qid": "Q205447",
+      "revision": 2578699404,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001,
+        2002
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0240772"
+      ],
+      "tmdbIds": [
+        "161"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-pearl-harbor",
+      "expectedYear": 2001,
+      "article": "Pearl Harbor (film)",
+      "site": "enwiki",
+      "qid": "Q194413",
+      "revision": 2578698862,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0213149"
+      ],
+      "tmdbIds": [
+        "676"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-shrek",
+      "expectedYear": 2001,
+      "article": "Shrek",
+      "site": "enwiki",
+      "qid": "Q483815",
+      "revision": 2576836998,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt0126029"
+      ],
+      "tmdbIds": [
+        "808"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2001-spirited-away",
+      "expectedYear": 2001,
+      "article": "Spirited Away",
+      "site": "enwiki",
+      "qid": "Q155653",
+      "revision": 2576837016,
+      "status": "candidate_review",
+      "releaseYears": [
+        2001,
+        2002,
+        2003,
+        2024
+      ],
+      "classIds": [
+        "Q20650540"
+      ],
+      "imdbIds": [
+        "tt0245429"
+      ],
+      "tmdbIds": [
+        "129"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-big-hero",
+      "expectedYear": 2014,
+      "article": "Big Hero 6 (film)",
+      "site": "enwiki",
+      "qid": "Q13091172",
+      "revision": 2578302302,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014,
+        2015
+      ],
+      "classIds": [
+        "Q202866"
+      ],
+      "imdbIds": [
+        "tt2245084"
+      ],
+      "tmdbIds": [
+        "177572"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-birdman",
+      "expectedYear": 2014,
+      "article": "Birdman (film)",
+      "site": "enwiki",
+      "qid": "Q13255497",
+      "revision": 2578662605,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014,
+        2015
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt2562232"
+      ],
+      "tmdbIds": [
+        "194662"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-boyhood",
+      "expectedYear": 2014,
+      "article": "Boyhood (2014 film)",
+      "site": "enwiki",
+      "qid": "Q4103201",
+      "revision": 2580475042,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1065073"
+      ],
+      "tmdbIds": [
+        "85350"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-edge-tomorrow",
+      "expectedYear": 2014,
+      "article": "Edge of Tomorrow",
+      "site": "enwiki",
+      "qid": "Q1187607",
+      "revision": 2563876676,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1631867"
+      ],
+      "tmdbIds": [
+        "137113"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-gone-girl",
+      "expectedYear": 2014,
+      "article": "Gone Girl (film)",
+      "site": "enwiki",
+      "qid": "Q14920425",
+      "revision": 2576042272,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt2267998"
+      ],
+      "tmdbIds": [
+        "210577"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-grand-budapest",
+      "expectedYear": 2014,
+      "article": "The Grand Budapest Hotel",
+      "site": "enwiki",
+      "qid": "Q3521099",
+      "revision": 2578680244,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt2278388"
+      ],
+      "tmdbIds": [
+        "120467"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-guardians",
+      "expectedYear": 2014,
+      "article": "Guardians of the Galaxy (film)",
+      "site": "enwiki",
+      "qid": "Q5887360",
+      "revision": 2578685271,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt2015381"
+      ],
+      "tmdbIds": [
+        "118340"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-imitation-game",
+      "expectedYear": 2014,
+      "article": "The Imitation Game",
+      "site": "enwiki",
+      "qid": "Q14918344",
+      "revision": 2578664415,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014,
+        2015
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt2084970"
+      ],
+      "tmdbIds": [
+        "205596"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-interstellar",
+      "expectedYear": 2014,
+      "article": "Interstellar (film)",
+      "site": "enwiki",
+      "qid": "Q13417189",
+      "revision": 2578662622,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014,
+        2025
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt0816692"
+      ],
+      "tmdbIds": [
+        "157336"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-john-wick",
+      "expectedYear": 2014,
+      "article": "John Wick (film)",
+      "site": "enwiki",
+      "qid": "Q15732802",
+      "revision": 2578664753,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014,
+        2015
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt2911666"
+      ],
+      "tmdbIds": [
+        "245891"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-today-alone",
+      "expectedYear": 2014,
+      "article": "The Way He Looks",
+      "site": "enwiki",
+      "qid": "Q15485665",
+      "revision": 2578060053,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014,
+        2015
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt1702014"
+      ],
+      "tmdbIds": [
+        "237791"
+      ],
+      "posterCandidates": []
+    },
+    {
+      "localId": "film-2014-whiplash",
+      "expectedYear": 2014,
+      "article": "Whiplash (2014 film)",
+      "site": "enwiki",
+      "qid": "Q15648198",
+      "revision": 2578664369,
+      "status": "candidate_review",
+      "releaseYears": [
+        2014,
+        2015
+      ],
+      "classIds": [
+        "Q11424"
+      ],
+      "imdbIds": [
+        "tt2582802"
+      ],
+      "tmdbIds": [
+        "244786"
+      ],
+      "posterCandidates": []
+    }
+  ]
+}
