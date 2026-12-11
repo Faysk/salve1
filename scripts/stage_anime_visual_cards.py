@@ -8,7 +8,7 @@ ASSETS=('editorial-art.mjs','app.js','style.css')
 def stage(baseline,out):
  assert not out.exists() and baseline.is_dir()
  portal=validate(baseline);live_matches(baseline)
- assert portal['version']=='home-24-anime-classic-density',portal['version']
+ assert portal['version']=='home-25-cinematic-finish',portal['version']
  old=baseline/'public'
  shutil.copytree(baseline,out,ignore=shutil.ignore_patterns('.wrangler'))
  p=out/'public'
@@ -26,7 +26,7 @@ def stage(baseline,out):
  for name in ASSETS:shutil.copyfile(ROOT/'public/animes'/name,p/'animes'/name)
  changed={'animes/'+n for n in ('index.html',*ASSETS)}
  for name in changed:portal['files'][name]=digest((p/name).read_bytes())
- portal['version']='home-25-anime-visual-cards';write(p/'portal-release.json',portal)
+ portal['version']='home-26-anime-visual-cards';write(p/'portal-release.json',portal)
  validate(out);check_delta(files(baseline),files(out),['public/'+n for n in changed|{'portal-release.json'}])
  print('PASS visual-only overlay; original catalog and other routes preserved',flush=True)
 if __name__=='__main__':
