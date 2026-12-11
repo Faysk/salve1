@@ -43,7 +43,7 @@ try:
    assert before==page.evaluate('keys=>keys.map(k=>localStorage.getItem(k))',keys)
    page.locator('#theme').click();assert page.locator('html').get_attribute('data-theme')=='light'
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
-   page.locator('a.anime').click();page.wait_for_url('**/animes/');page.locator('#year').select_option('2002');page.locator('.card').first.click()
+   page.locator('a.anime').click();page.wait_for_url('**/animes/');page.locator('#year').select_option('2002');page.locator('.card .save').first.click()
    page.goto(base+'/');assert page.locator('#anime-progress').inner_text()=='3 de 35 anos salvos'
    assert page.locator('#universal-total').inner_text()=='5 de 167 escolhas possíveis'
    assert page.evaluate('keys=>keys.slice(0,2).map(k=>localStorage.getItem(k))',keys)==before[:2]

@@ -23,13 +23,28 @@ try:
    assert page.locator('#universal-total').inner_text()=='4 de 167 escolhas possíveis'
    page.locator('a.anime').click();page.wait_for_url('**/animes/')
    page.wait_for_selector('.card');assert page.locator('#year option').count()==35
-   assert page.locator('[data-id="dragon-ball-1986"]').get_attribute('aria-pressed')=='true'
+   assert page.locator('[data-id="dragon-ball-1986"] .save').get_attribute('aria-pressed')=='true'
    assert page.locator('#count').inner_text()=='2 / 35'
    assert page.locator('#catalog-summary').inner_text()=='89 obras · 35 anos · edição editorial'
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
    page.locator('#year').select_option('2023');assert page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').count()==1
-   page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').click();assert page.locator('#count').inner_text()=='3 / 35'
-   page.reload();page.locator('#year').select_option('2023');assert page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').get_attribute('aria-pressed')=='true'
+   page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').locator('.save').click();assert page.locator('#count').inner_text()=='3 / 35'
+   page.reload();page.locator('#year').select_option('2023');assert page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').locator('.save').get_attribute('aria-pressed')=='true'
+   assert page.locator('iframe').count()==0
+   page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').locator('.listen').click()
+   assert page.locator('#player-dialog').is_visible()
+   assert page.locator('#player-slot iframe').count()==1
+   assert 'OIBODIPC_8Y' in page.locator('#player-slot iframe').get_attribute('src')
+   page.locator('[data-close="player-dialog"]').click()
+   page.wait_for_function("document.querySelectorAll('#player-slot iframe').length===0")
+   for y,era in [('1963','1960'),('1980','1980'),('1992','1990'),('2002','2000'),('2013','2010'),('2023','2020')]:
+    page.locator('#year').select_option(y)
+    assert page.locator('html').get_attribute('data-era')==era
+    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(w,y)
+   page.locator('#year').select_option('1986')
+   page.locator('.official-still').first.wait_for()
+   page.wait_for_function("document.querySelector('.official-still').naturalWidth>0")
+   assert page.locator('.image-credit').count()==1
    page.locator('#year').select_option('2002')
    assert page.locator('.card').count()==10
    before=set(page.locator('.card').evaluate_all("(nodes)=>nodes.map(n=>n.dataset.id)"))
