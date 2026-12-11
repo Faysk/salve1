@@ -39,10 +39,10 @@ def apply(p):
   else:
    marker='<div class="collection-actions">';assert marker in s
    s=s.replace(marker,marker+'<a class="battle-entry" href="/battle/">Batalha Final &#8599;</a>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/battle/entry.css?v=1"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/battle/entry.css?v=2"></head>',1)
   write(path,s)
  gp=p/'games/release.json';g=json.loads(gp.read_bytes());g['files']['index.html']=sha(p/'games/index.html');write(gp,json.dumps(g,indent=2)+'\n')
- pp=p/'portal-release.json';m=json.loads(pp.read_bytes());m['version']='home-9-battle'
+ pp=p/'portal-release.json';m=json.loads(pp.read_bytes());m['version']='home-11-battle-collection' if m['version']=='home-10-collection' else 'home-9-battle'
  for name in pages+['games/release.json']+[f.relative_to(p).as_posix() for f in (p/'battle').iterdir() if f.is_file()]:m['files'][name]=sha(p/name)
  write(pp,json.dumps(m,indent=2)+'\n')
  print('PASS battle integration in combined portal',flush=True)

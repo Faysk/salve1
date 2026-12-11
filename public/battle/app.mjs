@@ -4,7 +4,7 @@ const $=id=>document.getElementById(id);
 const requested=new URLSearchParams(location.search).get('edition');
 const games=requested==='games',anime=requested==='anime';
 const edition=games?'games':anime?'anime':'music',sourceKey=games?'salve1:games:v1':anime?'salve1:animes:preview:v1':'salve1:v2',battleKey='salve1:battle:v1:'+edition;
-$('edition').textContent=games?'GAMES':anime?'ANIMES':'M\u00daSICAS';$('back').href=games?'/games/':anime?'/animes/':'/musicas/';
+$('edition').textContent=games?'GAMES':anime?'ANIMES':'M\u00daSICAS';$('back').href=games?'/games/':anime?'/animes/':'/musicas/';document.querySelector('.salve-edition-nav a[href="'+(games?'/battle/?edition=games':anime?'/battle/?edition=anime':'/battle/')+'"]').setAttribute('aria-current','page');
 let state=null,available=[],records=new Map(),playing=null;
 const el=(tag,text='',cls='')=>{const x=document.createElement(tag);x.textContent=text;if(cls)x.className=cls;return x};
 async function json(url){const r=await fetch(url);if(!r.ok)throw Error('fetch');return r.json()}

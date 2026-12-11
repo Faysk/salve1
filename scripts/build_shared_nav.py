@@ -19,7 +19,7 @@ def nav(active):
     return '<nav class="salve-nav" aria-label="Universos Salve 1">'+''.join(parts)+'</nav>'
 def decorate(html,active):
     assert 'class="salve-nav"' not in html,'already decorated'
-    html=html.replace('</head>','<link rel="stylesheet" href="/home/nav.css?v=1"></head>',1)
+    html=html.replace('</head>','<link rel="stylesheet" href="/home/nav.css?v=2"></head>',1)
     def header(m):
         h=m[0]
         if 'class="' in h.split('>',1)[0]:
