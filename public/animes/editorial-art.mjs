@@ -1,0 +1,23 @@
+// Original symbolic cover artwork; no official poster or copied character.
+const palettes={1960:['#282927','#b9ac8c','#f4e3bf'],1970:['#392b34','#d68b37','#ffe1a0'],1980:['#17264e','#e35652','#ffd27b'],1990:['#29254d','#ae64cd','#7ce6df'],2000:['#0f3448','#238db2','#a5e9f4'],2010:['#25233d','#8b65c1','#ffb8a2'],2020:['#12373b','#389c86','#d4f5a1']};
+const groups={dragon:['Q239506','Q477916','Q735669','Q19839121'],mecha:['Q124358953','Q2478381','Q1161517','Q700424','Q1134906','Q696206','Q4023763','Q3700936','Q662'],sport:['Q17228303','Q98915343','Q100910749','Q954612','Q108059214','Q135215781','Q10419637'],blade:['Q3790110','Q11281548','Q25929253','Q12500134','Q63350570','Q5362638','Q98836216','Q70331950','Q104211858'],city:['Q1905968','Q3006142','Q3483722','Q1776982','Q1066948','Q2981166','Q101244908'],magic:['Q29972136','Q704353','Q115792176','Q632755','Q702501','Q1133370','Q2253218'],adventure:['Q710324','Q689114','Q696346','Q715731','Q275676','Q311940','Q697616','Q5389984','Q105336024','Q107102320']};
+const motifs=new Map(Object.entries(groups).flatMap(([kind,ids])=>ids.map(id=>['anime:'+id,kind])));
+const shapes={
+dragon:'<path d="M66 141Q104 33 170 57T242 135Q213 96 186 122T121 154Q87 168 66 141Z" fill="currentColor"/><circle cx="178" cy="92" r="13" fill="#fff" opacity=".7"/><path d="M67 158Q116 171 145 148T239 158" fill="none" stroke="#fff" stroke-width="3"/>',
+mecha:'<path d="M98 150V94L125 76L139 43L160 61L181 43L195 76L222 94V150L192 166H128Z" fill="currentColor"/><path d="M117 103L150 113L143 129L117 120ZM203 103L170 113L177 129L203 120Z" fill="#fff" opacity=".85"/><path d="M146 151H174" stroke="#fff" stroke-width="4"/>',
+sport:'<circle cx="174" cy="106" r="52" fill="currentColor"/><path d="M123 104Q174 60 225 104M125 124Q174 80 222 124M174 54V158M60 160L115 110M73 174L127 128" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>',
+blade:'<path d="M89 151L216 37L227 28L224 47L105 165Z" fill="currentColor"/><path d="M84 135L121 174M79 180L99 160" stroke="#fff" stroke-width="9"/><path d="M47 125L142 44M179 179L274 99" stroke="#fff" stroke-width="2" opacity=".45"/>',
+city:'<path d="M29 166V108H55V69H81V126H108V93H128V48H159V103H178V78H207V119H236V61H261V99H291V166Z" fill="currentColor"/><path d="M20 171H301M144 166L87 194M184 166L230 194" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>',
+magic:'<path d="M160 35L177 83L228 85L187 116L202 165L160 137L118 165L133 116L92 85L143 83Z" fill="currentColor"/><circle cx="160" cy="107" r="72" stroke="#fff" fill="none" stroke-width="2" stroke-dasharray="3 8"/><path d="M70 56V78M59 67H81M249 133V155M238 144H260" stroke="#fff" stroke-width="3"/>',
+adventure:'<path d="M40 162L99 81L140 137L188 53L270 162Z" fill="currentColor"/><path d="M171 78L188 53L208 80L187 72Z" fill="#fff" opacity=".8"/><path d="M24 176Q89 160 160 176T296 176" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>',
+abstract:'<path d="M64 161L142 50L172 94L201 62L260 161Z" fill="currentColor"/><circle cx="208" cy="68" r="39" stroke="#fff" fill="none" opacity=".5" stroke-width="2"/><path d="M50 176H270" stroke="#fff" stroke-width="2" opacity=".6"/>'
+};
+export function editorialArt(record){
+ const era=Math.floor(record.year/10)*10,[dark,accent,light]=palettes[era]||palettes[1980];
+ let seed=2166136261;for(const c of record.id)seed=Math.imul(seed^c.charCodeAt(0),16777619)>>>0;
+ const kind=motifs.get(record.id)||'abstract';
+ const offset=seed%87+112,angle=seed%39-19,variant=seed%5;
+ const pattern=Array.from({length:13},(_,i)=>era<=1970?'<path d="M0 '+i*16+'H320" stroke="#fff" stroke-opacity=".06"/>':'<path d="M'+(i*32-40)+' 0L'+(i*32-95)+' 200" stroke="#fff" stroke-opacity=".09"/>').join('');
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="640" height="400"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="'+dark+'"/><stop offset="1" stop-color="'+accent+'"/></linearGradient><radialGradient id="r"><stop stop-color="'+light+'" stop-opacity=".85"/><stop offset="1" stop-color="'+light+'" stop-opacity="0"/></radialGradient></defs><rect width="320" height="200" fill="'+dark+'"/><rect width="320" height="200" fill="url(#g)" opacity=".72"/><circle cx="'+offset+'" cy="84" r="'+(57+variant*7)+'" fill="url(#r)"/><circle cx="'+offset+'" cy="84" r="'+(45+variant*5)+'" stroke="'+light+'" stroke-opacity=".55" fill="none"/>'+pattern+'<g color="'+light+'" transform="translate(0 4) rotate('+angle+' 160 100)" opacity=".9">'+shapes[kind]+'</g><path d="M0 166H320V200H0Z" fill="'+dark+'" opacity=".65"/><path d="M9 10H36M9 10V37M311 190H284M311 190V163" stroke="'+light+'" stroke-width="2" opacity=".7"/></svg>';
+ return {url:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg),kind,era};
+}
