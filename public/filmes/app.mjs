@@ -4,6 +4,49 @@ const $=id=>document.getElementById(id),years=Object.keys(catalog).sort();
 let state=sanitize(catalog,null),storageOK=true;
 try{state=sanitize(catalog,JSON.parse(localStorage.getItem(STORAGE_KEY)||'null'))}catch{storageOK=false}
 let year=years[0];
+const eras={
+ '1920':['Cinema mudo','Piano, gestos e luz entre as sombras.'],
+ '1930':['A era de ouro','A magia dos grandes estúdios.'],
+ '1950':['Cinema em grande escala','Cores, musicais e histórias épicas.'],
+ '1960':['Cinema em transformação','Novas linguagens, novos horizontes.'],
+ '1970':['Nova Hollywood','Aventura, liberdade e o nascimento dos blockbusters.'],
+ '1980':['A era das fitas VHS','Neon, aventura e trilhas inesquecíveis.'],
+ '1990':['Sessão de nostalgia','O cinema que marcou uma geração.'],
+ '2000':['O espetáculo digital','Novos mundos nas telonas.'],
+ '2010':['Cinema contemporâneo','Grandes universos e histórias de todo o mundo.']
+};
+const tracks={
+ 'film-1993-jurassic-park':{title:'Theme From Jurassic Park',artist:'John Williams',id:'lDlU08RU7Tk'},
+ 'film-1985-back-future':{title:'Back To The Future',artist:'Alan Silvestri · The Outatime Orchestra',id:'AG4Za5MOcgw'},
+ 'film-1994-lion-king':{title:'Circle of Life',artist:'Carmen Twillie · Lebo M.',id:'XuQoLC3iDj4'},
+ 'film-2010-inception':{title:'Time (ao vivo)',artist:'Hans Zimmer · The Disruptive Collective',id:'qLMRTPr2gSo'}
+};
+const decades=[...new Set(years.map(y=>String(Math.floor(+y/10)*10)))];
+let soundTrigger=null;
+function openSound(f,trigger){
+ const track=tracks[f.id];if(!track||!/^[-_A-Za-z0-9]{11}$/.test(track.id))return;
+ soundTrigger=trigger;
+ $('trackTitle').textContent=track.title;$('trackArtist').textContent=f.title+' · '+track.artist;
+ $('trackSource').href='https://www.youtube.com/watch?v='+track.id;
+ const frame=el('iframe');frame.title='Player oficial: '+track.title;frame.src='https://www.youtube-nocookie.com/embed/'+track.id;
+ frame.allow='encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
+ $('soundFrame').replaceChildren(frame);$('soundDialog').showModal();$('closeSound').focus()
+}
+$('closeSound').onclick=()=>$('soundDialog').close();
+$('soundDialog').addEventListener('close',()=>{$('soundFrame').replaceChildren();soundTrigger?.focus();soundTrigger=null});
+function renderRail(){
+ const decade=String(Math.floor(+year/10)*10);
+ $('decadeSelect').value=decade;
+ $('yearRail').replaceChildren(...years.filter(y=>y.startsWith(decade.slice(0,3))).map(y=>{
+  const b=el('button',y);b.type='button';b.className='year-chip';b.setAttribute('aria-pressed',String(y===year));
+  if(state.choices[y])b.dataset.saved='true';
+  b.onclick=()=>move(y);return b
+ }));
+ const era=eras[decade]||['Cinema','Uma escolha por ano.'];
+ $('eraLabel').textContent=decade+'s · '+era[0];$('eraCaption').textContent=era[1];
+ $('yearCount').textContent=catalog[year].films.length+' filmes no acervo · '+round(catalog,year,state).length+' nesta sessão';
+}
+
 function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));storageOK=true}catch{storageOK=false}}
 function el(tag,txt){const x=document.createElement(tag);if(txt!==undefined)x.textContent=txt;return x}
 function render(){
@@ -12,20 +55,22 @@ function render(){
  const chosen=catalog[year].films.find(f=>f.id===state.choices[year]);
  $('status').textContent=(chosen?'Salvo: '+chosen.title:'Escolha um favorito.')+(storageOK?'':' · Não foi possível gravar neste navegador.');
  $('clear').hidden=!chosen;$('count').textContent=summary(catalog,state).length+'/'+years.length;
+ renderRail();
  $('films').replaceChildren();
  round(catalog,year,state).forEach(f=>{
   const card=el('article');card.className='movie';card.dataset.selected=String(f.id===chosen?.id);
   const art=el('div');art.className='art';art.dataset.tone=String([...f.id].reduce((a,c)=>a+c.charCodeAt(0),0)%4);
   art.append(el('small',year+' / SALVE 1'),el('strong',f.title),el('span',f.genre));
-  const info=el('div');info.className='info';info.append(el('p',f.original));
+  const info=el('div');info.className='info';const meta=el('p',f.original);meta.title=f.original;info.append(meta);const actions=el('div');actions.className='card-actions';
   const b=el('button',f.id===chosen?.id?'✓ Salvo':'Salvar');b.type='button';b.setAttribute('aria-label','Salvar '+f.title);b.setAttribute('aria-pressed',String(f.id===chosen?.id));
   b.addEventListener('click',()=>{select(catalog,year,f.id,state);persist();render();const buttons=[...$('films').querySelectorAll('button')];buttons.find(x=>x.getAttribute('aria-label')==='Salvar '+f.title)?.focus()});
-  info.append(b);card.append(art,info);$('films').append(card)
+  actions.append(b);if(tracks[f.id]){const sound=el('button','♫');sound.type='button';sound.className='sound-button';sound.setAttribute('aria-label','Ouvir trilha de '+f.title);sound.title='Ouvir trilha sonora';sound.onclick=()=>openSound(f,sound);actions.append(sound)}info.append(actions);card.append(art,info);$('films').append(card)
  });
  $('sources').replaceChildren(...catalog[year].sources.map(url=>{const li=el('li'),a=el('a',new URL(url).hostname);a.href=url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);return li}));
 }
 function move(y){if(!years.includes(y))return;year=y;render();$('yearTitle').focus()}
 years.forEach(y=>{const o=el('option',y);o.value=y;$('yearSelect').append(o)});
+decades.forEach(d=>{const o=el('option',d+'s');o.value=d;$('decadeSelect').append(o)});$('decadeSelect').onchange=e=>move(years.find(y=>y.startsWith(e.target.value.slice(0,3))));
 $('yearSelect').onchange=e=>move(e.target.value);$('prev').onclick=()=>move(years[years.indexOf(year)-1]);$('next').onclick=()=>move(years[years.indexOf(year)+1]);$('shuffle').onclick=()=>{rotate(catalog,year,state);persist();render()};$('clear').onclick=()=>{delete state.choices[year];persist();render();$('yearTitle').focus()};
 $('collection').onclick=()=>{const rows=summary(catalog,state);$('savedCount').textContent=rows.length+' de '+years.length+' anos da prévia';$('savedList').replaceChildren(...rows.map(({year,film})=>el('li',year+' · '+film.title)));$('saved').hidden=false;document.querySelector('.game').hidden=true;$('savedTitle').focus()};
 $('back').onclick=()=>{$('saved').hidden=true;document.querySelector('.game').hidden=false;$('collection').focus()};
