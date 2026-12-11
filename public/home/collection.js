@@ -54,6 +54,24 @@
   try{const n=importModule.applyMerge(importPlan,localStorage);importPlan=null;render();if(typeof refreshProgress==='function')refreshProgress();importStatus.textContent=n+' escolhas adicionadas. Suas escolhas anteriores foram mantidas.';exportStatus.textContent=n+' escolhas recuperadas.'}
   catch(e){importPlan=null;importStatus.textContent=e.message;render();if(typeof refreshProgress==='function')refreshProgress()}
  });
+ const retroButton=root.querySelector('#collection-retro'),retroDialog=root.querySelector('#collection-retro-dialog'),retroStats=root.querySelector('#retro-stats'),retroDecades=root.querySelector('#retro-decades'),retroUniverses=root.querySelector('#retro-universes'),retroStatus=root.querySelector('#retro-status');
+ let retroTicket=0,retroFocus=null;
+ async function renderRetro(){
+  const ticket=++retroTicket;retroStatus.textContent='Preparando retrospectiva…';retroStats.replaceChildren();retroDecades.replaceChildren();retroUniverses.replaceChildren();
+  try{const {summarize}=await import('/home/collection-retro.mjs?v=19');if(ticket!==retroTicket||!retroDialog.open)return;const s=summarize(snapshot());
+   const decadeLabel=d=>'Anos '+d;const stat=(label,value)=>{const a=el('div',undefined,'retro-stat');a.append(el('small',label),el('strong',value));retroStats.append(a)};
+   stat('Escolhas salvas',s.total+' / '+s.capacity);stat('Anos distintos',String(s.distinctYears));stat('Período das obras',s.first===null?'—':s.first===s.last?String(s.first):s.first+'–'+s.last);stat('Mais escolhas',s.leaders.length?s.leaders.map(decadeLabel).join(' · '):'—');
+   for(const d of s.decades){const row=el('div',undefined,'retro-row'),head=el('div',undefined,'retro-row-head'),label=el('span',decadeLabel(d.year)),num=el('span',d.count+' / '+d.capacity);head.append(label,num);row.append(head);
+    const bar=el('div',undefined,'retro-bar');bar.setAttribute('role','img');bar.setAttribute('aria-label',decadeLabel(d.year)+': '+s.categories.map(c=>c.name+' '+(d.by[c.id]||0)).join(', ')+', '+d.count+' de '+d.capacity+' escolhas disponíveis');
+    for(const c of s.categories){const fill=el('i',undefined,c.id);fill.style.width=(100*(d.by[c.id]||0)/d.capacity)+'%';bar.append(fill)}
+    const action=el('button','Ver escolhas','retro-action');action.type='button';action.disabled=!d.count;action.addEventListener('click',()=>{retroFocus=categoryFilter;categoryFilter.value='all';decadeFilter.value=String(d.year);render();retroDialog.close()});row.append(bar,action);retroDecades.append(row);
+   }
+   for(const c of s.categories){const item=el('div',undefined,'retro-universe '+c.id);item.append(el('i'),el('span',c.name),el('strong',c.count+' / '+c.capacity+' · '+fmt(100*c.count/c.capacity)));retroUniverses.append(item)}
+   retroStatus.textContent=s.total?(s.completed.length?'Décadas completas: '+s.completed.map(decadeLabel).join(', ')+'.':'Explore os anos ainda não preenchidos.'):'Nenhuma escolha ainda. Comece por um dos universos.';
+  }catch{if(ticket===retroTicket&&retroDialog.open)retroStatus.textContent='Não foi possível carregar a retrospectiva. Feche e tente novamente.'}
+ }
+ retroButton.addEventListener('click',()=>{retroDialog.showModal();renderRetro()});
+ retroDialog.addEventListener('close',()=>{retroTicket++;(retroFocus||retroButton).focus();retroFocus=null});
 const achievementButton=root.querySelector('#collection-achievements'),achievementDialog=root.querySelector('#achievement-dialog'),achievementFilter=root.querySelector('#achievement-filter'),achievementStatus=root.querySelector('#achievement-status'),achievementTotal=root.querySelector('#achievement-total'),achievementGrid=root.querySelector('#achievement-grid'),achievementRefresh=root.querySelector('#achievement-refresh');
  let achievementTicket=0,achievementData=null,achievementModule=null;
  function showAchievements(){if(!achievementData||!achievementModule)return;achievementModule.renderAchievements(achievementGrid,achievementData,achievementFilter.value);achievementTotal.textContent=achievementData.rows.filter(r=>r.earned).length+' / '+achievementData.rows.length+' trof\u00e9us'}
