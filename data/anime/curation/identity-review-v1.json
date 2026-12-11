@@ -4073,6 +4073,38 @@
         "status": "unreviewed",
         "url": null
       }
+    },
+    {
+      "id": "anime:Q109914608",
+      "qid": "Q109914608",
+      "year": 2021,
+      "title": "Jujutsu Kaisen 0",
+      "format": "film",
+      "legacyId": null,
+      "identityStatus": "matched",
+      "premiereReview": "primary_confirmed",
+      "evidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q109914608",
+          "kind": "discovery"
+        },
+        {
+          "url": "https://www.crunchyroll.com/news/latest/2021/12/23/jujutsu-kaisen-0-anime-film-closes-out-with-king-gnu-ending-theme",
+          "kind": "primary",
+          "checkedDate": "2026-12-11",
+          "check": "Licensed distributor confirms Japanese theatrical release; international dates differ."
+        }
+      ],
+      "eligibility": "review_pending",
+      "curation": {
+        "anchor": "proposed",
+        "brRelevance": null,
+        "score": null
+      },
+      "media": {
+        "status": "unreviewed",
+        "url": null
+      }
     }
   ]
 }
