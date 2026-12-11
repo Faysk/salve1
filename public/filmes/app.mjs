@@ -1,4 +1,4 @@
-import {catalog} from './catalog.mjs?v=2';
+import {catalog} from './catalog.mjs?v=3';
 import {STORAGE_KEY,sanitize,round,rotate,select,summary} from './engine.mjs';
 const $=id=>document.getElementById(id),years=Object.keys(catalog).sort();
 let state=sanitize(catalog,null),storageOK=true;

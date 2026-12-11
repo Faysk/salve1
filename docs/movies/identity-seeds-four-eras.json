@@ -1,0 +1,482 @@
+[
+  {
+    "localId": "film-1957-kwai",
+    "year": 1957,
+    "article": "The Bridge on the River Kwai",
+    "site": "enwiki",
+    "title": "A Ponte do Rio Kwai",
+    "original": "The Bridge on the River Kwai",
+    "genre": "Guerra",
+    "fixed": true
+  },
+  {
+    "localId": "film-1957-12-angry-men",
+    "year": 1957,
+    "article": "12 Angry Men (1957 film)",
+    "site": "enwiki",
+    "title": "12 Homens e uma Sentença",
+    "original": "12 Angry Men",
+    "genre": "Drama",
+    "fixed": true
+  },
+  {
+    "localId": "film-1957-seventh-seal",
+    "year": 1957,
+    "article": "The Seventh Seal",
+    "site": "enwiki",
+    "title": "O Sétimo Selo",
+    "original": "Det sjunde inseglet",
+    "genre": "Drama",
+    "fixed": true
+  },
+  {
+    "localId": "film-1957-paths-glory",
+    "year": 1957,
+    "article": "Paths of Glory",
+    "site": "enwiki",
+    "title": "Glória Feita de Sangue",
+    "original": "Paths of Glory",
+    "genre": "Guerra",
+    "fixed": true
+  },
+  {
+    "localId": "film-1957-wild-strawberries",
+    "year": 1957,
+    "article": "Wild Strawberries (film)",
+    "site": "enwiki",
+    "title": "Morangos Silvestres",
+    "original": "Smultronstället",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1957-funny-face",
+    "year": 1957,
+    "article": "Funny Face (1957 film)",
+    "site": "enwiki",
+    "title": "Cinderela em Paris",
+    "original": "Funny Face",
+    "genre": "Musical",
+    "fixed": false
+  },
+  {
+    "localId": "film-1957-jailhouse-rock",
+    "year": 1957,
+    "article": "Jailhouse Rock (film)",
+    "site": "enwiki",
+    "title": "O Prisioneiro do Rock and Roll",
+    "original": "Jailhouse Rock",
+    "genre": "Musical",
+    "fixed": false
+  },
+  {
+    "localId": "film-1957-ok-corral",
+    "year": 1957,
+    "article": "Gunfight at the O.K. Corral (film)",
+    "site": "enwiki",
+    "title": "Sem Lei e Sem Alma",
+    "original": "Gunfight at the O.K. Corral",
+    "genre": "Faroeste",
+    "fixed": false
+  },
+  {
+    "localId": "film-1957-mother-india",
+    "year": 1957,
+    "article": "Mother India",
+    "site": "enwiki",
+    "title": "Mother India",
+    "original": "Mother India",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1957-sweet-smell",
+    "year": 1957,
+    "article": "Sweet Smell of Success",
+    "site": "enwiki",
+    "title": "A Embriaguez do Sucesso",
+    "original": "Sweet Smell of Success",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1957-throne-blood",
+    "year": 1957,
+    "article": "Throne of Blood",
+    "site": "enwiki",
+    "title": "Trono Manchado de Sangue",
+    "original": "Kumonosu-jō",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1957-old-yeller",
+    "year": 1957,
+    "article": "Old Yeller (film)",
+    "site": "enwiki",
+    "title": "Meu Melhor Companheiro",
+    "original": "Old Yeller",
+    "genre": "Aventura",
+    "fixed": false
+  },
+  {
+    "localId": "film-1968-space-odyssey",
+    "year": 1968,
+    "article": "2001: A Space Odyssey (film)",
+    "site": "enwiki",
+    "title": "2001: Uma Odisseia no Espaço",
+    "original": "2001: A Space Odyssey",
+    "genre": "Ficção científica",
+    "fixed": true
+  },
+  {
+    "localId": "film-1968-planet-apes",
+    "year": 1968,
+    "article": "Planet of the Apes (1968 film)",
+    "site": "enwiki",
+    "title": "O Planeta dos Macacos",
+    "original": "Planet of the Apes",
+    "genre": "Ficção científica",
+    "fixed": true
+  },
+  {
+    "localId": "film-1968-rosemary",
+    "year": 1968,
+    "article": "Rosemary's Baby (film)",
+    "site": "enwiki",
+    "title": "O Bebê de Rosemary",
+    "original": "Rosemary's Baby",
+    "genre": "Terror",
+    "fixed": true
+  },
+  {
+    "localId": "film-1968-west",
+    "year": 1968,
+    "article": "Once Upon a Time in the West",
+    "site": "enwiki",
+    "title": "Era Uma Vez no Oeste",
+    "original": "Once Upon a Time in the West",
+    "genre": "Faroeste",
+    "fixed": true
+  },
+  {
+    "localId": "film-1968-night-living-dead",
+    "year": 1968,
+    "article": "Night of the Living Dead",
+    "site": "enwiki",
+    "title": "A Noite dos Mortos-Vivos",
+    "original": "Night of the Living Dead",
+    "genre": "Terror",
+    "fixed": false
+  },
+  {
+    "localId": "film-1968-oliver",
+    "year": 1968,
+    "article": "Oliver! (film)",
+    "site": "enwiki",
+    "title": "Oliver!",
+    "original": "Oliver!",
+    "genre": "Musical",
+    "fixed": false
+  },
+  {
+    "localId": "film-1968-bullitt",
+    "year": 1968,
+    "article": "Bullitt",
+    "site": "enwiki",
+    "title": "Bullitt",
+    "original": "Bullitt",
+    "genre": "Ação",
+    "fixed": false
+  },
+  {
+    "localId": "film-1968-yellow-submarine",
+    "year": 1968,
+    "article": "Yellow Submarine (film)",
+    "site": "enwiki",
+    "title": "Submarino Amarelo",
+    "original": "Yellow Submarine",
+    "genre": "Animação",
+    "fixed": false
+  },
+  {
+    "localId": "film-1968-chitty",
+    "year": 1968,
+    "article": "Chitty Chitty Bang Bang (film)",
+    "site": "enwiki",
+    "title": "O Calhambeque Mágico",
+    "original": "Chitty Chitty Bang Bang",
+    "genre": "Musical",
+    "fixed": false
+  },
+  {
+    "localId": "film-1968-romeo-juliet",
+    "year": 1968,
+    "article": "Romeo and Juliet (1968 film)",
+    "site": "enwiki",
+    "title": "Romeu e Julieta",
+    "original": "Romeo and Juliet",
+    "genre": "Romance",
+    "fixed": false
+  },
+  {
+    "localId": "film-1968-lion-winter",
+    "year": 1968,
+    "article": "The Lion in Winter (1968 film)",
+    "site": "enwiki",
+    "title": "O Leão no Inverno",
+    "original": "The Lion in Winter",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1968-bravo-guerreiro",
+    "year": 1968,
+    "article": "O Bravo Guerreiro",
+    "site": "ptwiki",
+    "title": "O Bravo Guerreiro",
+    "original": "O Bravo Guerreiro",
+    "genre": "Drama • Brasil",
+    "fixed": false
+  },
+  {
+    "localId": "film-1993-jurassic-park",
+    "year": 1993,
+    "article": "Jurassic Park (film)",
+    "site": "enwiki",
+    "title": "Jurassic Park: O Parque dos Dinossauros",
+    "original": "Jurassic Park",
+    "genre": "Aventura",
+    "fixed": true
+  },
+  {
+    "localId": "film-1993-schindler",
+    "year": 1993,
+    "article": "Schindler's List",
+    "site": "enwiki",
+    "title": "A Lista de Schindler",
+    "original": "Schindler's List",
+    "genre": "Drama",
+    "fixed": true
+  },
+  {
+    "localId": "film-1993-groundhog",
+    "year": 1993,
+    "article": "Groundhog Day (film)",
+    "site": "enwiki",
+    "title": "Feitiço do Tempo",
+    "original": "Groundhog Day",
+    "genre": "Comédia",
+    "fixed": true
+  },
+  {
+    "localId": "film-1993-fugitive",
+    "year": 1993,
+    "article": "The Fugitive (1993 film)",
+    "site": "enwiki",
+    "title": "O Fugitivo",
+    "original": "The Fugitive",
+    "genre": "Suspense",
+    "fixed": true
+  },
+  {
+    "localId": "film-1993-philadelphia",
+    "year": 1993,
+    "article": "Philadelphia (film)",
+    "site": "enwiki",
+    "title": "Filadélfia",
+    "original": "Philadelphia",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1993-nightmare-christmas",
+    "year": 1993,
+    "article": "The Nightmare Before Christmas",
+    "site": "enwiki",
+    "title": "O Estranho Mundo de Jack",
+    "original": "The Nightmare Before Christmas",
+    "genre": "Animação",
+    "fixed": false
+  },
+  {
+    "localId": "film-1993-piano",
+    "year": 1993,
+    "article": "The Piano",
+    "site": "enwiki",
+    "title": "O Piano",
+    "original": "The Piano",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1993-mrs-doubtfire",
+    "year": 1993,
+    "article": "Mrs. Doubtfire",
+    "site": "enwiki",
+    "title": "Uma Babá Quase Perfeita",
+    "original": "Mrs. Doubtfire",
+    "genre": "Comédia",
+    "fixed": false
+  },
+  {
+    "localId": "film-1993-free-willy",
+    "year": 1993,
+    "article": "Free Willy",
+    "site": "enwiki",
+    "title": "Free Willy",
+    "original": "Free Willy",
+    "genre": "Aventura",
+    "fixed": false
+  },
+  {
+    "localId": "film-1993-demolition-man",
+    "year": 1993,
+    "article": "Demolition Man (film)",
+    "site": "enwiki",
+    "title": "O Demolidor",
+    "original": "Demolition Man",
+    "genre": "Ação",
+    "fixed": false
+  },
+  {
+    "localId": "film-1993-father",
+    "year": 1993,
+    "article": "In the Name of the Father (film)",
+    "site": "enwiki",
+    "title": "Em Nome do Pai",
+    "original": "In the Name of the Father",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-1993-last-action-hero",
+    "year": 1993,
+    "article": "Last Action Hero",
+    "site": "enwiki",
+    "title": "O Último Grande Herói",
+    "original": "Last Action Hero",
+    "genre": "Ação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2010-inception",
+    "year": 2010,
+    "article": "Inception",
+    "site": "enwiki",
+    "title": "A Origem",
+    "original": "Inception",
+    "genre": "Ficção científica",
+    "fixed": true
+  },
+  {
+    "localId": "film-2010-toy-story-3",
+    "year": 2010,
+    "article": "Toy Story 3",
+    "site": "enwiki",
+    "title": "Toy Story 3",
+    "original": "Toy Story 3",
+    "genre": "Animação",
+    "fixed": true
+  },
+  {
+    "localId": "film-2010-social-network",
+    "year": 2010,
+    "article": "The Social Network",
+    "site": "enwiki",
+    "title": "A Rede Social",
+    "original": "The Social Network",
+    "genre": "Drama",
+    "fixed": true
+  },
+  {
+    "localId": "film-2010-elite-squad-2",
+    "year": 2010,
+    "article": "Elite Squad: The Enemy Within",
+    "site": "enwiki",
+    "title": "Tropa de Elite 2: O Inimigo Agora É Outro",
+    "original": "Tropa de Elite 2: O Inimigo Agora É Outro",
+    "genre": "Ação • Brasil",
+    "fixed": true
+  },
+  {
+    "localId": "film-2010-black-swan",
+    "year": 2010,
+    "article": "Black Swan (film)",
+    "site": "enwiki",
+    "title": "Cisne Negro",
+    "original": "Black Swan",
+    "genre": "Suspense",
+    "fixed": false
+  },
+  {
+    "localId": "film-2010-dragon",
+    "year": 2010,
+    "article": "How to Train Your Dragon (film)",
+    "site": "enwiki",
+    "title": "Como Treinar o Seu Dragão",
+    "original": "How to Train Your Dragon",
+    "genre": "Animação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2010-kings-speech",
+    "year": 2010,
+    "article": "The King's Speech",
+    "site": "enwiki",
+    "title": "O Discurso do Rei",
+    "original": "The King's Speech",
+    "genre": "Drama",
+    "fixed": false
+  },
+  {
+    "localId": "film-2010-shutter-island",
+    "year": 2010,
+    "article": "Shutter Island (film)",
+    "site": "enwiki",
+    "title": "Ilha do Medo",
+    "original": "Shutter Island",
+    "genre": "Suspense",
+    "fixed": false
+  },
+  {
+    "localId": "film-2010-tangled",
+    "year": 2010,
+    "article": "Tangled",
+    "site": "enwiki",
+    "title": "Enrolados",
+    "original": "Tangled",
+    "genre": "Animação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2010-despicable-me",
+    "year": 2010,
+    "article": "Despicable Me (film)",
+    "site": "enwiki",
+    "title": "Meu Malvado Favorito",
+    "original": "Despicable Me",
+    "genre": "Animação",
+    "fixed": false
+  },
+  {
+    "localId": "film-2010-harry-potter-7",
+    "year": 2010,
+    "article": "Harry Potter and the Deathly Hallows – Part 1",
+    "site": "enwiki",
+    "title": "Harry Potter e as Relíquias da Morte: Parte 1",
+    "original": "Harry Potter and the Deathly Hallows – Part 1",
+    "genre": "Fantasia",
+    "fixed": false
+  },
+  {
+    "localId": "film-2010-alice",
+    "year": 2010,
+    "article": "Alice in Wonderland (2010 film)",
+    "site": "enwiki",
+    "title": "Alice no País das Maravilhas",
+    "original": "Alice in Wonderland",
+    "genre": "Fantasia",
+    "fixed": false
+  }
+]
