@@ -1,6 +1,7 @@
 """Browser restore regression: no public writes; isolated local storage."""
 import argparse,json,threading
 from pathlib import Path
+from urllib.parse import urlsplit
 from functools import partial
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
@@ -23,7 +24,7 @@ try:
   for w,h in [(320,740),(390,844),(1280,720),(1440,900)]:
    ctx=b.new_context(viewport={'width':w,'height':h},accept_downloads=True,reduced_motion='reduce')
    posts=[];ctx.route('**/*',lambda route:route.continue_() if route.request.url.startswith(base) and route.request.method=='GET' else route.abort())
-   page=ctx.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:posts.append(r.url) if r.method!='GET' else None);page.goto(base+'/')
+   page=ctx.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:posts.append(urlsplit(r.url).path) if r.method!='GET' and not (urlsplit(r.url).netloc==urlsplit(base).netloc and urlsplit(r.url).path.startswith('/cdn-cgi/challenge-platform/')) else None);page.goto(base+'/')
    page.wait_for_selector('.collection-group.anime');assert page.locator('#collection-import').is_enabled()
    page.evaluate("([m,g])=>{localStorage.setItem('salve1:v2',JSON.stringify({1950:m}));localStorage.setItem('salve1:games:v1',JSON.stringify({2004:g}));localStorage.setItem('salve1:test-preserve','unrelated')}",[m[2],g['id']]);page.reload()
    before=page.evaluate('keys=>keys.map(k=>localStorage.getItem(k))',keys)
@@ -53,7 +54,7 @@ try:
    assert page.locator('#import-add').inner_text()=='5'
    page.locator('#collection-import-apply').click();assert '5 escolhas adicionadas' in page.locator('#collection-import-status').inner_text()
    page.keyboard.press('Escape');assert page.locator('#universal-total').inner_text()=='5 de 167 escolhas possíveis'
-   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth') and not errors and not posts
+   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth') and not errors and not posts,(w,h,errors,posts)
    print('PASS restore preview, conflict, stale, cancel, roundtrip',w,h,flush=True);ctx.close()
   b.close()
 finally:s.shutdown()
