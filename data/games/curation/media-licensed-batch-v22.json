@@ -1,0 +1,77 @@
+{
+  "approved": [
+    {
+      "id": "Q734758",
+      "year": 1985,
+      "title": "Gauntlet",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Gauntlet_Arcade_Machine.jpg",
+      "width": 500,
+      "height": 890,
+      "bytes": 92180
+    },
+    {
+      "id": "Q88759",
+      "year": 1986,
+      "title": "Bubble Bobble",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_arcade_machine.jpg",
+      "width": 500,
+      "height": 668,
+      "bytes": 76927
+    },
+    {
+      "id": "Q6437814",
+      "year": 1983,
+      "title": "Game & Watch: Mario Bros.",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Mario_Bros._-_Game%26Watch_-_Nintendo.jpg",
+      "width": 500,
+      "height": 375,
+      "bytes": 31138
+    },
+    {
+      "id": "Q12395",
+      "year": 1986,
+      "title": "The Legend of Zelda",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Famicom_Zelda_Disk.png",
+      "width": 500,
+      "height": 587,
+      "bytes": 503034
+    },
+    {
+      "id": "Q204105",
+      "year": 1982,
+      "title": "Dig Dug",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_183.JPG",
+      "width": 500,
+      "height": 667,
+      "bytes": 61828
+    },
+    {
+      "id": "Q524267",
+      "year": 1981,
+      "title": "Frogger",
+      "kind": "historical_image",
+      "source": "https://commons.wikimedia.org/wiki/File:Diskette_SEGA_Frogger.jpg",
+      "width": 500,
+      "height": 511,
+      "bytes": 89203
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Galaga",
+      "source": "https://commons.wikimedia.org/wiki/File:Del_Tilt_al_Byte_-_15.jpeg",
+      "reason": "Cabinet partly obscured by person; insufficient visual clarity."
+    },
+    {
+      "title": "Mortal Kombat II",
+      "source": "https://commons.wikimedia.org/wiki/File:Mortal_Kombat_II_arcade_cabinet.jpg",
+      "reason": "Close-up of controls; insufficient title identification."
+    }
+  ],
+  "publisher_conditional": []
+}

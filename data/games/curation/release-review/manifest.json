@@ -4,7 +4,7 @@
     "shortlist": 811,
     "deferred": 70,
     "fixed_proposals": 252,
-    "with_preview_media": 43,
+    "with_preview_media": 49,
     "years_with_minimum": 54,
     "years_with_target": 52
   },
@@ -97,7 +97,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 3
+      "with_preview_media": 4
     },
     "1982": {
       "proposed_fixed": 5,
@@ -106,7 +106,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 2
+      "with_preview_media": 3
     },
     "1983": {
       "proposed_fixed": 5,
@@ -115,7 +115,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 0
+      "with_preview_media": 1
     },
     "1984": {
       "proposed_fixed": 5,
@@ -133,7 +133,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 1
+      "with_preview_media": 2
     },
     "1986": {
       "proposed_fixed": 5,
@@ -142,7 +142,7 @@
       "missing_fixed_nominations": 0,
       "candidates": 15,
       "deferred": 0,
-      "with_preview_media": 1
+      "with_preview_media": 3
     },
     "1987": {
       "proposed_fixed": 5,

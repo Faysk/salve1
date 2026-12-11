@@ -1,10 +1,10 @@
 {
   "status": "discovery_only",
-  "updated_at": "2026-12-11T01:33:59.252560+00:00",
+  "updated_at": "2026-12-11T01:44:40.459594+00:00",
   "targets": 232,
   "with_category": 157,
-  "files_checked": 83,
-  "distinct_files": 51,
+  "files_checked": 93,
+  "distinct_files": 157,
   "records": [
     {
       "id": "Q1198491",
@@ -2540,8 +2540,244 @@
           "relationship": "commonswiki"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Game & Watch Dual Screen.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Game_%26_Watch_Dual_Screen.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Eric",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1267067081,
+          "category_truncated": false,
+          "dimensions": [
+            1280,
+            960
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Game_%26_Watch_Dual_Screen.jpg/500px-Game_%26_Watch_Dual_Screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Game and Watch Mario.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Game_and_Watch_Mario.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Summi",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1267076094,
+          "category_truncated": false,
+          "dimensions": [
+            500,
+            262
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Game_and_Watch_Mario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. - Game&Watch - Nintendo.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._-_Game%26Watch_-_Nintendo.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Xabi Vazquez , user of Flickr",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1179102445,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mario_Bros._-_Game%26Watch_-_Nintendo.jpg/500px-Mario_Bros._-_Game%26Watch_-_Nintendo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. Game & Watch by Nintendo, Model No. MW-56, Made in Japan, Copyright 1983 (Handheld Electronic Game, ).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_%26_Watch_by_Nintendo,_Model_No._MW-56,_Made_in_Japan,_Copyright_1983_(Handheld_Electronic_Game,_).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Joe Haupt from USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1194499209,
+          "category_truncated": false,
+          "dimensions": [
+            4437,
+            2926
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mario_Bros._Game_%26_Watch_by_Nintendo%2C_Model_No._MW-56%2C_Made_in_Japan%2C_Copyright_1983_%28Handheld_Electronic_Game%2C_%29.jpg/500px-Mario_Bros._Game_%26_Watch_by_Nintendo%2C_Model_No._MW-56%2C_Made_in_Japan%2C_Copyright_1983_%28Handheld_Electronic_Game%2C_%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. Game and Watch French variant (blurred screens).jpg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(blurred_screens).jpg",
+          "license": "CC BY 4.0",
+          "artist": "JudeHalley",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1229570785,
+          "category_truncated": false,
+          "dimensions": [
+            3607,
+            2404
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mario_Bros._Game_and_Watch_French_variant_%28blurred_screens%29.jpg/500px-Mario_Bros._Game_and_Watch_French_variant_%28blurred_screens%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. Game and Watch French variant (open cropped).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(open_cropped).jpg",
+          "license": "CC BY 4.0",
+          "artist": "JudeHalley",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1229570790,
+          "category_truncated": false,
+          "dimensions": [
+            3098,
+            1727
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mario_Bros._Game_and_Watch_French_variant_%28open_cropped%29.jpg/500px-Mario_Bros._Game_and_Watch_French_variant_%28open_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. Game and Watch French variant (open).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(open).jpg",
+          "license": "CC BY 4.0",
+          "artist": "JudeHalley",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1229570809,
+          "category_truncated": false,
+          "dimensions": [
+            3098,
+            2282
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Mario_Bros._Game_and_Watch_French_variant_%28open%29.jpg/500px-Mario_Bros._Game_and_Watch_French_variant_%28open%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. Game and Watch French variant (outer back cropped).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(outer_back_cropped).jpg",
+          "license": "CC BY 4.0",
+          "artist": "JudeHalley",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1229570812,
+          "category_truncated": false,
+          "dimensions": [
+            1766,
+            1803
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Mario_Bros._Game_and_Watch_French_variant_%28outer_back_cropped%29.jpg/500px-Mario_Bros._Game_and_Watch_French_variant_%28outer_back_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. Game and Watch French variant (outer back).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(outer_back).jpg",
+          "license": "CC BY 4.0",
+          "artist": "JudeHalley",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1229570821,
+          "category_truncated": false,
+          "dimensions": [
+            1766,
+            2404
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mario_Bros._Game_and_Watch_French_variant_%28outer_back%29.jpg/500px-Mario_Bros._Game_and_Watch_French_variant_%28outer_back%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. Game and Watch French variant (outer front cropped).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(outer_front_cropped).jpg",
+          "license": "CC BY 4.0",
+          "artist": "JudeHalley",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1251546623,
+          "category_truncated": false,
+          "dimensions": [
+            1748,
+            1809
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Mario_Bros._Game_and_Watch_French_variant_%28outer_front_cropped%29.jpg/500px-Mario_Bros._Game_and_Watch_French_variant_%28outer_front_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. Game and Watch French variant (outer front).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(outer_front).jpg",
+          "license": "CC BY 4.0",
+          "artist": "JudeHalley",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1251546511,
+          "category_truncated": false,
+          "dimensions": [
+            1755,
+            2336
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mario_Bros._Game_and_Watch_French_variant_%28outer_front%29.jpg/500px-Mario_Bros._Game_and_Watch_French_variant_%28outer_front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario Bros. Game and Watch logo.svg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_logo.svg",
+          "license": "Public domain",
+          "artist": "JudeHalley",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1205826654,
+          "category_truncated": false,
+          "dimensions": [
+            2457,
+            756
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Mario_Bros._Game_and_Watch_logo.svg/500px-Mario_Bros._Game_and_Watch_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Nintendo Game & Watch - Mario Bros. at Stockholms Spelmuseum.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Nintendo_Game_%26_Watch_-_Mario_Bros._at_Stockholms_Spelmuseum.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "BugWarp",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1179102677,
+          "category_truncated": false,
+          "dimensions": [
+            6000,
+            4000
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nintendo_Game_%26_Watch_-_Mario_Bros._at_Stockholms_Spelmuseum.jpg/500px-Nintendo_Game_%26_Watch_-_Mario_Bros._at_Stockholms_Spelmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
     },
     {
       "id": "Q923826",
@@ -2577,8 +2813,550 @@
           "relationship": "P373"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "4-yoko.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:4-yoko.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "DRAGONBALLXYZ",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 859450046,
+          "category_truncated": false,
+          "dimensions": [
+            1255,
+            485
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/4-yoko.jpg/500px-4-yoko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "4C86104-5146.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:4C86104-5146.jpg",
+          "license": "CC0",
+          "artist": "Azya52",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1064078773,
+          "category_truncated": false,
+          "dimensions": [
+            19734,
+            24116
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/4C86104-5146.jpg/500px-4C86104-5146.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "4С86104-5197.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:4%D0%A186104-5197.jpg",
+          "license": "CC0",
+          "artist": "Azya52",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 974299882,
+          "category_truncated": false,
+          "dimensions": [
+            19634,
+            24064
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/4%D0%A186104-5197.jpg/500px-4%D0%A186104-5197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "AdvanceStep.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:AdvanceStep.png",
+          "license": "CC BY-SA 4.0",
+          "artist": "Mitkin",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1224807666,
+          "category_truncated": false,
+          "dimensions": [
+            2240,
+            1160
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/AdvanceStep.png/500px-AdvanceStep.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Bbnss.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bbnss.png",
+          "license": "CC0",
+          "artist": "Martythemaniak",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 819044230,
+          "category_truncated": false,
+          "dimensions": [
+            1009,
+            762
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bbnss.png/500px-Bbnss.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Carrers guarnits Gràcia 2012 - Plaça Rovira, Recreatius Rovira 04.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Carrers_guarnits_Gr%C3%A0cia_2012_-_Pla%C3%A7a_Rovira,_Recreatius_Rovira_04.JPG",
+          "license": "CC BY-SA 3.0",
+          "artist": "Jordiferrer",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1156520438,
+          "category_truncated": false,
+          "dimensions": [
+            1536,
+            2048
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Carrers_guarnits_Gr%C3%A0cia_2012_-_Pla%C3%A7a_Rovira%2C_Recreatius_Rovira_04.JPG/500px-Carrers_guarnits_Gr%C3%A0cia_2012_-_Pla%C3%A7a_Rovira%2C_Recreatius_Rovira_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Climbing World Championships 2018 Lead Final 01.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Climbing_World_Championships_2018_Lead_Final_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Simon Legner ( User:simon04 )",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 959476615,
+          "category_truncated": false,
+          "dimensions": [
+            3084,
+            4626
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Climbing_World_Championships_2018_Lead_Final_01.jpg/500px-Climbing_World_Championships_2018_Lead_Final_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "EMC EH8599A.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:EMC_EH8599A.jpg",
+          "license": "CC0",
+          "artist": "Azya52",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 969409426,
+          "category_truncated": false,
+          "dimensions": [
+            11562,
+            11830
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/EMC_EH8599A.jpg/500px-EMC_EH8599A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "G838VI.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:G838VI.jpg",
+          "license": "CC0",
+          "artist": "Azya52",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1264253494,
+          "category_truncated": false,
+          "dimensions": [
+            6662,
+            7561
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/G838VI.jpg/500px-G838VI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Game Boy and Tetris.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Game_Boy_and_Tetris.jpg",
+          "license": "CC BY 4.0",
+          "artist": "Sammlung der Medien und Wissenschaft",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1286978266,
+          "category_truncated": false,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Game_Boy_and_Tetris.jpg/500px-Game_Boy_and_Tetris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Game Boy Color and Game Boy Pocket in France 20111017.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Game_Boy_Color_and_Game_Boy_Pocket_in_France_20111017.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Guillaume Capron from Issy les Moulineaux, France",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1305232477,
+          "category_truncated": false,
+          "dimensions": [
+            612,
+            612
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Game_Boy_Color_and_Game_Boy_Pocket_in_France_20111017.jpg/500px-Game_Boy_Color_and_Game_Boy_Pocket_in_France_20111017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Game boy damaged in the gulf war.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Game_boy_damaged_in_the_gulf_war.JPG",
+          "license": "CC BY-SA 2.5",
+          "artist": "No machine-readable author provided. Rydia~commonswiki assumed (based on copyright claims).",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1267076934,
+          "category_truncated": false,
+          "dimensions": [
+            1479,
+            1979
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Game_boy_damaged_in_the_gulf_war.JPG/500px-Game_boy_damaged_in_the_gulf_war.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Game-Boy-Gulf-War-Damaged.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Game-Boy-Gulf-War-Damaged.jpg",
+          "license": "Public domain",
+          "artist": "Evan-Amos",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1274858054,
+          "category_truncated": false,
+          "dimensions": [
+            1720,
+            2560
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Game-Boy-Gulf-War-Damaged.jpg/500px-Game-Boy-Gulf-War-Damaged.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Gameboy Original shipped with Tetris.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Gameboy_Original_shipped_with_Tetris.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Michel Ngilen from Des Moines, United States",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1070017823,
+          "category_truncated": false,
+          "dimensions": [
+            2120,
+            1472
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gameboy_Original_shipped_with_Tetris.jpg/500px-Gameboy_Original_shipped_with_Tetris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "GBCartridges.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:GBCartridges.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Pia Carrot",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1264375010,
+          "category_truncated": false,
+          "dimensions": [
+            800,
+            600
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/GBCartridges.jpg/500px-GBCartridges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Henk Rogers at GEO.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Henk_Rogers_at_GEO.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Burt Lum from Honolulu, USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1296404485,
+          "category_truncated": false,
+          "dimensions": [
+            800,
+            600
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Henk_Rogers_at_GEO.jpg/500px-Henk_Rogers_at_GEO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Henk Rogers face crop.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Henk_Rogers_face_crop.png",
+          "license": "CC BY 2.0",
+          "artist": "Al Pavangkanan from Van Nuys, USA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1302063670,
+          "category_truncated": false,
+          "dimensions": [
+            538,
+            770
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Henk_Rogers_face_crop.png/500px-Henk_Rogers_face_crop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "HK943E5 top metal.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:HK943E5_top_metal.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Azya52",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 909546768,
+          "category_truncated": false,
+          "dimensions": [
+            10734,
+            13462
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/HK943E5_top_metal.jpg/500px-HK943E5_top_metal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "HMC SC6383.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:HMC_SC6383.jpg",
+          "license": "CC0",
+          "artist": "Azya52",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1290084010,
+          "category_truncated": false,
+          "dimensions": [
+            14175,
+            14940
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/HMC_SC6383.jpg/500px-HMC_SC6383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Home screen Tetris IBM.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Home_screen_Tetris_IBM.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "daniel julià lundgren from barcelona, catalonia",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1289956994,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Home_screen_Tetris_IBM.jpg/500px-Home_screen_Tetris_IBM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "HVC-001 with BPS Tetris cartridge 20190714.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:HVC-001_with_BPS_Tetris_cartridge_20190714.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1237847211,
+          "category_truncated": false,
+          "dimensions": [
+            2800,
+            2100
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/HVC-001_with_BPS_Tetris_cartridge_20190714.jpg/500px-HVC-001_with_BPS_Tetris_cartridge_20190714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Japanese Fellows (9132613).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Japanese_Fellows_(9132613).jpg",
+          "license": "Public domain",
+          "artist": "AI HAZAMA",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1131160007,
+          "category_truncated": false,
+          "dimensions": [
+            1920,
+            1281
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Japanese_Fellows_%289132613%29.jpg/500px-Japanese_Fellows_%289132613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Kurdish Wikipedia 1990s Portal banner.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kurdish_Wikipedia_1990s_Portal_banner.jpg",
+          "license": "Public domain",
+          "artist": "Google Gemini; prompted by User:Tessla",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1265306842,
+          "category_truncated": false,
+          "dimensions": [
+            1376,
+            768
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Kurdish_Wikipedia_1990s_Portal_banner.jpg/500px-Kurdish_Wikipedia_1990s_Portal_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Max-out score.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Max-out_score.jpg",
+          "license": "Public domain",
+          "artist": "Nintendo of America",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1107202058,
+          "category_truncated": false,
+          "dimensions": [
+            212,
+            84
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Max-out_score.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mikontalolights.JPG",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mikontalolights.JPG",
+          "license": "CC BY-SA 3.0",
+          "artist": "Stane ( talk )",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1272184085,
+          "category_truncated": false,
+          "dimensions": [
+            1536,
+            2048
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mikontalolights.JPG/500px-Mikontalolights.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "NES Tetris falling speed by level.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NES_Tetris_falling_speed_by_level.jpg",
+          "license": "CC0",
+          "artist": "3df",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 958359094,
+          "category_truncated": false,
+          "dimensions": [
+            1645,
+            1121
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/NES_Tetris_falling_speed_by_level.jpg/500px-NES_Tetris_falling_speed_by_level.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "NetBSD 11.0 sparc64 demo.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NetBSD_11.0_sparc64_demo.png",
+          "license": "BSD",
+          "artist": "OS: The NetBSD Foundation Screenshot: user3412",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1311184014,
+          "category_truncated": false,
+          "dimensions": [
+            1024,
+            768
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/NetBSD_11.0_sparc64_demo.png/500px-NetBSD_11.0_sparc64_demo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Nintendo Family Computer (Famicom) (cropped).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Nintendo_Family_Computer_(Famicom)_(cropped).jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Christo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1296577688,
+          "category_truncated": false,
+          "dimensions": [
+            1247,
+            1299
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nintendo_Family_Computer_%28Famicom%29_%28cropped%29.jpg/500px-Nintendo_Family_Computer_%28Famicom%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Nintendo-64-Bio-Sensor.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Nintendo-64-Bio-Sensor.jpg",
+          "license": "Public domain",
+          "artist": "Evan-Amos",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1060204103,
+          "category_truncated": false,
+          "dimensions": [
+            2650,
+            2570
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Nintendo-64-Bio-Sensor.jpg/500px-Nintendo-64-Bio-Sensor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "NWC-Gray-72DPI-censored.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NWC-Gray-72DPI-censored.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "JJ Hendricks",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1269760924,
+          "category_truncated": false,
+          "dimensions": [
+            1469,
+            1580
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/NWC-Gray-72DPI-censored.jpg/500px-NWC-Gray-72DPI-censored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": true
     },
     {
       "id": "Q764069",
@@ -2590,8 +3368,226 @@
           "relationship": "P373"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Duck Hunt on Panasonic television set 20061022.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Duck_Hunt_on_Panasonic_television_set_20061022.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Shannon Hobbs",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1117800347,
+          "category_truncated": false,
+          "dimensions": [
+            800,
+            600
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Duck_Hunt_on_Panasonic_television_set_20061022.jpg/500px-Duck_Hunt_on_Panasonic_television_set_20061022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Duck hunt title.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Duck_hunt_title.png",
+          "license": "Public domain",
+          "artist": "Nintendo Rip by Poolperson87",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1214076454,
+          "category_truncated": false,
+          "dimensions": [
+            256,
+            223
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/70/Duck_hunt_title.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Duck hunt video game.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Duck_hunt_video_game.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Shannon Hobbs",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1231865313,
+          "category_truncated": false,
+          "dimensions": [
+            800,
+            600
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Duck_hunt_video_game.jpg/500px-Duck_hunt_video_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Generation 80 Experience 20190108 01.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Generation_80_Experience_20190108_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Georges Seguin ( Okki )",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1270688892,
+          "category_truncated": false,
+          "dimensions": [
+            4032,
+            2268
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Generation_80_Experience_20190108_01.jpg/500px-Generation_80_Experience_20190108_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Generation 80 Experience 20190108 02.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Generation_80_Experience_20190108_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Georges Seguin ( Okki )",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1270688894,
+          "category_truncated": false,
+          "dimensions": [
+            4032,
+            2268
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Generation_80_Experience_20190108_02.jpg/500px-Generation_80_Experience_20190108_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Gyromite and Light Gun.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Gyromite_and_Light_Gun.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Eric",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1157723951,
+          "category_truncated": false,
+          "dimensions": [
+            1280,
+            960
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Gyromite_and_Light_Gun.jpg/500px-Gyromite_and_Light_Gun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Lolduckhunt.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lolduckhunt.jpg",
+          "license": "CC BY 2.0",
+          "artist": "globochem3x1minus1",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1206887706,
+          "category_truncated": false,
+          "dimensions": [
+            385,
+            275
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lolduckhunt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "NES Super Mario.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NES_Super_Mario.png",
+          "license": "CC BY 3.0",
+          "artist": "Yagamichega",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 908873470,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/NES_Super_Mario.png/500px-NES_Super_Mario.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Nintendo NES Duck Hunt 1985 Logo.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Nintendo_NES_Duck_Hunt_1985_Logo.png",
+          "license": "Public domain",
+          "artist": "Hiroji Kiyotake",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1126248570,
+          "category_truncated": false,
+          "dimensions": [
+            192,
+            96
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Nintendo_NES_Duck_Hunt_1985_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Stockholms Spelmuseum by BugWarp (50).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Stockholms_Spelmuseum_by_BugWarp_(50).jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "BugWarp",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1149842160,
+          "category_truncated": false,
+          "dimensions": [
+            6000,
+            4000
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Stockholms_Spelmuseum_by_BugWarp_%2850%29.jpg/500px-Stockholms_Spelmuseum_by_BugWarp_%2850%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "TNW Conference 2015 - Day 2 (17065384390).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:TNW_Conference_2015_-_Day_2_(17065384390).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Julia de Boer / The Next Web",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1098048365,
+          "category_truncated": false,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/TNW_Conference_2015_-_Day_2_%2817065384390%29.jpg/500px-TNW_Conference_2015_-_Day_2_%2817065384390%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "TNW Conference 2015 - Day 2 (17066726069).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:TNW_Conference_2015_-_Day_2_(17066726069).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Julia de Boer / The Next Web",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 960082640,
+          "category_truncated": false,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/TNW_Conference_2015_-_Day_2_%2817066726069%29.jpg/500px-TNW_Conference_2015_-_Day_2_%2817066726069%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
     },
     {
       "id": "Q1115150",
@@ -2611,8 +3607,478 @@
           "relationship": "P373"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "1の1面 (4929624990).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:1%E3%81%AE1%E9%9D%A2_(4929624990).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Hajime Nagahata",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1307854150,
+          "category_truncated": false,
+          "dimensions": [
+            2400,
+            1640
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/1%E3%81%AE1%E9%9D%A2_%284929624990%29.jpg/500px-1%E3%81%AE1%E9%9D%A2_%284929624990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "2019-03-10 12-36-08 ILCE-6500 DSC07930 DxO (47706534281).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:2019-03-10_12-36-08_ILCE-6500_DSC07930_DxO_(47706534281).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Miguel Discart",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1144421172,
+          "category_truncated": false,
+          "dimensions": [
+            3902,
+            5941
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2019-03-10_12-36-08_ILCE-6500_DSC07930_DxO_%2847706534281%29.jpg/500px-2019-03-10_12-36-08_ILCE-6500_DSC07930_DxO_%2847706534281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "2023-01-07 15-03-57 vintage-Andelnans.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:2023-01-07_15-03-57_vintage-Andelnans.jpg",
+          "license": "CC BY 4.0",
+          "artist": "Thomas Bresson",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1191392797,
+          "category_truncated": false,
+          "dimensions": [
+            2000,
+            1500
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2023-01-07_15-03-57_vintage-Andelnans.jpg/500px-2023-01-07_15-03-57_vintage-Andelnans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "2023-04-16 13-07-37 necronomi-con.jpg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:2023-04-16_13-07-37_necronomi-con.jpg",
+          "license": "CC BY 4.0",
+          "artist": "Thomas Bresson",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1213431446,
+          "category_truncated": false,
+          "dimensions": [
+            2000,
+            1500
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2023-04-16_13-07-37_necronomi-con.jpg/500px-2023-04-16_13-07-37_necronomi-con.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Avenida Super Mario Bros.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Avenida_Super_Mario_Bros.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Campeones 2008",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1046137349,
+          "category_truncated": false,
+          "dimensions": [
+            4508,
+            1636
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Avenida_Super_Mario_Bros.jpg/500px-Avenida_Super_Mario_Bros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Fantasy Star TV Game Shop booth 20180519.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Fantasy_Star_TV_Game_Shop_booth_20180519.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1242418117,
+          "category_truncated": false,
+          "dimensions": [
+            4608,
+            2592
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Fantasy_Star_TV_Game_Shop_booth_20180519.jpg/500px-Fantasy_Star_TV_Game_Shop_booth_20180519.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Free play gaming 2016 Nintendo (27849787552).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Free_play_gaming_2016_Nintendo_(27849787552).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Nelo Hotsuma",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1260657892,
+          "category_truncated": false,
+          "dimensions": [
+            6000,
+            4000
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Free_play_gaming_2016_Nintendo_%2827849787552%29.jpg/500px-Free_play_gaming_2016_Nintendo_%2827849787552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Generation 80 Experience 20190108 01.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Generation_80_Experience_20190108_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Georges Seguin ( Okki )",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1270688892,
+          "category_truncated": false,
+          "dimensions": [
+            4032,
+            2268
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Generation_80_Experience_20190108_01.jpg/500px-Generation_80_Experience_20190108_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Generation 80 Experience 20190108 02.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Generation_80_Experience_20190108_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Georges Seguin ( Okki )",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1270688894,
+          "category_truncated": false,
+          "dimensions": [
+            4032,
+            2268
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Generation_80_Experience_20190108_02.jpg/500px-Generation_80_Experience_20190108_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "HVC-001 with HVC-SM 20200913.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:HVC-001_with_HVC-SM_20200913.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1290398947,
+          "category_truncated": false,
+          "dimensions": [
+            2400,
+            1800
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/HVC-001_with_HVC-SM_20200913.jpg/500px-HVC-001_with_HVC-SM_20200913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "HVC-001 with HVC-SM 20210313.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:HVC-001_with_HVC-SM_20210313.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 973066198,
+          "category_truncated": false,
+          "dimensions": [
+            2000,
+            1500
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/HVC-001_with_HVC-SM_20210313.jpg/500px-HVC-001_with_HVC-SM_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "HVC-SM cassette face 20090828.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:HVC-SM_cassette_face_20090828.jpg",
+          "license": "Public domain",
+          "artist": "Y katsu 810",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1178391227,
+          "category_truncated": false,
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/HVC-SM_cassette_face_20090828.jpg/500px-HVC-SM_cassette_face_20090828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "JR West 323 Super Nintendo World Version at Osaka-Jo Park Benten-Bashi.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:JR_West_323_Super_Nintendo_World_Version_at_Osaka-Jo_Park_Benten-Bashi.jpg",
+          "license": "CC0",
+          "artist": "Mr.ちゅらさん",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 990970556,
+          "category_truncated": false,
+          "dimensions": [
+            4320,
+            3240
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/JR_West_323_Super_Nintendo_World_Version_at_Osaka-Jo_Park_Benten-Bashi.jpg/500px-JR_West_323_Super_Nintendo_World_Version_at_Osaka-Jo_Park_Benten-Bashi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Luigi World 1-2 on Sony Trinitron 20201011.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Luigi_World_1-2_on_Sony_Trinitron_20201011.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1133052414,
+          "category_truncated": false,
+          "dimensions": [
+            4352,
+            3264
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Luigi_World_1-2_on_Sony_Trinitron_20201011.jpg/500px-Luigi_World_1-2_on_Sony_Trinitron_20201011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Luigi World 4-1 Game Over on Sampo CRT TV 20210314.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Luigi_World_4-1_Game_Over_on_Sampo_CRT_TV_20210314.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1178086678,
+          "category_truncated": false,
+          "dimensions": [
+            3600,
+            2700
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Luigi_World_4-1_Game_Over_on_Sampo_CRT_TV_20210314.jpg/500px-Luigi_World_4-1_Game_Over_on_Sampo_CRT_TV_20210314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario World 5-2 Game Over on Sampo CRT TV 20210313.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_World_5-2_Game_Over_on_Sampo_CRT_TV_20210313.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1215417110,
+          "category_truncated": false,
+          "dimensions": [
+            3000,
+            2250
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mario_World_5-2_Game_Over_on_Sampo_CRT_TV_20210313.jpg/500px-Mario_World_5-2_Game_Over_on_Sampo_CRT_TV_20210313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Mario World 5-3 on Samsung SMC-210 20210103.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mario_World_5-3_on_Samsung_SMC-210_20210103.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1196611806,
+          "category_truncated": false,
+          "dimensions": [
+            2800,
+            2100
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Mario_World_5-3_on_Samsung_SMC-210_20210103.jpg/500px-Mario_World_5-3_on_Samsung_SMC-210_20210103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Naval Engineer Builds Success through Creative Expression (8823389).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Naval_Engineer_Builds_Success_through_Creative_Expression_(8823389).jpg",
+          "license": "Public domain",
+          "artist": "U.S. Navy NAVFACW by Natasha Waldron Anthony",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1044214750,
+          "category_truncated": false,
+          "dimensions": [
+            1284,
+            964
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Naval_Engineer_Builds_Success_through_Creative_Expression_%288823389%29.jpg/500px-Naval_Engineer_Builds_Success_through_Creative_Expression_%288823389%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "NES Super Mario.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NES_Super_Mario.png",
+          "license": "CC BY 3.0",
+          "artist": "Yagamichega",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 908873470,
+          "category_truncated": false,
+          "dimensions": [
+            640,
+            480
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/NES_Super_Mario.png/500px-NES_Super_Mario.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Nintendo Family Computer (Famicom) (cropped).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Nintendo_Family_Computer_(Famicom)_(cropped).jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Christo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1296577688,
+          "category_truncated": false,
+          "dimensions": [
+            1247,
+            1299
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nintendo_Family_Computer_%28Famicom%29_%28cropped%29.jpg/500px-Nintendo_Family_Computer_%28Famicom%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Schematic - Mushroom Kingdom Flag SMB1.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Schematic_-_Mushroom_Kingdom_Flag_SMB1.png",
+          "license": "CC BY-SA 4.0",
+          "artist": "StuckInLagToad",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 972979754,
+          "category_truncated": false,
+          "dimensions": [
+            2000,
+            2000
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Schematic_-_Mushroom_Kingdom_Flag_SMB1.png/500px-Schematic_-_Mushroom_Kingdom_Flag_SMB1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Schematic for SMB1 Flagpole Flag.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Schematic_for_SMB1_Flagpole_Flag.png",
+          "license": "CC BY-SA 4.0",
+          "artist": "StuckInLagToad",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 972979377,
+          "category_truncated": false,
+          "dimensions": [
+            1000,
+            1000
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Schematic_for_SMB1_Flagpole_Flag.png/500px-Schematic_for_SMB1_Flagpole_Flag.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "SMB 1-2 warp zone.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:SMB_1-2_warp_zone.svg",
+          "license": "CC0",
+          "artist": "Mercury",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1164113675,
+          "category_truncated": false,
+          "dimensions": [
+            600,
+            200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/SMB_1-2_warp_zone.svg/500px-SMB_1-2_warp_zone.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super Mario Bros Nintendo trasera.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros_Nintendo_trasera.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Emilio J. Rodríguez Posada",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1263199923,
+          "category_truncated": false,
+          "dimensions": [
+            2560,
+            1920
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Super_Mario_Bros_Nintendo_trasera.jpg/500px-Super_Mario_Bros_Nintendo_trasera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super Mario Bros. World 1-1.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros._World_1-1.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "Umweltschützen",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1313747771,
+          "category_truncated": false,
+          "dimensions": [
+            969,
+            232
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Super_Mario_Bros._World_1-1.jpg/500px-Super_Mario_Bros._World_1-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Super Mario World 1-1.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Super_Mario_World_1-1.svg",
+          "license": "CC0",
+          "artist": "Mercury",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1306944725,
+          "category_truncated": false,
+          "dimensions": [
+            900,
+            200
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Super_Mario_World_1-1.svg/500px-Super_Mario_World_1-1.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": true
     },
     {
       "id": "Q1324646",
@@ -2632,8 +4098,82 @@
           "relationship": "P373"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Gauntlet Arcade Machine.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Gauntlet_Arcade_Machine.jpg",
+          "license": "CC BY 3.0",
+          "artist": "Sebastian Grünwald",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1268312158,
+          "category_truncated": false,
+          "dimensions": [
+            2248,
+            4000
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gauntlet_Arcade_Machine.jpg/500px-Gauntlet_Arcade_Machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Gauntlet console.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Gauntlet_console.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "空練",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1213812613,
+          "category_truncated": false,
+          "dimensions": [
+            2400,
+            1800
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gauntlet_console.jpg/500px-Gauntlet_console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Gauntlet cow-playing-gauntlet2.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Gauntlet_cow-playing-gauntlet2.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Spring Dew",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 921668689,
+          "category_truncated": false,
+          "dimensions": [
+            614,
+            461
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Gauntlet_cow-playing-gauntlet2.jpg/500px-Gauntlet_cow-playing-gauntlet2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "GAUNTLET.jpg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:GAUNTLET.jpg",
+          "license": "CC BY-SA 3.0",
+          "artist": "空練",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1120442998,
+          "category_truncated": false,
+          "dimensions": [
+            1800,
+            2400
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/GAUNTLET.jpg/500px-GAUNTLET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
     },
     {
       "id": "Q956303",
@@ -2645,8 +4185,46 @@
           "relationship": "P373"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Ghouls And Ghosts logo.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Ghouls_And_Ghosts_logo.jpg",
+          "license": "CC0",
+          "artist": "Dinmera",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1272863975,
+          "category_truncated": false,
+          "dimensions": [
+            576,
+            252
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ghouls_And_Ghosts_logo.jpg/500px-Ghouls_And_Ghosts_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Niño jugando al ghosts'n goblins.JPG",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Ni%C3%B1o_jugando_al_ghosts%27n_goblins.JPG",
+          "license": "CC BY-SA 3.0",
+          "artist": "Jotego",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1298066921,
+          "category_truncated": false,
+          "dimensions": [
+            2136,
+            2848
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ni%C3%B1o_jugando_al_ghosts%27n_goblins.JPG/500px-Ni%C3%B1o_jugando_al_ghosts%27n_goblins.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
     },
     {
       "id": "Q1043375",
@@ -2666,8 +4244,172 @@
           "relationship": "P373"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Famicom Zelda Disk.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Famicom_Zelda_Disk.png",
+          "license": "CC BY 2.5",
+          "artist": "Poirier273 at English Wikipedia ( Original text: Poirier273 )",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1119420297,
+          "category_truncated": false,
+          "dimensions": [
+            1336,
+            1568
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Famicom_Zelda_Disk.png/500px-Famicom_Zelda_Disk.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Jeux NES 1.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Jeux_NES_1.jpg",
+          "license": "CC BY-SA 1.0",
+          "artist": "",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1206104977,
+          "category_truncated": false,
+          "dimensions": [
+            256,
+            213
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Jeux_NES_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "MC Lars with Zelda chain.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:MC_Lars_with_Zelda_chain.jpg",
+          "license": "CC0",
+          "artist": "Andrew Nielsen",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1056441496,
+          "category_truncated": false,
+          "dimensions": [
+            421,
+            593
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c2/MC_Lars_with_Zelda_chain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Play! A video game symphony XX (526696381).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Play!_A_video_game_symphony_XX_(526696381).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "ainudil from Stockholm, Sweden",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1311908697,
+          "category_truncated": false,
+          "dimensions": [
+            1125,
+            1500
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Play%21_A_video_game_symphony_XX_%28526696381%29.jpg/500px-Play%21_A_video_game_symphony_XX_%28526696381%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "SW Monobook example.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:SW_Monobook_example.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "ProcyonSW",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1240556908,
+          "category_truncated": false,
+          "dimensions": [
+            3838,
+            2007
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/SW_Monobook_example.jpg/500px-SW_Monobook_example.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "The Legend of Zelda - Golden Catridge.jpg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_-_Golden_Catridge.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Dave or Atox",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1090581684,
+          "category_truncated": false,
+          "dimensions": [
+            2162,
+            1201
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_Legend_of_Zelda_-_Golden_Catridge.jpg/500px-The_Legend_of_Zelda_-_Golden_Catridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "The Legend of Zelda logo.svg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_logo.svg",
+          "license": "Public domain",
+          "artist": "WikiPhoenix",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1310581188,
+          "category_truncated": false,
+          "dimensions": [
+            500,
+            210
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_Legend_of_Zelda_logo.svg/500px-The_Legend_of_Zelda_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Zelda old logo.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Zelda_old_logo.svg",
+          "license": "Public domain",
+          "artist": "Nintendo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1310579994,
+          "category_truncated": false,
+          "dimensions": [
+            537,
+            245
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Zelda_old_logo.svg/500px-Zelda_old_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Zelda.png",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Zelda.png",
+          "license": "Public domain",
+          "artist": "Nintendo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1126546200,
+          "category_truncated": false,
+          "dimensions": [
+            961,
+            390
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Zelda.png/500px-Zelda.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
     },
     {
       "id": "Q2530723",
@@ -2679,8 +4421,46 @@
           "relationship": "P373"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Metroid - Zebes simplified map.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Metroid_-_Zebes_simplified_map.svg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Archimëa",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1213346793,
+          "category_truncated": false,
+          "dimensions": [
+            290,
+            144
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Metroid_-_Zebes_simplified_map.svg/500px-Metroid_-_Zebes_simplified_map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Metroid-Logo.png",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Metroid-Logo.png",
+          "license": "Public domain",
+          "artist": "Nintendo",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1142095320,
+          "category_truncated": false,
+          "dimensions": [
+            470,
+            127
+          ],
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/64/Metroid-Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
     },
     {
       "id": "Q88759",
@@ -2692,8 +4472,190 @@
           "relationship": "P373"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Bubble Bobble arcade machine.jpg",
+          "new_to_catalog": false,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_arcade_machine.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Alan Bruce",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1178390131,
+          "category_truncated": false,
+          "dimensions": [
+            565,
+            755
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Bubble_Bobble_arcade_machine.jpg/500px-Bubble_Bobble_arcade_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Bubble Bobble Famicom Disk System disk.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_Famicom_Disk_System_disk.jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "Bryan Ochala",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 875319170,
+          "category_truncated": false,
+          "dimensions": [
+            2547,
+            1820
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bubble_Bobble_Famicom_Disk_System_disk.jpg/500px-Bubble_Bobble_Famicom_Disk_System_disk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Bubble Bobble main menu on Sampo TVA-2077 20210313a.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_main_menu_on_Sampo_TVA-2077_20210313a.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1010459453,
+          "category_truncated": false,
+          "dimensions": [
+            3600,
+            2700
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bubble_Bobble_main_menu_on_Sampo_TVA-2077_20210313a.jpg/500px-Bubble_Bobble_main_menu_on_Sampo_TVA-2077_20210313a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Bubble Bobble main menu on Sampo TVA-2077 20210313b.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_main_menu_on_Sampo_TVA-2077_20210313b.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1099976366,
+          "category_truncated": false,
+          "dimensions": [
+            3600,
+            2700
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Bubble_Bobble_main_menu_on_Sampo_TVA-2077_20210313b.jpg/500px-Bubble_Bobble_main_menu_on_Sampo_TVA-2077_20210313b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Bubble Bobble main menu on Samsung SMC-210 20210103.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_main_menu_on_Samsung_SMC-210_20210103.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1196611803,
+          "category_truncated": false,
+          "dimensions": [
+            3200,
+            2400
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Bubble_Bobble_main_menu_on_Samsung_SMC-210_20210103.jpg/500px-Bubble_Bobble_main_menu_on_Samsung_SMC-210_20210103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Bubble Bobble main menu on Sony Trinitron 20201004.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_main_menu_on_Sony_Trinitron_20201004.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1099976371,
+          "category_truncated": false,
+          "dimensions": [
+            4352,
+            3264
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Bubble_Bobble_main_menu_on_Sony_Trinitron_20201004.jpg/500px-Bubble_Bobble_main_menu_on_Sony_Trinitron_20201004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Bubble Bobble Series chart.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_Series_chart.svg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Lowtrucks",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 836108550,
+          "category_truncated": false,
+          "dimensions": [
+            1489,
+            1053
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bubble_Bobble_Series_chart.svg/500px-Bubble_Bobble_Series_chart.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Bubble Bobble WTF chart.svg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_WTF_chart.svg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Lowtrucks",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 836108552,
+          "category_truncated": false,
+          "dimensions": [
+            1053,
+            744
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Bubble_Bobble_WTF_chart.svg/500px-Bubble_Bobble_WTF_chart.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "HVC-001 with Bubble Bobble cartridge 20201004.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:HVC-001_with_Bubble_Bobble_cartridge_20201004.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Solomon203",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1290398935,
+          "category_truncated": false,
+          "dimensions": [
+            3200,
+            2400
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/HVC-001_with_Bubble_Bobble_cartridge_20201004.jpg/500px-HVC-001_with_Bubble_Bobble_cartridge_20201004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "SI IMG 0172 (458856219).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:SI_IMG_0172_(458856219).jpg",
+          "license": "CC BY-SA 2.0",
+          "artist": "crowbot",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1123235243,
+          "category_truncated": false,
+          "dimensions": [
+            2304,
+            3072
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/SI_IMG_0172_%28458856219%29.jpg/500px-SI_IMG_0172_%28458856219%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
     },
     {
       "id": "Q1415970",
@@ -2729,8 +4691,82 @@
           "relationship": "P373"
         }
       ],
-      "files_checked": false,
-      "results": []
+      "files_checked": true,
+      "results": [
+        {
+          "file": "Double Dragon 3 sur Amiga 1200 (16968613461).jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Double_Dragon_3_sur_Amiga_1200_(16968613461).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Frédéric BISSON from Rouen, France",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1286116877,
+          "category_truncated": false,
+          "dimensions": [
+            4912,
+            3264
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Double_Dragon_3_sur_Amiga_1200_%2816968613461%29.jpg/500px-Double_Dragon_3_sur_Amiga_1200_%2816968613461%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Generation 80 Experience 20190108 01.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Generation_80_Experience_20190108_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Georges Seguin ( Okki )",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1270688892,
+          "category_truncated": false,
+          "dimensions": [
+            4032,
+            2268
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Generation_80_Experience_20190108_01.jpg/500px-Generation_80_Experience_20190108_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Generation 80 Experience 20190108 02.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Generation_80_Experience_20190108_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "artist": "Georges Seguin ( Okki )",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1270688894,
+          "category_truncated": false,
+          "dimensions": [
+            4032,
+            2268
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Generation_80_Experience_20190108_02.jpg/500px-Generation_80_Experience_20190108_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        },
+        {
+          "file": "Micro Genius IQ-201 Famicom clone.jpg",
+          "new_to_catalog": true,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Micro_Genius_IQ-201_Famicom_clone.jpg",
+          "license": "CC BY 3.0",
+          "artist": "Sengokucannon",
+          "status": "license_lead",
+          "flags": [],
+          "revision": 1199053594,
+          "category_truncated": false,
+          "dimensions": [
+            2304,
+            2295
+          ],
+          "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Micro_Genius_IQ-201_Famicom_clone.jpg/500px-Micro_Genius_IQ-201_Famicom_clone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "permission_categories": [],
+          "review_required": true
+        }
+      ],
+      "truncated": false
     },
     {
       "id": "Q849328",

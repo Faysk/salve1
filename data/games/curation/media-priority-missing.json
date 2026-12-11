@@ -2079,21 +2079,6 @@
     ]
   },
   {
-    "year": 1981,
-    "id": "Q524267",
-    "title": "Frogger",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/frogger",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q524267",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Vglfrogger.jpg",
-      "https://commons.wikimedia.org/wiki/File:Frogger-logo.svg"
-    ]
-  },
-  {
     "year": 1982,
     "id": "Q1567550",
     "title": "Joust",
@@ -2117,21 +2102,6 @@
     "reference": "https://www.wikidata.org/wiki/Q1573878",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Pitfall!_Logo.svg"
-    ]
-  },
-  {
-    "year": 1982,
-    "id": "Q204105",
-    "title": "Dig Dug",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/dig-dug",
-    "steam": "https://store.steampowered.com/app/403400",
-    "reference": "https://www.wikidata.org/wiki/Q204105",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Dig_Dug_(Taizo_Hori)_and_Pooka_characters.png",
-      "https://commons.wikimedia.org/wiki/File:Dig_Dug-Logo-o.svg"
     ]
   },
   {
@@ -2170,21 +2140,6 @@
     "reference": "https://www.wikidata.org/wiki/Q1788165",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Spy_Hunter_arcade_cabinet.jpg"
-    ]
-  },
-  {
-    "year": 1983,
-    "id": "Q6437814",
-    "title": "Game & Watch: Mario Bros.",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/mario-bros--1",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q6437814",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(blurred_screens).jpg",
-      "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_logo.svg"
     ]
   },
   {
@@ -2296,20 +2251,6 @@
   },
   {
     "year": 1985,
-    "id": "Q734758",
-    "title": "Gauntlet",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q734758",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:GAUNTLET.jpg"
-    ]
-  },
-  {
-    "year": 1985,
     "id": "Q956303",
     "title": "Ghosts 'n Goblins",
     "role": "fixed",
@@ -2338,21 +2279,6 @@
   },
   {
     "year": 1986,
-    "id": "Q12395",
-    "title": "The Legend of Zelda",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/the-legend-of-zelda",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q12395",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_-_Golden_Catridge.jpg",
-      "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_logo.svg"
-    ]
-  },
-  {
-    "year": 1986,
     "id": "Q2530723",
     "title": "Metroid",
     "role": "fixed",
@@ -2363,20 +2289,6 @@
     "reference": "https://www.wikidata.org/wiki/Q2530723",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Metroid-Logo.png"
-    ]
-  },
-  {
-    "year": 1986,
-    "id": "Q88759",
-    "title": "Bubble Bobble",
-    "role": "fixed",
-    "current_visual": "none",
-    "lane": "commons_image",
-    "igdb": "https://www.igdb.com/games/bubble-bobble",
-    "steam": "",
-    "reference": "https://www.wikidata.org/wiki/Q88759",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_arcade_machine.jpg"
     ]
   },
   {

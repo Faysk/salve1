@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-11",
-  "fixed_targets": 234,
-  "with_historical_publisher": 226,
+  "fixed_targets": 228,
+  "with_historical_publisher": 220,
   "without_historical_publisher": [
     "Q286205",
     "M1503",
@@ -133,11 +133,6 @@
           "title": "Super Mario Odyssey"
         },
         {
-          "id": "Q6437814",
-          "year": 1983,
-          "title": "Game & Watch: Mario Bros."
-        },
-        {
           "id": "Q146124",
           "year": 1984,
           "title": "Excitebike"
@@ -151,11 +146,6 @@
           "id": "Q11168",
           "year": 1985,
           "title": "Super Mario Bros."
-        },
-        {
-          "id": "Q12395",
-          "year": 1986,
-          "title": "The Legend of Zelda"
         },
         {
           "id": "Q2530723",
@@ -193,7 +183,7 @@
           "title": "The Legend of Zelda: Tears of the Kingdom"
         }
       ],
-      "count": 35,
+      "count": 33,
       "status": "research_lead"
     },
     {
@@ -388,79 +378,6 @@
       "status": "research_lead"
     },
     {
-      "publisher_id": "Q45700",
-      "publisher": "Konami",
-      "titles": [
-        {
-          "id": "Q2007022",
-          "year": 1997,
-          "title": "Castlevania: Symphony of the Night"
-        },
-        {
-          "id": "Q6582527",
-          "year": 1998,
-          "title": "Metal Gear Solid"
-        },
-        {
-          "id": "Q34852",
-          "year": 1999,
-          "title": "Age of Empires II: The Age of Kings"
-        },
-        {
-          "id": "Q753164",
-          "year": 1999,
-          "title": "Silent Hill"
-        },
-        {
-          "id": "Q752835",
-          "year": 2001,
-          "title": "Silent Hill 2"
-        },
-        {
-          "id": "Q907226",
-          "year": 2001,
-          "title": "Metal Gear Solid 2: Sons of Liberty"
-        },
-        {
-          "id": "Q846167",
-          "year": 2008,
-          "title": "Metal Gear Solid 4: Guns of the Patriots"
-        },
-        {
-          "id": "Q717600",
-          "year": 2015,
-          "title": "Metal Gear Solid V: The Phantom Pain"
-        },
-        {
-          "id": "Q524267",
-          "year": 1981,
-          "title": "Frogger"
-        },
-        {
-          "id": "Q1630875",
-          "year": 1983,
-          "title": "Track & Field"
-        },
-        {
-          "id": "Q1324646",
-          "year": 1985,
-          "title": "Gradius"
-        },
-        {
-          "id": "Q1043375",
-          "year": 1986,
-          "title": "Castlevania"
-        },
-        {
-          "id": "Q849328",
-          "year": 1987,
-          "title": "Contra"
-        }
-      ],
-      "count": 13,
-      "status": "research_lead"
-    },
-    {
       "publisher_id": "Q173941",
       "publisher": "Electronic Arts",
       "titles": [
@@ -523,6 +440,74 @@
           "id": "Q105038239",
           "year": 2021,
           "title": "It Takes Two"
+        }
+      ],
+      "count": 12,
+      "status": "research_lead"
+    },
+    {
+      "publisher_id": "Q45700",
+      "publisher": "Konami",
+      "titles": [
+        {
+          "id": "Q2007022",
+          "year": 1997,
+          "title": "Castlevania: Symphony of the Night"
+        },
+        {
+          "id": "Q6582527",
+          "year": 1998,
+          "title": "Metal Gear Solid"
+        },
+        {
+          "id": "Q34852",
+          "year": 1999,
+          "title": "Age of Empires II: The Age of Kings"
+        },
+        {
+          "id": "Q753164",
+          "year": 1999,
+          "title": "Silent Hill"
+        },
+        {
+          "id": "Q752835",
+          "year": 2001,
+          "title": "Silent Hill 2"
+        },
+        {
+          "id": "Q907226",
+          "year": 2001,
+          "title": "Metal Gear Solid 2: Sons of Liberty"
+        },
+        {
+          "id": "Q846167",
+          "year": 2008,
+          "title": "Metal Gear Solid 4: Guns of the Patriots"
+        },
+        {
+          "id": "Q717600",
+          "year": 2015,
+          "title": "Metal Gear Solid V: The Phantom Pain"
+        },
+        {
+          "id": "Q1630875",
+          "year": 1983,
+          "title": "Track & Field"
+        },
+        {
+          "id": "Q1324646",
+          "year": 1985,
+          "title": "Gradius"
+        },
+        {
+          "id": "Q1043375",
+          "year": 1986,
+          "title": "Castlevania"
+        },
+        {
+          "id": "Q849328",
+          "year": 1987,
+          "title": "Contra"
         }
       ],
       "count": 12,
@@ -1258,34 +1243,6 @@
       "status": "research_lead"
     },
     {
-      "publisher_id": "Q309996",
-      "publisher": "Namco",
-      "titles": [
-        {
-          "id": "Q1142893",
-          "year": 1994,
-          "title": "Tekken"
-        },
-        {
-          "id": "Q4267401",
-          "year": 2015,
-          "title": "The Witcher 3: Wild Hunt"
-        },
-        {
-          "id": "Q1043534",
-          "year": 1981,
-          "title": "Galaga"
-        },
-        {
-          "id": "Q204105",
-          "year": 1982,
-          "title": "Dig Dug"
-        }
-      ],
-      "count": 4,
-      "status": "research_lead"
-    },
-    {
       "publisher_id": "Q4434012",
       "publisher": "Softclub",
       "titles": [
@@ -1393,6 +1350,29 @@
       "status": "research_lead"
     },
     {
+      "publisher_id": "Q309996",
+      "publisher": "Namco",
+      "titles": [
+        {
+          "id": "Q1142893",
+          "year": 1994,
+          "title": "Tekken"
+        },
+        {
+          "id": "Q4267401",
+          "year": 2015,
+          "title": "The Witcher 3: Wild Hunt"
+        },
+        {
+          "id": "Q1043534",
+          "year": 1981,
+          "title": "Galaga"
+        }
+      ],
+      "count": 3,
+      "status": "research_lead"
+    },
+    {
       "publisher_id": "Q10902322",
       "publisher": "Suntendy Interactive Multimedia Co.,Ltd.",
       "titles": [
@@ -1410,52 +1390,6 @@
           "id": "Q1175156",
           "year": 2001,
           "title": "Max Payne"
-        }
-      ],
-      "count": 3,
-      "status": "research_lead"
-    },
-    {
-      "publisher_id": "Q1054844",
-      "publisher": "Taito",
-      "titles": [
-        {
-          "id": "Q88759",
-          "year": 1986,
-          "title": "Bubble Bobble"
-        },
-        {
-          "id": "Q698705",
-          "year": 1987,
-          "title": "Double Dragon"
-        },
-        {
-          "id": "Q1432978",
-          "year": 1975,
-          "title": "Gun Fight"
-        }
-      ],
-      "count": 3,
-      "status": "research_lead"
-    },
-    {
-      "publisher_id": "Q1930918",
-      "publisher": "U.S. Gold",
-      "titles": [
-        {
-          "id": "Q257469",
-          "year": 1991,
-          "title": "Another World"
-        },
-        {
-          "id": "Q734758",
-          "year": 1985,
-          "title": "Gauntlet"
-        },
-        {
-          "id": "Q1141946",
-          "year": 1989,
-          "title": "Final Fight"
         }
       ],
       "count": 3,
@@ -1732,6 +1666,24 @@
       "status": "research_lead"
     },
     {
+      "publisher_id": "Q1054844",
+      "publisher": "Taito",
+      "titles": [
+        {
+          "id": "Q698705",
+          "year": 1987,
+          "title": "Double Dragon"
+        },
+        {
+          "id": "Q1432978",
+          "year": 1975,
+          "title": "Gun Fight"
+        }
+      ],
+      "count": 2,
+      "status": "research_lead"
+    },
+    {
       "publisher_id": "Q94933",
       "publisher": "Take-Two Interactive",
       "titles": [
@@ -1744,6 +1696,24 @@
           "id": "Q17452",
           "year": 2013,
           "title": "Grand Theft Auto V"
+        }
+      ],
+      "count": 2,
+      "status": "research_lead"
+    },
+    {
+      "publisher_id": "Q1930918",
+      "publisher": "U.S. Gold",
+      "titles": [
+        {
+          "id": "Q257469",
+          "year": 1991,
+          "title": "Another World"
+        },
+        {
+          "id": "Q1141946",
+          "year": 1989,
+          "title": "Final Fight"
         }
       ],
       "count": 2,
@@ -2238,19 +2208,6 @@
           "id": "Q116578",
           "year": 2005,
           "title": "Guitar Hero"
-        }
-      ],
-      "count": 1,
-      "status": "research_lead"
-    },
-    {
-      "publisher_id": "Q3441266",
-      "publisher": "Romstar",
-      "titles": [
-        {
-          "id": "Q88759",
-          "year": 1986,
-          "title": "Bubble Bobble"
         }
       ],
       "count": 1,
@@ -5204,21 +5161,6 @@
       "rights_status": "needs_current_rightsholder"
     },
     {
-      "id": "Q524267",
-      "year": 1981,
-      "title": "Frogger",
-      "current_visual": "none",
-      "igdb": "https://www.igdb.com/games/frogger",
-      "steam": "",
-      "historical_publishers": [
-        {
-          "id": "Q45700",
-          "name": "Konami"
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
       "id": "Q1567550",
       "year": 1982,
       "title": "Joust",
@@ -5244,21 +5186,6 @@
         {
           "id": "Q200491",
           "name": "Activision"
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
-      "id": "Q204105",
-      "year": 1982,
-      "title": "Dig Dug",
-      "current_visual": "none",
-      "igdb": "https://www.igdb.com/games/dig-dug",
-      "steam": "https://store.steampowered.com/app/403400",
-      "historical_publishers": [
-        {
-          "id": "Q309996",
-          "name": "Namco"
         }
       ],
       "rights_status": "needs_current_rightsholder"
@@ -5299,21 +5226,6 @@
         {
           "id": "Q149947",
           "name": "Midway Games"
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
-      "id": "Q6437814",
-      "year": 1983,
-      "title": "Game & Watch: Mario Bros.",
-      "current_visual": "none",
-      "igdb": "https://www.igdb.com/games/mario-bros--1",
-      "steam": "",
-      "historical_publishers": [
-        {
-          "id": "Q8093",
-          "name": "Nintendo"
         }
       ],
       "rights_status": "needs_current_rightsholder"
@@ -5450,21 +5362,6 @@
       "rights_status": "needs_current_rightsholder"
     },
     {
-      "id": "Q734758",
-      "year": 1985,
-      "title": "Gauntlet",
-      "current_visual": "none",
-      "igdb": "",
-      "steam": "",
-      "historical_publishers": [
-        {
-          "id": "Q1930918",
-          "name": "U.S. Gold"
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
       "id": "Q956303",
       "year": 1985,
       "title": "Ghosts 'n Goblins",
@@ -5495,21 +5392,6 @@
       "rights_status": "needs_current_rightsholder"
     },
     {
-      "id": "Q12395",
-      "year": 1986,
-      "title": "The Legend of Zelda",
-      "current_visual": "none",
-      "igdb": "https://www.igdb.com/games/the-legend-of-zelda",
-      "steam": "",
-      "historical_publishers": [
-        {
-          "id": "Q8093",
-          "name": "Nintendo"
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
       "id": "Q2530723",
       "year": 1986,
       "title": "Metroid",
@@ -5520,25 +5402,6 @@
         {
           "id": "Q8093",
           "name": "Nintendo"
-        }
-      ],
-      "rights_status": "needs_current_rightsholder"
-    },
-    {
-      "id": "Q88759",
-      "year": 1986,
-      "title": "Bubble Bobble",
-      "current_visual": "none",
-      "igdb": "https://www.igdb.com/games/bubble-bobble",
-      "steam": "",
-      "historical_publishers": [
-        {
-          "id": "Q1054844",
-          "name": "Taito"
-        },
-        {
-          "id": "Q3441266",
-          "name": "Romstar"
         }
       ],
       "rights_status": "needs_current_rightsholder"

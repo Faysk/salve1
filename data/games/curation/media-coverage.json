@@ -1,17 +1,17 @@
 {
-  "catalog": "v21-review",
+  "catalog": "v22-review",
   "totals": {
     "candidates": 2100,
     "fixed": 252,
-    "fixed_with_media": 37,
-    "media": 78,
+    "fixed_with_media": 43,
+    "media": 84,
     "covers_or_key_art": 34,
     "screenshots": 9,
-    "photos": 16,
+    "photos": 22,
     "logos": 19,
-    "fixed_with_nonlogo": 18,
+    "fixed_with_nonlogo": 24,
     "shortlist": 811,
-    "shortlist_with_media": 43
+    "shortlist_with_media": 49
   },
   "years": [
     {
@@ -144,43 +144,43 @@
       "year": 1981,
       "candidates": 21,
       "fixed": 5,
-      "fixed_with_media": 1,
-      "media": 4,
+      "fixed_with_media": 2,
+      "media": 5,
       "covers_or_key_art": 1,
       "screenshots": 0,
-      "photos": 3,
+      "photos": 4,
       "logos": 0,
-      "fixed_with_nonlogo": 1,
+      "fixed_with_nonlogo": 2,
       "shortlist": 15,
-      "shortlist_with_media": 3
+      "shortlist_with_media": 4
     },
     {
       "year": 1982,
       "candidates": 28,
       "fixed": 5,
-      "fixed_with_media": 2,
-      "media": 3,
+      "fixed_with_media": 3,
+      "media": 4,
       "covers_or_key_art": 1,
       "screenshots": 1,
-      "photos": 1,
+      "photos": 2,
       "logos": 0,
-      "fixed_with_nonlogo": 2,
+      "fixed_with_nonlogo": 3,
       "shortlist": 15,
-      "shortlist_with_media": 2
+      "shortlist_with_media": 3
     },
     {
       "year": 1983,
       "candidates": 24,
       "fixed": 5,
-      "fixed_with_media": 0,
-      "media": 0,
+      "fixed_with_media": 1,
+      "media": 1,
       "covers_or_key_art": 0,
       "screenshots": 0,
-      "photos": 0,
+      "photos": 1,
       "logos": 0,
-      "fixed_with_nonlogo": 0,
+      "fixed_with_nonlogo": 1,
       "shortlist": 15,
-      "shortlist_with_media": 0
+      "shortlist_with_media": 1
     },
     {
       "year": 1984,
@@ -200,29 +200,29 @@
       "year": 1985,
       "candidates": 26,
       "fixed": 5,
-      "fixed_with_media": 1,
-      "media": 2,
+      "fixed_with_media": 2,
+      "media": 3,
       "covers_or_key_art": 1,
       "screenshots": 0,
-      "photos": 0,
+      "photos": 1,
       "logos": 1,
-      "fixed_with_nonlogo": 0,
+      "fixed_with_nonlogo": 1,
       "shortlist": 15,
-      "shortlist_with_media": 1
+      "shortlist_with_media": 2
     },
     {
       "year": 1986,
       "candidates": 29,
       "fixed": 5,
-      "fixed_with_media": 1,
-      "media": 2,
+      "fixed_with_media": 3,
+      "media": 4,
       "covers_or_key_art": 1,
       "screenshots": 0,
-      "photos": 1,
+      "photos": 3,
       "logos": 0,
-      "fixed_with_nonlogo": 1,
+      "fixed_with_nonlogo": 3,
       "shortlist": 15,
-      "shortlist_with_media": 1
+      "shortlist_with_media": 3
     },
     {
       "year": 1987,
@@ -786,12 +786,12 @@
     }
   ],
   "needs_nonlogo_by_role": {
-    "fixed": 234,
+    "fixed": 228,
     "shortlist": 557,
     "other": 1250
   },
-  "years_with_media": 37,
-  "years_with_five_media": 1,
+  "years_with_media": 38,
+  "years_with_five_media": 2,
   "years_with_ten_media": 0,
   "note": "Preview coverage, not final production approval. Prioritize fixed, then shortlist; 1990s/2000s/2010s first within each group."
 }

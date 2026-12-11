@@ -220,6 +220,25 @@
   },
   {
     "year": 1981,
+    "id": "Q524267",
+    "title": "Frogger",
+    "priority": "P0",
+    "nomination_order": 1,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q524267",
+    "igdb": "https://www.igdb.com/games/frogger",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Vglfrogger.jpg",
+      "https://commons.wikimedia.org/wiki/File:Frogger-logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Diskette_SEGA_Frogger.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1981,
     "id": "Q1053648",
     "title": "Centipede",
     "priority": "P0",
@@ -274,6 +293,25 @@
   },
   {
     "year": 1982,
+    "id": "Q204105",
+    "title": "Dig Dug",
+    "priority": "P0",
+    "nomination_order": 2,
+    "quality_score": 88.72,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q204105",
+    "igdb": "https://www.igdb.com/games/dig-dug",
+    "steam": "https://store.steampowered.com/app/403400",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Dig_Dug_(Taizo_Hori)_and_Pooka_characters.png",
+      "https://commons.wikimedia.org/wiki/File:Dig_Dug-Logo-o.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_183.JPG",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1982,
     "id": "Q2141683",
     "title": "Ms. Pac-Man",
     "priority": "P0",
@@ -288,6 +326,25 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Ms._Pac-Man_gameplay_Screenshot.png",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1983,
+    "id": "Q6437814",
+    "title": "Game & Watch: Mario Bros.",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": null,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q6437814",
+    "igdb": "https://www.igdb.com/games/mario-bros--1",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(blurred_screens).jpg",
+      "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Mario_Bros._-_Game%26Watch_-_Nintendo.jpg",
     "status": "approved_preview"
   },
   {
@@ -328,6 +385,43 @@
     "status": "approved_preview"
   },
   {
+    "year": 1985,
+    "id": "Q734758",
+    "title": "Gauntlet",
+    "priority": "P0",
+    "nomination_order": 2,
+    "quality_score": 94.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q734758",
+    "igdb": "",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:GAUNTLET.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Gauntlet_Arcade_Machine.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1986,
+    "id": "Q12395",
+    "title": "The Legend of Zelda",
+    "priority": "P0",
+    "nomination_order": 0,
+    "quality_score": 99.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q12395",
+    "igdb": "https://www.igdb.com/games/the-legend-of-zelda",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_-_Golden_Catridge.jpg",
+      "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_logo.svg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Famicom_Zelda_Disk.png",
+    "status": "approved_preview"
+  },
+  {
     "year": 1986,
     "id": "Q1142287",
     "title": "Out Run",
@@ -343,6 +437,24 @@
     ],
     "cover_candidates": [],
     "approved_source": "https://commons.wikimedia.org/wiki/File:Out_Run.jpg",
+    "status": "approved_preview"
+  },
+  {
+    "year": 1986,
+    "id": "Q88759",
+    "title": "Bubble Bobble",
+    "priority": "P0",
+    "nomination_order": 4,
+    "quality_score": 90.0,
+    "lane": "approved",
+    "reference": "https://www.wikidata.org/wiki/Q88759",
+    "igdb": "https://www.igdb.com/games/bubble-bobble",
+    "steam": "",
+    "commons_pages": [
+      "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_arcade_machine.jpg"
+    ],
+    "cover_candidates": [],
+    "approved_source": "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_arcade_machine.jpg",
     "status": "approved_preview"
   },
   {
@@ -955,25 +1067,6 @@
   },
   {
     "year": 1981,
-    "id": "Q524267",
-    "title": "Frogger",
-    "priority": "P0",
-    "nomination_order": 1,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q524267",
-    "igdb": "https://www.igdb.com/games/frogger",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Vglfrogger.jpg",
-      "https://commons.wikimedia.org/wiki/File:Frogger-logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1981,
     "id": "Q1043534",
     "title": "Galaga",
     "priority": "P0",
@@ -1003,44 +1096,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:Wizardy1.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1982,
-    "id": "Q204105",
-    "title": "Dig Dug",
-    "priority": "P0",
-    "nomination_order": 2,
-    "quality_score": 88.72,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q204105",
-    "igdb": "https://www.igdb.com/games/dig-dug",
-    "steam": "https://store.steampowered.com/app/403400",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Dig_Dug_(Taizo_Hori)_and_Pooka_characters.png",
-      "https://commons.wikimedia.org/wiki/File:Dig_Dug-Logo-o.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1983,
-    "id": "Q6437814",
-    "title": "Game & Watch: Mario Bros.",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": null,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q6437814",
-    "igdb": "https://www.igdb.com/games/mario-bros--1",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_French_variant_(blurred_screens).jpg",
-      "https://commons.wikimedia.org/wiki/File:Mario_Bros._Game_and_Watch_logo.svg"
     ],
     "cover_candidates": [],
     "approved_source": null,
@@ -1122,24 +1177,6 @@
   },
   {
     "year": 1985,
-    "id": "Q734758",
-    "title": "Gauntlet",
-    "priority": "P0",
-    "nomination_order": 2,
-    "quality_score": 94.0,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q734758",
-    "igdb": "",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:GAUNTLET.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1985,
     "id": "Q1066657",
     "title": "Ice Climber",
     "priority": "P0",
@@ -1151,43 +1188,6 @@
     "steam": "",
     "commons_pages": [
       "https://commons.wikimedia.org/wiki/File:LVL_Up_Expo_2022_Las_Vegas_Convention_Center.jpg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1986,
-    "id": "Q12395",
-    "title": "The Legend of Zelda",
-    "priority": "P0",
-    "nomination_order": 0,
-    "quality_score": 99.0,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q12395",
-    "igdb": "https://www.igdb.com/games/the-legend-of-zelda",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_-_Golden_Catridge.jpg",
-      "https://commons.wikimedia.org/wiki/File:The_Legend_of_Zelda_logo.svg"
-    ],
-    "cover_candidates": [],
-    "approved_source": null,
-    "status": "review_required"
-  },
-  {
-    "year": 1986,
-    "id": "Q88759",
-    "title": "Bubble Bobble",
-    "priority": "P0",
-    "nomination_order": 4,
-    "quality_score": 90.0,
-    "lane": "commons_image",
-    "reference": "https://www.wikidata.org/wiki/Q88759",
-    "igdb": "https://www.igdb.com/games/bubble-bobble",
-    "steam": "",
-    "commons_pages": [
-      "https://commons.wikimedia.org/wiki/File:Bubble_Bobble_arcade_machine.jpg"
     ],
     "cover_candidates": [],
     "approved_source": null,

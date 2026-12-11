@@ -1,10 +1,10 @@
 {
   "total": 2100,
   "lanes": {
-    "approved": 78,
+    "approved": 84,
     "igdb": 1334,
     "manual": 109,
-    "commons_image": 123,
+    "commons_image": 117,
     "commons_logo": 410,
     "commons_cover": 9,
     "steam": 37
@@ -70,21 +70,22 @@
       "commons_logo": 1
     },
     "1981": {
-      "approved": 4,
-      "commons_image": 4,
+      "approved": 5,
+      "commons_image": 3,
       "commons_logo": 1,
       "igdb": 12
     },
     "1982": {
       "commons_logo": 3,
-      "approved": 3,
-      "commons_image": 4,
+      "approved": 4,
       "igdb": 15,
-      "manual": 3
+      "manual": 3,
+      "commons_image": 3
     },
     "1983": {
-      "commons_image": 3,
+      "approved": 1,
       "manual": 2,
+      "commons_image": 2,
       "igdb": 19
     },
     "1984": {
@@ -95,17 +96,16 @@
       "manual": 1
     },
     "1985": {
-      "approved": 2,
-      "commons_image": 5,
+      "approved": 3,
+      "commons_image": 4,
       "igdb": 14,
       "manual": 2,
       "steam": 1,
       "commons_logo": 2
     },
     "1986": {
-      "commons_image": 2,
+      "approved": 4,
       "commons_logo": 2,
-      "approved": 2,
       "manual": 3,
       "igdb": 20
     },
@@ -387,7 +387,7 @@
       "manual": 1
     }
   },
-  "years_with_approved_media": 37,
+  "years_with_approved_media": 38,
   "approved_ids": [
     "Q1053648",
     "Q1114596",
@@ -399,6 +399,7 @@
     "Q1192794",
     "Q1192945",
     "Q12384",
+    "Q12395",
     "Q1269114",
     "Q130887",
     "Q149106",
@@ -420,6 +421,7 @@
     "Q19824579",
     "Q1986744",
     "Q20031743",
+    "Q204105",
     "Q211735",
     "Q2141683",
     "Q214232",
@@ -448,6 +450,7 @@
     "Q474102",
     "Q486410",
     "Q51756888",
+    "Q524267",
     "Q548203",
     "Q55605",
     "Q55616",
@@ -457,12 +460,15 @@
     "Q590699",
     "Q59848119",
     "Q608746",
+    "Q6437814",
     "Q644433",
     "Q64826862",
     "Q726190",
+    "Q734758",
     "Q748890",
     "Q83265",
     "Q840560",
+    "Q88759",
     "Q930283",
     "Q94797",
     "Q955755",

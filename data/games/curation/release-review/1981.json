@@ -47,7 +47,7 @@
         "edition_relation_review",
         "imprecise_date"
       ],
-      "preview_media": false,
+      "preview_media": true,
       "production_approved": false
     },
     {
