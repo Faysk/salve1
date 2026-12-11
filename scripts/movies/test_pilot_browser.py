@@ -60,14 +60,14 @@ def main():
                 page.locator("#decadeSelect").select_option("1980")
                 assert page.locator("#yearTitle").inner_text()=="1985"
                 assert page.locator("body").get_attribute("data-era")=="1980"
-                assert page.locator("#soundFrame iframe").count()==0
+                page.locator("#soundFrame iframe").wait_for(state="detached")
                 page.get_by_role("button",name="Ouvir trilha de De Volta para o Futuro").click()
                 assert page.locator("#soundDialog").is_visible()
                 assert page.locator("#soundFrame iframe").get_attribute("src")=="https://www.youtube-nocookie.com/embed/AG4Za5MOcgw"
                 assert page.locator("#trackSource").get_attribute("href")=="https://www.youtube.com/watch?v=AG4Za5MOcgw"
                 page.keyboard.press("Escape")
                 assert not page.locator("#soundDialog").is_visible()
-                assert page.locator("#soundFrame iframe").count()==0
+                page.locator("#soundFrame iframe").wait_for(state="detached")
                 assert page.locator(".sound-button").first.evaluate("e=>e===document.activeElement")
                 for y,title,video,genre in [
                     ("1939","O Mágico de Oz","XW5nIlIfR5s","fantasy"),
@@ -82,7 +82,7 @@ def main():
                     card.get_by_role("button",name="Ouvir trilha de "+title,exact=True).click()
                     assert page.locator("#soundFrame iframe").get_attribute("src")=="https://www.youtube-nocookie.com/embed/"+video
                     page.keyboard.press("Escape")
-                    assert page.locator("#soundFrame iframe").count()==0
+                    page.locator("#soundFrame iframe").wait_for(state="detached")
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 assert not errs,errs
                 results.append({"viewport":f"{width}x{height}","cards":10,"rotation":True,"persistence":True,"collection":True,"undo":True,"noOverflow":True,"soundtrackLifecycle":True,"decadeSelector":True,"newSoundtracks":3,"genreArt":True,"pageErrors":errs})
