@@ -46,14 +46,14 @@ def main():
                 page.locator("#next").click()
                 assert page.locator("#yearTitle").inner_text()=="1999"
                 page.locator(".movie button").first.click()
-                assert page.locator("#count").inner_text()=="2/12"
+                assert page.locator("#count").inner_text()=="2/14"
                 page.locator("#collection").click()
                 assert page.locator("#savedList li").count()==2
                 page.locator("#back").click()
                 page.locator("#clear").click()
-                assert page.locator("#count").inner_text()=="1/12"
+                assert page.locator("#count").inner_text()=="1/14"
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-                for year in ["1921","1939","1957","1968","1977","1985","1993","1994","1999","2002","2010","2019"]:
+                for year in ["1921","1939","1942","1957","1968","1977","1985","1993","1994","1999","2002","2010","2019","2022"]:
                     page.locator("#yearSelect").select_option(year)
                     assert page.locator(".movie").count()==(8 if year=="1921" else 10)
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
