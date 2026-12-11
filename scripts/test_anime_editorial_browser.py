@@ -17,18 +17,26 @@ try:
    ctx.route('**/*',lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
    page=ctx.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
    page.goto(base+'/');page.wait_for_selector('.collection-group.anime')
-   assert page.locator('#anime-progress').inner_text()=='45 anos na prévia'
+   assert page.locator('#anime-progress').inner_text()=='64 anos na prévia'
    page.evaluate("""()=>{localStorage.setItem('salve1:v2','{"1950":"abcdefghijk"}');localStorage.setItem('salve1:games:v1','{"2004":"Q123"}');localStorage.setItem('salve1:animes:preview:v1','{"1986":"dragon-ball-1986","1999":"one-piece-1999","2026":"future-id"}')}""")
-   page.reload();assert page.locator('#anime-progress').inner_text()=='2 de 45 anos salvos'
-   assert page.locator('#universal-total').inner_text()=='4 de 177 escolhas possíveis'
+   page.reload();assert page.locator('#anime-progress').inner_text()=='2 de 64 anos salvos'
+   assert page.locator('#universal-total').inner_text()=='4 de 196 escolhas possíveis'
    page.locator('a.anime').click();page.wait_for_url('**/animes/')
-   page.wait_for_selector('.card');assert page.locator('#year option').count()==45
+   page.wait_for_selector('.card');assert page.locator('#year option').count()==64
    assert page.locator('[data-id="dragon-ball-1986"] .save').get_attribute('aria-pressed')=='true'
-   assert page.locator('#count').inner_text()=='2 / 45'
-   assert page.locator('#catalog-summary').inner_text()=='106 obras · 45 anos · edição editorial'
+   assert page.locator('#count').inner_text()=='2 / 64'
+   assert page.locator('#year option').evaluate_all('(nodes)=>nodes.map(n=>Number(n.value))')==list(range(1963,2027))
+   for y,title,video in [('2015','Dragon Ball Super','9Rbzj9ox_xw'),('2022','Spy','U_rWZK_8vUY'),('2022','Chainsaw Man','M2cckDmNLMI'),('2024','Dan Da Dan','tRwHpyOq4P4')]:
+    page.locator('#year').select_option(y)
+    page.locator('.card').filter(has_text=title).locator('.listen').click()
+    assert video in page.locator('#player-slot iframe').get_attribute('src')
+    page.locator('[data-close="player-dialog"]').click()
+    page.wait_for_function("document.querySelectorAll('#player-slot iframe').length===0")
+   page.locator('#year').select_option('1986')
+   assert page.locator('#catalog-summary').inner_text()=='130 obras · 64 anos · edição editorial'
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
    page.locator('#year').select_option('2023');assert page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').count()==1
-   page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').locator('.save').click();assert page.locator('#count').inner_text()=='3 / 45'
+   page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').locator('.save').click();assert page.locator('#count').inner_text()=='3 / 64'
    page.reload();page.locator('#year').select_option('2023');assert page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').locator('.save').get_attribute('aria-pressed')=='true'
    assert page.locator('iframe').count()==0
    page.locator('.card').filter(has_text='Frieren e a Jornada para o Além').locator('.listen').click()
@@ -65,11 +73,11 @@ try:
    after=set(page.locator('.card').evaluate_all("(nodes)=>nodes.map(n=>n.dataset.id)"))
    assert len(before)==len(after)==10 and len(before|after)==12
    assert 'naruto-2002' in before and 'naruto-2002' in after
-   page.goto(base+'/');assert page.locator('#anime-progress').inner_text()=='3 de 45 anos salvos'
+   page.goto(base+'/');assert page.locator('#anime-progress').inner_text()=='3 de 64 anos salvos'
    page.locator('#collection-category').select_option('anime');page.locator('#collection-decade').select_option('2020')
    page.wait_for_selector('.collection-item strong');assert page.locator('.collection-item strong').inner_text()=='Frieren e a Jornada para o Além'
    page.locator('a.anime').click();page.wait_for_url('**/animes/');page.locator('#year').select_option('2023');page.locator('#undo').click()
-   assert page.locator('#count').inner_text()=='2 / 45'
+   assert page.locator('#count').inner_text()=='2 / 64'
    assert page.evaluate("JSON.parse(localStorage.getItem('salve1:animes:preview:v1'))['2026']")=='future-id'
    assert page.evaluate("localStorage.getItem('salve1:v2')")=='{"1950":"abcdefghijk"}'
    assert page.evaluate("localStorage.getItem('salve1:games:v1')")=='{"2004":"Q123"}'
