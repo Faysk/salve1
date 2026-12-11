@@ -32,3 +32,5 @@ body[data-era='1920']{--accent:#ead9af;--panel:#26231e;--line:#62594a;--bg:#1716
  body[data-era='1920'] .hero{background-image:repeating-linear-gradient(90deg,transparent 0 37px,#ffffff08 38px 39px),linear-gradient(110deg,var(--panel),transparent)}
  body[data-era='1980'] .hero{background-image:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 6px),linear-gradient(110deg,var(--panel),transparent)}
 }
+
+body[data-era='1940']{--accent:#e7d8c2;--panel:#28282b;--line:#5d5a58;--bg:#181719;--glow:#50494b}body[data-era='1940'] .art{filter:grayscale(.7)}body[data-era='2020']{--accent:#a7eaff;--panel:#202637;--line:#485979;--bg:#131522;--glow:#433b73}
