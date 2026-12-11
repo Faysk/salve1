@@ -13,3 +13,22 @@ body[data-era='1920']{--accent:#ead9af;--panel:#26231e;--line:#62594a;--bg:#1716
 @media(prefers-reduced-motion:no-preference){body,.hero{transition:background .3s ease}.movie{transition:transform .16s ease,border-color .16s ease}.movie:hover{transform:translateY(-2px);border-color:var(--accent)}.hero h1{animation:projector .45s ease both}.movie[data-selected=true]{animation:chosen .35s ease both}@keyframes projector{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}@keyframes chosen{50%{box-shadow:0 0 18px var(--accent)}}}
 
 .card-actions .sound-button{flex:0 0 auto;min-width:44px;font-size:.73rem;white-space:nowrap;padding-inline:7px}.card-actions button:first-child{min-width:0}
+
+/* Original genre pictograms: decorative only, not official posters. */
+.genre-motif{position:absolute;z-index:-1;right:5%;top:12%;width:48%;height:76%;opacity:.23;pointer-events:none;background:#fff2cb;transform:rotate(-8deg)}
+.art[data-genre=scifi] .genre-motif{border-radius:50%;background:radial-gradient(circle at 50% 50%,transparent 0 23%,#fff2cb 24% 26%,transparent 27% 44%,#fff2cb 45% 47%,transparent 48%),conic-gradient(transparent 0 35deg,#fff2cb66 36deg 38deg,transparent 39deg 200deg,#fff2cb66 201deg 203deg,transparent 204deg)}
+.art[data-genre=western] .genre-motif{clip-path:polygon(0 82%,17% 51%,37% 70%,62% 20%,100% 82%,100% 100%,0 100%)}
+.art[data-genre=thriller] .genre-motif{clip-path:polygon(50% 0,100% 86%,82% 86%,50% 30%,18% 86%,0 86%);transform:rotate(12deg)}
+.art[data-genre=animation] .genre-motif,.art[data-genre=fantasy] .genre-motif{clip-path:polygon(50% 0,61% 36%,98% 38%,69% 61%,79% 100%,50% 77%,20% 100%,30% 61%,2% 38%,39% 36%)}
+.art[data-genre=music] .genre-motif{border-radius:50%;background:repeating-radial-gradient(circle,#fff2cb 0 2px,transparent 3px 8px);border:4px solid #fff2cb}
+.art[data-genre=war] .genre-motif{clip-path:polygon(0 10%,100% 10%,100% 22%,0 22%,0 40%,100% 40%,100% 52%,0 52%,0 70%,100% 70%,100% 82%,0 82%)}
+.art[data-genre=action] .genre-motif{clip-path:polygon(55% 0,15% 50%,47% 50%,32% 100%,90% 37%,58% 37%)}
+.art[data-genre=comedy] .genre-motif{border-radius:50%;background:radial-gradient(circle at 30% 34%,#fff2cb 0 7%,transparent 8%),radial-gradient(circle at 70% 34%,#fff2cb 0 7%,transparent 8%),radial-gradient(ellipse at 50% 58%,transparent 0 31%,#fff2cb 32% 35%,transparent 36%);border:3px solid #fff2cb}
+.art[data-genre=drama] .genre-motif{background:linear-gradient(120deg,transparent 0 28%,#fff2cb 29% 42%,transparent 43% 55%,#fff2cb 56% 68%,transparent 69%)}
+.art strong{position:relative;text-shadow:0 2px 6px #000,0 1px 2px #000}
+.hero .sound-count{color:var(--accent);font-size:.72rem}
+@media(prefers-reduced-motion:no-preference){
+ .movie:hover .genre-motif{transform:rotate(0) scale(1.035);transition:transform .35s ease}
+ body[data-era='1920'] .hero{background-image:repeating-linear-gradient(90deg,transparent 0 37px,#ffffff08 38px 39px),linear-gradient(110deg,var(--panel),transparent)}
+ body[data-era='1980'] .hero{background-image:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 6px),linear-gradient(110deg,var(--panel),transparent)}
+}
