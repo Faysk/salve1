@@ -9,7 +9,7 @@ ASSETS=('app.js','style.css','themes.mjs','laputa.webp','totoro.webp','majo.webp
 def stage(baseline,out):
  assert not out.exists()
  portal=validate(baseline);live_matches(baseline)
- assert portal['version']=='home-16-collection-poster',portal['version']
+ assert portal['version']=='home-17-collection-restore',portal['version']
  old=baseline/'public'
  assert json.loads((old/'animes/catalog.js').read_text(encoding='utf-8').strip().removeprefix('window.SALVE_ANIME_CATALOG = ').removesuffix(';'))==json.loads((ROOT/'public/animes/catalog.js').read_text(encoding='utf-8').strip().removeprefix('window.SALVE_ANIME_CATALOG = ').removesuffix(';'))
  shutil.copytree(baseline,out,ignore=shutil.ignore_patterns('.wrangler'))
@@ -20,7 +20,7 @@ def stage(baseline,out):
  for name in ASSETS:shutil.copyfile(ROOT/'public/animes'/name,p/'animes'/name)
  changed={'animes/'+n for n in ('index.html',*ASSETS)}
  for n in changed:portal['files'][n]=digest((p/n).read_bytes())
- portal['version']='home-17-anime-decade-design';write(p/'portal-release.json',portal)
+ portal['version']='home-18-anime-decade-design';write(p/'portal-release.json',portal)
  validate(out);check_delta(files(baseline),files(out),['public/'+n for n in changed|{'portal-release.json'}])
  print('PASS design-only overlay, catalog and all other routes unchanged',flush=True)
 if __name__=='__main__':
