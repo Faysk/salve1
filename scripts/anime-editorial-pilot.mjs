@@ -11,7 +11,7 @@ export function buildPilot(records, raw) {
     if(!ref || ref.candidateYear!==r.year || r.identityStatus!=='matched' || r.premiereReview!=='primary_confirmed' || !r.title || !['TV','film'].includes(r.format))throw Error('Unverified pilot record: '+r.id);
     if(ids.has(r.id)||r.legacyId&&aliases.has(r.legacyId))throw Error('Duplicate identity');
     ids.add(r.id);if(r.legacyId)aliases.add(r.legacyId);years.add(r.year);
-    return {id:r.id,storageId:r.legacyId||r.id,year:r.year,title:r.title,format:r.format,source:r.evidence.find(x=>x.kind==='primary')?.url||null,anchor:!!r.legacyId,approved:true,score:1,scoreStatus:'unranked_editorial_pilot',media:null};
+    return {id:r.id,storageId:r.legacyId||r.qid,year:r.year,title:r.title,format:r.format,source:r.evidence.find(x=>x.kind==='primary')?.url||null,anchor:!!r.legacyId,approved:true,score:1,scoreStatus:'unranked_editorial_pilot',media:null};
   });
   return {version:'editorial-pilot-1',ranking:false,years:[...years].sort((a,b)=>a-b),items};
 }
