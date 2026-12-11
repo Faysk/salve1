@@ -16,11 +16,49 @@
   const shareButton=root.querySelector('#collection-share'),exportButton=root.querySelector('#collection-export'),exportStatus=root.querySelector('#collection-export-status');
  const dialog=root.querySelector('#collection-share-dialog'),shareText=root.querySelector('#collection-share-text'),copy=root.querySelector('#collection-copy'),shareStatus=root.querySelector('#collection-share-status');
  const snapshot=()=>categories.map(c=>({c,rows:picks(c)}));
+ const posterButton=root.querySelector('#collection-poster'),posterDialog=root.querySelector('#collection-poster-dialog'),posterFormat=root.querySelector('#collection-poster-format'),posterPreview=root.querySelector('#collection-poster-preview'),posterStatus=root.querySelector('#collection-poster-status'),posterSave=root.querySelector('#collection-poster-save');
+ let posterTicket=0,posterData=null,posterCanvas=null;
+ async function renderPoster(){const ticket=++posterTicket;posterCanvas=null;posterSave.disabled=true;posterPreview.replaceChildren();posterStatus.textContent='Preparando cartão…';const format=posterFormat.value;
+  try{const selected=posterData;const [{makeCollectionPoster},groups]=await Promise.all([import('/home/collection-poster.mjs?v=16'),Promise.all(selected.map(async({c,rows})=>{const last=rows.slice(-1);let feature=null;if(last.length){try{const names=await resolve(c,last);const [year]=last[0];feature={year,title:names.get(year)?.title||'Título indisponível'}}catch{feature={year:last[0][0],title:'Título indisponível'}}}return {id:c.id,name:c.name,count:rows.length,capacity:c.years.length,feature}}))]);if(ticket!==posterTicket||!posterDialog.open)return;
+   const canvas=await makeCollectionPoster(groups,format);if(ticket!==posterTicket||!posterDialog.open)return;posterCanvas=canvas;canvas.setAttribute('role','img');canvas.setAttribute('aria-label','Minha coleção: '+groups.map(g=>g.name+' '+g.count+' de '+g.capacity+(g.feature?', '+g.feature.year+' '+g.feature.title:'')).join('; '));posterPreview.append(canvas);posterStatus.textContent='Cartão pronto · '+canvas.width+' × '+canvas.height+' px';posterSave.disabled=false;
+  }catch{if(ticket===posterTicket&&posterDialog.open)posterStatus.textContent='Não foi possível gerar o cartão. Feche e tente novamente.'}
+ }
+ posterButton.addEventListener('click',()=>{posterData=snapshot();if(!posterData.some(g=>g.rows.length))return;posterDialog.showModal();renderPoster()});
+ posterFormat.addEventListener('change',()=>{if(posterDialog.open)renderPoster()});
+ posterDialog.addEventListener('close',()=>{posterTicket++;posterData=posterCanvas=null;posterPreview.replaceChildren();posterButton.focus()});
+ posterSave.addEventListener('click',()=>{const canvas=posterCanvas,ticket=posterTicket,format=posterFormat.value;if(!canvas)return;posterSave.disabled=true;canvas.toBlob(blob=>{if(ticket!==posterTicket||!posterDialog.open)return;if(!blob){posterStatus.textContent='Não foi possível salvar. Tente novamente.';posterSave.disabled=false;return}const url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='salve1-colecao-'+format+'.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);posterStatus.textContent='PNG gerado.';posterSave.disabled=false},'image/png')});
+ const importButton=root.querySelector('#collection-import'),importDialog=root.querySelector('#collection-import-dialog'),importFile=root.querySelector('#collection-import-file'),importPreview=root.querySelector('#collection-import-preview'),importList=root.querySelector('#collection-import-list'),importStatus=root.querySelector('#collection-import-status'),importApply=root.querySelector('#collection-import-apply');
+ let importTicket=0,importPlan=null,importModule=null;
+ function clearImport(){importTicket++;importPlan=null;importPreview.hidden=true;importList.replaceChildren();importApply.disabled=true;importStatus.textContent='';importFile.value=''}
+ importButton.addEventListener('click',()=>{clearImport();importDialog.showModal()});
+ importDialog.addEventListener('close',()=>{clearImport();importButton.focus()});
+ importFile.addEventListener('change',async()=>{
+  const ticket=++importTicket;importPlan=null;importApply.disabled=true;importPreview.hidden=true;importList.replaceChildren();const file=importFile.files[0];if(!file)return;
+  importStatus.textContent='Conferindo arquivo e catálogos…';
+  try{
+   if(file.size>262144)throw Error('Arquivo grande demais.');
+   const mod=await import('/home/collection-restore.mjs?v=17'),parsed=mod.parseBackup(await file.text(),categories),state=mod.readState(categories,localStorage);
+   const titles=new Map();const key=r=>r.c.id+':'+r.year+':'+r.id;
+   // Resolve current catalog membership. On catalog failure do not guess or write.
+   await Promise.all(categories.map(async c=>{const rows=parsed.rows.filter(r=>r.c.id===c.id);if(!rows.length)return;const names=await resolve(c,rows.map(r=>[r.year,r.id]));for(const r of rows)if(names.has(r.year))titles.set(key(r),names.get(r.year).title)}));
+   if(ticket!==importTicket||!importDialog.open)return;
+   importPlan=mod.planMerge(parsed,state,r=>titles.has(key(r)));importModule=mod;
+   const labels={add:'Adicionar',same:'Já salva',conflict:'Manter escolha atual'};
+   for(const [k,v] of Object.entries(importPlan.stats))root.querySelector('#import-'+k).textContent=v;
+   for(const r of importPlan.entries){const line=el('div',undefined,'import-row');const body=el('div');body.append(el('small',r.c.name+' · '+r.year),el('strong',titles.get(key(r))));line.append(body,el('span',labels[r.kind],'import-'+r.kind));importList.append(line)}
+   importPreview.hidden=false;importApply.disabled=!importPlan.stats.add;importStatus.textContent=importPlan.stats.add?'Revise as novas escolhas. Conflitos e itens não confirmados no catálogo serão ignorados.':'Nenhuma escolha nova confirmada. Nada será alterado.';
+  }catch(e){if(ticket===importTicket&&importDialog.open)importStatus.textContent=e.message||'Não foi possível ler o arquivo.'}
+ });
+ importApply.addEventListener('click',()=>{
+  if(!importPlan||!importModule)return;importApply.disabled=true;
+  try{const n=importModule.applyMerge(importPlan,localStorage);importPlan=null;render();if(typeof refreshProgress==='function')refreshProgress();importStatus.textContent=n+' escolhas adicionadas. Suas escolhas anteriores foram mantidas.';exportStatus.textContent=n+' escolhas recuperadas.'}
+  catch(e){importPlan=null;importStatus.textContent=e.message;render();if(typeof refreshProgress==='function')refreshProgress()}
+ });
  let shareGeneration=0;
  exportButton.addEventListener('click',()=>{
   const selected=snapshot();if(!selected.some(x=>x.rows.length))return;
   const data={format:'salve1.collection',version:1,exportedAt:new Date().toISOString(),categories:Object.fromEntries(selected.map(({c,rows})=>[c.id,{storageKey:c.key,choices:Object.fromEntries(rows)}]))};
-  const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'}));const a=el('a');a.href=url;a.download='salve1-colecao-'+data.exportedAt.slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);exportStatus.textContent='Exportação gerada. Importação ainda não disponível.';
+  const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'}));const a=el('a');a.href=url;a.download='salve1-colecao-'+data.exportedAt.slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);exportStatus.textContent='Exportação gerada. Guarde o arquivo para recuperar sua coleção.';
  });
  shareButton.addEventListener('click',async()=>{
   const selected=snapshot().filter(x=>x.rows.length);if(!selected.length)return;const ticket=++shareGeneration;
@@ -56,7 +94,7 @@
     detail.addEventListener('toggle',load);if(filtered){detail.open=true;load()}
    }else if(filtered)section.append(el('p','Nenhuma escolha neste filtro.','collection-empty'));
    section.append(link);groups.append(section)
-  }total.textContent=n+' de '+max+' escolhas possíveis';percent.textContent=fmt(100*n/max);started.textContent=active+' de '+categories.length+' universos iniciados';filterStatus.textContent=filtered?shown+' '+(shown===1?'escolha encontrada':'escolhas encontradas'):'';reset.hidden=!filtered;shareButton.disabled=exportButton.disabled=!n;
+  }total.textContent=n+' de '+max+' escolhas possíveis';percent.textContent=fmt(100*n/max);started.textContent=active+' de '+categories.length+' universos iniciados';filterStatus.textContent=filtered?shown+' '+(shown===1?'escolha encontrada':'escolhas encontradas'):'';reset.hidden=!filtered;posterButton.disabled=shareButton.disabled=exportButton.disabled=!n;
   const anime=picks(categories[2]).length;document.getElementById('anime-progress').textContent=anime?anime+' de '+categories[2].years.length+' anos salvos':categories[2].years.length+' anos na prévia';const meter=document.getElementById('anime-meter');meter.hidden=!anime;meter.firstElementChild.style.width=(100*anime/categories[2].years.length)+'%';
  }
  categoryFilter.addEventListener('change',render);decadeFilter.addEventListener('change',render);reset.addEventListener('click',()=>{categoryFilter.value='all';decadeFilter.value='all';render();categoryFilter.focus()});

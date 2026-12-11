@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {parseBackup,readState,planMerge,applyMerge} from '../public/home/collection-restore.mjs';
+const a={id:'a',key:'test:a',years:[2000,2001],valid:(y,id)=>id==='ok'||id==='old'};
+const b={id:'b',key:'test:b',years:[2002],valid:(y,id)=>id==='ok'};
+const categories=[a,b];
+const json=JSON.stringify({format:'salve1.collection',version:1,categories:{a:{storageKey:a.key,choices:{2000:'ok',2001:'ok',2004:'ok',constructor:'ok'}},b:{storageKey:b.key,choices:{2002:'ok'}}}});
+const map=new Map([[a.key,'{"2000":"old"}']]);let fail=false;
+const storage={getItem:k=>map.get(k)??null,setItem:(k,v)=>{if(fail&&k===b.key)throw Error('quota');map.set(k,v)},removeItem:k=>map.delete(k)};
+const parsed=parseBackup(json,categories);assert.equal(parsed.invalid,2);assert.equal(parsed.rows.length,3);
+for(const raw of ['{','{}',json.replace('test:a','other'),json.replace('"version":1','"version":2'),' '.repeat(262145)])assert.throws(()=>parseBackup(raw,categories));
+let plan=planMerge(parsed,readState(categories,storage),()=>true);assert.deepEqual(plan.stats,{add:2,same:0,conflict:1,invalid:2});
+map.set(a.key,'{"2000":"old","2001":"old"}');assert.throws(()=>applyMerge(plan,storage),/mudaram/);assert.equal(map.has(b.key),false);
+map.set(a.key,'{"2000":"old"}');plan=planMerge(parsed,readState(categories,storage),()=>true);fail=true;assert.throws(()=>applyMerge(plan,storage),/revertidas/);assert.equal(map.get(a.key),'{"2000":"old"}');assert.equal(map.has(b.key),false);
+fail=false;assert.equal(applyMerge(plan,storage),2);assert.deepEqual(JSON.parse(map.get(a.key)),{2000:'old',2001:'ok'});assert.deepEqual(JSON.parse(map.get(b.key)),{2002:'ok'});
+plan=planMerge(parsed,readState(categories,storage),r=>r.c.id==='a');assert.deepEqual(plan.stats,{add:0,same:1,conflict:1,invalid:3});
+map.set(a.key,'bad');assert.throws(()=>readState(categories,storage));console.log('PASS schema, invalid rows, conflict, stale preview, rollback, successful merge and corrupt local state');
