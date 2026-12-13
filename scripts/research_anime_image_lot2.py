@@ -12,6 +12,9 @@ def locate(x):
  r=dict(x);r.update(status='unresolved',visualReview='pending',rightsReview='pending')
  keys={norm(x['alias']),norm(x['title'])}
  matches=[d for d in db if d.get('animeSeason',{}).get('year')==x['year'] and d.get('type')==('MOVIE' if x['format']=='film' else 'TV') and keys & {norm(n) for n in [d['title']]+d.get('synonyms',[])}]
+ if x['qid']=='Q50376961':
+  matches=[d for d in matches if 'https://myanimelist.net/anime/24833' in d['sources']]
+  r['identityEvidence']='https://www.wikidata.org/wiki/Q50376961 (P4086=24833); 2015 TV series, 22 episodes'
  if len(matches)!=1:r['matches']=[d['title'] for d in matches];return r
  d=matches[0];r.update(matchedTitle=d['title'],matchedYear=d['animeSeason']['year'],catalog=next((s for s in d['sources'] if re.fullmatch(r'https://myanimelist.net/anime/\d+',s)),None),cover=d['picture'],rightsReview='external catalogue reference; permission not independently established')
  if not r['catalog']:return r
@@ -19,7 +22,7 @@ def locate(x):
   slug=x['gallery']['slug'];page=x['source'];res=requests.get(page,timeout=12);res.raise_for_status()
   urls=list(dict.fromkeys(re.findall(r'https://www\.ghibli\.jp/gallery/[^"\s<>]+\.jpg',res.text)))
   if urls:
-   r.update(cover=urls[0],rightsReview='official gallery common-sense notice; context review required',galleryOptions=urls[:8])
+   r.update(cover=next((u for u in urls if u.endswith({'porco':'008.jpg','mimi':'002.jpg'}[slug])),urls[0]),rightsReview='official gallery common-sense notice; context review required',galleryOptions=urls[:8])
  try:
   res=requests.get(r['cover'],timeout=12);res.raise_for_status()
   with Image.open(io.BytesIO(res.content)) as im:
