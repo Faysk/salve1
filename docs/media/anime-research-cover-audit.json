@@ -14,7 +14,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/17521",
       "matchedTitle": "Ookami Shounen Ken",
@@ -25,7 +25,9 @@
       "width": 225,
       "height": 314,
       "sha256": "1bcb72e5f587c6bacb4c21718fd1bc4e58ba14ae1386bc8de345536f764b6be4",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q2504201",
@@ -34,7 +36,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/2686",
       "matchedTitle": "Tetsujin 28-gou",
@@ -45,7 +47,9 @@
       "width": 216,
       "height": 288,
       "sha256": "3d9f1ff9cb291ba50f86fb22a5ed5b112c9792af5c56eed02e0105dd8ad1ba00",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q115948099",
@@ -54,7 +58,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/5052",
       "matchedTitle": "Eightman",
@@ -65,7 +69,9 @@
       "width": 225,
       "height": 322,
       "sha256": "51323631a68386eb5a8aa966842b36e7b216ce980965ee85f589256de87d4063",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q141141467",
@@ -74,7 +80,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/2800",
       "matchedTitle": "Candy Candy",
@@ -85,7 +91,9 @@
       "width": 225,
       "height": 305,
       "sha256": "fa69f6c263de2d9699c57f19edd6bfe3692b555dbc2abe8c9644abc1ef44abb1",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q3094550",
@@ -94,7 +102,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/1491",
       "matchedTitle": "Ginga Tetsudou 999",
@@ -105,7 +113,9 @@
       "width": 225,
       "height": 316,
       "sha256": "0b024218cc6c0b315aca33c10217b6d019d36826346dbe6af2b69207c1565f67",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q514043",
@@ -114,7 +124,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/283",
       "matchedTitle": "Akage no Anne",
@@ -125,7 +135,9 @@
       "width": 225,
       "height": 321,
       "sha256": "c539702fe8afec4f1b376879aa4c81e40ea5181a136eb1844038353e0a77accc",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q703088",
@@ -134,7 +146,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/4208",
       "matchedTitle": "Tetsujin 28-gou (1980)",
@@ -145,7 +157,9 @@
       "width": 225,
       "height": 315,
       "sha256": "8a9858aaaa0b723b21e024ee56230787594f3ffd39cfd5f7a0b8ce6799680113",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q3038453",
@@ -154,7 +168,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/2222",
       "matchedTitle": "Dr. Slump: Arale-chan",
@@ -165,7 +179,9 @@
       "width": 225,
       "height": 350,
       "sha256": "b9d1d5134e65ecb74d57b8203af3e2fe70a9337e89b938fe55d08b74cb0dcc47",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q702373",
@@ -174,7 +190,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/1088",
       "matchedTitle": "Macross",
@@ -185,7 +201,9 @@
       "width": 225,
       "height": 310,
       "sha256": "0ed6edf0f84202eb70ceca5c9a4eb9f6d62180033025111ce767717fb4a53e2a",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q11362502",
@@ -194,7 +212,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/967",
       "matchedTitle": "Hokuto no Ken",
@@ -205,7 +223,9 @@
       "width": 225,
       "height": 329,
       "sha256": "fa433c272bff1cd6b6757fa55a86256f1dd84b816cfdbd5644d83a365f7d999d",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q274520",
@@ -214,7 +234,7 @@
       "format": "film",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/578",
       "matchedTitle": "Hotaru no Haka",
@@ -225,7 +245,9 @@
       "width": 225,
       "height": 318,
       "sha256": "aa97d2a4eaa8969a62932fd3a6506f1674ac1ad6512462320a28adb1aaf8cf1a",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q1045889",
@@ -234,7 +256,7 @@
       "format": "film",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "improvement_requested",
       "rightsReview": "official gallery common-sense use notice; context review required",
       "catalog": "https://myanimelist.net/anime/1029",
       "matchedTitle": "Omoide Poroporo",
@@ -247,7 +269,9 @@
       "width": 1920,
       "height": 1038,
       "sha256": "0c1994d21759f9df126f1de1fe15af91f3335f88cbcfc0649febccb58277daa7",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Official scene depicts characters but is landscape-oriented; keep uncropped and check readability in the compact grid."
     },
     {
       "id": "anime:Q107046350",
@@ -256,7 +280,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/2229",
       "matchedTitle": "Dragon Quest: Dai no Daibouken (TV)",
@@ -267,7 +291,9 @@
       "width": 225,
       "height": 322,
       "sha256": "cef30827c14a5ab0d89a1e0bda1e29eb838a6a8a64cb33526f59f0feaaeb7658",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q127717083",
@@ -276,7 +302,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/435",
       "matchedTitle": "Magic Knight Rayearth",
@@ -287,7 +313,9 @@
       "width": 225,
       "height": 319,
       "sha256": "7f762f54b4da8b228faaff66cc3ea65d9e84328f1b2f12f6702ca0e9f70f2855",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q5363072",
@@ -296,7 +324,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/235",
       "matchedTitle": "Meitantei Conan",
@@ -307,7 +335,9 @@
       "width": 225,
       "height": 321,
       "sha256": "8116ccf9f6d7a6730e46d6db51c296c3875da6a3466af1733472dcc5d2a5e654",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q239937",
@@ -316,7 +346,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "improvement_requested",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/527",
       "matchedTitle": "Pokemon",
@@ -327,7 +357,9 @@
       "width": 225,
       "height": 317,
       "sha256": "d93424f1f663556e5b35a5f177176eb77003a0b09e8d57c502a4cb0a3839067e",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Pokémon ensemble cover: verify the exact original broadcast-era character lineup; prefer a clearly identifiable Ash/Pikachu 1997 visual."
     },
     {
       "id": "anime:Q1186025",
@@ -336,7 +368,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/481",
       "matchedTitle": "Yu☆Gi☆Oh! Duel Monsters",
@@ -347,7 +379,9 @@
       "width": 225,
       "height": 321,
       "sha256": "37c2cb97ea233270538e0e6fc8ff56d02e75978e54a6ff69690bebfba8225394",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q437808",
@@ -356,7 +390,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/5114",
       "matchedTitle": "Fullmetal Alchemist: Brotherhood",
@@ -367,7 +401,9 @@
       "width": 225,
       "height": 321,
       "sha256": "8b22069aba7306a7a659d5162c309347c0cf4ebb9ea03cbde74e0cc7de1e7355",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q699835",
@@ -376,7 +412,7 @@
       "format": "film",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "improvement_requested",
       "rightsReview": "official gallery common-sense use notice; context review required",
       "catalog": "https://myanimelist.net/anime/7711",
       "matchedTitle": "Karigurashi no Arrietty",
@@ -389,7 +425,9 @@
       "width": 1920,
       "height": 1038,
       "sha256": "1f4773e6ea1134abf65fbda2e30e510f68d3b9301dd8d30da778238373191b1e",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Official gallery image is a landscape without a clearly recognizable lead at card size; prefer a character-centered still before public release."
     },
     {
       "id": "anime:Q531552",
@@ -398,7 +436,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/6547",
       "matchedTitle": "Angel Beats!",
@@ -409,7 +447,9 @@
       "width": 225,
       "height": 332,
       "sha256": "24266ae8b5a35a24bb861d2369815d82904992e9018f6882683426aa701a8f96",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q131587684",
@@ -418,7 +458,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/6746",
       "matchedTitle": "Durarara!!",
@@ -429,7 +469,9 @@
       "width": 225,
       "height": 318,
       "sha256": "68906002dab4b5902ffc33dd2b8a4da527059a8c22be23701ff7896794fe5ec9",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q70209136",
@@ -438,7 +480,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/11061",
       "matchedTitle": "Hunter x Hunter (2011)",
@@ -449,7 +491,9 @@
       "width": 225,
       "height": 338,
       "sha256": "3657beea5d1f35aa839ded4610916a18735541fda479a213411837f58b3e0b6a",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q53353",
@@ -458,7 +502,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/9756",
       "matchedTitle": "Mahou Shoujo Madoka★Magica",
@@ -469,7 +513,9 @@
       "width": 225,
       "height": 338,
       "sha256": "f4b9c0071fec47d76f6305ae6aaf66ba7fb552a49ae11834c1cdd0e87721893d",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q28930028",
@@ -478,7 +524,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/14719",
       "matchedTitle": "JoJo no Kimyou na Bouken (TV)",
@@ -489,7 +535,9 @@
       "width": 225,
       "height": 350,
       "sha256": "40f04f76ad950deb250abfed7febf415b0da8c11ee30a5c6c52984d38c53b46a",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q22126305",
@@ -498,7 +546,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/16498",
       "matchedTitle": "Shingeki no Kyojin",
@@ -509,7 +557,9 @@
       "width": 225,
       "height": 350,
       "sha256": "0a2b0ad6de1cc0e7b174c97cefb6b180bb0e19c1143390025c0a4daf4533797a",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q13637192",
@@ -518,7 +568,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/18679",
       "matchedTitle": "Kill la Kill",
@@ -529,7 +579,9 @@
       "width": 225,
       "height": 318,
       "sha256": "cb9e5a2d784fcb5e567fc675858940655f50018d9dc247a65084308fc601b1fe",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q67144604",
@@ -538,7 +590,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/20583",
       "matchedTitle": "Haikyuu!!",
@@ -549,7 +601,9 @@
       "width": 225,
       "height": 338,
       "sha256": "ee4cc13e784d5359d90965c85ca11e3820454cb1a375048474daf9d027e256f5",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q63686324",
@@ -558,7 +612,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/31964",
       "matchedTitle": "Boku no Hero Academia",
@@ -569,7 +623,9 @@
       "width": 225,
       "height": 319,
       "sha256": "0d5b86216c18e3850b758059f5845ff552542018b5814ca603ef4bb8cf148d25",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q65086934",
@@ -578,7 +634,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/31240",
       "matchedTitle": "Re:Zero kara Hajimeru Isekai Seikatsu",
@@ -589,7 +645,9 @@
       "width": 225,
       "height": 317,
       "sha256": "7000e62c613a12d7adbe9c9ad286ee1ee518e301aef64cfaa204afbbed043c8b",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q112305523",
@@ -598,7 +656,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/52034",
       "matchedTitle": "[Oshi no Ko]",
@@ -609,7 +667,9 @@
       "width": 225,
       "height": 318,
       "sha256": "6382def000fa782def6b1645ebba6c10a39af469d464fb27ce690cc2c3b22fc6",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q1995787",
@@ -618,7 +678,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/19681",
       "matchedTitle": "Hustle Punch",
@@ -629,7 +689,9 @@
       "width": 225,
       "height": 324,
       "sha256": "9decb9fac472cf0ff956919aad0fae53e8a5e19dbc88d8a6a9ead99daf53196e",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q141514682",
@@ -638,7 +700,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/3844",
       "matchedTitle": "Apache Yakyuugun",
@@ -649,7 +711,9 @@
       "width": 225,
       "height": 322,
       "sha256": "ecc899ba40831d7fbdffc91abe1ed9afe788c400e74adfcfa7a05fefd05efe77",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q4292",
@@ -658,7 +722,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/1650",
       "matchedTitle": "Uchuu Senkan Yamato",
@@ -669,7 +733,9 @@
       "width": 225,
       "height": 293,
       "sha256": "02c00755c3c7b69159d9b578fbd87843298a6523c55b96ee57ff90f34656c941",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q1092074",
@@ -678,7 +744,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/3008",
       "matchedTitle": "Time Bokan Series: Yatterman",
@@ -689,7 +755,9 @@
       "width": 225,
       "height": 318,
       "sha256": "a052c4adead7572d1a04b11859d47335aa84fb62b812a95a9aa040207b9e0e9c",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q20874770",
@@ -698,7 +766,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/424",
       "matchedTitle": "Dirty Pair",
@@ -709,7 +777,9 @@
       "width": 225,
       "height": 321,
       "sha256": "9e25656b0abab6a54a35f90e2ba2adba1ac943800b785a56291d6aea9b9c703b",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q2274684",
@@ -718,7 +788,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/2038",
       "matchedTitle": "Mahou no Star Magical Emi",
@@ -729,7 +799,9 @@
       "width": 225,
       "height": 319,
       "sha256": "6b5ff2cada386a8190c28c9ec1f0f421a41dbbd69ea3c4381a6408db4b82a7ed",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q696455",
@@ -738,7 +810,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/1251",
       "matchedTitle": "Fushigi no Umi no Nadia",
@@ -749,7 +821,9 @@
       "width": 225,
       "height": 314,
       "sha256": "f7fd95887e01d055e60ecf33a31bfd0d146168020a99a5ae8e55fa7df85077e0",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q107093148",
@@ -758,7 +832,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/2400",
       "matchedTitle": "GS Mikami",
@@ -769,7 +843,9 @@
       "width": 225,
       "height": 321,
       "sha256": "284c4c7bf1917f09a826e70f9577b8140835b730c099d5a2eefeb5b74d0760f5",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     },
     {
       "id": "anime:Q107047182",
@@ -778,7 +854,7 @@
       "format": "TV",
       "status": "image_decoded",
       "releaseApproved": false,
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_checked",
       "rightsReview": "image rights not established by database licence",
       "catalog": "https://myanimelist.net/anime/40906",
       "matchedTitle": "Dragon Quest: Dai no Daibouken (2020)",
@@ -789,7 +865,17 @@
       "width": 225,
       "height": 318,
       "sha256": "b75a82b0994244e902714f3d3218ad65e0bace5e8cb975f31c714b90b72c40ae",
-      "mime": "image/jpeg"
+      "mime": "image/jpeg",
+      "visualReviewDate": "2026-12-13",
+      "visualNote": "Low-resolution contact sheet inspected: work-specific artwork present; final full-resolution edition and rights review still required."
     }
-  ]
+  ],
+  "metrics": {
+    "items": 39,
+    "decoded": 39,
+    "contactSheetInspected": 39,
+    "visualImprovementRequested": 3,
+    "releaseApproved": 0
+  },
+  "integrationRule": "New works must have a title-specific decoded image, source and edition review, and a documented use basis; no generic artwork counts as verified cover. Preserve existing covers. Never interpret database licence or HTTP success as image authorization."
 }
