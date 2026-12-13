@@ -53,11 +53,11 @@ assert cat['items'][:216]==old and all(media[k]==v for k,v in oldmedia.items())
 assert all(battle[k][:len(v)]==v for k,v in oldbattle.items())
 assert all(r['id'] in media and media[r['id']]['cover'] for r in cat['items'])
 jswrite(p/'animes/catalog.js',prefix,cat);jswrite(p/'animes/edition-media.mjs',mp,media);dump(p/'battle/anime-catalog.json',battle)
-app=p/'animes/app.js';t=app.read_text(encoding='utf-8');assert t.count('./edition-media.mjs?v=3')==1;app.write_text(t.replace('./edition-media.mjs?v=2','./edition-media.mjs?v=4'),encoding='utf-8',newline='\n')
+app=p/'animes/app.js';t=app.read_text(encoding='utf-8');assert t.count('./edition-media.mjs?v=3')==1;app.write_text(t.replace('./edition-media.mjs?v=3','./edition-media.mjs?v=4'),encoding='utf-8',newline='\n')
 for n in ('index.html','animes/index.html'):
- path=p/n;t=path.read_text(encoding='utf-8');assert t.count('/animes/catalog.js?v=7')==1;t=t.replace('/animes/catalog.js?v=6','/animes/catalog.js?v=8')
+ path=p/n;t=path.read_text(encoding='utf-8');assert t.count('/animes/catalog.js?v=7')==1;t=t.replace('/animes/catalog.js?v=7','/animes/catalog.js?v=8')
  if n.startswith('animes/'):
-  assert t.count('/animes/app.js?v=media216-v1')==1;t=t.replace('/animes/app.js?v=media202-v1','/animes/app.js?v=media234-v1')
+  assert t.count('/animes/app.js?v=media216-v1')==1;t=t.replace('/animes/app.js?v=media216-v1','/animes/app.js?v=media234-v1')
  path.write_text(t,encoding='utf-8',newline='\n')
 changed=['index.html','animes/index.html','animes/app.js','animes/catalog.js','animes/edition-media.mjs','battle/anime-catalog.json']+local
 for n in changed:manifest['files'][n]=sha(p/n)
