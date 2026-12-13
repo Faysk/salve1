@@ -1,0 +1,4286 @@
+{
+  "base": "99a562d6b39a19be96144a29495a9b33ddc839ae",
+  "added": [
+    {
+      "id": "Q2721899",
+      "year": 1992,
+      "title": "Top Gear",
+      "official_source": "https://www.gamespress.com/nl/Top-Racer-is-now-available-for-consoles-and-PC",
+      "raw_flags": "imprecise_date",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q198081",
+      "year": 1994,
+      "title": "The King of Fighters '94",
+      "official_source": "https://www.snk-corp.co.jp/pt-br/games/kof-portal/series/",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1071721",
+      "year": 1995,
+      "title": "The King of Fighters '95",
+      "official_source": "https://www.snk-corp.co.jp/pt-br/games/kof-portal/series/",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1071034",
+      "year": 1996,
+      "title": "The King of Fighters '96",
+      "official_source": "https://www.snk-corp.co.jp/pt-br/games/kof-portal/series/",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1071378",
+      "year": 1997,
+      "title": "The King of Fighters '97",
+      "official_source": "https://www.snk-corp.co.jp/pt-br/games/kof-portal/series/97/",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1071919",
+      "year": 1999,
+      "title": "The King of Fighters '99",
+      "official_source": "https://www.snk-corp.co.jp/pt-br/games/kof-portal/series/",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q94778",
+      "year": 2005,
+      "title": "Grand Theft Auto: Liberty City Stories",
+      "official_source": "https://www.rockstargames.com/games/libertycitystories/",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q94640",
+      "year": 2006,
+      "title": "Grand Theft Auto: Vice City Stories",
+      "official_source": "https://www.rockstargames.com/games/vicecitystories",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q2520122",
+      "year": 2007,
+      "title": "Dragon Ball Z: Budokai Tenkaichi 3",
+      "official_source": "https://www.bandainamcoent.com/pt_br/news/dragon-ball-z-recap-nostalgia",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q223341",
+      "year": 2009,
+      "title": "League of Legends",
+      "official_source": "https://www.riotgames.com/pt-br/faq",
+      "raw_flags": "edition_relation_review",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q11256854",
+      "year": 2013,
+      "title": "FIFA 14",
+      "official_source": "https://news.ea.com/press-releases/press-releases-details/2013/EA-Unleashes-Five-Launch-Titles-for-PlayStation-4-and-Xbox-One/default.aspx",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q51883198",
+      "year": 2017,
+      "title": "Free Fire",
+      "official_source": "https://ff.garena.com/es/article/6/",
+      "raw_flags": "edition_relation_review;no_english_title",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q24576564",
+      "year": 2019,
+      "title": "Days Gone",
+      "official_source": "https://store.playstation.com/pt-br/product/UP9000-CUSA08966_00-DAYSGONECOMPLETE/",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q86919275",
+      "year": 2020,
+      "title": "Valorant",
+      "official_source": "https://playvalorant.com/en-us/news/announcements/valorant-closed-beta-ends-may-28/",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    }
+  ],
+  "promoted": [
+    {
+      "id": "Q23648408",
+      "year": 2026,
+      "source": "https://www.rockstargames.com/VI/out-now",
+      "reason": "Confirmed released; year previously had no fixed titles"
+    }
+  ],
+  "annual": [
+    {
+      "year": 1972,
+      "before": 11,
+      "after": 11,
+      "fixed_before": 1,
+      "fixed_after": 1
+    },
+    {
+      "year": 1973,
+      "before": 9,
+      "after": 9,
+      "fixed_before": 2,
+      "fixed_after": 2
+    },
+    {
+      "year": 1974,
+      "before": 11,
+      "after": 11,
+      "fixed_before": 3,
+      "fixed_after": 3
+    },
+    {
+      "year": 1975,
+      "before": 20,
+      "after": 20,
+      "fixed_before": 2,
+      "fixed_after": 2
+    },
+    {
+      "year": 1976,
+      "before": 24,
+      "after": 24,
+      "fixed_before": 4,
+      "fixed_after": 4
+    },
+    {
+      "year": 1977,
+      "before": 28,
+      "after": 28,
+      "fixed_before": 4,
+      "fixed_after": 4
+    },
+    {
+      "year": 1978,
+      "before": 53,
+      "after": 53,
+      "fixed_before": 4,
+      "fixed_after": 4
+    },
+    {
+      "year": 1979,
+      "before": 92,
+      "after": 92,
+      "fixed_before": 4,
+      "fixed_after": 4
+    },
+    {
+      "year": 1980,
+      "before": 20,
+      "after": 20,
+      "fixed_before": 4,
+      "fixed_after": 4
+    },
+    {
+      "year": 1981,
+      "before": 21,
+      "after": 21,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1982,
+      "before": 28,
+      "after": 28,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1983,
+      "before": 24,
+      "after": 24,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1984,
+      "before": 29,
+      "after": 29,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1985,
+      "before": 26,
+      "after": 26,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1986,
+      "before": 29,
+      "after": 29,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1987,
+      "before": 36,
+      "after": 36,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1988,
+      "before": 32,
+      "after": 32,
+      "fixed_before": 4,
+      "fixed_after": 4
+    },
+    {
+      "year": 1989,
+      "before": 38,
+      "after": 38,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1990,
+      "before": 33,
+      "after": 33,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1991,
+      "before": 34,
+      "after": 34,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1992,
+      "before": 44,
+      "after": 45,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1993,
+      "before": 45,
+      "after": 45,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1994,
+      "before": 41,
+      "after": 42,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1995,
+      "before": 39,
+      "after": 40,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1996,
+      "before": 38,
+      "after": 39,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1997,
+      "before": 39,
+      "after": 40,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1998,
+      "before": 40,
+      "after": 40,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 1999,
+      "before": 43,
+      "after": 44,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2000,
+      "before": 38,
+      "after": 38,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2001,
+      "before": 46,
+      "after": 46,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2002,
+      "before": 38,
+      "after": 38,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2003,
+      "before": 40,
+      "after": 40,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2004,
+      "before": 37,
+      "after": 37,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2005,
+      "before": 40,
+      "after": 41,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2006,
+      "before": 41,
+      "after": 42,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2007,
+      "before": 42,
+      "after": 43,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2008,
+      "before": 40,
+      "after": 40,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2009,
+      "before": 42,
+      "after": 43,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2010,
+      "before": 43,
+      "after": 43,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2011,
+      "before": 45,
+      "after": 45,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2012,
+      "before": 45,
+      "after": 45,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2013,
+      "before": 47,
+      "after": 48,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2014,
+      "before": 51,
+      "after": 51,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2015,
+      "before": 45,
+      "after": 45,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2016,
+      "before": 46,
+      "after": 46,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2017,
+      "before": 46,
+      "after": 47,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2018,
+      "before": 47,
+      "after": 47,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2019,
+      "before": 47,
+      "after": 48,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2020,
+      "before": 41,
+      "after": 42,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2021,
+      "before": 45,
+      "after": 45,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2022,
+      "before": 44,
+      "after": 44,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2023,
+      "before": 45,
+      "after": 45,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2024,
+      "before": 46,
+      "after": 46,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2025,
+      "before": 43,
+      "after": 43,
+      "fixed_before": 5,
+      "fixed_after": 5
+    },
+    {
+      "year": 2026,
+      "before": 43,
+      "after": 43,
+      "fixed_before": 0,
+      "fixed_after": 1
+    }
+  ],
+  "notes": [
+    "Preserved existing media and all existing IDs. New games require artwork and music review. Integration only, no deploy.",
+    "Exact title normalized match only; candidates and unresolved aliases not approved; multiple editions need verification."
+  ],
+  "remaining_leads": [
+    {
+      "title": "International Superstar Soccer",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1851017",
+          "title": "International Superstar Soccer",
+          "year": "1994",
+          "flags": "multiple_release_years"
+        },
+        {
+          "id": "Q63871360",
+          "title": "International Superstar Soccer",
+          "year": "1998",
+          "flags": "imprecise_date"
+        },
+        {
+          "id": "Q3799707",
+          "title": "International Superstar Soccer",
+          "year": "2000",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "International Superstar Soccer Deluxe",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2529207",
+          "title": "International Superstar Soccer Deluxe",
+          "year": "1995",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Top Gear 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2549185",
+          "title": "Top Gear 2",
+          "year": "1993",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Top Gear 3000",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1405093",
+          "title": "Top Gear 3000",
+          "year": "1995",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Top Gear Rally",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q3283260",
+          "title": "Top Gear Rally",
+          "year": "1997",
+          "flags": ""
+        },
+        {
+          "id": "Q67388163",
+          "title": "Top Gear Rally",
+          "year": "2003",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Rock Band",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1195153",
+          "title": "Rock Band",
+          "year": "2007",
+          "flags": "multiple_release_years"
+        },
+        {
+          "id": "Q7354280",
+          "title": "Rock Band",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Rock Band 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2569492",
+          "title": "Rock Band 2",
+          "year": "2008",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Rock Band 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2543862",
+          "title": "Rock Band 3",
+          "year": "2010",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Guitar Hero II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1798154",
+          "title": "Guitar Hero II",
+          "year": "2006",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Guitar Hero World Tour",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1759208",
+          "title": "Guitar Hero World Tour",
+          "year": "2008",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Guitar Hero 5",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1955682",
+          "title": "Guitar Hero 5",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Guitar Hero: Metallica",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1799178",
+          "title": "Guitar Hero: Metallica",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1139035",
+          "title": "Need for Speed II",
+          "year": "1997",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed III: Hot Pursuit",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "Need for Speed: High Stakes",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1309459",
+          "title": "Need for Speed: High Stakes",
+          "year": "1999",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed: Porsche Unleashed",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1341049",
+          "title": "Need for Speed: Porsche Unleashed",
+          "year": "2000",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed: Hot Pursuit 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q866397",
+          "title": "Need for Speed: Hot Pursuit 2",
+          "year": "2002",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed: Carbon",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q219795",
+          "title": "Need for Speed: Carbon",
+          "year": "2006",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed: ProStreet",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q663665",
+          "title": "Need for Speed: ProStreet",
+          "year": "2007",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed: Undercover",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q471974",
+          "title": "Need for Speed: Undercover",
+          "year": "2008",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed: Shift",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q4104",
+          "title": "Need for Speed: Shift",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed: Hot Pursuit",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q837931",
+          "title": "Need for Speed: Hot Pursuit",
+          "year": "2010",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed: The Run",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q281246",
+          "title": "Need for Speed: The Run",
+          "year": "2011",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed Rivals",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q13375520",
+          "title": "Need for Speed Rivals",
+          "year": "2013",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed Payback",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q30141529",
+          "title": "Need for Speed Payback",
+          "year": "2017",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Need for Speed Unbound",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q114438019",
+          "title": "Need for Speed Unbound",
+          "year": "2022",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "Roblox",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q692989",
+          "title": "Roblox",
+          "year": "2006",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "GunBound",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q372083",
+          "title": "GunBound",
+          "year": "2007",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Point Blank",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q3393331",
+          "title": "Point Blank",
+          "year": "1997",
+          "flags": ""
+        },
+        {
+          "id": "Q484877",
+          "title": "Point Blank",
+          "year": "2010",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Combat Arms",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1113555",
+          "title": "Combat Arms",
+          "year": "2008",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "CrossFire",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q401659",
+          "title": "Crossfire",
+          "year": "1981",
+          "flags": "imprecise_date"
+        },
+        {
+          "id": "Q97188012",
+          "title": "CrossFire",
+          "year": "1990",
+          "flags": ""
+        },
+        {
+          "id": "Q782315",
+          "title": "CrossFire",
+          "year": "1991",
+          "flags": "imprecise_date"
+        },
+        {
+          "id": "Q946785",
+          "title": "Crossfire",
+          "year": "1992",
+          "flags": "imprecise_date"
+        },
+        {
+          "id": "Q22128789",
+          "title": "Cross Fire",
+          "year": "2006",
+          "flags": ""
+        },
+        {
+          "id": "Q498866",
+          "title": "Crossfire",
+          "year": "2007",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Cabal Online",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q495263",
+          "title": "Cabal Online",
+          "year": "2008",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Perfect World",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q135453404",
+          "title": "Perfect World",
+          "year": "2024",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Silkroad Online",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q509269",
+          "title": "Silkroad Online",
+          "year": "2004",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Habbo",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q743920",
+          "title": "Habbo",
+          "year": "2000",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Club Penguin",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q390223",
+          "title": "Club Penguin",
+          "year": "2005",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Dofus",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1139866",
+          "title": "Dofus",
+          "year": "2004",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball Z: Budokai",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q587752",
+          "title": "Dragon Ball Z: Budokai",
+          "year": "2002",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball Z: Budokai 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q3108132",
+          "title": "Dragon Ball Z: Budokai 2",
+          "year": "2003",
+          "flags": "multiple_release_years;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball Z: Budokai 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q3038707",
+          "title": "Dragon Ball Z: Budokai 3",
+          "year": "2004",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball Z: Budokai Tenkaichi",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2414858",
+          "title": "Dragon Ball Z: Budokai Tenkaichi",
+          "year": "2005",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball Z: Budokai Tenkaichi 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2712053",
+          "title": "Dragon Ball Z: Budokai Tenkaichi 2",
+          "year": "2006",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball FighterZ",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q30246735",
+          "title": "Dragon Ball FighterZ",
+          "year": "2018",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball Z: Kakarot",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q67387574",
+          "title": "Dragon Ball Z: Kakarot",
+          "year": "2020",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball Xenoverse",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q17165866",
+          "title": "Dragon Ball Xenoverse",
+          "year": "2015",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball Xenoverse 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q24084701",
+          "title": "Dragon Ball Xenoverse 2",
+          "year": "2016",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Ball: Sparking! Zero",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q123698967",
+          "title": "Dragon Ball: Sparking! Zero",
+          "year": "2024",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Naruto: Ultimate Ninja",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2293688",
+          "title": "Naruto: Ultimate Ninja",
+          "year": "2003",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Naruto: Ultimate Ninja 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1150209",
+          "title": "Naruto: Ultimate Ninja 2",
+          "year": "2004",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Naruto: Ultimate Ninja 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q3336147",
+          "title": "Naruto: Ultimate Ninja 3",
+          "year": "2005",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Naruto: Ultimate Ninja Storm",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1299620",
+          "title": "Naruto: Ultimate Ninja Storm",
+          "year": "2008",
+          "flags": ""
+        },
+        {
+          "id": "Q136892762",
+          "title": "Naruto: Ultimate Ninja Storm+",
+          "year": "2025",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Naruto Shippuden: Ultimate Ninja Storm 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2723242",
+          "title": "Naruto Shippuden: Ultimate Ninja Storm 2",
+          "year": "2010",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Naruto Shippuden: Ultimate Ninja Storm 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2074440",
+          "title": "Naruto Shippuden: Ultimate Ninja Storm 3",
+          "year": "2013",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Naruto Shippuden: Ultimate Ninja Storm 4",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "The King of Fighters 2000",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "The King of Fighters 2001",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q390004",
+          "title": "The King of Fighters 2001",
+          "year": "2002",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "The King of Fighters 2002",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q198092",
+          "title": "The King of Fighters 2002",
+          "year": "2002",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "The King of Fighters 2003",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1071749",
+          "title": "The King of Fighters 2003",
+          "year": "2003",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "The King of Fighters XI",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q733488",
+          "title": "The King of Fighters XI",
+          "year": "2005",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "The King of Fighters XII",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1071062",
+          "title": "The King of Fighters XII",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "The King of Fighters XIII",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1206683",
+          "title": "The King of Fighters XIII",
+          "year": "2010",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "The King of Fighters XIV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q20990658",
+          "title": "The King of Fighters XIV",
+          "year": "2017",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "The King of Fighters XV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q104758868",
+          "title": "The King of Fighters XV",
+          "year": "2022",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 98",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "FIFA 99",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2420155",
+          "title": "FIFA 99",
+          "year": "1998",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 2000",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2562672",
+          "title": "FIFA 2000",
+          "year": "1999",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 06",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1750568",
+          "title": "FIFA 06",
+          "year": "2005",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 07",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q725280",
+          "title": "FIFA 07",
+          "year": "2006",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 08",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q842259",
+          "title": "FIFA 08",
+          "year": "2007",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 09",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q719740",
+          "title": "FIFA 09",
+          "year": "2008",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 10",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q583301",
+          "title": "FIFA 10",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 13",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q137977",
+          "title": "FIFA 13",
+          "year": "2012",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 15",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q17156010",
+          "title": "FIFA 15",
+          "year": "2014",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 16",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q20007251",
+          "title": "FIFA 16",
+          "year": "2015",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 17",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q24442399",
+          "title": "FIFA 17",
+          "year": "2016",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 18",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q30138107",
+          "title": "FIFA 18",
+          "year": "2017",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "FIFA 19",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q54153179",
+          "title": "FIFA 19",
+          "year": "2018",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "FIFA 20",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q64157198",
+          "title": "FIFA 20",
+          "year": "2019",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "FIFA 21",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q96416457",
+          "title": "FIFA 21",
+          "year": "2020",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "FIFA 23",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q107486489",
+          "title": "FIFA 23",
+          "year": "2022",
+          "flags": "edition_relation_review;no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "EA Sports FC 24",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "EA Sports FC 25",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q127162066",
+          "title": "EA Sports FC 25",
+          "year": "2024",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2020857",
+          "title": "Pro Evolution Soccer",
+          "year": "2001",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1988611",
+          "title": "Pro Evolution Soccer 2",
+          "year": "2002",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1988599",
+          "title": "Pro Evolution Soccer 3",
+          "year": "2003",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 4",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1778959",
+          "title": "Pro Evolution Soccer 4",
+          "year": "2004",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 6",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q739125",
+          "title": "Pro Evolution Soccer 6",
+          "year": "2006",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2008",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1764451",
+          "title": "Pro Evolution Soccer 2008",
+          "year": "2007",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2009",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1441569",
+          "title": "Pro Evolution Soccer 2009",
+          "year": "2008",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2010",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q613088",
+          "title": "Pro Evolution Soccer 2010",
+          "year": "2009",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2011",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1318106",
+          "title": "Pro Evolution Soccer 2011",
+          "year": "2010",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2012",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1315644",
+          "title": "Pro Evolution Soccer 2012",
+          "year": "2011",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2013",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1987250",
+          "title": "Pro Evolution Soccer 2013",
+          "year": "2012",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2014",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q7246721",
+          "title": "Pro Evolution Soccer 2014",
+          "year": "2013",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2015",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q16671192",
+          "title": "Pro Evolution Soccer 2015",
+          "year": "2014",
+          "flags": "edition_relation_review;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2016",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q20098839",
+          "title": "Pro Evolution Soccer 2016",
+          "year": "2015",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2017",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q24326087",
+          "title": "Pro Evolution Soccer 2017",
+          "year": "2016",
+          "flags": "edition_relation_review;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2018",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q28678483",
+          "title": "Pro Evolution Soccer 2018",
+          "year": "2017",
+          "flags": "edition_relation_review;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Pro Evolution Soccer 2019",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q52935749",
+          "title": "Pro Evolution Soccer 2019",
+          "year": "2018",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "eFootball PES 2020",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q64579449",
+          "title": "eFootball PES 2020",
+          "year": "2019",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "eFootball 2022",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "Road Rash II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2713256",
+          "title": "Road Rash II",
+          "year": "1993",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Road Rash 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q3434076",
+          "title": "Road Rash 3",
+          "year": "1995",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Mortal Kombat 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q925253",
+          "title": "Mortal Kombat 3",
+          "year": "1995",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Mortal Kombat 4",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q925269",
+          "title": "Mortal Kombat 4",
+          "year": "1997",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Mortal Kombat: Deadly Alliance",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q775543",
+          "title": "Mortal Kombat: Deadly Alliance",
+          "year": "2002",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Mortal Kombat: Deception",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1317811",
+          "title": "Mortal Kombat: Deception",
+          "year": "2004",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Mortal Kombat: Armageddon",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1299648",
+          "title": "Mortal Kombat: Armageddon",
+          "year": "2006",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Mortal Kombat X",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q17118361",
+          "title": "Mortal Kombat X",
+          "year": "2015",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Mortal Kombat 11",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q59511757",
+          "title": "Mortal Kombat 11",
+          "year": "2019",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Crash Team Racing",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q834872",
+          "title": "Crash Team Racing",
+          "year": "1999",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Crash Bandicoot 2: Cortex Strikes Back",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q569822",
+          "title": "Crash Bandicoot 2: Cortex Strikes Back",
+          "year": "1997",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Crash Bandicoot: Warped",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q840308",
+          "title": "Crash Bandicoot: Warped",
+          "year": "1998",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Gran Turismo",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q944320",
+          "title": "Gran Turismo",
+          "year": "1997",
+          "flags": "no_english_title"
+        },
+        {
+          "id": "Q1152420",
+          "title": "Gran Turismo",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Gran Turismo 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q980535",
+          "title": "Gran Turismo 2",
+          "year": "1999",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Gran Turismo 3: A-Spec",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q975773",
+          "title": "Gran Turismo 3: A-Spec",
+          "year": "2001",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Gran Turismo 4",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q845695",
+          "title": "Gran Turismo 4",
+          "year": "2004",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Gran Turismo 6",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q5884557",
+          "title": "Gran Turismo 6",
+          "year": "2013",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Gran Turismo Sport",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q21563294",
+          "title": "Gran Turismo Sport",
+          "year": "2017",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Gran Turismo 7",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q18345763",
+          "title": "Gran Turismo 7",
+          "year": "2022",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "Forza Motorsport",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1439326",
+          "title": "Forza Motorsport",
+          "year": "2005",
+          "flags": ""
+        },
+        {
+          "id": "Q107611729",
+          "title": "Forza Motorsport",
+          "year": "2023",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Tony Hawk's Pro Skater 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1463730",
+          "title": "Tony Hawk's Pro Skater 3",
+          "year": "2001",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Tony Hawk's Underground",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2334495",
+          "title": "Tony Hawk's Underground",
+          "year": "2003",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Tony Hawk's Underground 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2378963",
+          "title": "Tony Hawk's Underground 2",
+          "year": "2004",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Bomba Patch",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "Horizon Chase Turbo",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q56350586",
+          "title": "Horizon Chase Turbo",
+          "year": "2018",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Horizon Chase",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q33821223",
+          "title": "Horizon Chase",
+          "year": "2015",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Horizon Chase 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q113660467",
+          "title": "Horizon Chase 2",
+          "year": "2022",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Black",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q137643804",
+          "title": "Black",
+          "year": "1983",
+          "flags": "imprecise_date"
+        },
+        {
+          "id": "Q880040",
+          "title": "Black",
+          "year": "2006",
+          "flags": ""
+        },
+        {
+          "id": "Q101063046",
+          "title": "black",
+          "year": "2018",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "God of War: Chains of Olympus",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1341921",
+          "title": "God of War: Chains of Olympus",
+          "year": "2008",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "God of War: Ghost of Sparta",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q573779",
+          "title": "God of War: Ghost of Sparta",
+          "year": "2010",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Resident Evil 6",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q939806",
+          "title": "Resident Evil 6",
+          "year": "2012",
+          "flags": "edition_relation_review;multiple_release_years;no_english_title"
+        },
+        {
+          "id": "Q108823077",
+          "title": "Resident Evil 6",
+          "year": "2016",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Resident Evil Revelations",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1138864",
+          "title": "Resident Evil: Revelations",
+          "year": "2012",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Resident Evil: Code Veronica",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1050284",
+          "title": "Resident Evil – Code: Veronica",
+          "year": "2000",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Silent Hill 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q837338",
+          "title": "Silent Hill 3",
+          "year": "2003",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Silent Hill 4: The Room",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q613124",
+          "title": "Silent Hill 4: The Room",
+          "year": "2004",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Silent Hill: Origins",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q840699",
+          "title": "Silent Hill: Origins",
+          "year": "2007",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Grand Theft Auto 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q94460",
+          "title": "Grand Theft Auto 2",
+          "year": "1999",
+          "flags": "edition_relation_review"
+        },
+        {
+          "id": "Q106557709",
+          "title": "Grand Theft Auto 2",
+          "year": "2000",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Grand Theft Auto Advance",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q648099",
+          "title": "Grand Theft Auto Advance",
+          "year": "2004",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Call of Duty: Modern Warfare 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q486233",
+          "title": "Call of Duty: Modern Warfare 3",
+          "year": "2011",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Call of Duty: Black Ops II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q380918",
+          "title": "Call of Duty: Black Ops II",
+          "year": "2012",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Call of Duty: Ghosts",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q12147068",
+          "title": "Call of Duty: Ghosts",
+          "year": "2013",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Call of Duty: Advanced Warfare",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q16743064",
+          "title": "Call of Duty: Advanced Warfare",
+          "year": "2014",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Call of Duty: Infinite Warfare",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q23978200",
+          "title": "Call of Duty: Infinite Warfare",
+          "year": "2016",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Call of Duty: WWII",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q29577137",
+          "title": "Call of Duty: WWII",
+          "year": "2017",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Call of Duty: Warzone",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q87416343",
+          "title": "Call of Duty: Warzone",
+          "year": "2020",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Call of Duty: Black Ops Cold War",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q98514334",
+          "title": "Call of Duty: Black Ops Cold War",
+          "year": "2020",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "Call of Duty: Mobile",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q64029241",
+          "title": "Call of Duty: Mobile",
+          "year": "2019",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "Battlefield Vietnam",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q791444",
+          "title": "Battlefield Vietnam",
+          "year": "2004",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Battlefield 2142",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q811024",
+          "title": "Battlefield 2142",
+          "year": "2006",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Battlefield: Bad Company",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q648128",
+          "title": "Battlefield: Bad Company",
+          "year": "2008",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Battlefield 4",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2618557",
+          "title": "Battlefield 4",
+          "year": "2013",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Battlefield Hardline",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q16968699",
+          "title": "Battlefield Hardline",
+          "year": "2015",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Fall Guys",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q85760410",
+          "title": "Fall Guys",
+          "year": "2020",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Brawl Stars",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q30330493",
+          "title": "Brawl Stars",
+          "year": "2018",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Clash of Clans",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q13399098",
+          "title": "Clash of Clans",
+          "year": "2012",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Clash Royale",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q22095476",
+          "title": "Clash Royale",
+          "year": "2016",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Candy Crush Saga",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q8768018",
+          "title": "Candy Crush Saga",
+          "year": "2012",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Subway Surfers",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q9176944",
+          "title": "Subway Surfers",
+          "year": "2012",
+          "flags": ""
+        },
+        {
+          "id": "Q136892524",
+          "title": "Subway Surfers+",
+          "year": "2025",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "Temple Run",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q590836",
+          "title": "Temple Run",
+          "year": "2011",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Pou",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q13609402",
+          "title": "Pou",
+          "year": "2012",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Five Nights at Freddy's",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q17618314",
+          "title": "Five Nights at Freddy's",
+          "year": "2014",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Slender: The Eight Pages",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q565315",
+          "title": "Slender: The Eight Pages",
+          "year": "2012",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Life Is Strange 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q30010677",
+          "title": "Life Is Strange 2",
+          "year": "2018",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "The Walking Dead",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "The Last Guardian",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2701341",
+          "title": "The Last Guardian",
+          "year": "2016",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Shadow of the Tomb Raider",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q50562677",
+          "title": "Shadow of the Tomb Raider",
+          "year": "2018",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Far Cry 4",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q15992359",
+          "title": "Far Cry 4",
+          "year": "2014",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Far Cry 6",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q97120062",
+          "title": "Far Cry 6",
+          "year": "2021",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Assassin's Creed III",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q40166",
+          "title": "Assassin's Creed III",
+          "year": "2012",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Assassin's Creed: Revelations",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q739654",
+          "title": "Assassin's Creed: Revelations",
+          "year": "2011",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Assassin's Creed Unity",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q15983778",
+          "title": "Assassin's Creed Unity",
+          "year": "2014",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Assassin's Creed Syndicate",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q18602166",
+          "title": "Assassin's Creed Syndicate",
+          "year": "2015",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Assassin's Creed Valhalla",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q92464687",
+          "title": "Assassin's Creed Valhalla",
+          "year": "2020",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Assassin's Creed Mirage",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q113675008",
+          "title": "Assassin's Creed Mirage",
+          "year": "2023",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Assassin's Creed Shadows",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q117716202",
+          "title": "Assassin's Creed Shadows",
+          "year": "2025",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "SimCity 3000",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1750905",
+          "title": "SimCity 3000",
+          "year": "1999",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Age of Empires IV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q55154676",
+          "title": "Age of Empires IV",
+          "year": "2021",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Warcraft II: Tides of Darkness",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q741716",
+          "title": "Warcraft II: Tides of Darkness",
+          "year": "1995",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Zoo Tycoon",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q220102",
+          "title": "Zoo Tycoon",
+          "year": "2001",
+          "flags": ""
+        },
+        {
+          "id": "Q15491584",
+          "title": "Zoo Tycoon",
+          "year": "2013",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "RollerCoaster Tycoon 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q901405",
+          "title": "RollerCoaster Tycoon 3",
+          "year": "2004",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Diablo III",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q244030",
+          "title": "Diablo III",
+          "year": "2012",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Diablo IV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q73154387",
+          "title": "Diablo IV",
+          "year": "2023",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "Sonic Heroes",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1068962",
+          "title": "Sonic Heroes",
+          "year": "2003",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Sonic Unleashed",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1150928",
+          "title": "Sonic Unleashed",
+          "year": "2008",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Sonic Generations",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q106921080",
+          "title": "Sonic Generations",
+          "year": "2011",
+          "flags": "edition_relation_review"
+        },
+        {
+          "id": "Q969764",
+          "title": "Sonic Generations",
+          "year": "2011",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Sonic Mania",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q25991770",
+          "title": "Sonic Mania",
+          "year": "2017",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Sonic Frontiers",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q109502429",
+          "title": "Sonic Frontiers",
+          "year": "2022",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Sonic & Knuckles",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q40177",
+          "title": "Sonic & Knuckles",
+          "year": "1994",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Mario Kart 64",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1046604",
+          "title": "Mario Kart 64",
+          "year": "1996",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Mario Kart: Double Dash!!",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q5721431",
+          "title": "Mario Kart: Double Dash",
+          "year": "2003",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Mario Kart DS",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q858564",
+          "title": "Mario Kart DS",
+          "year": "2005",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Mario Kart Wii",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q838707",
+          "title": "Mario Kart Wii",
+          "year": "2008",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Super Mario Sunshine",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q639955",
+          "title": "Super Mario Sunshine",
+          "year": "2002",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Super Mario Bros. 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q854479",
+          "title": "Super Mario Bros. 2",
+          "year": "1988",
+          "flags": "edition_relation_review;multiple_release_years;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "New Super Mario Bros.",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q301555",
+          "title": "New Super Mario Bros.",
+          "year": "2006",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Mega Man X",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1196400",
+          "title": "Mega Man X",
+          "year": "1993",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Mega Man X2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q100096",
+          "title": "Mega Man X2",
+          "year": "1994",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Mega Man X3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2744116",
+          "title": "Mega Man X3",
+          "year": "1995",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Mega Man X4",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1203511",
+          "title": "Mega Man X4",
+          "year": "1997",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Mega Man X5",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2467868",
+          "title": "Mega Man X5",
+          "year": "2000",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Mega Man X6",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2733462",
+          "title": "Mega Man X6",
+          "year": "2001",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Metal Slug 4",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1199047",
+          "title": "Metal Slug 4",
+          "year": "2002",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Metal Slug 5",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1199043",
+          "title": "Metal Slug 5",
+          "year": "2003",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Metal Slug 6",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1199051",
+          "title": "Metal Slug 6",
+          "year": "2006",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Metal Slug 7",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1362747",
+          "title": "Metal Slug 7",
+          "year": "2008",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Streets of Rage",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1143285",
+          "title": "Streets of Rage",
+          "year": "1991",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Streets of Rage 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2569030",
+          "title": "Streets of Rage 2",
+          "year": "1992",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Streets of Rage 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2785213",
+          "title": "Streets of Rage 3",
+          "year": "1994",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Streets of Rage 4",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q56616859",
+          "title": "Streets of Rage 4",
+          "year": "2020",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Final Fight 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1321249",
+          "title": "Final Fight 2",
+          "year": "1993",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Final Fight 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2601047",
+          "title": "Final Fight 3",
+          "year": "1995",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Super Bomberman",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2702756",
+          "title": "Super Bomberman",
+          "year": "1993",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Aladdin",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q111255353",
+          "title": "Aladdin",
+          "year": "2020",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "The Lion King",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q134138",
+          "title": "The Lion King",
+          "year": "1994",
+          "flags": "multiple_release_years;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Road Fighter",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1980593",
+          "title": "Road Fighter",
+          "year": "1984",
+          "flags": "multiple_release_years;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "R-Type",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q55673",
+          "title": "R-Type",
+          "year": "1987",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Gradius II",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "After Burner",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q388929",
+          "title": "After Burner",
+          "year": "1987",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Rampage",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1192318",
+          "title": "Rampage",
+          "year": "1986",
+          "flags": "multiple_release_years;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Paperboy",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1330205",
+          "title": "Paperboy",
+          "year": "1985",
+          "flags": "multiple_release_years;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "BurgerTime",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1014915",
+          "title": "BurgerTime",
+          "year": "1982",
+          "flags": "multiple_release_years;imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Dig Dug II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1224575",
+          "title": "Dig Dug II",
+          "year": "1985",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "River Raid",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q88972",
+          "title": "River Raid",
+          "year": "1982",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Enduro",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2835899",
+          "title": "Enduro",
+          "year": "1983",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "H.E.R.O.",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1422227",
+          "title": "H.E.R.O.",
+          "year": "1984",
+          "flags": "no_english_title;imprecise_date"
+        },
+        {
+          "id": "Q120979467",
+          "title": "Hero",
+          "year": "2017",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Keystone Kapers",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2214754",
+          "title": "Keystone Kapers",
+          "year": "1983",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Chopper Command",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q475055",
+          "title": "Chopper Command",
+          "year": "1982",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Seaquest",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q7441601",
+          "title": "Seaquest",
+          "year": "1983",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Adventure Island",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "DuckTales 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2630920",
+          "title": "DuckTales 2",
+          "year": "1993",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Teenage Mutant Ninja Turtles",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1508297",
+          "title": "Teenage Mutant Ninja Turtles",
+          "year": "1989",
+          "flags": "edition_relation_review"
+        },
+        {
+          "id": "Q2172154",
+          "title": "Teenage Mutant Ninja Turtles",
+          "year": "1989",
+          "flags": "multiple_release_years"
+        },
+        {
+          "id": "Q2078911",
+          "title": "Teenage Mutant Ninja Turtles",
+          "year": "2003",
+          "flags": ""
+        },
+        {
+          "id": "Q2196889",
+          "title": "Teenage Mutant Ninja Turtles",
+          "year": "2003",
+          "flags": "multiple_release_years"
+        },
+        {
+          "id": "Q108658119",
+          "title": "Teenage Mutant Ninja Turtles",
+          "year": "2012",
+          "flags": "imprecise_date"
+        },
+        {
+          "id": "Q24204141",
+          "title": "Teenage Mutant Ninja Turtles",
+          "year": "2013",
+          "flags": ""
+        },
+        {
+          "id": "Q20858416",
+          "title": "Teenage Mutant Ninja Turtles",
+          "year": "2014",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Contra III: The Alien Wars",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1368099",
+          "title": "Contra III: The Alien Wars",
+          "year": "1992",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Gunstar Heroes",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1069752",
+          "title": "Gunstar Heroes",
+          "year": "1993",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Shinobi",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2468410",
+          "title": "Shinobi",
+          "year": "1987",
+          "flags": "multiple_release_years"
+        },
+        {
+          "id": "Q3482280",
+          "title": "Shinobi",
+          "year": "2011",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Golden Axe II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q787462",
+          "title": "Golden Axe II",
+          "year": "1991",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Golden Axe III",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q625305",
+          "title": "Golden Axe III",
+          "year": "1993",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Phantasy Star",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2361509",
+          "title": "Phantasy Star",
+          "year": "1987",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Phantasy Star II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q721001",
+          "title": "Phantasy Star II",
+          "year": "1989",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Phantasy Star IV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q626822",
+          "title": "Phantasy Star IV",
+          "year": "1993",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Metroid Fusion",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2478949",
+          "title": "Metroid Fusion",
+          "year": "2002",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Metroid: Zero Mission",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2012171",
+          "title": "Metroid: Zero Mission",
+          "year": "2004",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q921957",
+          "title": "Final Fantasy II",
+          "year": "1988",
+          "flags": ""
+        },
+        {
+          "id": "Q110492211",
+          "title": "Final Fantasy II",
+          "year": "2021",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy III",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q687559",
+          "title": "Final Fantasy III",
+          "year": "1990",
+          "flags": "edition_relation_review"
+        },
+        {
+          "id": "Q3274138",
+          "title": "Final Fantasy I-II",
+          "year": "1994",
+          "flags": "imprecise_date"
+        },
+        {
+          "id": "Q11331875",
+          "title": "Final Fantasy III",
+          "year": "2011",
+          "flags": "edition_relation_review;multiple_release_years"
+        },
+        {
+          "id": "Q110492939",
+          "title": "Final Fantasy III",
+          "year": "2021",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy IV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q911226",
+          "title": "Final Fantasy IV",
+          "year": "1991",
+          "flags": ""
+        },
+        {
+          "id": "Q3283705",
+          "title": "Final Fantasy IV",
+          "year": "2007",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy V",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q900305",
+          "title": "Final Fantasy V",
+          "year": "1992",
+          "flags": ""
+        },
+        {
+          "id": "Q110493122",
+          "title": "Final Fantasy V",
+          "year": "2021",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy X",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q223381",
+          "title": "Final Fantasy X",
+          "year": "2001",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy XIII",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q390595",
+          "title": "Final Fantasy XIII",
+          "year": "2009",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy XIV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q868389",
+          "title": "Final Fantasy XIV",
+          "year": "2010",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy XV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1779100",
+          "title": "Final Fantasy XV",
+          "year": "2016",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy XVI",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q99397792",
+          "title": "Final Fantasy XVI",
+          "year": "2023",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Final Fantasy VII Remake",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q20155152",
+          "title": "Final Fantasy VII Remake",
+          "year": "2020",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Chrono Cross",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1088142",
+          "title": "Chrono Cross",
+          "year": "1999",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Quest II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2312762",
+          "title": "Dragon Quest II",
+          "year": "1987",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Quest III",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q81288",
+          "title": "Dragon Quest III",
+          "year": "1988",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Quest IV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2310470",
+          "title": "Dragon Quest IV",
+          "year": "1990",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Quest V",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2309271",
+          "title": "Dragon Quest V",
+          "year": "1992",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dragon Quest VI",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2301014",
+          "title": "Dragon Quest VI",
+          "year": "1995",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dragon Quest VII",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2294865",
+          "title": "Dragon Quest VII",
+          "year": "2000",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Dragon Quest VIII",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1948338",
+          "title": "Dragon Quest VIII",
+          "year": "2004",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dragon Quest IX",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2221461",
+          "title": "Dragon Quest IX",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Harvest Moon",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q7146181",
+          "title": "Harvest Moon",
+          "year": "1996",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Animal Crossing",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q5345827",
+          "title": "Animal Crossing",
+          "year": "2001",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Animal Crossing: Wild World",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q877501",
+          "title": "Animal Crossing: Wild World",
+          "year": "2005",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Wii Fit",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q840121",
+          "title": "Wii Fit",
+          "year": "2007",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Wii Sports Resort",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1135241",
+          "title": "Wii Sports Resort",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Nintendogs",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q864389",
+          "title": "Nintendogs",
+          "year": "2005",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Just Dance",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q1714101",
+          "title": "Just Dance",
+          "year": "2009",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dance Dance Revolution",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q4920311",
+          "title": "Dance Dance Revolution",
+          "year": "1998",
+          "flags": ""
+        },
+        {
+          "id": "Q5215056",
+          "title": "Dance Dance Revolution",
+          "year": "1999",
+          "flags": "multiple_release_years;imprecise_date"
+        },
+        {
+          "id": "Q5215057",
+          "title": "Dance Dance Revolution",
+          "year": "2010",
+          "flags": "multiple_release_years"
+        },
+        {
+          "id": "Q2497849",
+          "title": "Dance Dance Revolution",
+          "year": "2013",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Worms World Party",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q680816",
+          "title": "Worms World Party",
+          "year": "2001",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Worms 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2597789",
+          "title": "Worms 2",
+          "year": "1997",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "Plants vs. Zombies 2",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "Fable II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q984024",
+          "title": "Fable II",
+          "year": "2008",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Fable III",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q973159",
+          "title": "Fable III",
+          "year": "2010",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dead Space 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q842431",
+          "title": "Dead Space 2",
+          "year": "2011",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Dead Space 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2501242",
+          "title": "Dead Space 3",
+          "year": "2013",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "BioShock 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q302839",
+          "title": "BioShock 2",
+          "year": "2010",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Prototype",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q15277481",
+          "title": "Prototype",
+          "year": "1995",
+          "flags": "imprecise_date"
+        },
+        {
+          "id": "Q473852",
+          "title": "Prototype",
+          "year": "2009",
+          "flags": ""
+        },
+        {
+          "id": "Q135021918",
+          "title": "PROTOTYPE",
+          "year": "2023",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Prototype 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2075296",
+          "title": "Prototype 2",
+          "year": "2012",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Saints Row",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q2020055",
+          "title": "Saints Row",
+          "year": "2006",
+          "flags": ""
+        },
+        {
+          "id": "Q63244018",
+          "title": "Saints Row",
+          "year": "2006",
+          "flags": "imprecise_date"
+        }
+      ]
+    },
+    {
+      "title": "Saints Row IV",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q13060351",
+          "title": "Saints Row IV",
+          "year": "2013",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Mafia III",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q20737889",
+          "title": "Mafia III",
+          "year": "2016",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Mafia: Definitive Edition",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q94628102",
+          "title": "Mafia: Definitive Edition",
+          "year": "2020",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Mafia: The Old Country",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q111272660",
+          "title": "Mafia: The Old Country",
+          "year": "2025",
+          "flags": "no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "Hitman",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q15630929",
+          "title": "Hitman",
+          "year": "2016",
+          "flags": "edition_relation_review;multiple_release_years;no_english_title"
+        }
+      ]
+    },
+    {
+      "title": "Hitman 2",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q54856541",
+          "title": "Hitman 2",
+          "year": "2018",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Hitman 3",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q96216496",
+          "title": "Hitman 3",
+          "year": "2021",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Starbound",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q6332857",
+          "title": "Starbound",
+          "year": "2016",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Don't Starve",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q3208174",
+          "title": "Don't Starve",
+          "year": "2013",
+          "flags": "edition_relation_review"
+        }
+      ]
+    },
+    {
+      "title": "Little Nightmares",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q28861509",
+          "title": "Little Nightmares",
+          "year": "2017",
+          "flags": "edition_relation_review;multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Little Nightmares II",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q67714211",
+          "title": "Little Nightmares II",
+          "year": "2021",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "A Plague Tale: Innocence",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q54577668",
+          "title": "A Plague Tale: Innocence",
+          "year": "2019",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "A Plague Tale: Requiem",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q107214641",
+          "title": "A Plague Tale: Requiem",
+          "year": "2022",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Sifu",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q108650420",
+          "title": "Sifu",
+          "year": "2022",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Tunic",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q55636303",
+          "title": "Tunic",
+          "year": "2022",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Sea of Stars",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q106974937",
+          "title": "Sea of Stars",
+          "year": "2023",
+          "flags": "multiple_release_years"
+        }
+      ]
+    },
+    {
+      "title": "Helldivers",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q16267719",
+          "title": "Helldivers",
+          "year": "2015",
+          "flags": ""
+        }
+      ]
+    },
+    {
+      "title": "Black Desert Online",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "Overwatch 2",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "Rainbow Six Siege",
+      "status": "unresolved_title",
+      "candidates": []
+    },
+    {
+      "title": "Escape from Tarkov",
+      "status": "review_identity_year",
+      "candidates": [
+        {
+          "id": "Q23038939",
+          "title": "Escape from Tarkov",
+          "year": "2017",
+          "flags": "release_type_review;early_access_review;multiple_release_years"
+        }
+      ]
+    }
+  ]
+}

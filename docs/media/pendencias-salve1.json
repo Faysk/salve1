@@ -17392,5 +17392,145 @@
     "pendencias": [
       "musica"
     ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 1992,
+    "id": "Q2721899",
+    "titulo": "Top Gear",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 1994,
+    "id": "Q198081",
+    "titulo": "The King of Fighters '94",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 1995,
+    "id": "Q1071721",
+    "titulo": "The King of Fighters '95",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 1996,
+    "id": "Q1071034",
+    "titulo": "The King of Fighters '96",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 1997,
+    "id": "Q1071378",
+    "titulo": "The King of Fighters '97",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 1999,
+    "id": "Q1071919",
+    "titulo": "The King of Fighters '99",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 2005,
+    "id": "Q94778",
+    "titulo": "Grand Theft Auto: Liberty City Stories",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 2006,
+    "id": "Q94640",
+    "titulo": "Grand Theft Auto: Vice City Stories",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 2007,
+    "id": "Q2520122",
+    "titulo": "Dragon Ball Z: Budokai Tenkaichi 3",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 2009,
+    "id": "Q223341",
+    "titulo": "League of Legends",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 2013,
+    "id": "Q11256854",
+    "titulo": "FIFA 14",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 2017,
+    "id": "Q51883198",
+    "titulo": "Free Fire",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 2019,
+    "id": "Q24576564",
+    "titulo": "Days Gone",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
+  },
+  {
+    "categoria": "Games",
+    "ano": 2020,
+    "id": "Q86919275",
+    "titulo": "Valorant",
+    "pendencias": [
+      "imagem",
+      "musica"
+    ]
   }
 ]
