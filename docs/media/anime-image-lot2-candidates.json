@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "base": "2c9e672fe4b54f655b3695186b5d7ae4f659d8ed",
+  "date": "2026-12-13",
+  "scope": "Second image-first expansion; official work or distributor pages plus MAL identity/year/format cross-reference. Images require actual decode and visual review before integration.",
+  "items": [
+    {
+      "id": "anime:Q11442627",
+      "qid": "Q11442627",
+      "year": 1971,
+      "title": "Tensai Bakabon",
+      "format": "TV",
+      "alias": "Tensai Bakabon",
+      "source": "https://www.tms-e.co.jp/global/alltitles/1970s/012101.html",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q24886566",
+      "qid": "Q24886566",
+      "year": 1975,
+      "title": "Ganso Tensai Bakabon",
+      "format": "TV",
+      "alias": "Ganso Tensai Bakabon",
+      "source": "https://www.tms-e.co.jp/global/alltitles/1970s/012102.html",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q133720893",
+      "qid": "Q133720893",
+      "year": 1981,
+      "title": "Miss Machiko",
+      "format": "TV",
+      "alias": "Maicching Machiko-sensei",
+      "source": "https://en.pierrot.jp/archive/1980/tv80_02.html",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q24887863",
+      "qid": "Q24887863",
+      "year": 1990,
+      "title": "Heisei Tensai Bakabon",
+      "format": "TV",
+      "alias": "Heisei Tensai Bakabon",
+      "source": "https://en.pierrot.jp/archive/1990/tv90_01.html",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q498375",
+      "qid": "Q498375",
+      "year": 1992,
+      "title": "Porco Rosso",
+      "format": "film",
+      "alias": "Kurenai no Buta",
+      "source": "https://www.ghibli.jp/works/porco/",
+      "gallery": {
+        "slug": "porco",
+        "credit": "© 1992 Hayao Miyazaki/Studio Ghibli, NN"
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q842292",
+      "qid": "Q842292",
+      "year": 1995,
+      "title": "Sussurros do Coração",
+      "format": "film",
+      "alias": "Mimi wo Sumaseba",
+      "source": "https://www.ghibli.jp/works/mimi/",
+      "gallery": {
+        "slug": "mimi",
+        "credit": "© 1995 Aoi Hiiragi, Shueisha/Hayao Miyazaki/Studio Ghibli, NH"
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q962161",
+      "qid": "Q962161",
+      "year": 2005,
+      "title": "Eureka Seven",
+      "format": "TV",
+      "alias": "Koukyoushihen Eureka Seven",
+      "source": "https://www.eurekaseven.jp/archive/eureka/",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q132181135",
+      "qid": "Q132181135",
+      "year": 2005,
+      "title": "Mushishi",
+      "format": "TV",
+      "alias": "Mushishi",
+      "source": "https://www.aniplex.co.jp/lineup/mushishi/",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q50308776",
+      "qid": "Q50308776",
+      "year": 2015,
+      "title": "Overlord",
+      "format": "TV",
+      "alias": "Overlord",
+      "source": "https://overlord-anime.com/_season1/products/",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q50376961",
+      "qid": "Q50376961",
+      "year": 2015,
+      "title": "Assassination Classroom",
+      "format": "TV",
+      "alias": "Ansatsu Kyoushitsu",
+      "source": "https://www.crunchyroll.com/news/latest/2024/12/9/assassination-classroom-anime-10th-anniversary-plans",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q57390937",
+      "qid": "Q57390937",
+      "year": 2018,
+      "title": "Violet Evergarden",
+      "format": "TV",
+      "alias": "Violet Evergarden",
+      "source": "https://www.kyotoanimation.co.jp/en/works/violet/",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q106434135",
+      "qid": "Q106434135",
+      "year": 2020,
+      "title": "Violet Evergarden: O Filme",
+      "format": "film",
+      "alias": "Violet Evergarden Movie",
+      "source": "https://www.kyotoanimation.co.jp/works/violet03/",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q100255568",
+      "qid": "Q100255568",
+      "year": 2021,
+      "title": "Tokyo Revengers",
+      "format": "TV",
+      "alias": "Tokyo Revengers",
+      "source": "https://www.crunchyroll.com/pt-br/news/latest/2021/4/15/prvia-evite-um-desastre-e-descubra-tudo-o-que-precisa-saber-sobre-tokyo-revengers",
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q115777186",
+      "qid": "Q115777186",
+      "year": 2024,
+      "title": "Kaiju No. 8",
+      "format": "TV",
+      "alias": "Kaijuu 8-gou",
+      "source": "https://kaiju-no8.net/en/",
+      "releaseApproved": false
+    }
+  ]
+}
