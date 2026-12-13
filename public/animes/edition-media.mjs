@@ -2559,5 +2559,195 @@ export const editionMedia = {
       "video": "CFjI21M9wZs",
       "publisher": "TOHO animation"
     }
+  },
+  "anime:Q135207773": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/35847.jpg",
+    "catalog": "https://myanimelist.net/anime/12763",
+    "coverSource": "https://myanimelist.net/anime/12763",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q846685": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1794/147982.jpg",
+    "catalog": "https://myanimelist.net/anime/2833",
+    "coverSource": "https://myanimelist.net/anime/2833",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q22668361": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/76965.jpg",
+    "catalog": "https://myanimelist.net/anime/9884",
+    "coverSource": "https://myanimelist.net/anime/9884",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q6115965": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1607/147186.jpg",
+    "catalog": "https://myanimelist.net/anime/9392",
+    "coverSource": "https://myanimelist.net/anime/9392",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2571307": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/56381.jpg",
+    "catalog": "https://myanimelist.net/anime/4113",
+    "coverSource": "https://myanimelist.net/anime/4113",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2338099": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1209/90479.jpg",
+    "catalog": "https://myanimelist.net/anime/2611",
+    "coverSource": "https://myanimelist.net/anime/2611",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Mimi-chan to Panda Kopanda",
+      "artist": "Ado Mizumori",
+      "source": "https://www.tms-e.co.jp/alltitles/1970s/017301.html",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q1192431": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1227/144814.jpg",
+    "catalog": "https://myanimelist.net/anime/4810",
+    "coverSource": "https://myanimelist.net/anime/4810",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q715718": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1338/110897.jpg",
+    "catalog": "https://myanimelist.net/anime/2225",
+    "coverSource": "https://myanimelist.net/anime/2225",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2603402": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1262/96449.jpg",
+    "catalog": "https://myanimelist.net/anime/1068",
+    "coverSource": "https://myanimelist.net/anime/1068",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2487098": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/57603.jpg",
+    "catalog": "https://myanimelist.net/anime/1069",
+    "coverSource": "https://myanimelist.net/anime/1069",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q698394": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1559/155273.jpg",
+    "catalog": "https://myanimelist.net/anime/2577",
+    "coverSource": "https://myanimelist.net/anime/2577",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1197198": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1704/105810.jpg",
+    "catalog": "https://myanimelist.net/anime/518",
+    "coverSource": "https://myanimelist.net/anime/518",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Love Love Minky Momo",
+      "artist": "Mami Koyama",
+      "source": "https://ashipro.jp/tv_series/w009.html",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q954612": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1655/156681.jpg",
+    "catalog": "https://myanimelist.net/anime/2116",
+    "coverSource": "https://myanimelist.net/anime/2116",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q719160": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/3210.jpg",
+    "catalog": "https://myanimelist.net/anime/2548",
+    "coverSource": "https://myanimelist.net/anime/2548",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1052531": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1520/145971.jpg",
+    "catalog": "https://myanimelist.net/anime/617",
+    "coverSource": "https://myanimelist.net/anime/617",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q716172": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1187/133654.jpg",
+    "catalog": "https://myanimelist.net/anime/96",
+    "coverSource": "https://myanimelist.net/anime/96",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q126127689": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1026/146459.jpg",
+    "catalog": "https://myanimelist.net/anime/58939",
+    "coverSource": "https://myanimelist.net/anime/58939",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Hashire SAKAMOTO",
+      "artist": "Vaundy",
+      "source": "https://sakamotodays.jp/1st/music/season1-part1/",
+      "language": "ja",
+      "version": "Tema oficial · vídeo oficial",
+      "video": "zkOYWw0u8as",
+      "publisher": "TMS Entertainment official"
+    }
+  },
+  "anime:Q136049243": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1788/155583.jpg",
+    "catalog": "https://myanimelist.net/anime/62387",
+    "coverSource": "https://myanimelist.net/anime/62387",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Last Dance Anata to",
+      "artist": "MISIA",
+      "source": "https://www.misia.jp/musiclist/17580",
+      "language": "ja",
+      "version": "Tema oficial · vídeo oficial",
+      "video": "m4UuJWVt4Zc",
+      "publisher": "MISIA"
+    }
   }
 };
