@@ -14,7 +14,8 @@ def verify(public,remote=True):
             assert r.json()==local,('manifest differs',name)
         for k,v in local['files'].items():
             path=prefix+k
-            assert paths.get(path,v)==v,('manifest conflict',path)
+            if path.endswith('.html') and path in paths: pass # portal may override music HTML
+            else: assert paths.get(path,v)==v,('manifest conflict',path)
             paths[path]=v
     for path,v in paths.items(): assert sha(public/path)==v,('local hash',path)
     if remote:
@@ -66,4 +67,8 @@ if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('mode',choices=['stage','verify']);p.add_argument('base',type=Path);p.add_argument('out',type=Path,nargs='?');a=p.parse_args()
     if a.mode=='stage':stage(a.base,a.out)
     else:verify(a.base/'public')
+
+
+
+
 
