@@ -15,7 +15,7 @@
       "subtype": "short",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/2047",
       "cover": "https://cdn.myanimelist.net/images/anime/11/27252.jpg",
@@ -24,7 +24,8 @@
       "matchedFormat": "MOVIE",
       "width": 225,
       "height": 331,
-      "sha256": "05ad49ee7d87697bb0505ef385be5aa49f65b6e07769769f4779f58993db2ec3"
+      "sha256": "05ad49ee7d87697bb0505ef385be5aa49f65b6e07769769f4779f58993db2ec3",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q3988373",
@@ -37,7 +38,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/2687",
       "cover": "https://cdn.myanimelist.net/images/anime/7/53219.jpg",
@@ -46,7 +47,8 @@
       "matchedFormat": "TV",
       "width": 194,
       "height": 350,
-      "sha256": "5196558affacdc76fc04af0c15c4637b50abb53148d732d7286fe705722a4045"
+      "sha256": "5196558affacdc76fc04af0c15c4637b50abb53148d732d7286fe705722a4045",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q129416172",
@@ -59,7 +61,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/3870",
       "cover": "https://cdn.myanimelist.net/images/anime/1578/113488.jpg",
@@ -68,7 +70,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 321,
-      "sha256": "eb4a656a66e417e9c561acfa4f226d569b0a2c567eec9161c3e2dedc78f1530a"
+      "sha256": "eb4a656a66e417e9c561acfa4f226d569b0a2c567eec9161c3e2dedc78f1530a",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q141514760",
@@ -81,7 +84,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/5476",
       "cover": "https://cdn.myanimelist.net/images/anime/9/28682.jpg",
@@ -90,7 +93,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 327,
-      "sha256": "9d7587110ec9c5397a4bbf495dac97a819351e1e0e937e50c98c81f817f846b5"
+      "sha256": "9d7587110ec9c5397a4bbf495dac97a819351e1e0e937e50c98c81f817f846b5",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q106534559",
@@ -103,7 +107,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/1666",
       "cover": "https://cdn.myanimelist.net/images/anime/5/64319.jpg",
@@ -112,7 +116,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 302,
-      "sha256": "ca824356d73b58e2a73907b76db8a55ca3557d60c4c66f25f182c4bc1c789fe6"
+      "sha256": "ca824356d73b58e2a73907b76db8a55ca3557d60c4c66f25f182c4bc1c789fe6",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q3740933",
@@ -125,7 +130,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/956",
       "cover": "https://cdn.myanimelist.net/images/anime/1196/134634.jpg",
@@ -134,7 +139,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 319,
-      "sha256": "2dc76ff63aa96fa917821cdced0366e61357588ebbf16f2ac3f44c21ba56a38d"
+      "sha256": "2dc76ff63aa96fa917821cdced0366e61357588ebbf16f2ac3f44c21ba56a38d",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q594935",
@@ -147,7 +153,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/2799",
       "cover": "https://cdn.myanimelist.net/images/anime/13/42653.jpg",
@@ -156,7 +162,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 309,
-      "sha256": "10988c5db7795772bd11345e6a296a6d0ddb892724211feee24033e65f9d7368"
+      "sha256": "10988c5db7795772bd11345e6a296a6d0ddb892724211feee24033e65f9d7368",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q1756233",
@@ -169,7 +176,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/2202",
       "cover": "https://cdn.myanimelist.net/images/anime/3/52037.jpg",
@@ -178,7 +185,8 @@
       "matchedFormat": "MOVIE",
       "width": 225,
       "height": 321,
-      "sha256": "f0a34940cacb98aba9a6862e40e58e835a52b5650a09172302cc742986269ada"
+      "sha256": "f0a34940cacb98aba9a6862e40e58e835a52b5650a09172302cc742986269ada",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q965450",
@@ -191,7 +199,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/2582",
       "cover": "https://cdn.myanimelist.net/images/anime/1295/91064.jpg",
@@ -200,7 +208,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 317,
-      "sha256": "bccc22e99f612c5636ab8e309d905b25d5727c5033858a61983caad113f4980f"
+      "sha256": "bccc22e99f612c5636ab8e309d905b25d5727c5033858a61983caad113f4980f",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q124471463",
@@ -213,7 +222,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/1065",
       "cover": "https://cdn.myanimelist.net/images/anime/3/53087.jpg",
@@ -222,7 +231,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 310,
-      "sha256": "4b65b5b7dc87ce9354c761592053f4b9520fa5acb10be894717cc495bb673134"
+      "sha256": "4b65b5b7dc87ce9354c761592053f4b9520fa5acb10be894717cc495bb673134",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q2452412",
@@ -235,7 +245,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/1264",
       "cover": "https://cdn.myanimelist.net/images/anime/1855/92738.jpg",
@@ -244,7 +254,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 322,
-      "sha256": "0788f84978517081dfd482ae9aa3e5a1229206f53b5fc5a7a4e64648e804b9b5"
+      "sha256": "0788f84978517081dfd482ae9aa3e5a1229206f53b5fc5a7a4e64648e804b9b5",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q5372585",
@@ -257,7 +268,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/966",
       "cover": "https://cdn.myanimelist.net/images/anime/10/59897.jpg",
@@ -266,7 +277,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 350,
-      "sha256": "1a18d098bde4d49c621a4d1d43a72a28ae261087cc135e3a8a9c1d9ba581e8d6"
+      "sha256": "1a18d098bde4d49c621a4d1d43a72a28ae261087cc135e3a8a9c1d9ba581e8d6",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q1883055",
@@ -279,7 +291,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/1397",
       "cover": "https://cdn.myanimelist.net/images/anime/1740/98831.jpg",
@@ -288,7 +300,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 319,
-      "sha256": "a146ac32ce1d1161f8091f225f5aaa6e760294e084539074292e77f2cc8a3a4f"
+      "sha256": "a146ac32ce1d1161f8091f225f5aaa6e760294e084539074292e77f2cc8a3a4f",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q428130",
@@ -301,7 +314,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/1816",
       "cover": "https://cdn.myanimelist.net/images/anime/1801/121070.jpg",
@@ -310,7 +323,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 321,
-      "sha256": "39f4c9a374b021cbcaf7d4914c450d06c58ede5ed853b0bbf2242672485d1110"
+      "sha256": "39f4c9a374b021cbcaf7d4914c450d06c58ede5ed853b0bbf2242672485d1110",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q89304509",
@@ -323,7 +337,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/2966",
       "cover": "https://cdn.myanimelist.net/images/anime/5/59401.jpg",
@@ -332,7 +346,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 318,
-      "sha256": "2a324e050fdce4da7b7f2f7cfac394031aa11f9abfecc2ff5464fe6ea5ab7c20"
+      "sha256": "2a324e050fdce4da7b7f2f7cfac394031aa11f9abfecc2ff5464fe6ea5ab7c20",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q63615353",
@@ -345,7 +360,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/37450",
       "cover": "https://cdn.myanimelist.net/images/anime/1301/93586.jpg",
@@ -354,7 +369,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 318,
-      "sha256": "fce1b317201f5ffc5f9d51c32fb79e37a826b845d5ce067b9cd0cbaf4c97675c"
+      "sha256": "fce1b317201f5ffc5f9d51c32fb79e37a826b845d5ce067b9cd0cbaf4c97675c",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q101230845",
@@ -367,7 +383,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/40834",
       "cover": "https://cdn.myanimelist.net/images/anime/1347/117616.jpg",
@@ -376,7 +392,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 318,
-      "sha256": "6566b98ae9e2a6fd83d5bc52ad7996806a524c3d5b010e7ec47ecdc5cd73ddd5"
+      "sha256": "6566b98ae9e2a6fd83d5bc52ad7996806a524c3d5b010e7ec47ecdc5cd73ddd5",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q108230373",
@@ -389,7 +406,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/47917",
       "cover": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
@@ -398,7 +415,8 @@
       "matchedFormat": "TV",
       "width": 225,
       "height": 318,
-      "sha256": "0ce2af0a00e9512c578c57cbd2a6181c7b3afa2f1cb22d0feeaf04db884c1274"
+      "sha256": "0ce2af0a00e9512c578c57cbd2a6181c7b3afa2f1cb22d0feeaf04db884c1274",
+      "visualReviewDate": "2026-12-13"
     },
     {
       "qid": "Q136121463",
@@ -411,7 +429,7 @@
       "sourceKind": "studio_or_distributor",
       "releaseApproved": false,
       "status": "decoded",
-      "visualReview": "pending",
+      "visualReview": "contact_sheet_inspected",
       "rightsReview": "external reference; permission not independently established",
       "catalog": "https://myanimelist.net/anime/62508",
       "cover": "https://cdn.myanimelist.net/images/anime/1646/153726.jpg",
@@ -420,7 +438,8 @@
       "matchedFormat": "MOVIE",
       "width": 225,
       "height": 318,
-      "sha256": "cb3565d58c2add4164e71bd59cd7053af78cdb908872123643375760f05df32c"
+      "sha256": "cb3565d58c2add4164e71bd59cd7053af78cdb908872123643375760f05df32c",
+      "visualReviewDate": "2026-12-13"
     }
   ]
 }
