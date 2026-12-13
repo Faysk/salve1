@@ -55,7 +55,11 @@ assert cat['items'][:255]==old and all(media[k]==v for k,v in oldmedia.items())
 assert all(battle[k][:len(v)]==v for k,v in oldbattle.items())
 assert all(r['id'] in media and media[r['id']]['cover'] for r in cat['items'])
 jswrite(p/'animes/catalog.js',prefix,cat);jswrite(p/'animes/edition-media.mjs',mp,media);dump(p/'battle/anime-catalog.json',battle)
-app=p/'animes/app.js';t=app.read_text(encoding='utf-8');assert t.count('./edition-media.mjs?v=5')==1;app.write_text(t.replace('./edition-media.mjs?v=5','./edition-media.mjs?v=6'),encoding='utf-8',newline='\n')
+app=p/'animes/app.js';t=app.read_text(encoding='utf-8');assert t.count('./edition-media.mjs?v=5')==1
+t=t.replace('./edition-media.mjs?v=5','./edition-media.mjs?v=6')
+assert t.count("r.format==='film'?'Filme':'Série de TV'")==1
+t=t.replace("r.format==='film'?'Filme':'Série de TV'","r.subtype==='short'?'Curta-metragem':(r.format==='film'?'Filme':'Série de TV')")
+app.write_text(t,encoding='utf-8',newline='\n')
 for n in ('index.html','animes/index.html'):
  path=p/n;t=path.read_text(encoding='utf-8');assert t.count('/animes/catalog.js?v=9')==1;t=t.replace('/animes/catalog.js?v=9','/animes/catalog.js?v=10')
  if n.startswith('animes/'):
