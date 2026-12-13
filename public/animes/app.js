@@ -1,7 +1,7 @@
 import {animeRound} from './engine.mjs';
 import {themes,stills} from './themes.mjs?v=4';
 import {editorialArt} from './editorial-art.mjs?v=1';
-import {editionMedia} from './edition-media.mjs?v=5';
+import {editionMedia} from './edition-media.mjs?v=6';
 function playableTheme(r) {
  const selected=themes[r.id];
  return selected?.video ? selected : editionMedia[r.id]?.song || selected;
@@ -49,7 +49,7 @@ function render(){
   const design=editorialArt(r), artwork=make('img','editorial-art');artwork.src=design.url;artwork.alt='';artwork.dataset.motif=design.kind;art.append(artwork,make('span','cover-title',r.title),make('span','cover-year',String(r.year)),make('span','cover-tag'+(chosen?' saved':''),chosen?'✓ SALVO':'ARTE EDITORIAL'));
   if(still||media?.cover){const img=make('img','official-still');img.referrerPolicy='no-referrer';img.src=still?'/animes/'+still.file:media.cover;img.alt='';img.loading='lazy';img.decoding='async';img.addEventListener('load',()=>art.classList.add('has-still'),{once:true});img.addEventListener('error',()=>img.remove(),{once:true});art.prepend(img)}
   if(!still&&previews&&t?.video){const preview=make('button','video-preview');preview.type='button';preview.setAttribute('aria-label','Reproduzir '+t.title+' no YouTube');const img=make('img');img.alt='';img.referrerPolicy='no-referrer';img.src='https://i.ytimg.com/vi/'+t.video+'/hqdefault.jpg';preview.hidden=true;img.addEventListener('load',()=>{if(img.naturalWidth>120){art.classList.add('has-preview');preview.hidden=false}else preview.remove()},{once:true});img.addEventListener('error',()=>preview.remove(),{once:true});preview.append(img,make('span','video-mark','YouTube ▶'));preview.onclick=()=>listen(r);art.append(preview)}
-  const cap=make('div','caption');cap.append(make('strong','',r.title),make('small','',r.format==='film'?'Filme':'Série de TV'));if(t?.language==='pt-BR')cap.append(make('small','theme-language',t.version));if(t)cap.append(make('small','',[t.title,t.artist,t.version].filter(Boolean).join(' · ')));
+  const cap=make('div','caption');cap.append(make('strong','',r.title),make('small','',r.subtype==='short'?'Curta-metragem':(r.format==='film'?'Filme':'Série de TV')));if(t?.language==='pt-BR')cap.append(make('small','theme-language',t.version));if(t)cap.append(make('small','',[t.title,t.artist,t.version].filter(Boolean).join(' · ')));
   const actions=make('div','card-actions');
   if(t?.video){const sound=make('button','listen','▶ Ouvir tema');sound.type='button';sound.setAttribute('aria-label','Ouvir '+t.title+' — '+r.title);sound.onclick=()=>listen(r);actions.append(sound)}
   else if(t?.url){const sound=external('▶ '+t.service+' ↗',t.url);sound.className='listen';sound.setAttribute('aria-label','Ouvir '+t.title+' em '+t.service);actions.append(sound)}
