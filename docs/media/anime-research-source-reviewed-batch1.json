@@ -1,0 +1,709 @@
+{
+  "schemaVersion": 1,
+  "base": "99a562d6b39a19be96144a29495a9b33ddc839ae",
+  "checkedAt": "2026-12-13",
+  "scope": "Primary/rights-holder or distributor evidence for identity and original release year, cross-checked against current Wikidata IDs; not playable release approval. Source dates use precision actually supported. No image rights inferred. No other catalogue edits.",
+  "items": [
+    {
+      "id": "anime:Q3195002",
+      "qid": "Q3195002",
+      "year": 1963,
+      "title": "Wolf Boy Ken",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q3195002",
+      "workSource": "https://lineup.toei-anim.co.jp/en/tv/ken/",
+      "sourcePublisher": "Toei Animation",
+      "premiereEvidence": "1963-11-25",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q2504201",
+      "qid": "Q2504201",
+      "year": 1963,
+      "title": "Tetsujin 28-go (Gigantor)",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q2504201",
+      "workSource": "https://eiken-anime.jp/works/%E9%89%84%E4%BA%BA28%E5%8F%B7/",
+      "sourcePublisher": "Eiken",
+      "premiereEvidence": "1963-10-20",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q115948099",
+      "qid": "Q115948099",
+      "year": 1963,
+      "title": "8 Man",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q115948099",
+      "workSource": "https://eiken-anime.jp/works/%E3%82%A8%E3%82%A4%E3%83%88%E3%83%9E%E3%83%B3/",
+      "sourcePublisher": "Eiken",
+      "premiereEvidence": "1963-11-07",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q141141467",
+      "qid": "Q141141467",
+      "year": 1976,
+      "title": "Candy Candy",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q141141467",
+      "workSource": "https://lineup.toei-anim.co.jp/ja/gen/1970-1979/",
+      "sourcePublisher": "Toei Animation",
+      "premiereEvidence": "1976",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q3094550",
+      "qid": "Q3094550",
+      "year": 1978,
+      "title": "Galaxy Express 999",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q3094550",
+      "workSource": "https://lineup.toei-anim.co.jp/ja/tv/999/",
+      "sourcePublisher": "Toei Animation",
+      "premiereEvidence": "1978-09-14",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q514043",
+      "qid": "Q514043",
+      "year": 1979,
+      "title": "Anne de Green Gables",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q514043",
+      "workSource": "https://www.nipponanimation.com/program/1307/",
+      "sourcePublisher": "Nippon Animation",
+      "premiereEvidence": "1979",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q703088",
+      "qid": "Q703088",
+      "year": 1980,
+      "title": "Tetsujin 28-go (1980)",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q703088",
+      "workSource": "https://www.tms-e.co.jp/alltitles/1980s/032101.html",
+      "sourcePublisher": "TMS",
+      "premiereEvidence": "1980",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q3038453",
+      "qid": "Q3038453",
+      "year": 1981,
+      "title": "Dr. Slump: Arale-chan",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q3038453",
+      "workSource": "https://lineup.toei-anim.co.jp/ja/tv/arale/",
+      "sourcePublisher": "Toei Animation",
+      "premiereEvidence": "1981-04-08",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q702373",
+      "qid": "Q702373",
+      "year": 1982,
+      "title": "Super Dimension Fortress Macross",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q702373",
+      "workSource": "https://macross.jp/contents/series/page/2",
+      "sourcePublisher": "Macross official",
+      "premiereEvidence": "1982",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q11362502",
+      "qid": "Q11362502",
+      "year": 1984,
+      "title": "Fist of the North Star",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q11362502",
+      "workSource": "https://lineup.toei-anim.co.jp/ja/tv/hokuto/",
+      "sourcePublisher": "Toei Animation",
+      "premiereEvidence": "1984-10-11",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q274520",
+      "qid": "Q274520",
+      "year": 1988,
+      "title": "Túmulo dos Vagalumes",
+      "format": "film",
+      "identitySource": "https://www.wikidata.org/wiki/Q274520",
+      "workSource": "https://www.ghibli.jp/works/hotarunohaka/",
+      "sourcePublisher": "Studio Ghibli",
+      "premiereEvidence": "1988-04-16",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q1045889",
+      "qid": "Q1045889",
+      "year": 1991,
+      "title": "Memórias de Ontem",
+      "format": "film",
+      "identitySource": "https://www.wikidata.org/wiki/Q1045889",
+      "workSource": "https://www.ghibli.jp/works/omoide/",
+      "sourcePublisher": "Studio Ghibli",
+      "premiereEvidence": "1991",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q107046350",
+      "qid": "Q107046350",
+      "year": 1991,
+      "title": "Fly, o Pequeno Guerreiro",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q107046350",
+      "workSource": "https://lineup.toei-anim.co.jp/en/tv/dai_daiboken/",
+      "sourcePublisher": "Toei Animation",
+      "premiereEvidence": "1991-10-17",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": {
+        "firstBroadcastYear": 1996,
+        "network": "SBT",
+        "sources": [
+          "https://www.jbox.com.br/2021/03/16/materia-especial-fly-o-pequeno-guerreiro/",
+          "https://www.jbox.com.br/2019/12/23/lista-fly-e-os-temas-de-animes-exclusivos-do-brasil/"
+        ],
+        "preferBrazilianOpening": true
+      },
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q127717083",
+      "qid": "Q127717083",
+      "year": 1994,
+      "title": "Guerreiras Mágicas de Rayearth",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q127717083",
+      "workSource": "https://www.tms-e.co.jp/alltitles/1990s/080101.html",
+      "sourcePublisher": "TMS",
+      "premiereEvidence": "1994",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": {
+        "firstBroadcastYear": 1996,
+        "network": "SBT",
+        "sources": [
+          "https://www.jbox.com.br/sobre-a-serie/guerreiras-magicas-de-rayearth/",
+          "https://www1.folha.uol.com.br/fsp/1996/3/31/tv_folha/1.html"
+        ],
+        "preferBrazilianOpening": true
+      },
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q5363072",
+      "qid": "Q5363072",
+      "year": 1996,
+      "title": "Detective Conan",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q5363072",
+      "workSource": "https://www.tms-e.co.jp/global/alltitles/conan/087101.html",
+      "sourcePublisher": "TMS",
+      "premiereEvidence": "1996",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q239937",
+      "qid": "Q239937",
+      "year": 1997,
+      "title": "Pokémon (série original iniciada em 1997)",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q239937",
+      "workSource": "https://corporate.pokemon.co.jp/aboutus/history/",
+      "sourcePublisher": "The Pokémon Company",
+      "premiereEvidence": "1997",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": {
+        "firstBroadcastYear": 1999,
+        "network": "Record",
+        "sources": [
+          "https://www.jbox.com.br/2019/05/10/pokemon-20-anos-no-brasil-episodio-1-esse-meu-jeito-de-viver/"
+        ],
+        "preferBrazilianOpening": true
+      },
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q1186025",
+      "qid": "Q1186025",
+      "year": 2000,
+      "title": "Yu-Gi-Oh! Duel Monsters",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q1186025",
+      "workSource": "https://yu-gi-oh.jp/anime/",
+      "sourcePublisher": "Yu-Gi-Oh official",
+      "premiereEvidence": "2000",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q437808",
+      "qid": "Q437808",
+      "year": 2009,
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q437808",
+      "workSource": "https://www.aniplex.co.jp/lineup/hagarenfa/",
+      "sourcePublisher": "Aniplex",
+      "premiereEvidence": "2009-04",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": {
+          "title": "again",
+          "artist": "YUI",
+          "source": "https://www.aniplex.co.jp/lineup/hagarenfa/products/detail/?id=1144",
+          "language": "ja",
+          "videoId": "0NJCpJZ19n8",
+          "url": "https://www.youtube.com/watch?v=0NJCpJZ19n8",
+          "channel": "YUI - Topic",
+          "version": "original label audio, 2009 recording",
+          "playerStatus": "oembed_metadata_ok_2026-12-13; playback and regional availability not verified"
+        }
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q699835",
+      "qid": "Q699835",
+      "year": 2010,
+      "title": "O Mundo dos Pequeninos (Arrietty)",
+      "format": "film",
+      "identitySource": "https://www.wikidata.org/wiki/Q699835",
+      "workSource": "https://www.ghibli.jp/works/karigurashi/",
+      "sourcePublisher": "Studio Ghibli",
+      "premiereEvidence": "2010",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q531552",
+      "qid": "Q531552",
+      "year": 2010,
+      "title": "Angel Beats!",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q531552",
+      "workSource": "https://www.aniplex.co.jp/lineup/angelbeats/",
+      "sourcePublisher": "Aniplex",
+      "premiereEvidence": "2010-04",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": {
+          "title": "My Soul, Your Beats!",
+          "artist": "Lia",
+          "source": "https://www.aniplex.co.jp/news/detail/?id=11888",
+          "language": "ja",
+          "videoId": null,
+          "url": null,
+          "channel": null,
+          "version": "original theme reference, recording not yet verified",
+          "playerStatus": "no_direct_player_verified"
+        }
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q131587684",
+      "qid": "Q131587684",
+      "year": 2010,
+      "title": "Durarara!!",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q131587684",
+      "workSource": "https://www.aniplex.co.jp/lineup/durarara/",
+      "sourcePublisher": "Aniplex",
+      "premiereEvidence": "2010-01",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q70209136",
+      "qid": "Q70209136",
+      "year": 2011,
+      "title": "Hunter × Hunter (2011)",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q70209136",
+      "workSource": "https://shop.ntv.co.jp/item/1003aEEZ0129",
+      "sourcePublisher": "Nippon TV",
+      "premiereEvidence": "2011-10",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": {
+          "title": "departure!",
+          "artist": "Masatoshi Ono",
+          "source": "https://www.ntv.co.jp/hunterhunter/music/index.html",
+          "language": "ja",
+          "videoId": null,
+          "url": null,
+          "channel": null,
+          "version": "original theme reference, recording not yet verified",
+          "playerStatus": "no_direct_player_verified"
+        }
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q53353",
+      "qid": "Q53353",
+      "year": 2011,
+      "title": "Puella Magi Madoka Magica",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q53353",
+      "workSource": "https://www.aniplex.co.jp/lineup/madokamagica/",
+      "sourcePublisher": "Aniplex",
+      "premiereEvidence": "2011",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": {
+          "title": "Connect",
+          "artist": "ClariS",
+          "source": "https://www.aniplex.co.jp/lineup/madokamagica/products/detail/?id=3358",
+          "language": "ja",
+          "videoId": null,
+          "url": null,
+          "channel": null,
+          "version": "original theme reference, recording not yet verified",
+          "playerStatus": "no_direct_player_verified"
+        }
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q28930028",
+      "qid": "Q28930028",
+      "year": 2012,
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q28930028",
+      "workSource": "https://jojo-portal.com/special/jojoanime15th/",
+      "sourcePublisher": "JoJo official",
+      "premiereEvidence": "2012-10-05",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q22126305",
+      "qid": "Q22126305",
+      "year": 2013,
+      "title": "Attack on Titan",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q22126305",
+      "workSource": "https://www.crunchyroll.com/news/latest/2013/4/12/crunchyroll-to-stream-attack-on-titan-anime",
+      "sourcePublisher": "Crunchyroll",
+      "premiereEvidence": "2013",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": {
+          "title": "Guren no Yumiya",
+          "artist": "Linked Horizon",
+          "source": "https://www.shingeki.tv/season1/music/op.php",
+          "language": "ja",
+          "videoId": null,
+          "url": null,
+          "channel": null,
+          "version": "original theme reference, recording not yet verified",
+          "playerStatus": "no_direct_player_verified"
+        }
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q13637192",
+      "qid": "Q13637192",
+      "year": 2013,
+      "title": "Kill la Kill",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q13637192",
+      "workSource": "https://www.aniplex.co.jp/lineup/kill-la-kill/",
+      "sourcePublisher": "Aniplex",
+      "premiereEvidence": "2013-10",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q67144604",
+      "qid": "Q67144604",
+      "year": 2014,
+      "title": "Haikyu!!",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q67144604",
+      "workSource": "https://haikyu.jp/10th//",
+      "sourcePublisher": "Haikyu official",
+      "premiereEvidence": "2014-04-06",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": {
+          "title": "Imagination",
+          "artist": "SPYAIR",
+          "source": "https://haikyu.jp/season1/index.html",
+          "language": "ja",
+          "videoId": "2QpeSCXP2t0",
+          "url": "https://www.youtube.com/watch?v=2QpeSCXP2t0",
+          "channel": "SPYAIRVEVO",
+          "version": "official music video, 2014 recording",
+          "playerStatus": "oembed_metadata_ok_2026-12-13; playback and regional availability not verified"
+        }
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q63686324",
+      "qid": "Q63686324",
+      "year": 2016,
+      "title": "My Hero Academia",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q63686324",
+      "workSource": "https://heroaca.com/episodes/1st/ep01/",
+      "sourcePublisher": "My Hero Academia official",
+      "premiereEvidence": "2016-04-03",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": {
+          "title": "THE DAY",
+          "artist": "Porno Graffitti",
+          "source": "https://heroaca.com/news/24742/",
+          "language": "ja",
+          "videoId": null,
+          "url": null,
+          "channel": null,
+          "version": "original theme reference, recording not yet verified",
+          "playerStatus": "no_direct_player_verified"
+        }
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q65086934",
+      "qid": "Q65086934",
+      "year": 2016,
+      "title": "Re:ZERO",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q65086934",
+      "workSource": "https://www.disneyplus.com/browse/entity-03f5afe1-1092-45ee-a421-91d0d8413bf0",
+      "sourcePublisher": "Disney+",
+      "premiereEvidence": "2016",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": null
+      },
+      "releaseApproved": false
+    },
+    {
+      "id": "anime:Q112305523",
+      "qid": "Q112305523",
+      "year": 2023,
+      "title": "Oshi no Ko",
+      "format": "TV",
+      "identitySource": "https://www.wikidata.org/wiki/Q112305523",
+      "workSource": "https://www.crunchyroll.com/news/latest/2023/3/15/oshi-no-ko-tv-anime-says-lights-up-for-april-12-premiere",
+      "sourcePublisher": "Crunchyroll",
+      "premiereEvidence": "2023-04-12",
+      "identityStatus": "source_crosschecked",
+      "brEvidence": null,
+      "media": {
+        "image": null,
+        "imageStatus": "pending",
+        "music": {
+          "title": "Idol",
+          "artist": "YOASOBI",
+          "source": "https://www.youtube.com/watch?v=ZRtdQ81jPUQ",
+          "language": "ja",
+          "videoId": "ZRtdQ81jPUQ",
+          "url": "https://www.youtube.com/watch?v=ZRtdQ81jPUQ",
+          "channel": "YOASOBI",
+          "version": "official music video, 2023",
+          "playerStatus": "oembed_metadata_ok_2026-12-13; playback and regional availability not verified"
+        }
+      },
+      "releaseApproved": false
+    }
+  ],
+  "identityNotes": [
+    {
+      "qid": "Q239937",
+      "relatedQid": "Q846649",
+      "decision": "Use the umbrella 1997-started TV-series entry once; Q846649 is the original 1997–2002 subseries, not a second choice for 1997. No split by seasons."
+    },
+    {
+      "qid": "Q70209136",
+      "decision": "Raw snapshot used a Portuguese episode-list label; live WDQS now reports anime television series with 2011-10-02 start and MAL ID 11061; NTV confirms October 2011. Recheck before import."
+    },
+    {
+      "qid": "Q3094550",
+      "relatedQid": "Q3094536",
+      "decision": "TV series 1978 distinct from 1979 film; source for TV fixes month/day ambiguity."
+    },
+    {
+      "qid": "Q28930028",
+      "decision": "Official site uses 2012-10-05; Wikidata reports 2012-10-06. Japanese late-night broadcast convention may explain difference; year stable."
+    },
+    {
+      "qid": "Q1045889",
+      "decision": "Japan original 1991, not 2016 overseas release."
+    },
+    {
+      "qid": "Q437808",
+      "decision": "Use current Q437808, not unresolved Q97128015. Keep 2003 adaptation as separate work."
+    }
+  ]
+}
