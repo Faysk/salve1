@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-13",
+  "base": "49b1ddad2188b69bf743e3c0bcff94eba258776c",
+  "items": [
+    {
+      "qid": "Q135207773",
+      "id": "anime:Q135207773",
+      "year": 1964,
+      "title": "0-sen Hayato",
+      "format": "TV",
+      "mal": "12763",
+      "source": "https://www.animemorial.net/en/8-0-sen-Hayato",
+      "sourceKind": "secondary",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q846685",
+      "id": "anime:Q846685",
+      "year": 1965,
+      "title": "As Viagens de Gulliver pelo Espaço",
+      "format": "film",
+      "mal": "2833",
+      "source": "https://lineup.toei-anim.co.jp/en/movie/movie_gulliver/",
+      "sourceKind": "studio",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q22668361",
+      "id": "anime:Q22668361",
+      "year": 1966,
+      "title": "Osomatsu-kun (1966)",
+      "format": "TV",
+      "mal": "9884",
+      "source": "https://www.primevideo.com/-/pt_PT/detail/0FWSKL5844ZSMHCIDH78F1B531",
+      "sourceKind": "distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q6115965",
+      "id": "anime:Q6115965",
+      "year": 1967,
+      "title": "Jack and the Witch",
+      "format": "film",
+      "mal": "9392",
+      "source": "https://lineup.toei-anim.co.jp/en/movie/movie_jack/",
+      "sourceKind": "studio",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2571307",
+      "id": "anime:Q2571307",
+      "year": 1970,
+      "title": "Mahou no Mako-chan",
+      "format": "TV",
+      "mal": "4113",
+      "source": "https://lineup.toei-anim.co.jp/ja/tv/mako/",
+      "sourceKind": "studio",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2338099",
+      "id": "anime:Q2338099",
+      "year": 1972,
+      "title": "Panda Kopanda",
+      "format": "film",
+      "mal": "2611",
+      "source": "https://www.tms-e.co.jp/alltitles/1970s/017301.html",
+      "sourceKind": "studio",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q1192431",
+      "id": "anime:Q1192431",
+      "year": 1973,
+      "title": "Casshan",
+      "format": "TV",
+      "mal": "4810",
+      "source": "https://tatsunoko.co.jp/en/works/casshan/",
+      "sourceKind": "studio",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q715718",
+      "id": "anime:Q715718",
+      "year": 1974,
+      "title": "Heidi",
+      "format": "TV",
+      "mal": "2225",
+      "source": "https://www.bpcj.or.jp/program/detail/001110/",
+      "sourceKind": "broadcast_archive",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2603402",
+      "id": "anime:Q2603402",
+      "year": 1976,
+      "title": "Combattler V",
+      "format": "TV",
+      "mal": "1068",
+      "source": "https://shop.toei-video.co.jp/products/bstd21112",
+      "sourceKind": "distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2487098",
+      "id": "anime:Q2487098",
+      "year": 1977,
+      "title": "Voltes V",
+      "format": "TV",
+      "mal": "1069",
+      "source": "https://shop.toei-video.co.jp/products/bstd20940",
+      "sourceKind": "distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q698394",
+      "id": "anime:Q698394",
+      "year": 1980,
+      "title": "As Aventuras de Tom Sawyer",
+      "format": "TV",
+      "mal": "2577",
+      "source": "https://www.nipponanimation.com/program/1370/",
+      "sourceKind": "studio",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q1197198",
+      "id": "anime:Q1197198",
+      "year": 1982,
+      "title": "Minky Momo (Gigi)",
+      "format": "TV",
+      "mal": "518",
+      "source": "https://ashipro.jp/works/172/",
+      "sourceKind": "studio",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q954612",
+      "id": "anime:Q954612",
+      "year": 1983,
+      "title": "Super Campeões (Captain Tsubasa)",
+      "format": "TV",
+      "mal": "2116",
+      "source": "https://mediaarts-db.artmuseums.go.jp/id/C8152",
+      "sourceKind": "national_archive",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q719160",
+      "id": "anime:Q719160",
+      "year": 1987,
+      "title": "As Mulherzinhas",
+      "format": "TV",
+      "mal": "2548",
+      "source": "https://www.nipponanimation.com/program/1511/",
+      "sourceKind": "studio",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q1052531",
+      "id": "anime:Q1052531",
+      "year": 1993,
+      "title": "Ninja Scroll",
+      "format": "film",
+      "mal": "617",
+      "source": "https://www.amcglobalmedia.com/2026/02/11/anime-masterpiece-ninja-scroll-gets-4k-treatment-from-sentai/",
+      "sourceKind": "distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q716172",
+      "id": "anime:Q716172",
+      "year": 1994,
+      "title": "Mobile Fighter G Gundam",
+      "format": "TV",
+      "mal": "96",
+      "source": "https://tv.apple.com/pt/show/mobile-fighter-g-gundam/umc.cmc.3l1zgqtiil5d59gzewm5yuy1v",
+      "sourceKind": "distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q126127689",
+      "id": "anime:Q126127689",
+      "year": 2025,
+      "title": "Sakamoto Days",
+      "format": "TV",
+      "mal": "58939",
+      "source": "https://www.netflix.com/title/81663325",
+      "sourceKind": "distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q136049243",
+      "id": "anime:Q136049243",
+      "year": 2026,
+      "title": "Detective Conan: Fallen Angel of the Highway",
+      "format": "film",
+      "mal": "62387",
+      "source": "https://www.conan-movie.jp/2026/kazenotasuki/index.html",
+      "sourceKind": "official_film",
+      "releaseApproved": false
+    }
+  ]
+}
