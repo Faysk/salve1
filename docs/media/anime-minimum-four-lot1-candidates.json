@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-13",
+  "base": "dea1184c9545b9c520485d6f8a46080845c0cb2d",
+  "items": [
+    {
+      "qid": "Q134614012",
+      "id": "anime:Q134614012",
+      "year": 1965,
+      "title": "The Amazing Three",
+      "format": "TV",
+      "mal": "4088",
+      "source": "https://tezukaosamu.net/en/anime/32.html",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q22341626",
+      "id": "anime:Q22341626",
+      "year": 1966,
+      "title": "New Jungle Emperor, Go Ahead Leo!",
+      "format": "TV",
+      "mal": "2565",
+      "source": "https://tezukaosamu.net/en/anime/34.html",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q85851030",
+      "id": "anime:Q85851030",
+      "year": 1968,
+      "title": "GeGeGe no Kitaro (1968)",
+      "format": "TV",
+      "mal": "5688",
+      "source": "https://lineup.toei-anim.co.jp/en/tv/kitaro_1st/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q1195553",
+      "id": "anime:Q1195553",
+      "year": 1969,
+      "title": "O Gato de Botas",
+      "format": "film",
+      "mal": "2279",
+      "source": "https://lineup.toei-anim.co.jp/en/movie/movie_nagagutsu/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q1617818",
+      "id": "anime:Q1617818",
+      "year": 1972,
+      "title": "Chappie, a Bruxinha",
+      "format": "TV",
+      "mal": "3845",
+      "source": "https://lineup.toei-anim.co.jp/en/tv/chappy/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q698757",
+      "id": "anime:Q698757",
+      "year": 1974,
+      "title": "Great Mazinger",
+      "format": "TV",
+      "mal": "5658",
+      "source": "https://lineup.toei-anim.co.jp/en/tv/great_mazin/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q708513",
+      "id": "anime:Q708513",
+      "year": 1975,
+      "title": "Ikkyu-san",
+      "format": "TV",
+      "mal": "4935",
+      "source": "https://lineup.toei-anim.co.jp/ja/tv/ikkyu/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q709818",
+      "id": "anime:Q709818",
+      "year": 1977,
+      "title": "Remi, o Menino de Ninguém",
+      "format": "TV",
+      "mal": "2828",
+      "source": "https://www.tms-e.co.jp/global/alltitles/1970s/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q608079",
+      "id": "anime:Q608079",
+      "year": 1979,
+      "title": "Lupin III: O Castelo de Cagliostro",
+      "format": "film",
+      "mal": "1430",
+      "source": "https://www.tms-e.co.jp/alltitles/lupin/010302.html",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2463310",
+      "id": "anime:Q2463310",
+      "year": 1980,
+      "title": "Phoenix 2772",
+      "format": "film",
+      "mal": "2793",
+      "source": "https://tezukaosamu.net/en/anime/13.html",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2556509",
+      "id": "anime:Q2556509",
+      "year": 1987,
+      "title": "Dragon Ball: A Bela Adormecida no Castelo do Diabo",
+      "format": "film",
+      "mal": "891",
+      "source": "https://lineup.toei-anim.co.jp/en/movie/movie_dragonball_nemurihime/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2296189",
+      "id": "anime:Q2296189",
+      "year": 1989,
+      "title": "O Livro da Selva",
+      "format": "TV",
+      "mal": "2569",
+      "source": "https://www.nipponanimation.com/program/1569/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q699229",
+      "id": "anime:Q699229",
+      "year": 1990,
+      "title": "Papai das Pernas Longas",
+      "format": "TV",
+      "mal": "1375",
+      "source": "https://www.nipponanimation.com/program/family/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q543064",
+      "id": "anime:Q543064",
+      "year": 1993,
+      "title": "Dragon Ball Z: Broly, o Lendário Super Saiyajin",
+      "format": "film",
+      "mal": "901",
+      "source": "https://lineup.toei-anim.co.jp/en/movie/movie_dragonballz_nessen/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q721737",
+      "id": "anime:Q721737",
+      "year": 2006,
+      "title": "Contos de Terramar",
+      "format": "film",
+      "mal": "1829",
+      "source": "https://www.ghibli.jp/works/ged/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q4277",
+      "id": "anime:Q4277",
+      "year": 2007,
+      "title": "Gurren Lagann",
+      "format": "TV",
+      "mal": "2001",
+      "source": "https://www.aniplex.co.jp/lineup/gurren/",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q15863567",
+      "id": "anime:Q15863567",
+      "year": 2009,
+      "title": "K-On!",
+      "format": "TV",
+      "mal": "5680",
+      "source": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story00.html",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q66091988",
+      "id": "anime:Q66091988",
+      "year": 2019,
+      "title": "Fire Force",
+      "format": "TV",
+      "mal": "38671",
+      "source": "https://www.crunchyroll.com/news/latest/2022/5/16/atsushi-ohkubos-fire-force-manga-finally-prints-20-million-copies-worldwide",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q131160789",
+      "id": "anime:Q131160789",
+      "year": 2020,
+      "title": "Tower of God",
+      "format": "TV",
+      "mal": "40221",
+      "source": "https://www.crunchyroll.com/series/G6J0G49DR",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q123022503",
+      "id": "anime:Q123022503",
+      "year": 2024,
+      "title": "Dragon Ball Daima",
+      "format": "TV",
+      "mal": "56894",
+      "source": "https://en.dragon-ball-official.com/news/01_2865.html",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q123906765",
+      "id": "anime:Q123906765",
+      "year": 2025,
+      "title": "Chainsaw Man: Reze Arc",
+      "format": "film",
+      "mal": "57555",
+      "source": "https://www.crunchyroll.com/news/latest/2025/12/31/chainsaw-man-the-movie-reze-arc-10-billion-yen-box-office-gross",
+      "sourceKind": "studio_or_distributor",
+      "releaseApproved": false
+    }
+  ]
+}
