@@ -1,7 +1,7 @@
 import {animeRound} from './engine.mjs';
 import {themes,stills} from './themes.mjs?v=4';
 import {editorialArt} from './editorial-art.mjs?v=1';
-import {editionMedia} from './edition-media.mjs?v=1';
+import {editionMedia} from './edition-media.mjs?v=2';
 function playableTheme(r) {
  const selected=themes[r.id];
  return selected?.video ? selected : editionMedia[r.id]?.song || selected;
@@ -57,7 +57,7 @@ function render(){
   const save=make('button','save',chosen?'✓ Anime salvo':'Salvar este');save.type='button';save.setAttribute('aria-pressed',String(chosen));save.setAttribute('aria-label',(chosen?'Anime salvo: ':'Salvar ')+r.title);save.onclick=()=>{raw={...raw,[y]:r.storageId};write(key,raw);render();$('cards').querySelector('[data-id="'+r.storageId+'"] .save').focus()};actions.append(save);
   const links=make('div','card-links');links.append(external(t?.video?'YouTube ↗':'Buscar YouTube ↗',t?.video?'https://www.youtube.com/watch?v='+t.video:search(r,'youtube')),external('Spotify · busca ↗',search(r,'spotify')));
   if(still){const credit=external(still.credit,still.source);credit.className='image-credit';credit.title='Imagem de cena disponibilizada pelo estúdio';cap.append(credit)}
-  if(!still&&media?.catalog){const credit=external('Capa · MyAnimeList',media.catalog);credit.className='image-credit';cap.append(credit)}
+  if(!still&&media?.catalog){const credit=external(media.coverCredit||'Capa · MyAnimeList',media.coverSource||media.catalog);credit.className='image-credit';cap.append(credit)}
   const localTheme=themes[r.id];
   if(localTheme&&localTheme!==t){links.append(external(localTheme.title+' · '+localTheme.version+' ↗',localTheme.source))}
   b.append(art,cap,actions,links);$('cards').append(b)
