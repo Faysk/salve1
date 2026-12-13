@@ -126,6 +126,567 @@
       "raw_flags": "",
       "media": "pending",
       "tier": "rotation"
+    },
+    {
+      "id": "M66594",
+      "year": 1973,
+      "title": "Elimination!",
+      "release_source": "https://www.mobygames.com/game/66594/elimination/",
+      "source_kind": "archival_database",
+      "raw_year": null,
+      "raw_title": null,
+      "raw_flags": "external_identity",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1851017",
+      "year": 1994,
+      "title": "International Superstar Soccer",
+      "release_source": "https://www.mobygames.com/game/42577/international-superstar-soccer/releases/",
+      "source_kind": "archival_database",
+      "raw_year": 1994,
+      "raw_title": "International Superstar Soccer",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q2529207",
+      "year": 1995,
+      "title": "International Superstar Soccer Deluxe",
+      "release_source": "https://www.mobygames.com/game/14131/international-superstar-soccer-deluxe/releases/",
+      "source_kind": "archival_database",
+      "raw_year": 1995,
+      "raw_title": "International Superstar Soccer Deluxe",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q944320",
+      "year": 1997,
+      "title": "Gran Turismo",
+      "release_source": "https://www.gran-turismo.com/br/news/00_1836979.html",
+      "source_kind": "publisher",
+      "raw_year": 1997,
+      "raw_title": "Gran Turismo",
+      "raw_flags": "no_english_title",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q980535",
+      "year": 1999,
+      "title": "Gran Turismo 2",
+      "release_source": "https://www.gran-turismo.com/br/news/00_1836979.html",
+      "source_kind": "publisher",
+      "raw_year": 1999,
+      "raw_title": "Gran Turismo 2",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1072003",
+      "year": 2000,
+      "title": "The King of Fighters 2000",
+      "release_source": "https://www.snk-corp.co.jp/us/games/kof-portal/series/2000/",
+      "source_kind": "publisher",
+      "raw_year": null,
+      "raw_title": null,
+      "raw_flags": "external_identity",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q390004",
+      "year": 2001,
+      "title": "The King of Fighters 2001",
+      "release_source": "https://www.snk-corp.co.jp/us/games/kof-portal/series/2001/",
+      "source_kind": "publisher",
+      "raw_year": 2002,
+      "raw_title": "The King of Fighters 2001",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q975773",
+      "year": 2001,
+      "title": "Gran Turismo 3: A-Spec",
+      "release_source": "https://www.gran-turismo.com/br/news/00_1836979.html",
+      "source_kind": "publisher",
+      "raw_year": 2001,
+      "raw_title": "Gran Turismo 3: A-Spec",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q198092",
+      "year": 2002,
+      "title": "The King of Fighters 2002",
+      "release_source": "https://www.snk-corp.co.jp/us/games/kof-portal/series/2002/",
+      "source_kind": "publisher",
+      "raw_year": 2002,
+      "raw_title": "The King of Fighters 2002",
+      "raw_flags": "edition_relation_review",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q372083",
+      "year": 2002,
+      "title": "GunBound",
+      "release_source": "https://corp.softnyx.com/infomation/index.html",
+      "source_kind": "publisher",
+      "raw_year": 2007,
+      "raw_title": "GunBound",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q587752",
+      "year": 2002,
+      "title": "Dragon Ball Z: Budokai",
+      "release_source": "https://www.mobygames.com/game/8988/dragon-ball-z-budokai/",
+      "source_kind": "archival_database",
+      "raw_year": 2002,
+      "raw_title": "Dragon Ball Z: Budokai",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1071749",
+      "year": 2003,
+      "title": "The King of Fighters 2003",
+      "release_source": "https://www.snk-corp.co.jp/us/games/kof-portal/series/2003/",
+      "source_kind": "publisher",
+      "raw_year": 2003,
+      "raw_title": "The King of Fighters 2003",
+      "raw_flags": "imprecise_date",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q3108132",
+      "year": 2003,
+      "title": "Dragon Ball Z: Budokai 2",
+      "release_source": "https://www.mobygames.com/game/12633/dragon-ball-z-budokai-2/",
+      "source_kind": "archival_database",
+      "raw_year": 2003,
+      "raw_title": "Dragon Ball Z: Budokai 2",
+      "raw_flags": "multiple_release_years;imprecise_date",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q845695",
+      "year": 2004,
+      "title": "Gran Turismo 4",
+      "release_source": "https://www.gran-turismo.com/br/news/00_1836979.html",
+      "source_kind": "publisher",
+      "raw_year": 2004,
+      "raw_title": "Gran Turismo 4",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q3038707",
+      "year": 2004,
+      "title": "Dragon Ball Z: Budokai 3",
+      "release_source": "https://www.mobygames.com/game/16128/dragon-ball-z-budokai-3/",
+      "source_kind": "archival_database",
+      "raw_year": 2004,
+      "raw_title": "Dragon Ball Z: Budokai 3",
+      "raw_flags": "imprecise_date",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q733488",
+      "year": 2005,
+      "title": "The King of Fighters XI",
+      "release_source": "https://www.snk-corp.co.jp/us/games/kof-portal/series/xi/",
+      "source_kind": "publisher",
+      "raw_year": 2005,
+      "raw_title": "The King of Fighters XI",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q2414858",
+      "year": 2005,
+      "title": "Dragon Ball Z: Budokai Tenkaichi",
+      "release_source": "https://www.mobygames.com/game/25763/dragon-ball-z-budokai-tenkaichi/releases/",
+      "source_kind": "archival_database",
+      "raw_year": 2005,
+      "raw_title": "Dragon Ball Z: Budokai Tenkaichi",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q2712053",
+      "year": 2006,
+      "title": "Dragon Ball Z: Budokai Tenkaichi 2",
+      "release_source": "https://www.mobygames.com/game/25870/dragon-ball-z-budokai-tenkaichi-2/releases/",
+      "source_kind": "archival_database",
+      "raw_year": 2006,
+      "raw_title": "Dragon Ball Z: Budokai Tenkaichi 2",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q219795",
+      "year": 2006,
+      "title": "Need for Speed: Carbon",
+      "release_source": "https://www.mobygames.com/game/24726/need-for-speed-carbon/releases/",
+      "source_kind": "archival_database",
+      "raw_year": 2006,
+      "raw_title": "Need for Speed: Carbon",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q692989",
+      "year": 2006,
+      "title": "Roblox",
+      "release_source": "https://about.roblox.com/en-au/newsroom/2022/02/supporting-protecting-roblox-developer-and-user-community",
+      "source_kind": "publisher",
+      "raw_year": 2006,
+      "raw_title": "Roblox",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q498866",
+      "year": 2007,
+      "title": "CrossFire",
+      "release_source": "https://www.smilegate.com/en/game/crossfire.do",
+      "source_kind": "publisher",
+      "raw_year": 2007,
+      "raw_title": "Crossfire",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q663665",
+      "year": 2007,
+      "title": "Need for Speed: ProStreet",
+      "release_source": "https://www.mobygames.com/game/31242/need-for-speed-prostreet/releases/",
+      "source_kind": "archival_database",
+      "raw_year": 2007,
+      "raw_title": "Need for Speed: ProStreet",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1195153",
+      "year": 2007,
+      "title": "Rock Band",
+      "release_source": "https://www.mobygames.com/game/32021/rock-band/releases/",
+      "source_kind": "archival_database",
+      "raw_year": 2007,
+      "raw_title": "Rock Band",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q484877",
+      "year": 2008,
+      "title": "Point Blank",
+      "release_source": "https://fps-pb.zepetto.com/result/view?page=1&tournamentIdx=12",
+      "source_kind": "publisher",
+      "raw_year": 2010,
+      "raw_title": "Point Blank",
+      "raw_flags": "multiple_release_years",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1299620",
+      "year": 2008,
+      "title": "Naruto: Ultimate Ninja Storm",
+      "release_source": "https://www.mobygames.com/game/95148/naruto-ultimate-ninja-storm/",
+      "source_kind": "archival_database",
+      "raw_year": 2008,
+      "raw_title": "Naruto: Ultimate Ninja Storm",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1071062",
+      "year": 2009,
+      "title": "The King of Fighters XII",
+      "release_source": "https://www.snk-corp.co.jp/us/games/kof-portal/series/xii/",
+      "source_kind": "publisher",
+      "raw_year": 2009,
+      "raw_title": "The King of Fighters XII",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1152420",
+      "year": 2009,
+      "title": "Gran Turismo (PSP)",
+      "release_source": "https://www.gran-turismo.com/br/news/00_1836979.html",
+      "source_kind": "publisher",
+      "raw_year": 2009,
+      "raw_title": "Gran Turismo",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q1206683",
+      "year": 2010,
+      "title": "The King of Fighters XIII",
+      "release_source": "https://www.snk-corp.co.jp/us/games/kof-portal/series/xiii/",
+      "source_kind": "publisher",
+      "raw_year": 2010,
+      "raw_title": "The King of Fighters XIII",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q2723242",
+      "year": 2010,
+      "title": "Naruto Shippuden: Ultimate Ninja Storm 2",
+      "release_source": "https://www.mobygames.com/game/63333/naruto-shippuden-ultimate-ninja-storm-2/",
+      "source_kind": "archival_database",
+      "raw_year": 2010,
+      "raw_title": "Naruto Shippuden: Ultimate Ninja Storm 2",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q5884557",
+      "year": 2013,
+      "title": "Gran Turismo 6",
+      "release_source": "https://www.gran-turismo.com/br/news/00_1836979.html",
+      "source_kind": "publisher",
+      "raw_year": 2013,
+      "raw_title": "Gran Turismo 6",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q2074440",
+      "year": 2013,
+      "title": "Naruto Shippuden: Ultimate Ninja Storm 3",
+      "release_source": "https://www.mobygames.com/game/83370/naruto-shippuden-ultimate-ninja-storm-3/",
+      "source_kind": "archival_database",
+      "raw_year": 2013,
+      "raw_title": "Naruto Shippuden: Ultimate Ninja Storm 3",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q20990658",
+      "year": 2016,
+      "title": "The King of Fighters XIV",
+      "release_source": "https://www.snk-corp.co.jp/us/games/kof-portal/series/xiv/",
+      "source_kind": "publisher",
+      "raw_year": 2017,
+      "raw_title": "The King of Fighters XIV",
+      "raw_flags": "edition_relation_review",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q18655006",
+      "year": 2016,
+      "title": "Naruto Shippuden: Ultimate Ninja Storm 4",
+      "release_source": "https://www.mobygames.com/game/83364/naruto-shippuden-ultimate-ninja-storm-4/releases/",
+      "source_kind": "archival_database",
+      "raw_year": null,
+      "raw_title": null,
+      "raw_flags": "external_identity",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q21563294",
+      "year": 2017,
+      "title": "Gran Turismo Sport",
+      "release_source": "https://www.gran-turismo.com/br/news/00_1836979.html",
+      "source_kind": "publisher",
+      "raw_year": 2017,
+      "raw_title": "Gran Turismo Sport",
+      "raw_flags": "imprecise_date",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q30246735",
+      "year": 2018,
+      "title": "Dragon Ball FighterZ",
+      "release_source": "https://www.bandainamcoent.com/news/dragon-ball-fighterz-officially-launches",
+      "source_kind": "publisher",
+      "raw_year": 2018,
+      "raw_title": "Dragon Ball FighterZ",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q104758868",
+      "year": 2022,
+      "title": "The King of Fighters XV",
+      "release_source": "https://www.snk-corp.co.jp/us/games/kof-portal/series/xv/",
+      "source_kind": "publisher",
+      "raw_year": 2022,
+      "raw_title": "The King of Fighters XV",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q18345763",
+      "year": 2022,
+      "title": "Gran Turismo 7",
+      "release_source": "https://www.gran-turismo.com/br/news/00_1836979.html",
+      "source_kind": "publisher",
+      "raw_year": 2022,
+      "raw_title": "Gran Turismo 7",
+      "raw_flags": "no_english_title",
+      "media": "pending",
+      "tier": "rotation"
+    },
+    {
+      "id": "Q475055",
+      "year": 1982,
+      "title": "Chopper Command",
+      "release_source": "https://www.mobygames.com/game/9331/chopper-command/",
+      "source_kind": "archival_database",
+      "raw_year": 1982,
+      "raw_title": "Chopper Command",
+      "raw_flags": "imprecise_date",
+      "media": "pending",
+      "tier": "rotation",
+      "research_group": "Atari and Brazilian retail/local development"
+    },
+    {
+      "id": "Q88972",
+      "year": 1982,
+      "title": "River Raid",
+      "release_source": "https://www.mobygames.com/game/6947/river-raid/",
+      "source_kind": "archival_database",
+      "raw_year": 1982,
+      "raw_title": "River Raid",
+      "raw_flags": "imprecise_date",
+      "media": "pending",
+      "tier": "rotation",
+      "research_group": "Atari and Brazilian retail/local development"
+    },
+    {
+      "id": "Q2835899",
+      "year": 1983,
+      "title": "Enduro",
+      "release_source": "https://www.mobygames.com/game/11588/enduro/",
+      "source_kind": "archival_database",
+      "raw_year": 1983,
+      "raw_title": "Enduro",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation",
+      "research_group": "Atari and Brazilian retail/local development"
+    },
+    {
+      "id": "Q2214754",
+      "year": 1983,
+      "title": "Keystone Kapers",
+      "release_source": "https://www.mobygames.com/game/9475/keystone-kapers/",
+      "source_kind": "archival_database",
+      "raw_year": 1983,
+      "raw_title": "Keystone Kapers",
+      "raw_flags": "imprecise_date",
+      "media": "pending",
+      "tier": "rotation",
+      "research_group": "Atari and Brazilian retail/local development"
+    },
+    {
+      "id": "Q1422227",
+      "year": 1984,
+      "title": "H.E.R.O.",
+      "release_source": "https://www.mobygames.com/game/10150/hero/",
+      "source_kind": "archival_database",
+      "raw_year": 1984,
+      "raw_title": "H.E.R.O.",
+      "raw_flags": "no_english_title;imprecise_date",
+      "media": "pending",
+      "tier": "rotation",
+      "research_group": "Atari and Brazilian retail/local development"
+    },
+    {
+      "id": "Q88855",
+      "year": 1987,
+      "title": "California Games",
+      "release_source": "https://www.mobygames.com/game/1823/california-games/",
+      "source_kind": "archival_database",
+      "raw_year": 1987,
+      "raw_title": "California Games",
+      "raw_flags": "multiple_release_years;imprecise_date",
+      "media": "pending",
+      "tier": "rotation",
+      "research_group": "Atari and Brazilian retail/local development"
+    },
+    {
+      "id": "Q2361509",
+      "year": 1987,
+      "title": "Phantasy Star",
+      "release_source": "https://www.mobygames.com/game/8194/phantasy-star/",
+      "source_kind": "archival_database",
+      "raw_year": 1987,
+      "raw_title": "Phantasy Star",
+      "raw_flags": "",
+      "media": "pending",
+      "tier": "rotation",
+      "research_group": "Atari and Brazilian retail/local development"
+    },
+    {
+      "id": "M26282",
+      "year": 1996,
+      "title": "Férias Frustradas do Pica-Pau",
+      "release_source": "https://www.mobygames.com/game/26282/ferias-frustradas-do-pica-pau/",
+      "source_kind": "archival_database",
+      "raw_year": null,
+      "raw_title": null,
+      "raw_flags": "external_identity",
+      "media": "pending",
+      "tier": "rotation",
+      "research_group": "Atari and Brazilian retail/local development"
+    },
+    {
+      "id": "Q10301870",
+      "year": 1998,
+      "title": "Incidente em Varginha",
+      "release_source": "https://www.mobygames.com/game/28562/the-varginha-incident/",
+      "source_kind": "archival_database",
+      "raw_year": 1998,
+      "raw_title": "Incidente em Varginha",
+      "raw_flags": "imprecise_date",
+      "media": "pending",
+      "tier": "rotation",
+      "research_group": "Atari and Brazilian retail/local development"
     }
   ],
   "promoted": [
@@ -147,7 +708,7 @@
     {
       "year": 1973,
       "before": 9,
-      "after": 9,
+      "after": 10,
       "fixed_before": 2,
       "fixed_after": 2
     },
@@ -210,21 +771,21 @@
     {
       "year": 1982,
       "before": 28,
-      "after": 28,
+      "after": 30,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 1983,
       "before": 24,
-      "after": 24,
+      "after": 26,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 1984,
       "before": 29,
-      "after": 29,
+      "after": 30,
       "fixed_before": 5,
       "fixed_after": 5
     },
@@ -245,7 +806,7 @@
     {
       "year": 1987,
       "before": 36,
-      "after": 36,
+      "after": 38,
       "fixed_before": 5,
       "fixed_after": 5
     },
@@ -294,119 +855,119 @@
     {
       "year": 1994,
       "before": 41,
-      "after": 42,
+      "after": 43,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 1995,
       "before": 39,
-      "after": 40,
+      "after": 41,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 1996,
       "before": 38,
-      "after": 39,
+      "after": 40,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 1997,
       "before": 39,
-      "after": 40,
+      "after": 41,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 1998,
       "before": 40,
-      "after": 40,
+      "after": 41,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 1999,
       "before": 43,
-      "after": 44,
+      "after": 45,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2000,
       "before": 38,
-      "after": 38,
+      "after": 39,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2001,
       "before": 46,
-      "after": 46,
+      "after": 48,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2002,
       "before": 38,
-      "after": 38,
+      "after": 41,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2003,
       "before": 40,
-      "after": 40,
+      "after": 42,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2004,
       "before": 37,
-      "after": 37,
+      "after": 39,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2005,
       "before": 40,
-      "after": 41,
+      "after": 43,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2006,
       "before": 41,
-      "after": 42,
+      "after": 45,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2007,
       "before": 42,
-      "after": 43,
+      "after": 46,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2008,
       "before": 40,
-      "after": 40,
+      "after": 42,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2009,
       "before": 42,
-      "after": 43,
+      "after": 45,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2010,
       "before": 43,
-      "after": 43,
+      "after": 45,
       "fixed_before": 5,
       "fixed_after": 5
     },
@@ -427,7 +988,7 @@
     {
       "year": 2013,
       "before": 47,
-      "after": 48,
+      "after": 50,
       "fixed_before": 5,
       "fixed_after": 5
     },
@@ -448,21 +1009,21 @@
     {
       "year": 2016,
       "before": 46,
-      "after": 46,
+      "after": 48,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2017,
       "before": 46,
-      "after": 47,
+      "after": 48,
       "fixed_before": 5,
       "fixed_after": 5
     },
     {
       "year": 2018,
       "before": 47,
-      "after": 47,
+      "after": 48,
       "fixed_before": 5,
       "fixed_after": 5
     },
@@ -490,7 +1051,7 @@
     {
       "year": 2022,
       "before": 44,
-      "after": 44,
+      "after": 46,
       "fixed_before": 5,
       "fixed_after": 5
     },
@@ -525,45 +1086,11 @@
   ],
   "notes": [
     "Preserved existing media and all existing IDs. New games require artwork and music review. Integration only, no deploy.",
-    "Exact title normalized match only; candidates and unresolved aliases not approved; multiple editions need verification."
+    "Exact title normalized match only; candidates and unresolved aliases not approved; multiple editions need verification.",
+    "Batch 2: original release year checked against developer/publisher or specialist archive; four raw year errors overridden for new entries. Roblox is a platform exception, first public launch 2006. Elimination is a separate marketed four-player arcade title, not a port. Existing media not re-audited.",
+    "Batch 3: Atari-era classics, Phantasy Star, California Games, TecToy original F├®rias Frustradas do Pica-Pau and Brazilian PC game Incidente em Varginha. M├┤nica no Castelo do Drag├úo was already present as Q10334835; no duplicate. Castle of Illusion has two different 1990 versions; defer until exact platform mapping. No new media approved."
   ],
   "remaining_leads": [
-    {
-      "title": "International Superstar Soccer",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q1851017",
-          "title": "International Superstar Soccer",
-          "year": "1994",
-          "flags": "multiple_release_years"
-        },
-        {
-          "id": "Q63871360",
-          "title": "International Superstar Soccer",
-          "year": "1998",
-          "flags": "imprecise_date"
-        },
-        {
-          "id": "Q3799707",
-          "title": "International Superstar Soccer",
-          "year": "2000",
-          "flags": "imprecise_date"
-        }
-      ]
-    },
-    {
-      "title": "International Superstar Soccer Deluxe",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q2529207",
-          "title": "International Superstar Soccer Deluxe",
-          "year": "1995",
-          "flags": "multiple_release_years"
-        }
-      ]
-    },
     {
       "title": "Top Gear 2",
       "status": "review_identity_year",
@@ -603,24 +1130,6 @@
           "title": "Top Gear Rally",
           "year": "2003",
           "flags": "imprecise_date"
-        }
-      ]
-    },
-    {
-      "title": "Rock Band",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q1195153",
-          "title": "Rock Band",
-          "year": "2007",
-          "flags": "multiple_release_years"
-        },
-        {
-          "id": "Q7354280",
-          "title": "Rock Band",
-          "year": "2009",
-          "flags": ""
         }
       ]
     },
@@ -750,30 +1259,6 @@
       ]
     },
     {
-      "title": "Need for Speed: Carbon",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q219795",
-          "title": "Need for Speed: Carbon",
-          "year": "2006",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Need for Speed: ProStreet",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q663665",
-          "title": "Need for Speed: ProStreet",
-          "year": "2007",
-          "flags": "multiple_release_years"
-        }
-      ]
-    },
-    {
       "title": "Need for Speed: Undercover",
       "status": "review_identity_year",
       "candidates": [
@@ -858,48 +1343,6 @@
       ]
     },
     {
-      "title": "Roblox",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q692989",
-          "title": "Roblox",
-          "year": "2006",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "GunBound",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q372083",
-          "title": "GunBound",
-          "year": "2007",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Point Blank",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q3393331",
-          "title": "Point Blank",
-          "year": "1997",
-          "flags": ""
-        },
-        {
-          "id": "Q484877",
-          "title": "Point Blank",
-          "year": "2010",
-          "flags": "multiple_release_years"
-        }
-      ]
-    },
-    {
       "title": "Combat Arms",
       "status": "review_identity_year",
       "candidates": [
@@ -907,48 +1350,6 @@
           "id": "Q1113555",
           "title": "Combat Arms",
           "year": "2008",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "CrossFire",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q401659",
-          "title": "Crossfire",
-          "year": "1981",
-          "flags": "imprecise_date"
-        },
-        {
-          "id": "Q97188012",
-          "title": "CrossFire",
-          "year": "1990",
-          "flags": ""
-        },
-        {
-          "id": "Q782315",
-          "title": "CrossFire",
-          "year": "1991",
-          "flags": "imprecise_date"
-        },
-        {
-          "id": "Q946785",
-          "title": "Crossfire",
-          "year": "1992",
-          "flags": "imprecise_date"
-        },
-        {
-          "id": "Q22128789",
-          "title": "Cross Fire",
-          "year": "2006",
-          "flags": ""
-        },
-        {
-          "id": "Q498866",
-          "title": "Crossfire",
-          "year": "2007",
           "flags": ""
         }
       ]
@@ -1022,78 +1423,6 @@
           "title": "Dofus",
           "year": "2004",
           "flags": "multiple_release_years"
-        }
-      ]
-    },
-    {
-      "title": "Dragon Ball Z: Budokai",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q587752",
-          "title": "Dragon Ball Z: Budokai",
-          "year": "2002",
-          "flags": "multiple_release_years"
-        }
-      ]
-    },
-    {
-      "title": "Dragon Ball Z: Budokai 2",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q3108132",
-          "title": "Dragon Ball Z: Budokai 2",
-          "year": "2003",
-          "flags": "multiple_release_years;imprecise_date"
-        }
-      ]
-    },
-    {
-      "title": "Dragon Ball Z: Budokai 3",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q3038707",
-          "title": "Dragon Ball Z: Budokai 3",
-          "year": "2004",
-          "flags": "imprecise_date"
-        }
-      ]
-    },
-    {
-      "title": "Dragon Ball Z: Budokai Tenkaichi",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q2414858",
-          "title": "Dragon Ball Z: Budokai Tenkaichi",
-          "year": "2005",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Dragon Ball Z: Budokai Tenkaichi 2",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q2712053",
-          "title": "Dragon Ball Z: Budokai Tenkaichi 2",
-          "year": "2006",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Dragon Ball FighterZ",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q30246735",
-          "title": "Dragon Ball FighterZ",
-          "year": "2018",
-          "flags": ""
         }
       ]
     },
@@ -1178,154 +1507,6 @@
           "title": "Naruto: Ultimate Ninja 3",
           "year": "2005",
           "flags": "multiple_release_years"
-        }
-      ]
-    },
-    {
-      "title": "Naruto: Ultimate Ninja Storm",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q1299620",
-          "title": "Naruto: Ultimate Ninja Storm",
-          "year": "2008",
-          "flags": ""
-        },
-        {
-          "id": "Q136892762",
-          "title": "Naruto: Ultimate Ninja Storm+",
-          "year": "2025",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Naruto Shippuden: Ultimate Ninja Storm 2",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q2723242",
-          "title": "Naruto Shippuden: Ultimate Ninja Storm 2",
-          "year": "2010",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Naruto Shippuden: Ultimate Ninja Storm 3",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q2074440",
-          "title": "Naruto Shippuden: Ultimate Ninja Storm 3",
-          "year": "2013",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Naruto Shippuden: Ultimate Ninja Storm 4",
-      "status": "unresolved_title",
-      "candidates": []
-    },
-    {
-      "title": "The King of Fighters 2000",
-      "status": "unresolved_title",
-      "candidates": []
-    },
-    {
-      "title": "The King of Fighters 2001",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q390004",
-          "title": "The King of Fighters 2001",
-          "year": "2002",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "The King of Fighters 2002",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q198092",
-          "title": "The King of Fighters 2002",
-          "year": "2002",
-          "flags": "edition_relation_review"
-        }
-      ]
-    },
-    {
-      "title": "The King of Fighters 2003",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q1071749",
-          "title": "The King of Fighters 2003",
-          "year": "2003",
-          "flags": "imprecise_date"
-        }
-      ]
-    },
-    {
-      "title": "The King of Fighters XI",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q733488",
-          "title": "The King of Fighters XI",
-          "year": "2005",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "The King of Fighters XII",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q1071062",
-          "title": "The King of Fighters XII",
-          "year": "2009",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "The King of Fighters XIII",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q1206683",
-          "title": "The King of Fighters XIII",
-          "year": "2010",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "The King of Fighters XIV",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q20990658",
-          "title": "The King of Fighters XIV",
-          "year": "2017",
-          "flags": "edition_relation_review"
-        }
-      ]
-    },
-    {
-      "title": "The King of Fighters XV",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q104758868",
-          "title": "The King of Fighters XV",
-          "year": "2022",
-          "flags": ""
         }
       ]
     },
@@ -1905,96 +2086,6 @@
           "title": "Crash Bandicoot: Warped",
           "year": "1998",
           "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Gran Turismo",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q944320",
-          "title": "Gran Turismo",
-          "year": "1997",
-          "flags": "no_english_title"
-        },
-        {
-          "id": "Q1152420",
-          "title": "Gran Turismo",
-          "year": "2009",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Gran Turismo 2",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q980535",
-          "title": "Gran Turismo 2",
-          "year": "1999",
-          "flags": "multiple_release_years"
-        }
-      ]
-    },
-    {
-      "title": "Gran Turismo 3: A-Spec",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q975773",
-          "title": "Gran Turismo 3: A-Spec",
-          "year": "2001",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Gran Turismo 4",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q845695",
-          "title": "Gran Turismo 4",
-          "year": "2004",
-          "flags": "multiple_release_years"
-        }
-      ]
-    },
-    {
-      "title": "Gran Turismo 6",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q5884557",
-          "title": "Gran Turismo 6",
-          "year": "2013",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Gran Turismo Sport",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q21563294",
-          "title": "Gran Turismo Sport",
-          "year": "2017",
-          "flags": "imprecise_date"
-        }
-      ]
-    },
-    {
-      "title": "Gran Turismo 7",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q18345763",
-          "title": "Gran Turismo 7",
-          "year": "2022",
-          "flags": "no_english_title"
         }
       ]
     },
@@ -3262,72 +3353,6 @@
       ]
     },
     {
-      "title": "River Raid",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q88972",
-          "title": "River Raid",
-          "year": "1982",
-          "flags": "imprecise_date"
-        }
-      ]
-    },
-    {
-      "title": "Enduro",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q2835899",
-          "title": "Enduro",
-          "year": "1983",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "H.E.R.O.",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q1422227",
-          "title": "H.E.R.O.",
-          "year": "1984",
-          "flags": "no_english_title;imprecise_date"
-        },
-        {
-          "id": "Q120979467",
-          "title": "Hero",
-          "year": "2017",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Keystone Kapers",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q2214754",
-          "title": "Keystone Kapers",
-          "year": "1983",
-          "flags": "imprecise_date"
-        }
-      ]
-    },
-    {
-      "title": "Chopper Command",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q475055",
-          "title": "Chopper Command",
-          "year": "1982",
-          "flags": "imprecise_date"
-        }
-      ]
-    },
-    {
       "title": "Seaquest",
       "status": "review_identity_year",
       "candidates": [
@@ -3466,18 +3491,6 @@
           "id": "Q625305",
           "title": "Golden Axe III",
           "year": "1993",
-          "flags": ""
-        }
-      ]
-    },
-    {
-      "title": "Phantasy Star",
-      "status": "review_identity_year",
-      "candidates": [
-        {
-          "id": "Q2361509",
-          "title": "Phantasy Star",
-          "year": "1987",
           "flags": ""
         }
       ]
@@ -4281,6 +4294,48 @@
           "flags": "release_type_review;early_access_review;multiple_release_years"
         }
       ]
+    }
+  ],
+  "research_sources": [
+    {
+      "url": "https://www.nic.br/noticia/na-midia/que-fim-levaram-as-i-lan-houses-i-locais-classicos-para-jogar-e-usar-pcs-nos-anos-2000/",
+      "role": "Brazilian LAN-house context; source lists GunBound, MMOs, FPS and racing"
+    },
+    {
+      "url": "https://periodicos.ifg.edu.br/cehd/article/view/1476",
+      "role": "Academic context for Counter-Strike and digital inclusion"
+    },
+    {
+      "url": "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/",
+      "role": "Historical influence; not a comprehensive Brazilian ranking"
+    },
+    {
+      "url": "https://www.snk-corp.co.jp/us/games/kof-portal/series/",
+      "role": "All 15 mainline KOF titles now mapped"
+    },
+    {
+      "url": "https://www.gran-turismo.com/br/news/00_1836979.html",
+      "role": "First-release years for numbered racing titles, PSP and Sport"
+    },
+    {
+      "url": "https://www.konami.com/games/eu/en/topics/18718/",
+      "role": "Winning Eleven/PES lineage since 1995; not individual year approval"
+    },
+    {
+      "url": "https://www.bandainamcoent.com/news/naruto-ultimate-ninja-storm-series-30-million-units-sold-worldwide",
+      "role": "Anime-game franchise significance"
+    },
+    {
+      "url": "https://tecnologia.uol.com.br/ultnot/2009/09/04/ult530u7180.jhtm",
+      "role": "Brazil Master System localization and nostalgia"
+    },
+    {
+      "url": "https://www.smspower.org/Scans/TecToy-Catalogue-CartuchosMasterSystem",
+      "role": "Primary historic TecToy catalogue scans; individual identities still require checks"
+    },
+    {
+      "url": "https://atari.com/pages/activision-seasons",
+      "role": "Publisher historical Activision catalogue leads"
     }
   ]
 }

@@ -19,11 +19,11 @@ with sync_playwright() as p:
   page.route('https://**/*',lambda r:r.abort())
   page.goto(url);page.locator('#cards .game').first.wait_for()
   page.locator('#yearSelect').select_option('2009')
-  page.get_by_role('button',name='Todos (43)',exact=True).wait_for()
+  page.get_by_role('button',name='Todos (45)',exact=True).wait_for()
   assert page.locator('#cards .game').count()==10
   before=page.evaluate("localStorage.getItem('salve1:games:v1')")
-  page.get_by_role('button',name='Todos (43)',exact=True).click()
-  assert page.locator('#cards .game').count()==43
+  page.get_by_role('button',name='Todos (45)',exact=True).click()
+  assert page.locator('#cards .game').count()==45
   search=page.get_by_role('searchbox',name='Buscar jogo neste ano')
   search.fill('League of Legends')
   assert page.locator('#cards .game').count()==1
@@ -31,12 +31,12 @@ with sync_playwright() as p:
   assert page.evaluate("localStorage.getItem('salve1:games:v1')")==before
   search.fill('no-matching-game-xyz')
   assert page.locator('#cards .game').count()==0
-  search.fill('');assert page.locator('#cards .game').count()==43
+  search.fill('');assert page.locator('#cards .game').count()==45
   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
   page.get_by_role('button',name='Voltar aos 10',exact=True).click()
-  page.get_by_role('button',name='Todos (43)',exact=True).wait_for()
+  page.get_by_role('button',name='Todos (45)',exact=True).wait_for()
   assert page.locator('#cards .game').count()==10
-  page.get_by_role('button',name='Todos (43)',exact=True).click();search.fill('League of Legends')
+  page.get_by_role('button',name='Todos (45)',exact=True).click();search.fill('League of Legends')
   page.get_by_role('button',name='Salvar este jogo: League of Legends',exact=True).click()
   page.wait_for_function("document.getElementById('year').textContent==='2010'")
   assert json.loads(page.evaluate("localStorage.getItem('salve1:games:v1')"))['2009']=='Q223341'
@@ -44,8 +44,8 @@ with sync_playwright() as p:
   page.get_by_role('button',name='Salvar este jogo: Grand Theft Auto VI',exact=True).wait_for()
   assert page.locator('#cards .game').count()==10
   page.locator('#yearSelect').select_option('1973')
-  page.get_by_role('button',name='Todos (9)',exact=True).wait_for()
-  assert page.locator('#cards .game').count()==9
+  page.get_by_role('button',name='Todos (10)',exact=True).wait_for()
+  assert page.locator('#cards .game').count()==10
   assert not errors,errors
   print(f'PASS {w}x{h}: browse all, filtering, no accidental save, save new game, fixed GTA VI, early year, no overflow',flush=True)
   page.close()
