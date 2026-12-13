@@ -1,0 +1,367 @@
+{
+  "results": [
+    {
+      "id": "Q88972",
+      "status": "loaded",
+      "width": 500,
+      "height": 680
+    },
+    {
+      "id": "Q2214754",
+      "status": "loaded",
+      "width": 500,
+      "height": 680
+    },
+    {
+      "id": "Q1422227",
+      "status": "loaded",
+      "width": 500,
+      "height": 680
+    },
+    {
+      "id": "Q88855",
+      "status": "loaded",
+      "width": 480,
+      "height": 680
+    },
+    {
+      "id": "Q2361509",
+      "status": "loaded",
+      "width": 480,
+      "height": 680
+    },
+    {
+      "id": "M26282",
+      "status": "loaded",
+      "width": 256,
+      "height": 365
+    },
+    {
+      "id": "Q2721899",
+      "status": "loaded",
+      "width": 512,
+      "height": 364
+    },
+    {
+      "id": "Q1851017",
+      "status": "loaded",
+      "width": 512,
+      "height": 364
+    },
+    {
+      "id": "Q2529207",
+      "status": "loaded",
+      "width": 512,
+      "height": 364
+    },
+    {
+      "id": "Q94778",
+      "status": "loaded",
+      "width": 512,
+      "height": 884
+    },
+    {
+      "id": "Q94640",
+      "status": "loaded",
+      "width": 512,
+      "height": 882
+    },
+    {
+      "id": "Q587752",
+      "status": "loaded",
+      "width": 512,
+      "height": 726
+    },
+    {
+      "id": "Q3108132",
+      "status": "loaded",
+      "width": 512,
+      "height": 726
+    },
+    {
+      "id": "Q3038707",
+      "status": "loaded",
+      "width": 512,
+      "height": 724
+    },
+    {
+      "id": "Q2414858",
+      "status": "loaded",
+      "width": 512,
+      "height": 722
+    },
+    {
+      "id": "Q2712053",
+      "status": "loaded",
+      "width": 512,
+      "height": 726
+    },
+    {
+      "id": "Q2520122",
+      "status": "loaded",
+      "width": 512,
+      "height": 726
+    },
+    {
+      "id": "Q219795",
+      "status": "loaded",
+      "width": 512,
+      "height": 728
+    },
+    {
+      "id": "Q663665",
+      "status": "loaded",
+      "width": 512,
+      "height": 721
+    },
+    {
+      "id": "Q1195153",
+      "status": "loaded",
+      "width": 512,
+      "height": 724
+    },
+    {
+      "id": "Q198081",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q1071721",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q1071034",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q1071378",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q1071919",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q1072003",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q390004",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q198092",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q1071749",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q733488",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q1071062",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q1206683",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q20990658",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q104758868",
+      "status": "loaded",
+      "width": 524,
+      "height": 181
+    },
+    {
+      "id": "Q18345763",
+      "status": "loaded",
+      "width": 620,
+      "height": 686
+    },
+    {
+      "id": "Q21563294",
+      "status": "loaded",
+      "width": 288,
+      "height": 360
+    },
+    {
+      "id": "Q5884557",
+      "status": "loaded",
+      "width": 310,
+      "height": 358
+    },
+    {
+      "id": "Q1152420",
+      "status": "loaded",
+      "width": 209,
+      "height": 360
+    },
+    {
+      "id": "Q845695",
+      "status": "loaded",
+      "width": 310,
+      "height": 439
+    },
+    {
+      "id": "Q975773",
+      "status": "loaded",
+      "width": 310,
+      "height": 439
+    },
+    {
+      "id": "Q980535",
+      "status": "loaded",
+      "width": 310,
+      "height": 310
+    },
+    {
+      "id": "Q944320",
+      "status": "loaded",
+      "width": 310,
+      "height": 303
+    },
+    {
+      "id": "Q30246735",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q18655006",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q24576564",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q475055",
+      "status": "loaded",
+      "width": 500,
+      "height": 680
+    },
+    {
+      "id": "Q2835899",
+      "status": "loaded",
+      "width": 500,
+      "height": 680
+    },
+    {
+      "id": "Q1299620",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q2723242",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q11256854",
+      "status": "loaded",
+      "width": 3840,
+      "height": 1920
+    },
+    {
+      "id": "M66594",
+      "status": "loaded",
+      "width": 763,
+      "height": 991
+    },
+    {
+      "id": "Q372083",
+      "status": "loaded",
+      "width": 530,
+      "height": 620
+    },
+    {
+      "id": "Q498866",
+      "status": "loaded",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "Q484877",
+      "status": "loaded",
+      "width": 2568,
+      "height": 1080
+    },
+    {
+      "id": "Q10301870",
+      "status": "loaded",
+      "width": 320,
+      "height": 240
+    },
+    {
+      "id": "Q86919275",
+      "status": "loaded",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "Q692989",
+      "status": "loaded",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "id": "Q51883198",
+      "status": "loaded",
+      "width": 474,
+      "height": 296
+    },
+    {
+      "id": "Q2074440",
+      "status": "loaded",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": "Q223341",
+      "status": "loaded",
+      "width": 800,
+      "height": 983
+    }
+  ],
+  "verified": 60,
+  "failed": [],
+  "note": "Browser image load and natural dimensions, not copyright clearance."
+}

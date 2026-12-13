@@ -20,11 +20,17 @@ for y in idx['years']:
  silence+=sum(r.get('originalAudio',{}).get('status')=='silent' for r in rows)
  allrows.extend((y,r) for r in rows)
 assert added=={r['id'] for r in d['added']} and changes==['Q23648408']
-assert len(seen)==2160 and len(added)==60 and media==1941 and silence==7
+refs={r['id']:r for r in json.loads((ROOT/'docs/media/games-expansion-image-review.json').read_bytes())['records']}
+assert set(refs)==added
+for y,row in allrows:
+ if row['id'] in refs:
+  ref=refs[row['id']];assert ref['technical_status']=='verified' and ref['year']==y and ref['title']==row['title']
+  assert all(row['cover'][k]==ref[k] for k in ('url','width','height','kind','source_page','edition','rights_status','share_allowed')) and row['cover']['share_allowed'] is False
+assert len(seen)==2160 and len(added)==60 and media==2001 and silence==7
 before=old('docs/media/pendencias-salve1.json');after=json.loads((ROOT/'docs/media/pendencias-salve1.json').read_bytes())
 assert after[:len(before)]==before and len(after)==len(before)+len(added)
 assert {r['id'] for r in after[len(before):]}==added
-assert all(r['categoria']=='Games' and r['pendencias']==['imagem','musica'] for r in after[len(before):])
+assert all(r['categoria']=='Games' and r['pendencias']==['musica'] for r in after[len(before):])
 assert subprocess.check_output(['git','show',base+':public/games/soundtrack.mjs'],cwd=ROOT)==(g/'soundtrack.mjs').read_bytes()
 kof=[r for y,r in allrows if r['title'].startswith('The King of Fighters ') and r['title'].split(' ')[-1] in ["'94","'95","'96","'97","'98","'99",'2000','2001','2002','2003','XI','XII','XIII','XIV','XV']]
 assert len(kof)==15
@@ -34,5 +40,5 @@ for p in (g/'release.json',ROOT/'public/portal-release.json'):
  for k,v in m['files'].items():
   if p.parent==g or k.startswith('games/'):
    assert hashlib.sha256((root/k).read_bytes()).hexdigest()==v,k
-print('PASS: 55 years >=10, 2160 unique IDs, 60 additions, 1941 visual records, 7 documented silences, unchanged soundtrack, all 15 KOF, preserved pending rows and Games asset hashes.')
+print('PASS: 55 years >=10, 2160 unique IDs, 60 additions, 2001 visual records, 7 documented silences, unchanged soundtrack, all 15 KOF, preserved pending rows and Games asset hashes.')
 
