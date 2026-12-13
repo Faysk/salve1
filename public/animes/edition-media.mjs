@@ -2387,5 +2387,177 @@ export const editionMedia = {
     "coverStatus": "external_reference_provisional",
     "coverRights": "Not independently licensed; original external catalogue reference, no local image copy",
     "song": null
+  },
+  "anime:Q11442627": {
+    "cover": "https://cdn.myanimelist.net/images/anime/3/60845.jpg",
+    "catalog": "https://myanimelist.net/anime/6468",
+    "coverSource": "https://myanimelist.net/anime/6468",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q24886566": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/60841.jpg",
+    "catalog": "https://myanimelist.net/anime/11268",
+    "coverSource": "https://myanimelist.net/anime/11268",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q133720893": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/60423.jpg",
+    "catalog": "https://myanimelist.net/anime/3391",
+    "coverSource": "https://myanimelist.net/anime/3391",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q24887863": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/60843.jpg",
+    "catalog": "https://myanimelist.net/anime/19961",
+    "coverSource": "https://myanimelist.net/anime/19961",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q498375": {
+    "cover": "/animes/porco-official.webp",
+    "catalog": "https://myanimelist.net/anime/416",
+    "coverSource": "https://www.ghibli.jp/works/porco/",
+    "coverCredit": "© 1992 Hayao Miyazaki/Studio Ghibli, NN",
+    "coverStatus": "official_gallery_still",
+    "coverRights": "https://www.ghibli.jp/info/013344/",
+    "song": null,
+    "originalImage": "https://www.ghibli.jp/gallery/porco008.jpg"
+  },
+  "anime:Q842292": {
+    "cover": "/animes/mimi-official.webp",
+    "catalog": "https://myanimelist.net/anime/585",
+    "coverSource": "https://www.ghibli.jp/works/mimi/",
+    "coverCredit": "© 1995 Aoi Hiiragi, Shueisha/Hayao Miyazaki/Studio Ghibli, NH",
+    "coverStatus": "official_gallery_still",
+    "coverRights": "https://www.ghibli.jp/info/013344/",
+    "song": null,
+    "originalImage": "https://www.ghibli.jp/gallery/mimi002.jpg"
+  },
+  "anime:Q962161": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/34443.jpg",
+    "catalog": "https://myanimelist.net/anime/237",
+    "coverSource": "https://myanimelist.net/anime/237",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "DAYS",
+      "artist": "FLOW",
+      "source": "https://www.eurekaseven.jp/news/4146.html",
+      "language": "ja",
+      "version": "Abertura original · busca"
+    }
+  },
+  "anime:Q132181135": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/73862.jpg",
+    "catalog": "https://myanimelist.net/anime/457",
+    "coverSource": "https://myanimelist.net/anime/457",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q50308776": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1945/136600.jpg",
+    "catalog": "https://myanimelist.net/anime/29803",
+    "coverSource": "https://myanimelist.net/anime/29803",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Clattanoia",
+      "artist": "OxT",
+      "source": "https://overlord-anime.com/_season1/products/music.html",
+      "language": "ja",
+      "version": "Abertura original · busca"
+    }
+  },
+  "anime:Q50376961": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/75639.jpg",
+    "catalog": "https://myanimelist.net/anime/24833",
+    "coverSource": "https://myanimelist.net/anime/24833",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Seishun Satsubatsu-ron",
+      "artist": "3-nen E-gumi Utatan",
+      "source": "https://www.ansatsu-anime.com/10th/news/detail.php?id=1122063",
+      "language": "ja",
+      "version": "Abertura original · vídeo oficial",
+      "video": "mQS_iWWp1sQ",
+      "publisher": "Assassination Classroom official"
+    }
+  },
+  "anime:Q57390937": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1795/95088.jpg",
+    "catalog": "https://myanimelist.net/anime/33352",
+    "coverSource": "https://myanimelist.net/anime/33352",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Sincerely",
+      "artist": "TRUE",
+      "source": "https://tv.violet-evergarden.jp/music/",
+      "language": "ja",
+      "version": "Abertura original · vídeo oficial",
+      "video": "uwph0dv9E6U",
+      "publisher": "Lantis Channel"
+    }
+  },
+  "anime:Q106434135": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1825/110716.jpg",
+    "catalog": "https://myanimelist.net/anime/37987",
+    "coverSource": "https://myanimelist.net/anime/37987",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q100255568": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1839/122012.jpg",
+    "catalog": "https://myanimelist.net/anime/42249",
+    "coverSource": "https://myanimelist.net/anime/42249",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Cry Baby",
+      "artist": "Official HIGE DANdism",
+      "source": "https://tokyo-revengers-anime.com/product/",
+      "language": "ja",
+      "version": "Abertura original · vídeo oficial",
+      "video": "O1bhZgkC4Gw",
+      "publisher": "Official HIGE DANdism"
+    }
+  },
+  "anime:Q115777186": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1370/140362.jpg",
+    "catalog": "https://myanimelist.net/anime/52588",
+    "coverSource": "https://myanimelist.net/anime/52588",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Abyss",
+      "artist": "YUNGBLUD",
+      "source": "https://kaiju-no8.net/news/detail_240420_01.html",
+      "language": "en",
+      "version": "Abertura original · vídeo oficial",
+      "video": "CFjI21M9wZs",
+      "publisher": "TOHO animation"
+    }
   }
 };

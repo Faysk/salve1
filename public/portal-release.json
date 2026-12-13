@@ -1,16 +1,16 @@
 {
-  "version": "home-29-anime-expansion-202",
+  "version": "home-30-anime-image-lot2",
   "music_version": "0.36",
   "games_mode": "public-preview",
   "files": {
-    "animes/app.js": "9b40c2713cc964afe6473980db715151a11ed167ac3fbd2dd91a550fd0e36275",
+    "animes/app.js": "7b22564f15c3baa0a22d2ebfb4fb1dd40715d707433a29ff8e1f92825bc30c78",
     "animes/baron.webp": "b2ee36656db5c37dca65b09c5e31cb94292fdd290884dd4e3e4ca7ae4367b5d0",
-    "animes/catalog.js": "97d492caf6692965b308f641674a2ae83b0659f9cb70c3b58d1fcb9f10dabde0",
+    "animes/catalog.js": "a5f7da8f405dfcac5c69d26a4d52739e0ad82bb6fd51df75f6683b78fa363b75",
     "animes/chihiro.webp": "151aa715dd8f41c293b43e83d01b595e292b4a9683429e51b94e9d4b72f36b47",
-    "animes/edition-media.mjs": "735402c8060e24e04279d0e2071fbaa6f15c4efd7bbb3349360e7950b144c78b",
+    "animes/edition-media.mjs": "dcb7008a2a3475595919044991ad72460daaede8469025183b44c4e056a3b521",
     "animes/editorial-art.mjs": "00ace8cc0009643d2fcf0d4369404e826c22abc03ff38ddbcd324d6463eeb493",
     "animes/engine.mjs": "716d19892189e703a74ffae947c0b8054c4f1dd5f764b6dab98ef7c08dad2cca",
-    "animes/index.html": "e1dcaae1f39f4aea5a451cd95c5a9e0457d4b4329739d01bdaadc263d00c843f",
+    "animes/index.html": "faec9f32145f43b72c4ca9a57735b1dc24480cf4b1301c80470b863da652f582",
     "animes/kaguyahime.webp": "b0d5925413d3d3807fc9015669d7e9f2bfac737e0f1eb9170ca49295dfe08694",
     "animes/kazetachinu.webp": "79e4aefd4f171d5c719989343205a6467c0bb5a9b96ce7a97fce43ce364f84ba",
     "animes/laputa.webp": "8ef91a51fb6836ef662fa2e12d5af1b762d4ff7eeacdf8ad7a1e6da662f97e7c",
@@ -22,7 +22,7 @@
     "animes/tanuki.webp": "1700b60b7ce741fe9299da5d5013fd379ddfaf9ace8703c5e721c17aaffa8716",
     "animes/themes.mjs": "d942c6b4bad2d57c8ea99b91f15e79953ad78f28b093ccb40188d81b84a459ff",
     "animes/totoro.webp": "ec177db96c24b615e3f666dc8fa398fd036854ba1fbdad068ac7a40dd169a7a5",
-    "battle/anime-catalog.json": "7a99135b63f1723c063f0bd0c1ef7522e83255a33aa898f732f3721987938eeb",
+    "battle/anime-catalog.json": "e6731da5eaeace72d6f254ca11315d96a8ac99964dec73345cd5a5a64f049907",
     "battle/app.mjs": "bfa7d1b3e1baa57261570286f5170a6944e9a6e07f0b225777eaf8d72d10611c",
     "battle/battle.css": "f5776e4a5482d007ade70443a34ef16480cb7f2d328598daa53522a78ee53738",
     "battle/engine.mjs": "f423f348956a661da837837b5ada334b10ffec5f6065ad43447879deaaf9d756",
@@ -292,12 +292,14 @@
     "home/og-home.png": "e7e430f73482f724a09126d89b96c25e3e4e9556004c8c00381dfaecc51ce9e0",
     "home/panorama-small.webp": "1e68bece2c9a43dbfee8dd5a98bcd37a2bd67c97481d175460ce09fb38c2037b",
     "home/panorama.webp": "a00c0e503b40de7de9ab4af8caead27daa601eb00fba3d7d7e30d12bdb269888",
-    "index.html": "f3e82f5027fb154a09a6661f5bbe3b6cd5faba033e321dd9ddca53d628d0146c",
+    "index.html": "8bb741b386cb72bff36469847eab24772f07b5b7c327884d523a159a8c745423",
     "musicas/index.html": "6cf65e8e3c68a9cae793bd8f67dd467544b115a8832013c5d10e832f3ccf1064",
     "release.json": "ae7f88876f5aa1db1a10be6926fbf88d10a928561167166e542119a7cff00785",
     "trilha.html": "5bc4b58a27690f2b356555360b332a48a56a1c9c04fa54685d93211a3a8fa40d",
     "animes/omoide-official.webp": "4172b917bf877cfc8ddffb2cc4655353728808ffbe557d3d61fe4fb964da7e7f",
-    "animes/karigurashi-official.webp": "f4de5a1e954bebf52ac98240b487d987d729c2cec089a88db6f0a3ee1a875644"
+    "animes/karigurashi-official.webp": "f4de5a1e954bebf52ac98240b487d987d729c2cec089a88db6f0a3ee1a875644",
+    "animes/porco-official.webp": "6be9c2187e452a866e8569b11ce2050e5de63f3699d20539426e83793953dc89",
+    "animes/mimi-official.webp": "367385e5a193a524692281ed9292bc3def257428bf150ce667a05797d5a3945b"
   },
   "champion_ranking": "music"
 }
