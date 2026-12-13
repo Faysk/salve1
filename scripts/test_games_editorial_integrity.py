@@ -5,6 +5,7 @@ g=ROOT/'public/games'
 d=json.loads((ROOT/'docs/media/games-editorial-expansion.json').read_bytes());base=d['base']
 def old(p):return json.loads(subprocess.check_output(['git','show',base+':'+p],cwd=ROOT))
 idx=json.loads((g/'catalog-index.json').read_bytes());assert idx['years']==list(range(1972,2027))
+upgrades={r['id']:r for r in json.loads((ROOT/'docs/media/games-fixed-art-lot2.json').read_bytes())['records']}
 seen=set();added=set();changes=[];media=0;silence=0;allrows=[]
 for y in idx['years']:
  name=f'public/games/catalog/{idx["version"]}/{y}.json';before={r['id']:r for r in old(name)}
@@ -13,7 +14,10 @@ for y in idx['years']:
  assert not seen.intersection(now);seen.update(now)
  assert set(before)<=set(now)
  for q,r in before.items():
-  if r!=now[q]:assert q=='Q23648408' and now[q]=={**r,'tier':'fixed'};changes.append(q)
+  if q in upgrades:
+   u=upgrades[q];assert r['cover']==u['previous_cover'];assert {k:v for k,v in r.items() if k!='cover'}=={k:v for k,v in now[q].items() if k!='cover'}
+   assert all(now[q]['cover'][k]==u[k] for k in ('url','width','height','kind','source_page','edition','rights_status','share_allowed'))
+  elif r!=now[q]:assert q=='Q23648408' and now[q]=={**r,'tier':'fixed'};changes.append(q)
  added.update(set(now)-set(before))
  assert sum(r['tier']=='fixed' for r in rows)<=5
  media+=sum(r['cover'] is not None for r in rows)
@@ -26,8 +30,10 @@ for y,row in allrows:
  if row['id'] in refs:
   ref=refs[row['id']];assert ref['technical_status']=='verified' and ref['year']==y and ref['title']==row['title']
   assert all(row['cover'][k]==ref[k] for k in ('url','width','height','kind','source_page','edition','rights_status','share_allowed')) and row['cover']['share_allowed'] is False
-assert len(seen)==2160 and len(added)==60 and media==2001 and silence==7
+assert len(seen)==2160 and len(added)==60 and media==2004 and silence==7
 before=old('docs/media/pendencias-salve1.json');after=json.loads((ROOT/'docs/media/pendencias-salve1.json').read_bytes())
+before=[{**r,'pendencias':[k for k in r['pendencias'] if not (r['categoria']=='Games' and r['id'] in upgrades and k=='imagem')]} for r in before]
+before=[r for r in before if r['pendencias']]
 assert after[:len(before)]==before and len(after)==len(before)+len(added)
 assert {r['id'] for r in after[len(before):]}==added
 assert all(r['categoria']=='Games' and r['pendencias']==['musica'] for r in after[len(before):])
@@ -40,5 +46,5 @@ for p in (g/'release.json',ROOT/'public/portal-release.json'):
  for k,v in m['files'].items():
   if p.parent==g or k.startswith('games/'):
    assert hashlib.sha256((root/k).read_bytes()).hexdigest()==v,k
-print('PASS: 55 years >=10, 2160 unique IDs, 60 additions, 2001 visual records, 7 documented silences, unchanged soundtrack, all 15 KOF, preserved pending rows and Games asset hashes.')
+print('PASS: 55 years >=10, 2160 unique IDs, 60 additions, 2004 visual records, 7 documented silences, unchanged soundtrack, all 15 KOF, preserved pending rows and Games asset hashes.')
 
