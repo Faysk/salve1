@@ -1,0 +1,145 @@
+{
+  "results": [
+    {
+      "id": "Q276217",
+      "status": "loaded",
+      "width": 512,
+      "height": 735
+    },
+    {
+      "id": "Q252804",
+      "status": "loaded",
+      "width": 320,
+      "height": 448
+    },
+    {
+      "id": "Q1765733",
+      "status": "loaded",
+      "width": 512,
+      "height": 716
+    },
+    {
+      "id": "Q735613",
+      "status": "loaded",
+      "width": 512,
+      "height": 716
+    },
+    {
+      "id": "Q170489",
+      "status": "loaded",
+      "width": 512,
+      "height": 720
+    },
+    {
+      "id": "Q854487",
+      "status": "loaded",
+      "width": 512,
+      "height": 718
+    },
+    {
+      "id": "Q150146",
+      "status": "loaded",
+      "width": 360,
+      "height": 512
+    },
+    {
+      "id": "Q1573878",
+      "status": "loaded",
+      "width": 500,
+      "height": 680
+    },
+    {
+      "id": "Q257469",
+      "status": "loaded",
+      "width": 483,
+      "height": 680
+    },
+    {
+      "id": "Q596631",
+      "status": "loaded",
+      "width": 483,
+      "height": 680
+    },
+    {
+      "id": "Q6497116",
+      "status": "loaded",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "Q13219473",
+      "status": "loaded",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "Q163628",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q193581",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q94797",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q211735",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q548203",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q279446",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q27438121",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q71693825",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q3182559",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q64826862",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    },
+    {
+      "id": "Q96247255",
+      "status": "loaded",
+      "width": 460,
+      "height": 215
+    }
+  ],
+  "verified": 23,
+  "failed": [],
+  "note": "Browser image load and natural dimensions, not copyright clearance."
+}
