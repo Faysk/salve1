@@ -1,0 +1,1258 @@
+{
+  "schemaVersion": 1,
+  "base": "99a562d6b39a19be96144a29495a9b33ddc839ae",
+  "checkedAt": "2026-12-13",
+  "scope": "Expansion triage only. Do not import without identity, original premiere year, alias and sequel review and official media verification. All existing data preserved.",
+  "metrics": {
+    "total": 163,
+    "years": 64,
+    "under4": 54,
+    "under10": 63,
+    "annual": [
+      {
+        "year": 1963,
+        "count": 1
+      },
+      {
+        "year": 1964,
+        "count": 2
+      },
+      {
+        "year": 1965,
+        "count": 1
+      },
+      {
+        "year": 1966,
+        "count": 2
+      },
+      {
+        "year": 1967,
+        "count": 2
+      },
+      {
+        "year": 1968,
+        "count": 3
+      },
+      {
+        "year": 1969,
+        "count": 3
+      },
+      {
+        "year": 1970,
+        "count": 2
+      },
+      {
+        "year": 1971,
+        "count": 1
+      },
+      {
+        "year": 1972,
+        "count": 2
+      },
+      {
+        "year": 1973,
+        "count": 2
+      },
+      {
+        "year": 1974,
+        "count": 1
+      },
+      {
+        "year": 1975,
+        "count": 2
+      },
+      {
+        "year": 1976,
+        "count": 1
+      },
+      {
+        "year": 1977,
+        "count": 1
+      },
+      {
+        "year": 1978,
+        "count": 3
+      },
+      {
+        "year": 1979,
+        "count": 2
+      },
+      {
+        "year": 1980,
+        "count": 1
+      },
+      {
+        "year": 1981,
+        "count": 1
+      },
+      {
+        "year": 1982,
+        "count": 1
+      },
+      {
+        "year": 1983,
+        "count": 2
+      },
+      {
+        "year": 1984,
+        "count": 3
+      },
+      {
+        "year": 1985,
+        "count": 1
+      },
+      {
+        "year": 1986,
+        "count": 7
+      },
+      {
+        "year": 1987,
+        "count": 2
+      },
+      {
+        "year": 1988,
+        "count": 2
+      },
+      {
+        "year": 1989,
+        "count": 3
+      },
+      {
+        "year": 1990,
+        "count": 1
+      },
+      {
+        "year": 1991,
+        "count": 2
+      },
+      {
+        "year": 1992,
+        "count": 2
+      },
+      {
+        "year": 1993,
+        "count": 1
+      },
+      {
+        "year": 1994,
+        "count": 1
+      },
+      {
+        "year": 1995,
+        "count": 4
+      },
+      {
+        "year": 1996,
+        "count": 3
+      },
+      {
+        "year": 1997,
+        "count": 3
+      },
+      {
+        "year": 1998,
+        "count": 4
+      },
+      {
+        "year": 1999,
+        "count": 5
+      },
+      {
+        "year": 2000,
+        "count": 4
+      },
+      {
+        "year": 2001,
+        "count": 5
+      },
+      {
+        "year": 2002,
+        "count": 12
+      },
+      {
+        "year": 2003,
+        "count": 3
+      },
+      {
+        "year": 2004,
+        "count": 5
+      },
+      {
+        "year": 2005,
+        "count": 2
+      },
+      {
+        "year": 2006,
+        "count": 3
+      },
+      {
+        "year": 2007,
+        "count": 3
+      },
+      {
+        "year": 2008,
+        "count": 3
+      },
+      {
+        "year": 2009,
+        "count": 2
+      },
+      {
+        "year": 2010,
+        "count": 1
+      },
+      {
+        "year": 2011,
+        "count": 3
+      },
+      {
+        "year": 2012,
+        "count": 4
+      },
+      {
+        "year": 2013,
+        "count": 2
+      },
+      {
+        "year": 2014,
+        "count": 3
+      },
+      {
+        "year": 2015,
+        "count": 2
+      },
+      {
+        "year": 2016,
+        "count": 2
+      },
+      {
+        "year": 2017,
+        "count": 4
+      },
+      {
+        "year": 2018,
+        "count": 2
+      },
+      {
+        "year": 2019,
+        "count": 3
+      },
+      {
+        "year": 2020,
+        "count": 1
+      },
+      {
+        "year": 2021,
+        "count": 2
+      },
+      {
+        "year": 2022,
+        "count": 3
+      },
+      {
+        "year": 2023,
+        "count": 3
+      },
+      {
+        "year": 2024,
+        "count": 2
+      },
+      {
+        "year": 2025,
+        "count": 2
+      },
+      {
+        "year": 2026,
+        "count": 2
+      }
+    ]
+  },
+  "verified": [
+    {
+      "year": 1991,
+      "title": "Dragon Quest: The Adventure of Dai (Fly)",
+      "qid": "Q107046350",
+      "source": "https://www.toei-animation.com/catalog/the-great-adventure-of-dai/",
+      "identityStatus": "raw_candidate_match_pending_full_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2000,
+      "title": "Yu-Gi-Oh! Duel Monsters",
+      "qid": "Q1186025",
+      "source": "https://www.crunchyroll.com/anime-news/2016/12/17-1/6th-yu-gi-oh-tv-anime-series-slated-for-spring-2017",
+      "identityStatus": "raw_candidate_match_pending_full_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2009,
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "qid": null,
+      "source": "https://www.crunchyroll.com/news/latest/2019/1/11/fullmetal-alchemist-brotherhood-gets-blu-ray-box-release-in-april-2019",
+      "identityStatus": "resolve_canonical_id",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2011,
+      "title": "Hunter × Hunter (2011)",
+      "qid": null,
+      "source": "https://www.crunchyroll.com/series/GY3VKX1MR/Hunter-x-Hunter",
+      "identityStatus": "resolve_canonical_id",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2012,
+      "title": "JoJo's Bizarre Adventure (2012)",
+      "qid": "Q28930028",
+      "source": "https://www.crunchyroll.com/pt-pt/news/latest/2025/12/20/steel-ball-run-jojos-bizarre-adventure-trailer-data-marco-2026",
+      "identityStatus": "raw_candidate_match_pending_full_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2013,
+      "title": "Attack on Titan",
+      "qid": "Q22126305",
+      "source": "https://www.crunchyroll.com/pt-pt/news/features/2025/2/17/anime-attack-on-titan-guia-iniciantes",
+      "identityStatus": "raw_candidate_match_pending_full_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2014,
+      "title": "Haikyu!!",
+      "qid": "Q67144604",
+      "source": "https://www.crunchyroll.com/pt-br/news/latest/2022/2/21/haikyu-ganhar-captulo-especial-em-comemorao-ao-aniversrio-de-dez-anos-da-srie",
+      "identityStatus": "raw_candidate_match_pending_full_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "title": "My Hero Academia",
+      "qid": null,
+      "source": "https://www.crunchyroll.com/watch/GRMGQX55R/izuku-midoriya-origin",
+      "identityStatus": "resolve_canonical_id",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "title": "Re:ZERO",
+      "qid": "Q65086934",
+      "source": "https://www.crunchyroll.com/pt-pt/news/features/2020/6/30/anlise-prvia-qual-o-motivo-do-sucesso-e-o-que-esperar-da-segunda-temporada-de-rezero",
+      "identityStatus": "raw_candidate_match_pending_full_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2023,
+      "title": "Oshi no Ko",
+      "qid": null,
+      "source": "https://www.crunchyroll.com/pt-br/news/announcements/2025/10/9/oshi-no-ko-temporada-3-crunchyroll-janeiro-2026",
+      "identityStatus": "resolve_canonical_id",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    }
+  ],
+  "discovery": [
+    {
+      "year": 1963,
+      "title": "Wolf Boy Ken",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1963,
+      "title": "Tetsujin 28-go",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1963,
+      "title": "8 Man",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1965,
+      "title": "Obake no Q-taro",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1965,
+      "title": "Space Patrol Hopper",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1966,
+      "title": "Osomatsu-kun",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1969,
+      "title": "Sazae-san",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1971,
+      "title": "Apache Baseball Team",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1971,
+      "title": "Sasurai no Taiyou",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1973,
+      "title": "Doraemon (1973)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1974,
+      "title": "Heidi",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1974,
+      "title": "Space Battleship Yamato",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1976,
+      "title": "Candy Candy",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1976,
+      "title": "Combattler V",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1977,
+      "title": "Voltes V",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1977,
+      "title": "Yatterman",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1978,
+      "title": "Galaxy Express 999",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1979,
+      "title": "Doraemon (1979)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1979,
+      "title": "Anne of Green Gables",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1980,
+      "title": "Ashita no Joe 2 (TV)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1981,
+      "title": "Dr. Slump",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1981,
+      "title": "Tiger Mask II",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1982,
+      "title": "Super Dimension Fortress Macross",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1982,
+      "title": "Magical Princess Minky Momo",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1983,
+      "title": "Captain Tsubasa (1983)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1984,
+      "title": "Fist of the North Star",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1985,
+      "title": "Dirty Pair",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1985,
+      "title": "Touch",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1985,
+      "title": "Magical Emi",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1987,
+      "title": "Bubblegum Crisis",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1988,
+      "title": "Grave of the Fireflies",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1988,
+      "title": "Legend of the Galactic Heroes",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1989,
+      "title": "Ranma ½",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1990,
+      "title": "Nadia: The Secret of Blue Water",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1990,
+      "title": "Moomin (1990)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1991,
+      "title": "Only Yesterday",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1992,
+      "title": "Crayon Shin-chan",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1993,
+      "title": "Nintama Rantaro",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1993,
+      "title": "Ghost Sweeper Mikami",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1994,
+      "title": "Magic Knight Rayearth",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1994,
+      "title": "Macross 7",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1994,
+      "title": "Captain Tsubasa J",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1995,
+      "title": "Gundam Wing",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1995,
+      "title": "Slayers",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1996,
+      "title": "Detective Conan",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1996,
+      "title": "B'T X",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1997,
+      "title": "Pokémon (1997)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1997,
+      "title": "Berserk (1997)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1997,
+      "title": "Revolutionary Girl Utena",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1998,
+      "title": "Trigun",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1998,
+      "title": "Initial D",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1998,
+      "title": "Serial Experiments Lain",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 1999,
+      "title": "Excel Saga",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2001,
+      "title": "Beyblade",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2001,
+      "title": "Fruits Basket (2001)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2001,
+      "title": "Captain Tsubasa: Road to 2002",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2003,
+      "title": "Kino's Journey",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2004,
+      "title": "Samurai Champloo",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2004,
+      "title": "Elfen Lied",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2004,
+      "title": "Gantz",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2004,
+      "title": "Yu-Gi-Oh! GX",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2005,
+      "title": "Mushishi",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2005,
+      "title": "Eureka Seven",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2006,
+      "title": "Ouran High School Host Club",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2006,
+      "title": "Black Lagoon",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2007,
+      "title": "Gurren Lagann",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2007,
+      "title": "Clannad",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2007,
+      "title": "Baccano!",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2008,
+      "title": "Black Butler",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2008,
+      "title": "Spice and Wolf",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2009,
+      "title": "K-On!",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2009,
+      "title": "Inuyasha: The Final Act",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2010,
+      "title": "Angel Beats!",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2010,
+      "title": "Durarara!!",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2010,
+      "title": "The Tatami Galaxy",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2010,
+      "title": "Arrietty",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2011,
+      "title": "Puella Magi Madoka Magica",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2011,
+      "title": "Anohana",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2011,
+      "title": "Fate/Zero",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2012,
+      "title": "Psycho-Pass",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2012,
+      "title": "Kuroko's Basketball",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2013,
+      "title": "Kill la Kill",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2013,
+      "title": "Log Horizon",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2013,
+      "title": "The Devil Is a Part-Timer!",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2014,
+      "title": "Your Lie in April",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2014,
+      "title": "Parasyte",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2014,
+      "title": "No Game No Life",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2014,
+      "title": "Akame ga Kill!",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2015,
+      "title": "Assassination Classroom",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2015,
+      "title": "Overlord",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2015,
+      "title": "Food Wars!",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "title": "Your Name",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "title": "A Silent Voice",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "title": "KonoSuba",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "title": "Erased",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "title": "The Disastrous Life of Saiki K.",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2017,
+      "title": "Miss Kobayashi's Dragon Maid",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2017,
+      "title": "The Ancient Magus' Bride",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2018,
+      "title": "Violet Evergarden",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2018,
+      "title": "Devilman Crybaby",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2018,
+      "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2019,
+      "title": "The Promised Neverland",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2019,
+      "title": "Fire Force",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2019,
+      "title": "Beastars",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2019,
+      "title": "Fruits Basket (2019)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2020,
+      "title": "Dorohedoro",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2020,
+      "title": "Great Pretender",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2020,
+      "title": "Keep Your Hands Off Eizouken!",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2020,
+      "title": "Tower of God",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2020,
+      "title": "Dragon Quest: The Adventure of Dai (2020)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2021,
+      "title": "To Your Eternity",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2021,
+      "title": "Tokyo Revengers",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2021,
+      "title": "86 Eighty-Six",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2021,
+      "title": "Ranking of Kings",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2022,
+      "title": "Cyberpunk: Edgerunners",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2022,
+      "title": "Bocchi the Rock!",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2022,
+      "title": "Lycoris Recoil",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2023,
+      "title": "The Apothecary Diaries",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2023,
+      "title": "Pluto",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2023,
+      "title": "Mashle",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2024,
+      "title": "Delicious in Dungeon",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2024,
+      "title": "Kaiju No. 8",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2024,
+      "title": "Ranma ½ (2024)",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2025,
+      "title": "Sakamoto Days",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2025,
+      "title": "Demon Slayer: Infinity Castle",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2025,
+      "title": "The Summer Hikaru Died",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    },
+    {
+      "year": 2026,
+      "title": "Steel Ball Run JoJo's Bizarre Adventure",
+      "identityStatus": "needs_review",
+      "mediaStatus": "pending",
+      "releaseApproved": false
+    }
+  ],
+  "targets": {
+    "first": "Minimum four eligible works per year where enough exist",
+    "second": "Ten options per year where eligible, with a larger rotating pool",
+    "third": "Brazilian recognition and internationally important works; no filler"
+  }
+}
