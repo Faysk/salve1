@@ -2881,7 +2881,6 @@
     "id": "M1503",
     "titulo": "Dragon's Lair",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -11503,7 +11502,6 @@
     "id": "Q239288",
     "titulo": "StarCraft II: Wings of Liberty",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
