@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-14",
+  "base": "44df2dd914e9f5da76e024227f9e1039c4e8669a",
+  "items": [
+    {
+      "qid": "Q108597806",
+      "id": "anime:Q108597806",
+      "year": 1964,
+      "title": "Aos (curta-metragem)",
+      "format": "film",
+      "mal": "6950",
+      "source": "https://www.asifa.jp/en/member/yoji-kuri.html",
+      "sourceKind": "professional_association",
+      "subtype": "short",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q124624568",
+      "id": "anime:Q124624568",
+      "year": 1967,
+      "title": "Perman (1967)",
+      "format": "TV",
+      "mal": "6303",
+      "source": "https://www.tms-e.co.jp/alltitles/1960s/003101.html",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q122031166",
+      "id": "anime:Q122031166",
+      "year": 1972,
+      "title": "Triton of the Sea",
+      "format": "TV",
+      "mal": "2718",
+      "source": "https://tezukaosamu.net/en/anime/40.html",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q635024",
+      "id": "anime:Q635024",
+      "year": 1973,
+      "title": "Doraemon (1973)",
+      "format": "TV",
+      "mal": "501",
+      "source": "https://www.animemorial.net/en/136-Doraemon",
+      "sourceKind": "secondary_archive",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2096030",
+      "id": "anime:Q2096030",
+      "year": 1976,
+      "title": "As Aventuras de Piccolino",
+      "format": "TV",
+      "mal": "2567",
+      "source": "https://www.nippon-animation.co.jp/work/993/",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q703301",
+      "id": "anime:Q703301",
+      "year": 1980,
+      "title": "Doraemon: Nobita's Dinosaur",
+      "format": "film",
+      "mal": "3727",
+      "source": "https://shin-ei-animation.jp/50th/works/2.html",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2626451",
+      "id": "anime:Q2626451",
+      "year": 1983,
+      "title": "Dallos",
+      "format": "OVA",
+      "mal": "3060",
+      "source": "https://pierrot.jp/archive/ova/title01.html",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2581981",
+      "id": "anime:Q2581981",
+      "year": 1988,
+      "title": "Dragon Ball: A Grande Aventura Mística",
+      "format": "film",
+      "mal": "892",
+      "source": "https://lineup.toei-anim.co.jp/ja/movie/movie_dragonball_makahushigi/",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q1815243",
+      "id": "anime:Q1815243",
+      "year": 1991,
+      "title": "Dragon Ball Z: Goku, o Super Saiyajin",
+      "format": "film",
+      "mal": "897",
+      "source": "https://lineup.toei-anim.co.jp/en/movie/movie_dragonballz_goku/",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q1254983",
+      "id": "anime:Q1254983",
+      "year": 1992,
+      "title": "Dragon Ball Z: O Retorno de Cooler",
+      "format": "film",
+      "mal": "899",
+      "source": "https://lineup.toei-anim.co.jp/en/movie/movie_dragonballz_gekitotu/",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q636444",
+      "id": "anime:Q636444",
+      "year": 1993,
+      "title": "Sailor Moon R: O Filme",
+      "format": "film",
+      "mal": "531",
+      "source": "https://lineup.toei-anim.co.jp/en/movie/movie_salor_r/",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2384898",
+      "id": "anime:Q2384898",
+      "year": 1994,
+      "title": "Macross Plus",
+      "format": "OVA",
+      "mal": "474",
+      "source": "https://shojikawamori.jp/works/macross-plus-ova/",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q715526",
+      "id": "anime:Q715526",
+      "year": 2009,
+      "title": "Summer Wars",
+      "format": "film",
+      "mal": "5681",
+      "source": "https://studiochizu.com/works/summer-wars",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q45865176",
+      "id": "anime:Q45865176",
+      "year": 2018,
+      "title": "Mirai",
+      "format": "film",
+      "mal": "36936",
+      "source": "https://studiochizu.com/works/mirai/",
+      "sourceKind": "studio_or_creator",
+      "releaseApproved": false
+    }
+  ]
+}
