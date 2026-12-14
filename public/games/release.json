@@ -4,7 +4,7 @@
   "catalog": "v22-review",
   "years": 55,
   "candidates": 2160,
-  "reviewed_media": 2025,
+  "reviewed_media": 2033,
   "music_version": "0.36",
   "files": {
     "analytics.mjs": "9119d0cbe22d39d3beedaa0104e17eb5c4403b526aa21a8f99a84a5188e94213",
@@ -22,11 +22,11 @@
     "catalog/v22-review/1972.json": "e36d8ad4f2eab2ac193bba508cbd90aa350454873459f044558c544dde2b6adb",
     "catalog/v22-review/1973.json": "aa0eb033066e449cb1053d817bda99fcc512918929efb73ec2cb1c1ef840693b",
     "catalog/v22-review/1974.json": "ddd3edee8bba0e844f3a858993724edfadc84e003ab2f782074f7b8f752d2b24",
-    "catalog/v22-review/1975.json": "e67d41638af6a1ae4f1074b9f5be8ad1818b6fd27d4a2d1f702615e3bcae90be",
-    "catalog/v22-review/1976.json": "ea1e40ef7040e63b25271555bca439d76002e28eee4509709d08d18822bc0d06",
+    "catalog/v22-review/1975.json": "c4ac66b2e08d9ac4c4a8e0facc284df64f7675e836f974888a3839d108689439",
+    "catalog/v22-review/1976.json": "de966aa5df5bfe95eace1b7da3449f6cf7221b453e8a89e0e07e9216cebc8604",
     "catalog/v22-review/1977.json": "3eb9d46d018b7b79d38db9c1d3f5f95a9b873bfa6ad7b400f82a5bea8098cccd",
-    "catalog/v22-review/1978.json": "4fda8bc27bcc92adca0bee22133350c8c6d642e91521e7d75f27d027b2834815",
-    "catalog/v22-review/1979.json": "52d71722e12557c56b832a30b18a15545af771ce928c742924f1461b425325eb",
+    "catalog/v22-review/1978.json": "1256ed69897281c258e1e5932ff45082c563f3a0695ec6ead4f97b4710836c03",
+    "catalog/v22-review/1979.json": "31002b44b59ec6d0de07a54fafd03aaae8ce734ed3de6349230f4a11d436cd69",
     "catalog/v22-review/1980.json": "39fbe268bbd0c35c6e36019a19cb2948de866774cf5522dcdbfaac139567c7b7",
     "catalog/v22-review/1981.json": "1143eeacfd071b646808aa530ac9800f9692e2da1eceab861c0634a02da787b2",
     "catalog/v22-review/1982.json": "f2ac05cdfa80265eae2d213ea55d478320743fc9fcde72b0004a12d6fb13b587",
@@ -135,5 +135,5 @@
   "platform_images": 145,
   "editorial_image_references": 60,
   "fixed_visual_upgrades": 101,
-  "rotation_visual_upgrades": 19
+  "rotation_visual_upgrades": 27
 }

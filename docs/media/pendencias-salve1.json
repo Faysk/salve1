@@ -266,7 +266,6 @@
     "id": "Q16743240",
     "titulo": "Destruction Derby",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -314,7 +313,6 @@
     "id": "Q5182323",
     "titulo": "Crash 'N Score",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -585,7 +583,6 @@
     "id": "Q7112116",
     "titulo": "Outlaw",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -595,7 +592,6 @@
     "id": "Q7272706",
     "titulo": "Quiz Show",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -633,7 +629,6 @@
     "id": "Q7713325",
     "titulo": "The Amazing Maze Game",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -1037,7 +1032,6 @@
     "id": "Q2990911",
     "titulo": "Computer Othello",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -1795,7 +1789,6 @@
     "id": "Q4876174",
     "titulo": "Beam Invader",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -2101,7 +2094,6 @@
     "id": "Q6900773",
     "titulo": "Monkey Magic",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
