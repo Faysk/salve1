@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-14",
+  "baseRelease": "home-39-anime-modern-384",
+  "baseCount": 384,
+  "items": [
+    {
+      "year": 1973,
+      "qid": "Q2088741",
+      "id": "anime:Q2088741",
+      "title": "Belladonna of Sadness",
+      "mal": 3220,
+      "catalog": "https://myanimelist.net/anime/3220",
+      "releaseApproved": false
+    },
+    {
+      "year": 1973,
+      "qid": "Q117322588",
+      "id": "anime:Q117322588",
+      "title": "Dororon Enma-kun",
+      "mal": 1337,
+      "catalog": "https://myanimelist.net/anime/1337",
+      "releaseApproved": false
+    },
+    {
+      "year": 1974,
+      "qid": "Q3787692",
+      "id": "anime:Q3787692",
+      "title": "Hurricane Polymar",
+      "mal": 4808,
+      "catalog": "https://myanimelist.net/anime/4808",
+      "releaseApproved": false
+    },
+    {
+      "year": 1975,
+      "qid": "Q1564651",
+      "id": "anime:Q1564651",
+      "title": "Abelha Maia",
+      "mal": 2571,
+      "catalog": "https://myanimelist.net/anime/2571",
+      "releaseApproved": false
+    },
+    {
+      "year": 1975,
+      "qid": "Q707479",
+      "id": "anime:Q707479",
+      "title": "Time Bokan",
+      "mal": 3915,
+      "catalog": "https://myanimelist.net/anime/3915",
+      "releaseApproved": false
+    },
+    {
+      "year": 1975,
+      "qid": "Q92808",
+      "id": "anime:Q92808",
+      "title": "Steel Jeeg",
+      "mal": 4198,
+      "catalog": "https://myanimelist.net/anime/4198",
+      "releaseApproved": false
+    },
+    {
+      "year": 1978,
+      "qid": "Q2708504",
+      "id": "anime:Q2708504",
+      "title": "Daimos",
+      "mal": 2816,
+      "catalog": "https://myanimelist.net/anime/2816",
+      "releaseApproved": false
+    },
+    {
+      "year": 1978,
+      "qid": "Q9046782",
+      "id": "anime:Q9046782",
+      "title": "Captain Future",
+      "mal": 2561,
+      "catalog": "https://myanimelist.net/anime/2561",
+      "releaseApproved": false
+    },
+    {
+      "year": 1979,
+      "qid": "Q700969",
+      "id": "anime:Q700969",
+      "title": "Angel, a Menina das Flores",
+      "mal": 2230,
+      "catalog": "https://myanimelist.net/anime/2230",
+      "releaseApproved": false
+    },
+    {
+      "year": 1980,
+      "qid": "Q2316125",
+      "id": "anime:Q2316125",
+      "title": "Space Runaway Ideon",
+      "mal": 930,
+      "catalog": "https://myanimelist.net/anime/930",
+      "releaseApproved": false
+    },
+    {
+      "year": 2017,
+      "qid": "Q96240819",
+      "id": "anime:Q96240819",
+      "title": "The Ancient Magus' Bride",
+      "mal": 35062,
+      "catalog": "https://myanimelist.net/anime/35062",
+      "releaseApproved": false
+    },
+    {
+      "year": 2017,
+      "qid": "Q28021116",
+      "id": "anime:Q28021116",
+      "title": "Mary e a Flor da Feiticeira",
+      "mal": 34541,
+      "catalog": "https://myanimelist.net/anime/34541",
+      "releaseApproved": false
+    },
+    {
+      "year": 2017,
+      "qid": "Q28790213",
+      "id": "anime:Q28790213",
+      "title": "Tsuki ga Kirei",
+      "mal": 34822,
+      "catalog": "https://myanimelist.net/anime/34822",
+      "releaseApproved": false
+    },
+    {
+      "year": 2018,
+      "qid": "Q42895115",
+      "id": "anime:Q42895115",
+      "title": "A Place Further Than the Universe",
+      "mal": 35839,
+      "catalog": "https://myanimelist.net/anime/35839",
+      "releaseApproved": false
+    },
+    {
+      "year": 2018,
+      "qid": "Q35236709",
+      "id": "anime:Q35236709",
+      "title": "Maquia",
+      "mal": 35851,
+      "catalog": "https://myanimelist.net/anime/35851",
+      "releaseApproved": false
+    },
+    {
+      "year": 2018,
+      "qid": "Q56421709",
+      "id": "anime:Q56421709",
+      "title": "I Want to Eat Your Pancreas",
+      "mal": 36098,
+      "catalog": "https://myanimelist.net/anime/36098",
+      "releaseApproved": false
+    },
+    {
+      "year": 2019,
+      "qid": "Q59692464",
+      "id": "anime:Q59692464",
+      "title": "O Tempo com Você",
+      "mal": 38826,
+      "catalog": "https://myanimelist.net/anime/38826",
+      "releaseApproved": false
+    },
+    {
+      "year": 2019,
+      "qid": "Q55080167",
+      "id": "anime:Q55080167",
+      "title": "Carole & Tuesday",
+      "mal": 37435,
+      "catalog": "https://myanimelist.net/anime/37435",
+      "releaseApproved": false
+    },
+    {
+      "year": 2019,
+      "qid": "Q59683349",
+      "id": "anime:Q59683349",
+      "title": "Promare",
+      "mal": 35848,
+      "catalog": "https://myanimelist.net/anime/35848",
+      "releaseApproved": false
+    },
+    {
+      "year": 2020,
+      "qid": "Q83712396",
+      "id": "anime:Q83712396",
+      "title": "Great Pretender",
+      "mal": 40052,
+      "catalog": "https://myanimelist.net/anime/40052",
+      "releaseApproved": false
+    },
+    {
+      "year": 2020,
+      "qid": "Q120359398",
+      "id": "anime:Q120359398",
+      "title": "Keep Your Hands Off Eizouken!",
+      "mal": 39792,
+      "catalog": "https://myanimelist.net/anime/39792",
+      "releaseApproved": false
+    },
+    {
+      "year": 2020,
+      "qid": "Q106452140",
+      "id": "anime:Q106452140",
+      "title": "Josee, the Tiger and the Fish",
+      "mal": 40787,
+      "catalog": "https://myanimelist.net/anime/40787",
+      "releaseApproved": false
+    },
+    {
+      "year": 2021,
+      "qid": "Q104184744",
+      "id": "anime:Q104184744",
+      "title": "Belle",
+      "mal": 44807,
+      "catalog": "https://myanimelist.net/anime/44807",
+      "releaseApproved": false
+    },
+    {
+      "year": 2021,
+      "qid": "Q105086938",
+      "id": "anime:Q105086938",
+      "title": "Vivy: Fluorite Eye's Song",
+      "mal": 46095,
+      "catalog": "https://myanimelist.net/anime/46095",
+      "releaseApproved": false
+    },
+    {
+      "year": 2022,
+      "qid": "Q110361884",
+      "id": "anime:Q110361884",
+      "title": "Lycoris Recoil",
+      "mal": 50709,
+      "catalog": "https://myanimelist.net/anime/50709",
+      "releaseApproved": false
+    },
+    {
+      "year": 2022,
+      "qid": "Q109638221",
+      "id": "anime:Q109638221",
+      "title": "One Piece Film: Red",
+      "mal": 50410,
+      "catalog": "https://myanimelist.net/anime/50410",
+      "releaseApproved": false
+    },
+    {
+      "year": 2022,
+      "qid": "Q112897629",
+      "id": "anime:Q112897629",
+      "title": "The First Slam Dunk",
+      "mal": 45649,
+      "catalog": "https://myanimelist.net/anime/45649",
+      "releaseApproved": false
+    },
+    {
+      "year": 2023,
+      "qid": "Q111657460",
+      "id": "anime:Q111657460",
+      "title": "NieR:Automata Ver1.1a",
+      "mal": 51105,
+      "catalog": "https://myanimelist.net/anime/51105",
+      "releaseApproved": false
+    },
+    {
+      "year": 2024,
+      "qid": "Q123937666",
+      "id": "anime:Q123937666",
+      "title": "Girls Band Cry",
+      "mal": 55102,
+      "catalog": "https://myanimelist.net/anime/55102",
+      "releaseApproved": false
+    },
+    {
+      "year": 2024,
+      "qid": "Q115978240",
+      "id": "anime:Q115978240",
+      "title": "The Colors Within",
+      "mal": 53747,
+      "catalog": "https://myanimelist.net/anime/53747",
+      "releaseApproved": false
+    },
+    {
+      "year": 2025,
+      "qid": "Q121095142",
+      "id": "anime:Q121095142",
+      "title": "Lazarus",
+      "mal": 56038,
+      "catalog": "https://myanimelist.net/anime/56038",
+      "releaseApproved": false
+    },
+    {
+      "year": 2025,
+      "qid": "Q125087128",
+      "id": "anime:Q125087128",
+      "title": "Zenshu",
+      "mal": 58502,
+      "catalog": "https://myanimelist.net/anime/58502",
+      "releaseApproved": false
+    }
+  ]
+}
