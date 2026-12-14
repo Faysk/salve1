@@ -6210,7 +6210,6 @@
     "id": "Q207885",
     "titulo": "Warcraft: Orcs & Humans",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -6220,7 +6219,6 @@
     "id": "M6676",
     "titulo": "EarthBound",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -7421,7 +7419,6 @@
     "id": "Q1043550",
     "titulo": "Ultima Online",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },
@@ -9349,7 +9346,6 @@
     "id": "Q937066",
     "titulo": "Freelancer",
     "pendencias": [
-      "imagem",
       "musica"
     ]
   },

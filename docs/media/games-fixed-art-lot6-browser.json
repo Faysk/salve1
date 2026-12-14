@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "id": "Q207885",
+      "status": "loaded",
+      "width": 640,
+      "height": 400
+    },
+    {
+      "id": "M6676",
+      "status": "loaded",
+      "width": 4200,
+      "height": 3068
+    },
+    {
+      "id": "Q1043550",
+      "status": "loaded",
+      "width": 640,
+      "height": 767
+    },
+    {
+      "id": "Q937066",
+      "status": "loaded",
+      "width": 800,
+      "height": 1141
+    }
+  ],
+  "verified": 4,
+  "failed": [],
+  "note": "Browser image load and natural dimensions, not copyright clearance."
+}

@@ -4,7 +4,7 @@
   "catalog": "v22-review",
   "years": 55,
   "candidates": 2160,
-  "reviewed_media": 2006,
+  "reviewed_media": 2010,
   "music_version": "0.36",
   "files": {
     "analytics.mjs": "9119d0cbe22d39d3beedaa0104e17eb5c4403b526aa21a8f99a84a5188e94213",
@@ -41,16 +41,16 @@
     "catalog/v22-review/1991.json": "78f1b8f1cb4844ff9e74e92c2b7f1c7578fdbbc2898d3cc8b1bcd739bee82c18",
     "catalog/v22-review/1992.json": "e24c87a2c1b76dba71600bf11cf6d093f15d3e1480a10b364b5df4ff8dfaacab",
     "catalog/v22-review/1993.json": "84ac6fecd687b38f6526e3aabb7a800817b57aaae67db797eb9cc2e2a7b5d81a",
-    "catalog/v22-review/1994.json": "70bc6d3451f2bf16666f8f7ddcb75396620c4435964749a95abef548320ad09b",
+    "catalog/v22-review/1994.json": "adb51582ddc760833a1136a3ef82d296a31c527e449b0518904a285e99db2038",
     "catalog/v22-review/1995.json": "cad67fdacdb383658b4c10230fd228fc9ffc9cc1342c85c6fe948a61f298b27b",
     "catalog/v22-review/1996.json": "74b50a014362abc196abac811a7b252b4bae825786949b2c76b9ecef014783c9",
-    "catalog/v22-review/1997.json": "720ad60324f727ac196c78069978bca3c8c6ef5b42573b7501d56ec75fb5d1d4",
+    "catalog/v22-review/1997.json": "5a1a1c6f2567ee939ed7a7e283b25c4b8ee63179a02da34e0ba41630acb5368c",
     "catalog/v22-review/1998.json": "6076f07afef4f7d8558f99b984dd6b47d4c43cf765f08e5efdecbf96a08d97be",
     "catalog/v22-review/1999.json": "b16e581e19cf333cd1c165dbdb0683a8decf8edfc642fe2a8a8700a90df03f7f",
     "catalog/v22-review/2000.json": "2cadc58efea370268155f442aa549c664d6ef46fee8d6eb6ab2d69cda5262440",
     "catalog/v22-review/2001.json": "fe38fc35e8ed69b544d5de95123d0d9e8ad88a1e34480426feedf2aedf513cd6",
     "catalog/v22-review/2002.json": "1063a4a13172c148d778c7b99f47c4e2d4f39eb14e52341d0e7345d1781c4dcd",
-    "catalog/v22-review/2003.json": "434d10fe4b894b7ed9a3ede1ea865a9ed6a1b9a3eda7ef770ca4cd19405a82d3",
+    "catalog/v22-review/2003.json": "0f432243c16012fa6f0138482ecdf80f597330861f8b8eb3768012e1a24cfaed",
     "catalog/v22-review/2004.json": "efd7186a527968504f66f2f36f35ae9e039c08b593e37465b928df8872dac2ab",
     "catalog/v22-review/2005.json": "7a548a56c6396c4fcee96a42ac5df0f6715ce6116ba925946bb80ee244341daf",
     "catalog/v22-review/2006.json": "ec6a3fee6842d7002fb98e658b67c804b475337739fda8eeed174d399bed314a",
@@ -134,5 +134,6 @@
   "soundtrack_tracks": 229,
   "platform_images": 145,
   "editorial_image_references": 60,
-  "fixed_visual_upgrades": 101
+  "fixed_visual_upgrades": 101,
+  "rotation_visual_upgrades": 4
 }
