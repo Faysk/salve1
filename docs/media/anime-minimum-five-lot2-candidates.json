@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-14",
+  "base": "faf83b67e1375cba5d9959f93cd774d516046a3f",
+  "items": [
+    {
+      "qid": "Q11304591",
+      "id": "anime:Q11304591",
+      "year": 1969,
+      "title": "Sazae-san",
+      "format": "TV",
+      "mal": "2406",
+      "source": "https://www.sazaesan.jp/history.html",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q2628322",
+      "id": "anime:Q2628322",
+      "year": 1974,
+      "title": "Bia, a Pequena Feiticeira",
+      "format": "TV",
+      "mal": "3388",
+      "source": "https://lineup.toei-anim.co.jp/ja/tv/megu/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q699949",
+      "id": "anime:Q699949",
+      "year": 1975,
+      "title": "A Dog of Flanders",
+      "format": "TV",
+      "mal": "2553",
+      "source": "https://www.nippon-animation.co.jp/work/843/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q708565",
+      "id": "anime:Q708565",
+      "year": 1977,
+      "title": "Rascal, o Guaxinim",
+      "format": "TV",
+      "mal": "2576",
+      "source": "https://www.nippon-animation.co.jp/work/1061/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q709637",
+      "id": "anime:Q709637",
+      "year": 1978,
+      "title": "A Ilha do Tesouro",
+      "format": "TV",
+      "mal": "2618",
+      "source": "https://www.tms-e.co.jp/alltitles/1970s/026101.html",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q664927",
+      "id": "anime:Q664927",
+      "year": 1979,
+      "title": "Doraemon (1979)",
+      "format": "TV",
+      "mal": "2471",
+      "source": "https://shin-ei-animation.jp/50th/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q698745",
+      "id": "anime:Q698745",
+      "year": 1985,
+      "title": "Mobile Suit Z Gundam",
+      "format": "TV",
+      "mal": "85",
+      "source": "https://gundam-official.com/series/z",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q696377",
+      "id": "anime:Q696377",
+      "year": 1997,
+      "title": "Revolutionary Girl Utena",
+      "format": "TV",
+      "mal": "440",
+      "source": "https://www.viz.com/revolutionary-girl-utena",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q917278",
+      "id": "anime:Q917278",
+      "year": 2003,
+      "title": "Tokyo Godfathers",
+      "format": "film",
+      "mal": "759",
+      "source": "https://www.sonypictures.com/movies/tokyogodfathers",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q109421585",
+      "id": "anime:Q109421585",
+      "year": 2006,
+      "title": "Ouran High School Host Club",
+      "format": "TV",
+      "mal": "853",
+      "source": "https://www.ntv.co.jp/english/pc/2011/02/ouran-high-school-host-club.html",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q714031",
+      "id": "anime:Q714031",
+      "year": 2008,
+      "title": "Yu-Gi-Oh! 5D's",
+      "format": "TV",
+      "mal": "3972",
+      "source": "https://tv.apple.com/pt/show/yu-gi-oh-5ds/umc.cmc.35pa1xi9ipnhm5cz5dpid94n9",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q123151099",
+      "id": "anime:Q123151099",
+      "year": 2010,
+      "title": "The Tatami Galaxy",
+      "format": "TV",
+      "mal": "7785",
+      "source": "https://madhouse.co.jp/works/tv_yojouhan/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q123022280",
+      "id": "anime:Q123022280",
+      "year": 2013,
+      "title": "Log Horizon",
+      "format": "TV",
+      "mal": "17265",
+      "source": "https://www.deen.co.jp/works-archives/l-horizon",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q62583787",
+      "id": "anime:Q62583787",
+      "year": 2019,
+      "title": "Beastars",
+      "format": "TV",
+      "mal": "39195",
+      "source": "https://bst-anime.com/sp/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q96516868",
+      "id": "anime:Q96516868",
+      "year": 2020,
+      "title": "Dorohedoro",
+      "format": "TV",
+      "mal": "38668",
+      "source": "https://dorohedoro.net/en/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q98836118",
+      "id": "anime:Q98836118",
+      "year": 2021,
+      "title": "To Your Eternity",
+      "format": "TV",
+      "mal": "41025",
+      "source": "https://www.crunchyroll.com/news/latest/2021/3/14/life-and-death-are-everlasting-in-new-to-your-eternity-tv-anime-trailer",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q110126272",
+      "id": "anime:Q110126272",
+      "year": 2022,
+      "title": "Suzume",
+      "format": "film",
+      "mal": "50594",
+      "source": "https://www.cwfilms.jp/en/news/article/a_new_poster_has_been_released_featuring_the_main_character.html",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q96677963",
+      "id": "anime:Q96677963",
+      "year": 2022,
+      "title": "Cyberpunk: Edgerunners",
+      "format": "ONA",
+      "mal": "42310",
+      "source": "https://www.cyberpunk.net/en/news/43880/cyberpunk-edgerunners-coming-to-netflix-this-september",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    }
+  ]
+}
