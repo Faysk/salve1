@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-14",
+  "release": "home-37-anime-minimum-five-lot4",
+  "production": "https://salve1.faysk.dev/animes/",
+  "animeCommit": "10afd349988cf79ff2cc4820cc9c37a584ab994c",
+  "baseRelease": "home-36-anime-minimum-five-lot3",
+  "baseGamesSourceCommit": "c9bb1a0bd1aa348130f371652ba40918ff39559e",
+  "baseGamesManifestSha256": "2e50b5005c5268af051e8e326e13ab45cd4cdee3766a687f25d0ef3fabb1e0f9",
+  "liveAnimeCatalogSha256": "c159c92578d670dac6abf258d9134967cea9bfe01d8df5939365fc0cc6dacda7",
+  "count": 330,
+  "years": 64,
+  "minimumPerYear": 5,
+  "added": 10,
+  "coverAudit": {
+    "http200": 10,
+    "decoded": 10,
+    "visualReview": 10,
+    "browserLoaded": 10,
+    "rights": "External references; permissions not independently established."
+  },
+  "musicAudit": {
+    "officialCredits": 7,
+    "officialVideoMetadata": 1,
+    "unidentified": 3,
+    "regionalPlayback": "Not confirmed; browser test checked iframe lifecycle, not audio."
+  },
+  "browser": {
+    "viewports": [
+      "320x740",
+      "390x844",
+      "1280x720",
+      "1440x900"
+    ],
+    "checks": [
+      "new covers",
+      "legacy saves",
+      "collection",
+      "player lifecycle",
+      "no horizontal overflow",
+      "no page errors"
+    ]
+  },
+  "publication": {
+    "status": "published and targeted live verification passed",
+    "firstAttempt": "Release lock/preflight refused stale Games manifest; no deployment.",
+    "rebuiltFrom": "Exact live games lot7 combined stage, then applied the seven permitted file changes.",
+    "secondAttempt": "Command timeout during publication/verification; subsequent independent production requests confirmed new release.",
+    "verifiedLiveFiles": [
+      "portal-release.json",
+      "release.json",
+      "games/release.json",
+      "animes/app.js",
+      "animes/catalog.js",
+      "animes/edition-media.mjs",
+      "battle/anime-catalog.json",
+      "games/catalog/v22-review/1991.json",
+      "games/catalog/v22-review/1994.json",
+      "games/catalog/v22-review/1997.json",
+      "games/catalog/v22-review/2000.json",
+      "games/catalog/v22-review/2002.json",
+      "games/catalog/v22-review/2003.json"
+    ],
+    "http200": [
+      "/",
+      "/animes/",
+      "/games/",
+      "/filmes/",
+      "/musicas/",
+      "/battle/"
+    ],
+    "fullCombinedAssetSweep": "No completed result after timeout; targeted live byte-for-byte checks passed.",
+    "branchNote": "Anime branch retains its original integration baseline; the actual published combined stage was rebuilt with the independently published Games lot7. The live games manifest and six changed yearly files were verified and preserved."
+  }
+}
