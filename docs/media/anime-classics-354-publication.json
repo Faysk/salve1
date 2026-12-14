@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14",
+  "release": "home-38-anime-classics-354",
+  "commit": "3b27de22300352b9bf1b7bdcd219a5806d88e4dc",
+  "count": 354,
+  "added": 24,
+  "years": 64,
+  "minimumPerYear": 5,
+  "coverAudit": {
+    "decoded": 24,
+    "visuallyReviewed": 24,
+    "browserLoaded": 24,
+    "rights": "External references; permissions not independently established."
+  },
+  "music": {
+    "credits": 4,
+    "officialVideoMetadata": 2,
+    "pending": 20,
+    "regionalPlayback": "Not confirmed"
+  },
+  "browser": {
+    "viewports": [
+      "320x740",
+      "390x844",
+      "1280x720",
+      "1440x900"
+    ],
+    "status": "passed after fixing year selection in test script"
+  },
+  "publication": {
+    "status": "published; targeted production verification passed",
+    "baseline": "home-37-anime-minimum-five-lot4 + Games lot8",
+    "gamesManifestSha256": "e4e14a9324ba2aa7522134584b8cd082855426bbe3cef2b3c6c8f51286337158",
+    "initialGate": "blocked stale Games manifest; rebuilt on latest combined stage",
+    "deploy": "timeout; independently verified actual production manifest, count, 7 file hashes and 6 HTTP routes",
+    "fullSweep": "not confirmed complete",
+    "branchNote": "Published combined stage includes Games lot8; anime branch retains original integration base."
+  }
+}
