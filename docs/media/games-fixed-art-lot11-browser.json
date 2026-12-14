@@ -1,0 +1,61 @@
+{
+  "results": [
+    {
+      "id": "Q549217",
+      "status": "loaded",
+      "width": 1526,
+      "height": 2175
+    },
+    {
+      "id": "Q2283875",
+      "status": "loaded",
+      "width": 407,
+      "height": 500
+    },
+    {
+      "id": "Q2734257",
+      "status": "loaded",
+      "width": 800,
+      "height": 1124
+    },
+    {
+      "id": "Q4049310",
+      "status": "loaded",
+      "width": 800,
+      "height": 1132
+    },
+    {
+      "id": "Q2323444",
+      "status": "loaded",
+      "width": 630,
+      "height": 770
+    },
+    {
+      "id": "Q2818866",
+      "status": "loaded",
+      "width": 800,
+      "height": 939
+    },
+    {
+      "id": "Q1206651",
+      "status": "loaded",
+      "width": 1517,
+      "height": 2142
+    },
+    {
+      "id": "Q408702",
+      "status": "loaded",
+      "width": 355,
+      "height": 449
+    },
+    {
+      "id": "Q408798",
+      "status": "loaded",
+      "width": 640,
+      "height": 640
+    }
+  ],
+  "verified": 9,
+  "failed": [],
+  "note": "Browser image load and natural dimensions, not copyright clearance."
+}
