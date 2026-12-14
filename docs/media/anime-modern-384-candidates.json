@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-14",
+  "baseRelease": "home-38-anime-classics-354",
+  "baseCount": 354,
+  "items": [
+    {
+      "year": 2007,
+      "qid": "Q112153666",
+      "id": "anime:Q112153666",
+      "title": "Baccano!",
+      "mal": 2251,
+      "catalog": "https://myanimelist.net/anime/2251",
+      "releaseApproved": false
+    },
+    {
+      "year": 2007,
+      "qid": "Q143513",
+      "id": "anime:Q143513",
+      "title": "5 Centímetros por Segundo",
+      "mal": 1689,
+      "catalog": "https://myanimelist.net/anime/1689",
+      "releaseApproved": false
+    },
+    {
+      "year": 2007,
+      "qid": "Q632746",
+      "id": "anime:Q632746",
+      "title": "Bakugan: Guerreiros da Batalha",
+      "mal": 2159,
+      "catalog": "https://myanimelist.net/anime/2159",
+      "releaseApproved": false
+    },
+    {
+      "year": 2007,
+      "qid": "Q672014",
+      "id": "anime:Q672014",
+      "title": "Darker than Black",
+      "mal": 2025,
+      "catalog": "https://myanimelist.net/anime/2025",
+      "releaseApproved": false
+    },
+    {
+      "year": 2008,
+      "qid": "Q1631247",
+      "id": "anime:Q1631247",
+      "title": "Michiko e Hatchin",
+      "mal": 4087,
+      "catalog": "https://myanimelist.net/anime/4087",
+      "releaseApproved": false
+    },
+    {
+      "year": 2008,
+      "qid": "Q512415",
+      "id": "anime:Q512415",
+      "title": "Macross Frontier",
+      "mal": 3572,
+      "catalog": "https://myanimelist.net/anime/3572",
+      "releaseApproved": false
+    },
+    {
+      "year": 2009,
+      "qid": "Q704651",
+      "id": "anime:Q704651",
+      "title": "Dragon Ball Kai",
+      "mal": 6033,
+      "catalog": "https://myanimelist.net/anime/6033",
+      "releaseApproved": false
+    },
+    {
+      "year": 2009,
+      "qid": "Q3728811",
+      "id": "anime:Q3728811",
+      "title": "Inuyasha: The Final Act",
+      "mal": 6811,
+      "catalog": "https://myanimelist.net/anime/6811",
+      "releaseApproved": false
+    },
+    {
+      "year": 2011,
+      "qid": "Q96500220",
+      "id": "anime:Q96500220",
+      "title": "Fate/Zero",
+      "mal": 10087,
+      "catalog": "https://myanimelist.net/anime/10087",
+      "releaseApproved": false
+    },
+    {
+      "year": 2011,
+      "qid": "Q483943",
+      "id": "anime:Q483943",
+      "title": "Anohana",
+      "mal": 9989,
+      "catalog": "https://myanimelist.net/anime/9989",
+      "releaseApproved": false
+    },
+    {
+      "year": 2012,
+      "qid": "Q1315951",
+      "id": "anime:Q1315951",
+      "title": "Psycho-Pass",
+      "mal": 13601,
+      "catalog": "https://myanimelist.net/anime/13601",
+      "releaseApproved": false
+    },
+    {
+      "year": 2012,
+      "qid": "Q120118751",
+      "id": "anime:Q120118751",
+      "title": "Kuroko's Basketball",
+      "mal": 11771,
+      "catalog": "https://myanimelist.net/anime/11771",
+      "releaseApproved": false
+    },
+    {
+      "year": 2012,
+      "qid": "Q1371768",
+      "id": "anime:Q1371768",
+      "title": "Crianças Lobo",
+      "mal": 12355,
+      "catalog": "https://myanimelist.net/anime/12355",
+      "releaseApproved": false
+    },
+    {
+      "year": 2013,
+      "qid": "Q1150595",
+      "id": "anime:Q1150595",
+      "title": "Dragon Ball Z: A Batalha dos Deuses",
+      "mal": 14837,
+      "catalog": "https://myanimelist.net/anime/14837",
+      "releaseApproved": false
+    },
+    {
+      "year": 2013,
+      "qid": "Q6434185",
+      "id": "anime:Q6434185",
+      "title": "O Jardim das Palavras",
+      "mal": 16782,
+      "catalog": "https://myanimelist.net/anime/16782",
+      "releaseApproved": false
+    },
+    {
+      "year": 2014,
+      "qid": "Q57312224",
+      "id": "anime:Q57312224",
+      "title": "Akame ga Kill!",
+      "mal": 22199,
+      "catalog": "https://myanimelist.net/anime/22199",
+      "releaseApproved": false
+    },
+    {
+      "year": 2014,
+      "qid": "Q91333870",
+      "id": "anime:Q91333870",
+      "title": "Your Lie in April",
+      "mal": 23273,
+      "catalog": "https://myanimelist.net/anime/23273",
+      "releaseApproved": false
+    },
+    {
+      "year": 2015,
+      "qid": "Q18692527",
+      "id": "anime:Q18692527",
+      "title": "Charlotte",
+      "mal": 28999,
+      "catalog": "https://myanimelist.net/anime/28999",
+      "releaseApproved": false
+    },
+    {
+      "year": 2015,
+      "qid": "Q17476655",
+      "id": "anime:Q17476655",
+      "title": "Dragon Ball Z: O Renascimento de Freeza",
+      "mal": 25389,
+      "catalog": "https://myanimelist.net/anime/25389",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "qid": "Q86838208",
+      "id": "anime:Q86838208",
+      "title": "KonoSuba",
+      "mal": 30831,
+      "catalog": "https://myanimelist.net/anime/30831",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "qid": "Q59958500",
+      "id": "anime:Q59958500",
+      "title": "Erased",
+      "mal": 31043,
+      "catalog": "https://myanimelist.net/anime/31043",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "qid": "Q23925035",
+      "id": "anime:Q23925035",
+      "title": "A Voz do Silêncio",
+      "mal": 28851,
+      "catalog": "https://myanimelist.net/anime/28851",
+      "releaseApproved": false
+    },
+    {
+      "year": 2016,
+      "qid": "Q55229501",
+      "id": "anime:Q55229501",
+      "title": "The Disastrous Life of Saiki K.",
+      "mal": 33255,
+      "catalog": "https://myanimelist.net/anime/33255",
+      "releaseApproved": false
+    },
+    {
+      "year": 2018,
+      "qid": "Q47087518",
+      "id": "anime:Q47087518",
+      "title": "Devilman Crybaby",
+      "mal": 35120,
+      "catalog": "https://myanimelist.net/anime/35120",
+      "releaseApproved": false
+    },
+    {
+      "year": 2018,
+      "qid": "Q36498848",
+      "id": "anime:Q36498848",
+      "title": "Darling in the Franxx",
+      "mal": 35849,
+      "catalog": "https://myanimelist.net/anime/35849",
+      "releaseApproved": false
+    },
+    {
+      "year": 2020,
+      "qid": "Q96376192",
+      "id": "anime:Q96376192",
+      "title": "Demon Slayer: Mugen Train",
+      "mal": 40456,
+      "catalog": "https://myanimelist.net/anime/40456",
+      "releaseApproved": false
+    },
+    {
+      "year": 2021,
+      "qid": "Q105965081",
+      "id": "anime:Q105965081",
+      "title": "Odd Taxi",
+      "mal": 46102,
+      "catalog": "https://myanimelist.net/anime/46102",
+      "releaseApproved": false
+    },
+    {
+      "year": 2022,
+      "qid": "Q112631839",
+      "id": "anime:Q112631839",
+      "title": "Bleach: Thousand-Year Blood War",
+      "mal": 41467,
+      "catalog": "https://myanimelist.net/anime/41467",
+      "releaseApproved": false
+    },
+    {
+      "year": 2023,
+      "qid": "Q116783101",
+      "id": "anime:Q116783101",
+      "title": "Pluto",
+      "mal": 35737,
+      "catalog": "https://myanimelist.net/anime/35737",
+      "releaseApproved": false
+    },
+    {
+      "year": 2023,
+      "qid": "Q115754239",
+      "id": "anime:Q115754239",
+      "title": "Mashle",
+      "mal": 52211,
+      "catalog": "https://myanimelist.net/anime/52211",
+      "releaseApproved": false
+    }
+  ]
+}
