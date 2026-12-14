@@ -69,15 +69,16 @@
       "releaseApproved": false
     },
     {
-      "qid": "Q1037699",
-      "id": "anime:Q1037699",
+      "qid": "Q1095034",
+      "id": "anime:Q1095034",
       "year": 2007,
       "title": "Clannad",
       "format": "TV",
       "mal": "2167",
       "source": "https://www.kyotoanimation.co.jp/en/works/clannad/",
       "sourceKind": "primary_or_licensed_distributor",
-      "releaseApproved": false
+      "releaseApproved": false,
+      "identityNote": "Verified WDQS P31 anime television series, P4086 2167; Q1037699 is the film (MAL 1723)."
     },
     {
       "qid": "Q47469861",
