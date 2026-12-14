@@ -1,0 +1,121 @@
+{
+  "results": [
+    {
+      "id": "Q3492613",
+      "status": "loaded",
+      "width": 1280,
+      "height": 1650
+    },
+    {
+      "id": "Q1592239",
+      "status": "loaded",
+      "width": 256,
+      "height": 224
+    },
+    {
+      "id": "Q1340846",
+      "status": "loaded",
+      "width": 536,
+      "height": 1000
+    },
+    {
+      "id": "Q55815",
+      "status": "loaded",
+      "width": 750,
+      "height": 1050
+    },
+    {
+      "id": "Q179247",
+      "status": "loaded",
+      "width": 1715,
+      "height": 2156
+    },
+    {
+      "id": "Q636219",
+      "status": "loaded",
+      "width": 1525,
+      "height": 2150
+    },
+    {
+      "id": "Q57270",
+      "status": "loaded",
+      "width": 800,
+      "height": 1135
+    },
+    {
+      "id": "Q1986744",
+      "status": "loaded",
+      "width": 1537,
+      "height": 1757
+    },
+    {
+      "id": "Q210275",
+      "status": "loaded",
+      "width": 1197,
+      "height": 1500
+    },
+    {
+      "id": "Q18515944",
+      "status": "loaded",
+      "width": 1059,
+      "height": 1500
+    },
+    {
+      "id": "Q4267401",
+      "status": "loaded",
+      "width": 1035,
+      "height": 1486
+    },
+    {
+      "id": "Q20155528",
+      "status": "loaded",
+      "width": 1524,
+      "height": 1899
+    },
+    {
+      "id": "Q25340029",
+      "status": "loaded",
+      "width": 1204,
+      "height": 1500
+    },
+    {
+      "id": "Q71910",
+      "status": "loaded",
+      "width": 1520,
+      "height": 1520
+    },
+    {
+      "id": "Q49740",
+      "status": "loaded",
+      "width": 640,
+      "height": 901
+    },
+    {
+      "id": "Q17006956",
+      "status": "loaded",
+      "width": 1280,
+      "height": 640
+    },
+    {
+      "id": "Q17185964",
+      "status": "loaded",
+      "width": 1280,
+      "height": 640
+    },
+    {
+      "id": "Q64577191",
+      "status": "loaded",
+      "width": 1280,
+      "height": 640
+    },
+    {
+      "id": "Q119819453",
+      "status": "loaded",
+      "width": 1280,
+      "height": 640
+    }
+  ],
+  "verified": 19,
+  "failed": [],
+  "note": "Browser image load and natural dimensions, not copyright clearance."
+}

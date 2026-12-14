@@ -5,7 +5,7 @@ g=ROOT/'public/games'
 d=json.loads((ROOT/'docs/media/games-editorial-expansion.json').read_bytes());base=d['base']
 def old(p):return json.loads(subprocess.check_output(['git','show',base+':'+p],cwd=ROOT))
 idx=json.loads((g/'catalog-index.json').read_bytes());assert idx['years']==list(range(1972,2027))
-upgrades={r['id']:r for lot in (2,3,4) for r in json.loads((ROOT/f'docs/media/games-fixed-art-lot{lot}.json').read_bytes())['records']}
+upgrades={r['id']:r for lot in (2,3,4,5) for r in json.loads((ROOT/f'docs/media/games-fixed-art-lot{lot}.json').read_bytes())['records']}
 seen=set();added=set();changes=[];media=0;silence=0;allrows=[]
 for y in idx['years']:
  name=f'public/games/catalog/{idx["version"]}/{y}.json';before={r['id']:r for r in old(name)}
