@@ -4,7 +4,7 @@
   "catalog": "v22-review",
   "years": 55,
   "candidates": 2160,
-  "reviewed_media": 2033,
+  "reviewed_media": 2041,
   "music_version": "0.36",
   "files": {
     "analytics.mjs": "9119d0cbe22d39d3beedaa0104e17eb5c4403b526aa21a8f99a84a5188e94213",
@@ -21,12 +21,12 @@
     "visuals.mjs": "98c596bd1e774ae4e19c62e72b9530f141033abd4d2fa06f0df7f9dcd0ded4fe",
     "catalog/v22-review/1972.json": "e36d8ad4f2eab2ac193bba508cbd90aa350454873459f044558c544dde2b6adb",
     "catalog/v22-review/1973.json": "aa0eb033066e449cb1053d817bda99fcc512918929efb73ec2cb1c1ef840693b",
-    "catalog/v22-review/1974.json": "ddd3edee8bba0e844f3a858993724edfadc84e003ab2f782074f7b8f752d2b24",
+    "catalog/v22-review/1974.json": "00a112b104f8abf021ec2bd061cc316f14ed857afbf86243964d657ea5b59c91",
     "catalog/v22-review/1975.json": "c4ac66b2e08d9ac4c4a8e0facc284df64f7675e836f974888a3839d108689439",
     "catalog/v22-review/1976.json": "de966aa5df5bfe95eace1b7da3449f6cf7221b453e8a89e0e07e9216cebc8604",
     "catalog/v22-review/1977.json": "3eb9d46d018b7b79d38db9c1d3f5f95a9b873bfa6ad7b400f82a5bea8098cccd",
-    "catalog/v22-review/1978.json": "1256ed69897281c258e1e5932ff45082c563f3a0695ec6ead4f97b4710836c03",
-    "catalog/v22-review/1979.json": "31002b44b59ec6d0de07a54fafd03aaae8ce734ed3de6349230f4a11d436cd69",
+    "catalog/v22-review/1978.json": "1b3f48d5ebb16dcc84aeff0b9322ad6ebfc26f2d6f150bf175200679eabce114",
+    "catalog/v22-review/1979.json": "3a312fa5ebf7f86f082c2c64330bff307e3e8ae92968689be4dd475dbc05fab0",
     "catalog/v22-review/1980.json": "39fbe268bbd0c35c6e36019a19cb2948de866774cf5522dcdbfaac139567c7b7",
     "catalog/v22-review/1981.json": "1143eeacfd071b646808aa530ac9800f9692e2da1eceab861c0634a02da787b2",
     "catalog/v22-review/1982.json": "f2ac05cdfa80265eae2d213ea55d478320743fc9fcde72b0004a12d6fb13b587",
@@ -135,5 +135,5 @@
   "platform_images": 145,
   "editorial_image_references": 60,
   "fixed_visual_upgrades": 101,
-  "rotation_visual_upgrades": 27
+  "rotation_visual_upgrades": 35
 }
