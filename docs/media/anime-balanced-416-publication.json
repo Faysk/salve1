@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-14",
+  "release": "home-40-anime-balanced-416",
+  "commit": "944c94e7ff202c8605774fda9d0e4d73238e2686",
+  "workerVersion": "baae94ac-bdca-43b7-a3f4-ffc455664744",
+  "count": 416,
+  "added": 32,
+  "years": 64,
+  "minimumPerYear": 5,
+  "coverage": {
+    "historical1973to1980": 10,
+    "modern2017to2025": 22
+  },
+  "coverAudit": {
+    "decoded": 32,
+    "visuallyReviewed": 32,
+    "browserLoaded": 32,
+    "rights": "External catalogue references; permissions not independently established."
+  },
+  "music": {
+    "credits": 6,
+    "officialAudioMetadata": 1,
+    "pending": 26,
+    "regionalPlayback": "Not confirmed"
+  },
+  "browser": {
+    "viewports": [
+      "320x740",
+      "390x844",
+      "1280x720",
+      "1440x900"
+    ],
+    "status": "passed"
+  },
+  "publication": {
+    "status": "published; targeted production verification passed",
+    "baseline": "home-39-anime-modern-384 + Games lot10",
+    "gamesManifestSha256": "98963d7496fe340af2da9fc2862f9af604683b5f050a3dad86ad7a5c28090516",
+    "initialGate": "blocked stale Games manifest; rebuilt on latest combined stage",
+    "postDeploy": "Immediate full sweep failed on animes/app.js hash and subsequent manifest comparison. Independent later requests confirmed 416 titles, seven matching hashes, six primary routes HTTP 200 and current HTML version.",
+    "fullSweep": "not confirmed complete",
+    "branchNote": "Published combined stage includes Games lot10; anime branch retains original integration base."
+  }
+}
