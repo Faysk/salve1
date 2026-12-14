@@ -3655,5 +3655,139 @@ export const editionMedia = {
       "language": "ja",
       "version": "Tema original · busca"
     }
+  },
+  "anime:Q3279154": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/83908.jpg",
+    "catalog": "https://myanimelist.net/anime/6989",
+    "coverSource": "https://myanimelist.net/anime/6989",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Hoshi no Honoo ni",
+      "artist": "Misuzu Jidou Gasshoudan",
+      "source": "https://columbia.jp/prod-info/COCX-34125-7/",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q135213037": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/47147.jpg",
+    "catalog": "https://myanimelist.net/anime/17667",
+    "coverSource": "https://myanimelist.net/anime/17667",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Harris no Kaze",
+      "artist": "Gachatorian",
+      "source": "https://columbia.jp/prod-info/COCX-38732/",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q1138428": {
+    "cover": "https://cdn.myanimelist.net/images/anime/10/64521.jpg",
+    "catalog": "https://myanimelist.net/anime/4044",
+    "coverSource": "https://myanimelist.net/anime/4044",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q121994521": {
+    "cover": "https://cdn.myanimelist.net/images/anime/4/23205.jpg",
+    "catalog": "https://myanimelist.net/anime/2316",
+    "coverSource": "https://myanimelist.net/anime/2316",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Akakichi no Eleven",
+      "artist": "Four Mates",
+      "source": "https://columbia.jp/prod-info/COCX-32834/",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q135438571": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/59333.jpg",
+    "catalog": "https://myanimelist.net/anime/6311",
+    "coverSource": "https://myanimelist.net/anime/6311",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Ecchan",
+      "artist": "Eiko Masuyama",
+      "source": "https://columbia.jp/prod-info/COCX-35250-1/",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q707001": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/51647.jpg",
+    "catalog": "https://myanimelist.net/anime/1448",
+    "coverSource": "https://myanimelist.net/anime/1448",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Tatakae! GoLion",
+      "artist": "Ichiro Mizuki",
+      "source": "https://columbia.jp/prod-info/COCX-32857-9/",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q16689996": {
+    "cover": "https://cdn.myanimelist.net/images/anime/9/36627.jpg",
+    "catalog": "https://myanimelist.net/anime/1049",
+    "coverSource": "https://myanimelist.net/anime/1049",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q997465": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/27361.jpg",
+    "catalog": "https://myanimelist.net/anime/1347",
+    "coverSource": "https://myanimelist.net/anime/1347",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Konya wa Hurricane",
+      "artist": "Kinuko Omori",
+      "source": "https://crowdfunding.animeigo.com/liner/anime/bubblegum-crisis-songs-1-3",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q2914480": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/26765.jpg",
+    "catalog": "https://myanimelist.net/anime/2150",
+    "coverSource": "https://myanimelist.net/anime/2150",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q136708889": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1758/153953.jpg",
+    "catalog": "https://myanimelist.net/anime/62896",
+    "coverSource": "https://myanimelist.net/anime/62896",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Ex-Otogibanashi",
+      "artist": "Saori Hayami (Yachiyo) / ryo (supercell)",
+      "source": "https://www.netflix.com/tudum/articles/cosmic-princess-kaguya-release-date-news",
+      "language": "ja",
+      "version": "Tema original · vídeo oficial",
+      "video": "qbT7bBYz5YA",
+      "publisher": "Cho-KaguyaHime-PR"
+    }
   }
 };
