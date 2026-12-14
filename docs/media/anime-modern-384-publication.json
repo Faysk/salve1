@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "release": "home-39-anime-modern-384",
+  "commit": "54dcb247a9784885c123925e718564e27c8763b8",
+  "workerVersion": "9186c011-8438-4ee7-b7fc-861204f5c485",
+  "count": 384,
+  "added": 30,
+  "years": 64,
+  "minimumPerYear": 5,
+  "coverAudit": {
+    "decoded": 30,
+    "visuallyReviewed": 30,
+    "browserLoaded": 30,
+    "rights": "External references; permissions not independently established.",
+    "identityCorrection": "Bakugan MAL 2159 corrected to 2156 in audit and integrated catalog; original crosswalk retains initial mismatch as evidence."
+  },
+  "music": {
+    "credits": 7,
+    "officialVideoMetadata": 2,
+    "pending": 23,
+    "regionalPlayback": "Not confirmed"
+  },
+  "browser": {
+    "viewports": [
+      "320x740",
+      "390x844",
+      "1280x720",
+      "1440x900"
+    ],
+    "status": "passed"
+  },
+  "publication": {
+    "status": "published; targeted production verification passed",
+    "baseline": "home-38-anime-classics-354 + Games lot9",
+    "gamesManifestSha256": "e0a008af7ff15fabb6db2f69e22ed31d89909eb51f609e9fd0433b627fc0c7ad",
+    "initialGate": "blocked stale Games manifest; rebuilt on latest combined stage",
+    "postDeploy": "Initial manifest mismatch and temporary HTTP 500 on battle catalog. Subsequent requests confirmed unversioned battle catalog 200, 384 titles, seven matching hashes, six primary routes 200 and current HTML version.",
+    "fullSweep": "not confirmed complete",
+    "branchNote": "Published combined stage includes Games lot9; anime branch retains original integration base."
+  }
+}
