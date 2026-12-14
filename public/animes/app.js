@@ -1,7 +1,7 @@
 import {animeRound} from './engine.mjs';
 import {themes,stills} from './themes.mjs?v=4';
 import {editorialArt} from './editorial-art.mjs?v=1';
-import {editionMedia} from './edition-media.mjs?v=12';
+import {editionMedia} from './edition-media.mjs?v=13';
 function playableTheme(r) {
  const selected=themes[r.id];
  return selected?.video ? selected : editionMedia[r.id]?.song || selected;
