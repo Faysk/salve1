@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "release": "home-41-anime-franchises-452",
+  "commit": "f4d76df1045e8b77d14175ed6f55979ac01918c3",
+  "workerVersion": "fe5ddb6a-64c3-4a15-96ea-5043a4563b44",
+  "count": 452,
+  "added": 36,
+  "years": 64,
+  "minimumPerYear": 5,
+  "coverAudit": {
+    "decoded": 36,
+    "visuallyReviewed": 36,
+    "browserLoaded": 36,
+    "rights": "External catalogue references; permissions not independently established.",
+    "duplicateMalReferences": "None among new entries versus previous edition-media."
+  },
+  "music": {
+    "credits": 5,
+    "officialAudioMetadata": 1,
+    "pending": 31,
+    "regionalPlayback": "Not confirmed"
+  },
+  "editorialNotes": [
+    "Perfect Blue assigned 1998 Japanese theatrical release; 1997 festival premiere documented.",
+    "Bardock TV special has dedicated format label."
+  ],
+  "browser": {
+    "viewports": [
+      "320x740",
+      "390x844",
+      "1280x720",
+      "1440x900"
+    ],
+    "status": "passed",
+    "rotation": "All 36 additions reached via shuffle when annual pool exceeded ten cards.",
+    "player": "Gundam Wing iframe lifecycle checked"
+  },
+  "publication": {
+    "status": "published; targeted production verification passed",
+    "baseline": "home-40-anime-balanced-416 + Games lot11",
+    "gamesManifestSha256": "e6a6ae8fc24dceaa1df041e055bd13603a01dcac393d8d0138bb83e184e33fd7",
+    "postDeploy": "Immediate verifier failed due to inconsistent responses. Later targeted pass confirmed seven matching hashes, 452 titles, new home and anime HTML versions, six main routes HTTP 200. Wrangler deployment list showed new version at 100% traffic.",
+    "fullSweep": "not confirmed complete",
+    "branchNote": "Published combined stage includes Games lot11."
+  }
+}
