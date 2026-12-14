@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-14",
+  "base": "fd1b72676e283ab0467ed8fe3c643d1735c7492b",
+  "items": [
+    {
+      "qid": "Q2344327",
+      "id": "anime:Q2344327",
+      "year": 1963,
+      "title": "O Pequeno Príncipe e o Dragão de Oito Cabeças",
+      "format": "film",
+      "mal": "3905",
+      "source": "https://lineup.toei-anim.co.jp/ja/movie/movie_wanpaku/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q1150791",
+      "id": "anime:Q1150791",
+      "year": 1984,
+      "title": "Sherlock Hound",
+      "format": "TV",
+      "mal": "1972",
+      "source": "https://www.tms-e.co.jp/global/alltitles/1980s/051102.html",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q3419007",
+      "id": "anime:Q3419007",
+      "year": 1989,
+      "title": "Ranma ½ (1989)",
+      "format": "TV",
+      "mal": "210",
+      "source": "https://ranma-pr.com/en/news/850/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q92560",
+      "id": "anime:Q92560",
+      "year": 1996,
+      "title": "A Visão de Escaflowne",
+      "format": "TV",
+      "mal": "182",
+      "source": "https://www.bnfw.co.jp/eye/works/118/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q18575654",
+      "id": "anime:Q18575654",
+      "year": 1998,
+      "title": "Trigun (1998)",
+      "format": "TV",
+      "mal": "6",
+      "source": "https://trigun-anime.com/news/?p=568",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q615245",
+      "id": "anime:Q615245",
+      "year": 2005,
+      "title": "Blood+",
+      "format": "TV",
+      "mal": "150",
+      "source": "https://www.aniplex.co.jp/lineup/bloodplus/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q1037699",
+      "id": "anime:Q1037699",
+      "year": 2007,
+      "title": "Clannad",
+      "format": "TV",
+      "mal": "2167",
+      "source": "https://www.kyotoanimation.co.jp/en/works/clannad/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q47469861",
+      "id": "anime:Q47469861",
+      "year": 2014,
+      "title": "No Game No Life",
+      "format": "TV",
+      "mal": "19815",
+      "source": "https://www.crunchyroll.com/news/latest/2014/4/8/crunchyroll-to-stream-no-game-no-life-anime",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q11320614",
+      "id": "anime:Q11320614",
+      "year": 2015,
+      "title": "Death Parade",
+      "format": "TV",
+      "mal": "28223",
+      "source": "https://www.ntv.co.jp/english/pc/2015/01/new-late-night-anime-death-parade-being-broadcast-or-streamed-in-almost-50-countries-and-regions-imm.html",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q21697406",
+      "id": "anime:Q21697406",
+      "year": 2016,
+      "title": "Your Name",
+      "format": "film",
+      "mal": "32281",
+      "source": "https://radwimps.jp/news/8348/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q107448055",
+      "id": "anime:Q107448055",
+      "year": 2017,
+      "title": "Miss Kobayashi's Dragon Maid",
+      "format": "TV",
+      "mal": "33206",
+      "source": "https://www.kyotoanimation.co.jp/en/works/maidragon/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q47482560",
+      "id": "anime:Q47482560",
+      "year": 2023,
+      "title": "O Menino e a Garça",
+      "format": "film",
+      "mal": "36699",
+      "source": "https://www.ghibli.jp/works/kimitachi/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q126904533",
+      "id": "anime:Q126904533",
+      "year": 2024,
+      "title": "Ranma ½ (2024)",
+      "format": "TV",
+      "mal": "59145",
+      "source": "https://ranma-pr.com/news/64/",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    },
+    {
+      "qid": "Q126080512",
+      "id": "anime:Q126080512",
+      "year": 2025,
+      "title": "O Verão em que Hikaru Morreu",
+      "format": "TV",
+      "mal": "58913",
+      "source": "https://about.netflix.com/en/news/the-summer-hikaru-died-coming-soon-to-netflix",
+      "sourceKind": "primary_or_licensed_distributor",
+      "releaseApproved": false
+    }
+  ]
+}
