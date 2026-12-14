@@ -3505,5 +3505,155 @@ export const editionMedia = {
     "coverStatus": "external_reference_provisional",
     "coverRights": "External catalogue reference; image permission not independently established",
     "song": null
+  },
+  "anime:Q108597806": {
+    "cover": "https://cdn.myanimelist.net/images/anime/13/69011.jpg",
+    "catalog": "https://myanimelist.net/anime/6950",
+    "coverSource": "https://myanimelist.net/anime/6950",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q124624568": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/53743.jpg",
+    "catalog": "https://myanimelist.net/anime/6303",
+    "coverSource": "https://myanimelist.net/anime/6303",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q122031166": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/85304.jpg",
+    "catalog": "https://myanimelist.net/anime/2718",
+    "coverSource": "https://myanimelist.net/anime/2718",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Go Go Triton",
+      "artist": "Hide Yuki",
+      "source": "https://tezukaosamu.net/en/anime/40.html",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q635024": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1236/154852.jpg",
+    "catalog": "https://myanimelist.net/anime/501",
+    "coverSource": "https://myanimelist.net/anime/501",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2096030": {
+    "cover": "https://cdn.myanimelist.net/images/anime/3/60891.jpg",
+    "catalog": "https://myanimelist.net/anime/2567",
+    "coverSource": "https://myanimelist.net/anime/2567",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q703301": {
+    "cover": "https://cdn.myanimelist.net/images/anime/4/72405.jpg",
+    "catalog": "https://myanimelist.net/anime/3727",
+    "coverSource": "https://myanimelist.net/anime/3727",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2626451": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1253/116763.jpg",
+    "catalog": "https://myanimelist.net/anime/3060",
+    "coverSource": "https://myanimelist.net/anime/3060",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2581981": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1825/90341.jpg",
+    "catalog": "https://myanimelist.net/anime/892",
+    "coverSource": "https://myanimelist.net/anime/892",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1815243": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1620/93667.jpg",
+    "catalog": "https://myanimelist.net/anime/897",
+    "coverSource": "https://myanimelist.net/anime/897",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1254983": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1007/93669.jpg",
+    "catalog": "https://myanimelist.net/anime/899",
+    "coverSource": "https://myanimelist.net/anime/899",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q636444": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/18897.jpg",
+    "catalog": "https://myanimelist.net/anime/531",
+    "coverSource": "https://myanimelist.net/anime/531",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Moon Revenge",
+      "artist": "Kotono Mitsuishi, Aya Hisakawa, Michie Tomizawa, Emi Shinohara, Rika Fukami",
+      "source": "https://columbia.jp/prod-info/COCX-36151/",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q2384898": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/75807.jpg",
+    "catalog": "https://myanimelist.net/anime/474",
+    "coverSource": "https://myanimelist.net/anime/474",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q715526": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1593/116751.jpg",
+    "catalog": "https://myanimelist.net/anime/5681",
+    "coverSource": "https://myanimelist.net/anime/5681",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Bokura no Natsu no Yume",
+      "artist": "Tatsuro Yamashita",
+      "source": "https://wmg.jp/tatsuro/news/26811",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
+  },
+  "anime:Q45865176": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1042/95674.jpg",
+    "catalog": "https://myanimelist.net/anime/36936",
+    "coverSource": "https://myanimelist.net/anime/36936",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Mirai no Theme",
+      "artist": "Tatsuro Yamashita",
+      "source": "https://wmg.jp/tatsuro/news/81474",
+      "language": "ja",
+      "version": "Tema original · busca"
+    }
   }
 };
