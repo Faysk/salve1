@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-14",
+  "baseRelease": "home-40-anime-balanced-416",
+  "baseCount": 416,
+  "items": [
+    {
+      "year": 1981,
+      "qid": "Q930079",
+      "id": "anime:Q930079",
+      "title": "D'Artagnan e os Três Mosqueteiros",
+      "lookup": "Wanwan Sanjuushi",
+      "releaseApproved": false
+    },
+    {
+      "year": 1981,
+      "qid": "Q1637108",
+      "id": "anime:Q1637108",
+      "title": "Ulisses 31",
+      "lookup": "Uchuu Densetsu Ulysses 31",
+      "releaseApproved": false
+    },
+    {
+      "year": 1982,
+      "qid": "Q1218397",
+      "id": "anime:Q1218397",
+      "title": "As Misteriosas Cidades de Ouro",
+      "lookup": "Taiyou no Ko Esteban",
+      "releaseApproved": false
+    },
+    {
+      "year": 1984,
+      "qid": "Q1368509",
+      "id": "anime:Q1368509",
+      "title": "Macross: Do You Remember Love?",
+      "lookup": "Macross: Ai Oboete Imasu ka",
+      "releaseApproved": false
+    },
+    {
+      "year": 1985,
+      "qid": "Q1754057",
+      "id": "anime:Q1754057",
+      "title": "Angel's Egg",
+      "lookup": "Tenshi no Tamago",
+      "releaseApproved": false
+    },
+    {
+      "year": 1986,
+      "qid": "Q94188",
+      "id": "anime:Q94188",
+      "title": "Super Mario Bros.: A Grande Missão para Resgatar a Princesa Peach!",
+      "lookup": "Super Mario Bros.: Peach-hime Kyuushutsu Daisakusen!",
+      "releaseApproved": false
+    },
+    {
+      "year": 1986,
+      "qid": "Q1255021",
+      "id": "anime:Q1255021",
+      "title": "Dragon Ball: A Lenda de Shenlong",
+      "lookup": "Dragon Ball Movie 1: Shen Long no Densetsu",
+      "releaseApproved": false
+    },
+    {
+      "year": 1988,
+      "qid": "Q20038487",
+      "id": "anime:Q20038487",
+      "title": "Legend of the Galactic Heroes",
+      "lookup": "Ginga Eiyuu Densetsu",
+      "releaseApproved": false
+    },
+    {
+      "year": 1988,
+      "qid": "Q1196284",
+      "id": "anime:Q1196284",
+      "title": "Gunbuster",
+      "lookup": "Top wo Nerae! Gunbuster",
+      "releaseApproved": false
+    },
+    {
+      "year": 1989,
+      "qid": "Q475559",
+      "id": "anime:Q475559",
+      "title": "Dragon Ball Z: Devolva-me Gohan!!",
+      "lookup": "Dragon Ball Z Movie 01: Ora no Gohan wo Kaese!!",
+      "releaseApproved": false
+    },
+    {
+      "year": 1989,
+      "qid": "Q717382",
+      "id": "anime:Q717382",
+      "title": "Granzote e os Guerreiros da Luz",
+      "lookup": "Mado King Granzort",
+      "releaseApproved": false
+    },
+    {
+      "year": 1990,
+      "qid": "Q1254986",
+      "id": "anime:Q1254986",
+      "title": "Dragon Ball Z: A Árvore do Poder",
+      "lookup": "Dragon Ball Z Movie 03: Chikyuu Marugoto Choukessen",
+      "releaseApproved": false
+    },
+    {
+      "year": 1990,
+      "qid": "Q426650",
+      "id": "anime:Q426650",
+      "title": "Dragon Ball Z: Bardock, o Pai de Goku",
+      "lookup": "Dragon Ball Z Special 1: Tatta Hitori no Saishuu Kessen",
+      "releaseApproved": false
+    },
+    {
+      "year": 1992,
+      "qid": "Q1185522",
+      "id": "anime:Q1185522",
+      "title": "Tekkaman Blade",
+      "lookup": "Uchuu no Kishi Tekkaman Blade",
+      "releaseApproved": false
+    },
+    {
+      "year": 1994,
+      "qid": "Q3666893",
+      "id": "anime:Q3666893",
+      "title": "Captain Tsubasa J",
+      "lookup": "Captain Tsubasa J",
+      "releaseApproved": false
+    },
+    {
+      "year": 1995,
+      "qid": "Q711148",
+      "id": "anime:Q711148",
+      "title": "Mobile Suit Gundam Wing",
+      "lookup": "Shin Kidou Senki Gundam Wing",
+      "releaseApproved": false
+    },
+    {
+      "year": 1995,
+      "qid": "Q1130576",
+      "id": "anime:Q1130576",
+      "title": "Dragon Ball Z: O Ataque do Dragão",
+      "lookup": "Dragon Ball Z Movie 13: Ryuuken Bakuhatsu!! Gokuu ga Yaraneba Dare ga Yaru",
+      "releaseApproved": false
+    },
+    {
+      "year": 1996,
+      "qid": "Q2420364",
+      "id": "anime:Q2420364",
+      "title": "Sonic the Hedgehog: O Filme",
+      "lookup": "Sonic★the★Hedgehog",
+      "releaseApproved": false
+    },
+    {
+      "year": 1997,
+      "qid": "Q1205051",
+      "id": "anime:Q1205051",
+      "title": "Perfect Blue",
+      "lookup": "Perfect Blue",
+      "releaseApproved": false
+    },
+    {
+      "year": 1997,
+      "qid": "Q1151814",
+      "id": "anime:Q1151814",
+      "title": "The End of Evangelion",
+      "lookup": "Shin Seiki Evangelion Movie: Air/Magokoro wo, Kimi ni",
+      "releaseApproved": false
+    },
+    {
+      "year": 1997,
+      "qid": "Q18559016",
+      "id": "anime:Q18559016",
+      "title": "Berserk (1997)",
+      "lookup": "Kenpuu Denki Berserk",
+      "releaseApproved": false
+    },
+    {
+      "year": 1998,
+      "qid": "Q2467977",
+      "id": "anime:Q2467977",
+      "title": "Tekken: The Motion Picture",
+      "lookup": "Tekken",
+      "releaseApproved": false
+    },
+    {
+      "year": 1999,
+      "qid": "Q1945339",
+      "id": "anime:Q1945339",
+      "title": "Monster Rancher",
+      "lookup": "Monster Farm: Enbanseki no Himitsu",
+      "releaseApproved": false
+    },
+    {
+      "year": 1999,
+      "qid": "Q868048",
+      "id": "anime:Q868048",
+      "title": "Pokémon 2000: O Poder de Um",
+      "lookup": "Pokemon Movie 02: Maboroshi no Pokemon Lugia Bakutan",
+      "releaseApproved": false
+    },
+    {
+      "year": 2000,
+      "qid": "Q1209459",
+      "id": "anime:Q1209459",
+      "title": "One Piece: O Filme",
+      "lookup": "One Piece Movie 01",
+      "releaseApproved": false
+    },
+    {
+      "year": 2000,
+      "qid": "Q2444911",
+      "id": "anime:Q2444911",
+      "title": "Shinzo",
+      "lookup": "Mushrambo",
+      "releaseApproved": false
+    },
+    {
+      "year": 2001,
+      "qid": "Q1205191",
+      "id": "anime:Q1205191",
+      "title": "Kirby: Right Back at Ya!",
+      "lookup": "Hoshi no Kirby",
+      "releaseApproved": false
+    },
+    {
+      "year": 2002,
+      "qid": "Q912997",
+      "id": "anime:Q912997",
+      "title": "Duel Masters",
+      "lookup": "Duel Masters",
+      "releaseApproved": false
+    },
+    {
+      "year": 2003,
+      "qid": "Q747417",
+      "id": "anime:Q747417",
+      "title": "Wolf's Rain",
+      "lookup": "Wolf's Rain",
+      "releaseApproved": false
+    },
+    {
+      "year": 2004,
+      "qid": "Q947799",
+      "id": "anime:Q947799",
+      "title": "Paranoia Agent",
+      "lookup": "Mousou Dairinin",
+      "releaseApproved": false
+    },
+    {
+      "year": 2004,
+      "qid": "Q696351",
+      "id": "anime:Q696351",
+      "title": "Naruto: O Confronto Ninja no País da Neve",
+      "lookup": "Naruto Movie 1: Dai Katsugeki!! Yuki Hime Shinobu Houjou Dattebayo!",
+      "releaseApproved": false
+    },
+    {
+      "year": 2005,
+      "qid": "Q387674",
+      "id": "anime:Q387674",
+      "title": "Final Fantasy VII: Advent Children",
+      "lookup": "Final Fantasy VII: Advent Children",
+      "releaseApproved": false
+    },
+    {
+      "year": 2005,
+      "qid": "Q699684",
+      "id": "anime:Q699684",
+      "title": "Fullmetal Alchemist: O Conquistador de Shamballa",
+      "lookup": "Fullmetal Alchemist: The Conqueror of Shamballa",
+      "releaseApproved": false
+    },
+    {
+      "year": 2006,
+      "qid": "Q336012",
+      "id": "anime:Q336012",
+      "title": "A Garota que Conquistou o Tempo",
+      "lookup": "Toki wo Kakeru Shoujo",
+      "releaseApproved": false
+    },
+    {
+      "year": 2006,
+      "qid": "Q865498",
+      "id": "anime:Q865498",
+      "title": "As Meninas Superpoderosas Geração Z",
+      "lookup": "Demashita! Powerpuff Girls Z",
+      "releaseApproved": false
+    },
+    {
+      "year": 2006,
+      "qid": "Q666569",
+      "id": "anime:Q666569",
+      "title": "Digimon Data Squad",
+      "lookup": "Digimon Savers",
+      "releaseApproved": false
+    }
+  ]
+}
