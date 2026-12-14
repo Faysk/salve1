@@ -1,0 +1,43 @@
+{
+  "results": [
+    {
+      "id": "Q518688",
+      "status": "loaded",
+      "width": 638,
+      "height": 772
+    },
+    {
+      "id": "Q623628",
+      "status": "loaded",
+      "width": 1000,
+      "height": 1285
+    },
+    {
+      "id": "Q1331028",
+      "status": "loaded",
+      "width": 1524,
+      "height": 2156
+    },
+    {
+      "id": "Q1501405",
+      "status": "loaded",
+      "width": 1539,
+      "height": 2162
+    },
+    {
+      "id": "Q751167",
+      "status": "loaded",
+      "width": 800,
+      "height": 1127
+    },
+    {
+      "id": "Q2271529",
+      "status": "loaded",
+      "width": 698,
+      "height": 1010
+    }
+  ],
+  "verified": 6,
+  "failed": [],
+  "note": "Browser image load and natural dimensions, not copyright clearance."
+}
