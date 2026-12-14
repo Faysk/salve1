@@ -4675,5 +4675,361 @@ export const editionMedia = {
     "coverStatus": "external_reference_provisional",
     "coverRights": "External catalogue reference; image permission not independently established",
     "song": null
+  },
+  "anime:Q930079": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1993/129946.jpg",
+    "catalog": "https://myanimelist.net/anime/3761",
+    "coverSource": "https://myanimelist.net/anime/3761",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1637108": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1844/131936.jpg",
+    "catalog": "https://myanimelist.net/anime/2331",
+    "coverSource": "https://myanimelist.net/anime/2331",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1218397": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1936/134369.jpg",
+    "catalog": "https://myanimelist.net/anime/1279",
+    "coverSource": "https://myanimelist.net/anime/1279",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1368509": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1080/107017.jpg",
+    "catalog": "https://myanimelist.net/anime/1089",
+    "coverSource": "https://myanimelist.net/anime/1089",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1754057": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1034/135640.jpg",
+    "catalog": "https://myanimelist.net/anime/885",
+    "coverSource": "https://myanimelist.net/anime/885",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q94188": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1288/97114.jpg",
+    "catalog": "https://myanimelist.net/anime/3886",
+    "coverSource": "https://myanimelist.net/anime/3886",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1255021": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1992/121522.jpg",
+    "catalog": "https://myanimelist.net/anime/502",
+    "coverSource": "https://myanimelist.net/anime/502",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q20038487": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1976/142016.jpg",
+    "catalog": "https://myanimelist.net/anime/820",
+    "coverSource": "https://myanimelist.net/anime/820",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1196284": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1303/92309.jpg",
+    "catalog": "https://myanimelist.net/anime/949",
+    "coverSource": "https://myanimelist.net/anime/949",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q475559": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1258/90343.jpg",
+    "catalog": "https://myanimelist.net/anime/894",
+    "coverSource": "https://myanimelist.net/anime/894",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q717382": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/11702.jpg",
+    "catalog": "https://myanimelist.net/anime/2818",
+    "coverSource": "https://myanimelist.net/anime/2818",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1254986": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1956/90345.jpg",
+    "catalog": "https://myanimelist.net/anime/896",
+    "coverSource": "https://myanimelist.net/anime/896",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q426650": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1978/138488.jpg",
+    "catalog": "https://myanimelist.net/anime/986",
+    "coverSource": "https://myanimelist.net/anime/986",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Hikari no Tabi",
+      "artist": "Hironobu Kageyama & KUKO",
+      "source": "https://columbia.jp/prod-info/COCX-37869/",
+      "language": "ja",
+      "version": "Tema original - busca"
+    }
+  },
+  "anime:Q1185522": {
+    "cover": "https://cdn.myanimelist.net/images/anime/2/54793.jpg",
+    "catalog": "https://myanimelist.net/anime/1459",
+    "coverSource": "https://myanimelist.net/anime/1459",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q3666893": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1140/92113.jpg",
+    "catalog": "https://myanimelist.net/anime/1674",
+    "coverSource": "https://myanimelist.net/anime/1674",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q711148": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1732/154282.jpg",
+    "catalog": "https://myanimelist.net/anime/90",
+    "coverSource": "https://myanimelist.net/anime/90",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "JUST COMMUNICATION",
+      "artist": "TWO-MIX",
+      "source": "https://news.kingrecords.co.jp/2025/09/44050/",
+      "language": "ja",
+      "version": "Gravacao original remasterizada - audio oficial",
+      "video": "_PtBzdjaHWo",
+      "publisher": "TWO-MIX - Topic"
+    }
+  },
+  "anime:Q1130576": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1704/93676.jpg",
+    "catalog": "https://myanimelist.net/anime/906",
+    "coverSource": "https://myanimelist.net/anime/906",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2420364": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1843/124074.jpg",
+    "catalog": "https://myanimelist.net/anime/2263",
+    "coverSource": "https://myanimelist.net/anime/2263",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1205051": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1254/134212.jpg",
+    "catalog": "https://myanimelist.net/anime/437",
+    "coverSource": "https://myanimelist.net/anime/437",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1151814": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1404/98182.jpg",
+    "catalog": "https://myanimelist.net/anime/32",
+    "coverSource": "https://myanimelist.net/anime/32",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q18559016": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1384/119988.jpg",
+    "catalog": "https://myanimelist.net/anime/33",
+    "coverSource": "https://myanimelist.net/anime/33",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2467977": {
+    "cover": "https://cdn.myanimelist.net/images/anime/6/4615.jpg",
+    "catalog": "https://myanimelist.net/anime/537",
+    "coverSource": "https://myanimelist.net/anime/537",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1945339": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1044/113641.jpg",
+    "catalog": "https://myanimelist.net/anime/1469",
+    "coverSource": "https://myanimelist.net/anime/1469",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q868048": {
+    "cover": "https://cdn.myanimelist.net/images/anime/11/41801.jpg",
+    "catalog": "https://myanimelist.net/anime/1117",
+    "coverSource": "https://myanimelist.net/anime/1117",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1209459": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1770/97704.jpg",
+    "catalog": "https://myanimelist.net/anime/459",
+    "coverSource": "https://myanimelist.net/anime/459",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q2444911": {
+    "cover": "https://cdn.myanimelist.net/images/anime/4/87702.jpg",
+    "catalog": "https://myanimelist.net/anime/1137",
+    "coverSource": "https://myanimelist.net/anime/1137",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q1205191": {
+    "cover": "https://cdn.myanimelist.net/images/anime/9/22184.jpg",
+    "catalog": "https://myanimelist.net/anime/2390",
+    "coverSource": "https://myanimelist.net/anime/2390",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q912997": {
+    "cover": "https://cdn.myanimelist.net/images/anime/3/21506.jpg",
+    "catalog": "https://myanimelist.net/anime/1685",
+    "coverSource": "https://myanimelist.net/anime/1685",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q747417": {
+    "cover": "https://cdn.myanimelist.net/images/anime/5/59403.jpg",
+    "catalog": "https://myanimelist.net/anime/202",
+    "coverSource": "https://myanimelist.net/anime/202",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "stray",
+      "artist": "Steve Conte",
+      "source": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A008451/VICL-61082.html",
+      "language": "en",
+      "version": "Tema original - busca"
+    }
+  },
+  "anime:Q947799": {
+    "cover": "https://cdn.myanimelist.net/images/anime/7/10240.jpg",
+    "catalog": "https://myanimelist.net/anime/323",
+    "coverSource": "https://myanimelist.net/anime/323",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Yume no Shima Shinen Kouen",
+      "artist": "Susumu Hirasawa",
+      "source": "https://shop.teslakite.com/index.php?cPath=1_25&main_page=product_info&products_id=52",
+      "language": "ja",
+      "version": "Tema original - busca"
+    }
+  },
+  "anime:Q696351": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1231/134484.jpg",
+    "catalog": "https://myanimelist.net/anime/442",
+    "coverSource": "https://myanimelist.net/anime/442",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q387674": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1/317.jpg",
+    "catalog": "https://myanimelist.net/anime/317",
+    "coverSource": "https://myanimelist.net/anime/317",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q699684": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1707/94039.jpg",
+    "catalog": "https://myanimelist.net/anime/430",
+    "coverSource": "https://myanimelist.net/anime/430",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q336012": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1/2432.jpg",
+    "catalog": "https://myanimelist.net/anime/2236",
+    "coverSource": "https://myanimelist.net/anime/2236",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": {
+      "title": "Garnet",
+      "artist": "Hanako Oku",
+      "source": "https://www.sonymusic.co.jp/artist/SoundTrackInt/info/553891",
+      "language": "ja",
+      "version": "Tema original - busca"
+    }
+  },
+  "anime:Q865498": {
+    "cover": "https://cdn.myanimelist.net/images/anime/12/3253.jpg",
+    "catalog": "https://myanimelist.net/anime/1221",
+    "coverSource": "https://myanimelist.net/anime/1221",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
+  },
+  "anime:Q666569": {
+    "cover": "https://cdn.myanimelist.net/images/anime/1415/100541.jpg",
+    "catalog": "https://myanimelist.net/anime/859",
+    "coverSource": "https://myanimelist.net/anime/859",
+    "coverCredit": "Capa de catálogo · MyAnimeList",
+    "coverStatus": "external_reference_provisional",
+    "coverRights": "External catalogue reference; image permission not independently established",
+    "song": null
   }
 };
